@@ -1,0 +1,55 @@
+"""Append new public episodes from the channel's public RSS feed to data/episodes.json (no keys needed).
+
+Runs in GitHub Actions as a fallback when the local sync is offline. Never removes episodes.
+Usage: python update_from_rss.py [data/episodes.json]
+"""
+import json
+import sys
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
+      "media": "http://search.yahoo.com/mrss/"}
+
+
+def fetch_rss(channel_id):
+    url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (site-builder)"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read()
+
+
+def parse_rss(xml_bytes):
+    root = ET.fromstring(xml_bytes)
+    out = []
+    for en in root.findall("a:entry", NS):
+        g = en.find("media:group", NS)
+        stats = g.find("media:community/media:statistics", NS) if g is not None else None
+        out.append({
+            "id": en.findtext("yt:videoId", namespaces=NS),
+            "title": en.findtext("a:title", namespaces=NS) or "",
+            "published": (en.findtext("a:published", namespaces=NS) or "")[:19] + "Z",
+            "description": (g.findtext("media:description", namespaces=NS) if g is not None else "") or "",
+            "views": int(stats.get("views", 0)) if stats is not None else 0,
+        })
+    return out
+
+
+def main(path):
+    data = json.loads(path.read_text(encoding="utf-8"))
+    cfg = json.loads((HERE / "config.json").read_text(encoding="utf-8"))
+    known = {e["id"] for e in data["episodes"]}
+    new = [dict(e, tags=[], duration="", playlists=[], source="rss") for e in parse_rss(fetch_rss(cfg["channel_id"]))
+           if e["id"] and e["id"] not in known]
+    if not new:
+        print("rss: no new episodes")
+        return
+    data["episodes"] = sorted(data["episodes"] + new, key=lambda e: e["published"], reverse=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=0), encoding="utf-8")
+    print(f"rss: added {len(new)} episodes")
+
+
+if __name__ == "__main__":
+    main(Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "data" / "episodes.json")
