@@ -302,18 +302,23 @@ class Site:
                 shutil.copy2(source, image_out)
                 image_url = E(self.url(image_path))
                 infographic = (
-                    '<section class="summary episode-infographic"><h2>Episode infographic</h2>'
+                    '<section class="episode-infographic" aria-labelledby="episode-infographic-title">'
                     f'<a class="infographic-image" href="{image_url}" aria-label="Open full-size infographic">'
-                    f'<img src="{image_url}" alt="Infographic for {E(e["title"])}." loading="lazy" decoding="async"></a>'
-                    f'<p><a href="{image_url}" download>Download infographic</a></p></section>'
+                    f'<img src="{image_url}" alt="Infographic for {E(e["title"])}." decoding="async"></a>'
+                    '<div class="infographic-caption"><h2 id="episode-infographic-title">Episode infographic</h2>'
+                    f'<a href="{image_url}" download>Download infographic</a></div></section>'
                 )
+        layout = "ep-grid has-infographic" if infographic else "ep-grid"
         body = f"""<p class="crumbs">{crumb_html}</p>
-<div class="ep-grid" style="--h:{hue}"><article class="episode"><div class="ep-head">{self.chip(e['primary'])}<h1>{E(e['title'])}</h1>
+<div class="{layout}" style="--h:{hue}"><div class="ep-head">{self.chip(e['primary'])}<h1>{E(e['title'])}</h1>
 <p class="meta">{fmt_date(e['published'])} · {iso_duration_to_text(e['duration'])}{' · arXiv ' + E(e['arxiv']) if e['arxiv'] else ''}</p></div>
+<div class="ep-media"><div class="ep-video">
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/{e['id']}?rel=0" title="{E(e['title'])}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 <p class="ep-cta"><a class="btn sm" href="{self.channel_url}?sub_confirmation=1">Subscribe for daily papers</a> <a class="btn alt sm" href="{watch}">Watch on YouTube</a></p>
+</div>{infographic}</div>
+<article class="episode">
 <section class="summary"><h2>Summary</h2>{linkify_paragraphs(e['summary']) if e['summary'] else '<p>' + E(e['title']) + '</p>'}</section>
-{infographic}{transcript}</article>
+{transcript}</article>
 <aside class="side">{paper_box}<div class="panel"><span class="label">Links</span><p class="links">{''.join(links)}</p></div>
 {('<div class="panel"><span class="label">Topics</span><p>' + topics_html + '</p></div>') if topics_html else ''}
 <div class="panel subbox"><span class="label">Never miss a paper</span><p>New explainers every day.</p><a class="btn" href="{self.channel_url}?sub_confirmation=1">Subscribe on YouTube</a></div></aside></div>
