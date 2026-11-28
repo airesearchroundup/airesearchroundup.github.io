@@ -108,6 +108,28 @@
 ],
 "episodes": [
 {
+"id": "D8Te8TjR1mc",
+"title": "AliceAI-Foundation: 3B Active Beats Larger LLMs",
+"published": "2026-11-28T07:10:36Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'AliceAI-Foundation-80B-A3B-Base' Yandex presents an open mixture-of-experts base language model with 80 billion total parameters and roughly 3 billion active per token, trained from scratch under the Apache 2.0 license. It combines Kimi Delta Attention with full attention, uses Attention Residuals, and trains with Muon across 17.5 trillion tokens plus context-extension and reasoning and agentic stages. The authors show that held-out training loss is a weak proxy for downstream performance and add an auxiliary loss on expert outputs to stabilize training. Agent trajectories added during pretraining boost agentic benchmarks after fine-tuning, and the model reaches 88.7% pass@8 on IMO-AnswerBench. On the new Russian factual benchmarks WikiWebFacts and HardMultiQA, it outperforms the larger DeepSeek-V4-Flash-Base and Nemotron-3-Super-120B-A12B-Base. Paper URL: https://arxiv.org/pdf/2611.34529 #AI #MachineLearning #DeepLearning #MixtureOfExperts #LLM #Yandex #OpenSource #Pretraining",
+"views": 3,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
+"id": "NIokBZkNRgE",
+"title": "StateWeaver: Keeps Long AI Videos Consistent",
+"published": "2026-11-28T06:15:30Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation' StateWeaver tackles a core weakness of long video generation: keeping characters and scenes consistent across shots and correctly showing event-driven state changes. It uses Active States to turn review findings into concrete visual asset requirements, so fixes preserve identity and correct content while repairing target attributes. A Hierarchical Collaboration setup of a chief director, executive directors, and set directors isolates contexts, scopes memory, and verifies cross-set state handoffs. On 75 production tasks from ST-Bench, ViMax-Bench, EntityBench, and DirectorBench, it ranks first overall on ViMax-Bench and EntityBench and scores 0.724 on DirectorBench, with ablations showing each component matters. Paper URL: https://arxiv.org/abs/2611.34290 #AI #MachineLearning #DeepLearning #VideoGeneration #MultiAgent #LongVideo #StoryConsistency\n\nResources:\n- GitHub: https://github.com/ghost233lism/StateWeaver",
+"views": 7,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "c1n6wBNshOU",
 "title": "Code Agents: Beat Video Models at Visual Reasoning",
 "published": "2026-11-28T04:10:25Z",
