@@ -201,29 +201,25 @@ class Site:
         short = re.split(r"[,&]| and ", p["title"])[0].strip() if len(p["title"]) > 22 else p["title"]
         return f'<span class="chip" style="--h:{p["hue"]}">{E(short)}</span>'
 
-    def card(self, e, cls="card", thumb_q="mqdefault", summary=False):
-        thumb = f"https://i.ytimg.com/vi/{e['id']}/{thumb_q}.jpg"
+    def card(self, e, *, show_topic=True):
+        thumb = f"https://i.ytimg.com/vi/{e['id']}/mqdefault.jpg"
         dur = iso_duration_to_text(e["duration"])
         hue = self.playlists[e["primary"]]["hue"] if e["primary"] else 222
-        extra = ""
-        if summary and e["summary"]:
-            s = re.split(r"(?<=[.!?])\s", e["summary"].strip(), maxsplit=1)[0]
-            extra = f'<span class="sum">{E(s[:220])}</span>'
-        return (f'<li class="{cls}" style="--h:{hue}"><a href="{self.url(e["path"])}"><span class="thumb">'
+        topic = self.chip(e["primary"]) if show_topic else ""
+        return (f'<li class="card" style="--h:{hue}"><a href="{self.url(e["path"])}"><span class="thumb">'
                 f'<img loading="lazy" src="{thumb}" alt="" width="320" height="180">{f"<span class=dur>{dur}</span>" if dur else ""}</span>'
-                f'<span class="body">{self.chip(e["primary"])}<span class="t">{E(e["title"])}</span>{extra}'
+                f'<span class="body">{topic}<span class="t">{E(e["title"])}</span>'
                 f'<span class="meta">{fmt_date(e["published"])}</span></span></a></li>')
 
-    def cards(self, eps):
-        return '<ul class="cards">' + "".join(self.card(e) for e in eps) + "</ul>"
+    def cards(self, eps, *, show_topic=True):
+        return '<ul class="cards">' + "".join(self.card(e, show_topic=show_topic) for e in eps) + "</ul>"
 
-    def topic_tiles(self, limit=None, active_days=None):
+    def ordered_topics(self):
+        return sorted(self.playlists.items(), key=lambda kv: (kv[1]["title"] in SOURCE_PLAYLISTS, -len(self.by_playlist[kv[0]])))
+
+    def topic_tiles(self):
         tiles = []
-        ordered = sorted(self.playlists.items(), key=lambda kv: (kv[1]["title"] in SOURCE_PLAYLISTS, -len(self.by_playlist[kv[0]])))
-        if active_days:
-            cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=active_days)).isoformat()
-            ordered = [kv for kv in ordered if self.by_playlist[kv[0]] and self.by_playlist[kv[0]][0]["published"] >= cut]
-        for pid, p in ordered[:limit]:
+        for pid, p in self.ordered_topics():
             eps = self.by_playlist[pid]
             if not eps:
                 continue
@@ -356,33 +352,44 @@ class Site:
         self.write("/archive/", self.page("/archive/", "Archive", f"Every {name} episode by month.",
                                           f'<h1>Archive</h1><p>{len(self.episodes)} episodes.</p><ul class="topics-list">{"".join(month_items)}</ul>'))
         # home
-        latest = self.episodes[:30]
         org_ld = {"@context": "https://schema.org", "@type": "Organization", "name": name, "url": self.abs("/"),
                   "logo": self.abs("/assets/og.png"), "sameAs": [self.channel_url] + self.cfg.get("same_as", [])}
         site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": name, "url": self.abs("/")}
         newsletter = ""
         if self.cfg.get("newsletter_url"):
             newsletter = f'<p class="cta"><a class="btn" href="{E(self.cfg["newsletter_url"])}">Get the weekly top papers by email</a></p>'
-        n_topics = sum(1 for p in self.playlists if self.by_playlist[p] and self.playlists[p]["title"] not in SOURCE_PLAYLISTS)
-        n_tr = sum(1 for e in self.episodes if e["transcript"])
-        hero = f"""<section class="hero"><div class="glow"></div>
-<p class="eyebrow">Daily AI paper explainers</p>
-<h1>New AI research, <span class="grad">explained in under five minutes</span></h1>
-<p class="lead">Every day we pick trending papers from arXiv, Hugging Face Papers and X and break down the problem, the method, the results and the limits.</p>
-<p class="cta"><a class="btn" href="{self.channel_url}?sub_confirmation=1">Subscribe on YouTube</a> <a class="btn alt" href="#topics">Browse topics</a></p>{newsletter}
-<ul class="stats"><li><b>{len(self.episodes):,}</b>episodes</li><li><b>{n_topics}</b>research topics</li><li><b>{n_tr:,}</b>full transcripts</li><li><b>Daily</b>new papers</li></ul></section>"""
-        papers = [e for e in self.episodes if not e["pulse"]]
+        intro = ('<header class="home-intro"><h1>AI research in under five minutes</h1>'
+                 '<p>Video explainers for new papers and a daily digest from X.</p></header>')
+        papers = [e for e in self.episodes if not e["pulse"]][:2]
         pulse = next((e for e in self.episodes if e["pulse"]), None)
-        lead, side = papers[0], ([pulse] if pulse else []) + papers[1:3]
-        featured = (f'<section class="featured"><ul class="feat-main">{self.card(lead, "card big", "hqdefault", summary=True)}</ul>'
-                    f'<ul class="feat-side">{"".join(self.card(e, "card row") for e in side)}</ul></section>')
-        shown = {lead["id"]} | {e["id"] for e in side}
-        latest = [e for e in self.episodes if e["id"] not in shown][:24]
-        body = (hero + '<h2 class="sec">Just published</h2>' + featured
-                + f'<h2 class="sec" id="topics">Browse by topic</h2>{self.topic_tiles(limit=8, active_days=60)}'
-                + f'<p class="more"><a class="btn alt sm" href="{self.url("/topics/")}">All topics →</a></p>'
-                + '<h2 class="sec">Latest episodes</h2>' + self.cards(latest)
-                + f'<p class="more"><a class="btn alt" href="{self.url("/archive/")}">All {len(self.episodes):,} episodes →</a></p>')
+        paper_section = (f'<section class="home-papers" aria-labelledby="new-videos"><h2 id="new-videos">New videos</h2>'
+                         f'{self.cards(papers, show_topic=False)}</section>') if papers else ""
+        pulse_section = ""
+        if pulse:
+            pulse_topic = next((p for pid, p in self.playlists.items()
+                                if p["title"] == PULSE_PLAYLIST and self.by_playlist[pid]), None)
+            pulse_label = E(PULSE_PLAYLIST)
+            if pulse_topic:
+                pulse_label = f'<a href="{self.url("/topics/" + pulse_topic["slug"] + "/")}">{pulse_label}</a>'
+            pulse_section = (f'<section class="home-pulse" aria-labelledby="latest-pulse"><h2 id="latest-pulse">{pulse_label}</h2>'
+                             f'{self.cards([pulse], show_topic=False)}</section>')
+        featured = f'<div class="home-featured">{paper_section}{pulse_section}</div>'
+        cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=60)).isoformat()
+        topics = [p for pid, p in self.ordered_topics()
+                  if p["title"] not in SOURCE_PLAYLISTS | {PULSE_PLAYLIST}
+                  and self.by_playlist[pid] and self.by_playlist[pid][0]["published"] >= cut][:6]
+        topic_links = "".join(f'<li><a href="{self.url("/topics/" + p["slug"] + "/")}">{E(p["title"])}</a></li>'
+                              for p in topics)
+        browse = ('<nav class="home-topics" aria-labelledby="topics">'
+                  '<div class="home-topic-heading"><h2 id="topics">Browse by topic</h2>'
+                  f'<a href="{self.url("/topics/")}">All topics →</a></div><ul>{topic_links}</ul></nav>')
+        shown = {e["id"] for e in papers}
+        if pulse:
+            shown.add(pulse["id"])
+        older = [e for e in self.episodes if e["id"] not in shown][:24]
+        body = (intro + featured + browse + '<h2 class="sec">More episodes</h2>' + self.cards(older)
+                + f'<p class="more"><a class="btn alt" href="{self.url("/archive/")}">All {len(self.episodes):,} episodes →</a></p>'
+                + newsletter)
         self.write("/", self.page("/", name, "Short explainers of new AI research papers: problem, method, results and limits in under five minutes. New episodes daily.",
                                   body, jsonld=[org_ld, site_ld]))
         # search: one small JSON index + a client-side filter
