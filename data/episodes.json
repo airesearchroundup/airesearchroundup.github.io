@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "c1n6wBNshOU",
+"title": "Code Agents: Beat Video Models at Visual Reasoning",
+"published": "2026-11-28T04:10:25Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models' This paper compares two ways of solving visual reasoning tasks: generating a video with a video model versus writing a program that renders the answer video. On VBVR-Pro-Bench, with inputs, output format and evaluator held fixed, closed coding agents (Codex, Claude Code, Gemini CLI) scored 0.923, 0.894 and 0.893, more than 0.22 above the best video model at 0.670. The best open-weight agent, GLM-5, reached 0.572, and low open-weight scores were driven mainly by delivery failures such as never calling a tool or hitting the time limit. The authors also classify the solve programs as depictive, which transfer across a task family, or propositional, which hard-code values for one instance. Paper URL: https://arxiv.org/abs/2611.34813 #AI #MachineLearning #DeepLearning #CodingAgents #VideoModels #VisualReasoning #ProgramSynthesis #Benchmarks",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "qrcWWi0EKzo",
 "title": "Vernier: Forecasting Leaderboards Can't Separate Leaders",
 "published": "2026-11-27T12:03:47Z",
