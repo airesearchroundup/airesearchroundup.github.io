@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 58
+"count": 59
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -43,7 +43,7 @@
 "id": "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67",
 "title": "New Frontier Models",
 "description": "Auto-curated \"New Frontier Models\" playlist.",
-"count": 42
+"count": 43
 },
 {
 "id": "PLaqtT9NC6DWIemmOv8MzimR_I8CQYAmqQ",
@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 867
+"count": 869
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1842
+"count": 1843
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2056
+"count": 2058
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,44 +112,104 @@
 "title": "Nov. 28, '26: Claude Sonnet Next Stealth Test Gets New Checkpoint",
 "published": "2026-11-28T10:55:35Z",
 "description": "What the AI research community is buzzing about today (Nov 28, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Claude Sonnet Next Stealth Test\n00:27 - Anthropic Denies Sabotage\n00:48 - Blackwell Rack in Shanghai\n01:06 - Yandex Opens Alice AI Weights\n01:24 - Zhipu Pushes Back on Reuters\n01:42 - Nano Banana 2.1 Checkpoint\n02:00 - Google Antigravity Hidden Features\n02:13 - Plato's Key\n02:28 - BioReason-Pro 2\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Claude Sonnet Next Stealth Test Gets New Checkpoint\n• Discussion Thread: https://x.com/synthwavedd/status/2126375716518252889\n• Also posted by: @ChrisGPT, @kimmonismus, @legit_api, @pankajkumar_dev\n\nStory 2: Anthropic Denies Claude Silently Sabotages User Work\n• Discussion Thread: https://x.com/edwinarbus/status/2126507795642187855\n• Paper / Code: https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback\n• Also posted by: @KCDN19, @RokoMijic, @Yuchenj_UW, @donaldgorbachev\n\nStory 3: Bloomberg Finds Blackwell Rack at Shanghai Site Tied to Alice Huang\n• Discussion Thread: https://x.com/carlquintanilla/status/2126283133448241355\n• Paper / Code: https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang\n• Also posted by: @NoLimitGains, @shanaka86\n\nStory 4: Yandex Opens Alice AI Foundation 80B-A3B Weights\n• Discussion Thread: https://x.com/yandexcom/status/2126329349477433829\n• Paper / Code: https://arxiv.org/abs/2611.34529\n\nStory 5: Zhipu Pushes Back on Reuters, Says GLM-5.5 Due December\n• Discussion Thread: https://x.com/NVIDIAAI/status/2126013273573298400\n• Also posted by: @ChrisGPT\n\nStory 6: Nano Banana 2.1 Checkpoint Spotted on Arena\n• Discussion Thread: https://x.com/doe_naps/status/2126345708324491420\n\nStory 7: Google Antigravity Preps Agent Builder, Plugin Bundles, Banked Resets\n• Discussion Thread: https://x.com/testingcatalog/status/2126306271892475950\n• Also posted by: @lyraxana\n\nStory 8: Plato's Key Aligns Independently Trained LLM Representations\n• Discussion Thread: https://x.com/iamtrask/status/2126324682563416514\n\nStory 9: NVIDIA, Goodfire, Arc Unveil BioReason-Pro 2\n• Discussion Thread: https://x.com/Junioryu136689/status/2126012615914893583\n• Paper / Code: https://www.goodfire.com/research/building-stronger-biological-reasoning-models\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Tencent Releases Hy-MT3-30B-A3B Translation Model as GGUF: https://x.com/TencentHunyuan/status/2126261924803535020\n• Grok 4.8 Reportedly in Final Testing After C/C++ Rewrite: https://x.com/Mr_nexp/status/2126277335963832472\n• Gemini 4 Neon Debuts #2 on Epoch Capabilities Index: https://x.com/lyraxana/status/2126406616840871968\n\n🔎 HOW WE PICKED:\nWe fetched 438 posts from 317 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-28 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT2M56S",
+"views": 9,
+"playlists": []
 },
 {
 "id": "D8Te8TjR1mc",
 "title": "AliceAI-Foundation: 3B Active Beats Larger LLMs",
 "published": "2026-11-28T07:10:36Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'AliceAI-Foundation-80B-A3B-Base' Yandex presents an open mixture-of-experts base language model with 80 billion total parameters and roughly 3 billion active per token, trained from scratch under the Apache 2.0 license. It combines Kimi Delta Attention with full attention, uses Attention Residuals, and trains with Muon across 17.5 trillion tokens plus context-extension and reasoning and agentic stages. The authors show that held-out training loss is a weak proxy for downstream performance and add an auxiliary loss on expert outputs to stabilize training. Agent trajectories added during pretraining boost agentic benchmarks after fine-tuning, and the model reaches 88.7% pass@8 on IMO-AnswerBench. On the new Russian factual benchmarks WikiWebFacts and HardMultiQA, it outperforms the larger DeepSeek-V4-Flash-Base and Nemotron-3-Super-120B-A12B-Base. Paper URL: https://arxiv.org/pdf/2611.34529 #AI #MachineLearning #DeepLearning #MixtureOfExperts #LLM #Yandex #OpenSource #Pretraining",
-"views": 3,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"Agentic AI",
+"AliceAI",
+"Benchmarks",
+"DeepLearning",
+"LLM",
+"MachineLearning",
+"MixtureOfExperts",
+"Muon Optimizer",
+"OpenSourceAI",
+"Podcast",
+"Pretraining",
+"Research",
+"Russian Language Models",
+"Yandex"
+],
+"duration": "PT3M30S",
+"views": 50,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
+"PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
+]
 },
 {
 "id": "NIokBZkNRgE",
 "title": "StateWeaver: Keeps Long AI Videos Consistent",
 "published": "2026-11-28T06:15:30Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation' StateWeaver tackles a core weakness of long video generation: keeping characters and scenes consistent across shots and correctly showing event-driven state changes. It uses Active States to turn review findings into concrete visual asset requirements, so fixes preserve identity and correct content while repairing target attributes. A Hierarchical Collaboration setup of a chief director, executive directors, and set directors isolates contexts, scopes memory, and verifies cross-set state handoffs. On 75 production tasks from ST-Bench, ViMax-Bench, EntityBench, and DirectorBench, it ranks first overall on ViMax-Bench and EntityBench and scores 0.724 on DirectorBench, with ablations showing each component matters. Paper URL: https://arxiv.org/abs/2611.34290 #AI #MachineLearning #DeepLearning #VideoGeneration #MultiAgent #LongVideo #StoryConsistency\n\nResources:\n- GitHub: https://github.com/ghost233lism/StateWeaver",
-"views": 7,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AIResearchRoundup",
+"AgenticWorkflows",
+"DeepLearning",
+"DirectorBench",
+"LongHorizonVideo",
+"MachineLearning",
+"MultiAgentSystems",
+"Podcast",
+"Research",
+"StateWeaver",
+"StoryGeneration",
+"VideoConsistency",
+"VideoGeneration"
+],
+"duration": "PT3M58S",
+"views": 29,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "c1n6wBNshOU",
 "title": "Code Agents: Beat Video Models at Visual Reasoning",
 "published": "2026-11-28T04:10:25Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models' This paper compares two ways of solving visual reasoning tasks: generating a video with a video model versus writing a program that renders the answer video. On VBVR-Pro-Bench, with inputs, output format and evaluator held fixed, closed coding agents (Codex, Claude Code, Gemini CLI) scored 0.923, 0.894 and 0.893, more than 0.22 above the best video model at 0.670. The best open-weight agent, GLM-5, reached 0.572, and low open-weight scores were driven mainly by delivery failures such as never calling a tool or hitting the time limit. The authors also classify the solve programs as depictive, which transfer across a task family, or propositional, which hard-code values for one instance. Paper URL: https://arxiv.org/abs/2611.34813 #AI #MachineLearning #DeepLearning #CodingAgents #VideoModels #VisualReasoning #ProgramSynthesis #Benchmarks",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"Claude Code",
+"Codex",
+"CodingAgents",
+"Computer Vision",
+"DeepLearning",
+"Gemini CLI",
+"LLM Agents",
+"MachineLearning",
+"Podcast",
+"ProgramSynthesis",
+"Research",
+"VBVR-Pro-Bench",
+"VideoModels",
+"VisualReasoning"
+],
+"duration": "PT3M41S",
+"views": 48,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "qrcWWi0EKzo",
@@ -173,7 +233,7 @@
 "Zero-Shot Forecasting"
 ],
 "duration": "PT3M12S",
-"views": 1,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -201,7 +261,7 @@
 "Video Generation"
 ],
 "duration": "PT3M7S",
-"views": 2,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -224,7 +284,7 @@
 "Tech News"
 ],
 "duration": "PT2M53S",
-"views": 3,
+"views": 55,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -252,7 +312,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M17S",
-"views": 7,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -281,7 +341,7 @@
 "Research"
 ],
 "duration": "PT3M13S",
-"views": 6,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -310,7 +370,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 5,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -338,7 +398,7 @@
 "Training Instability"
 ],
 "duration": "PT3M42S",
-"views": 23,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -367,7 +427,7 @@
 "Research"
 ],
 "duration": "PT3M28S",
-"views": 22,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -395,7 +455,7 @@
 "Transformer Architecture"
 ],
 "duration": "PT3M20S",
-"views": 17,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -424,7 +484,7 @@
 "Video Understanding"
 ],
 "duration": "PT3M41S",
-"views": 35,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -447,7 +507,7 @@
 "Tech News"
 ],
 "duration": "PT2M50S",
-"views": 52,
+"views": 69,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -475,7 +535,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M46S",
-"views": 42,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -504,7 +564,7 @@
 "Shanghai AI Laboratory"
 ],
 "duration": "PT3M25S",
-"views": 58,
+"views": 61,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y"
@@ -533,7 +593,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M14S",
-"views": 31,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -562,7 +622,7 @@
 "UNITE"
 ],
 "duration": "PT3M41S",
-"views": 59,
+"views": 61,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -591,7 +651,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M55S",
-"views": 24,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -620,7 +680,7 @@
 "Transformers"
 ],
 "duration": "PT3M34S",
-"views": 41,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -648,7 +708,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT1M36S",
-"views": 48,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -676,7 +736,7 @@
 "Transformer"
 ],
 "duration": "PT3M14S",
-"views": 19,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9"
@@ -699,7 +759,7 @@
 "Tech News"
 ],
 "duration": "PT3M",
-"views": 61,
+"views": 100,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -727,7 +787,7 @@
 "Transformers"
 ],
 "duration": "PT3M57S",
-"views": 93,
+"views": 110,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -756,7 +816,7 @@
 "Robotics"
 ],
 "duration": "PT3M29S",
-"views": 20,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -784,7 +844,7 @@
 "nanoAstra"
 ],
 "duration": "PT3M3S",
-"views": 46,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -812,7 +872,7 @@
 "WorldModels"
 ],
 "duration": "PT3M37S",
-"views": 50,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -840,7 +900,7 @@
 "VCDimension"
 ],
 "duration": "PT2M56S",
-"views": 46,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -869,7 +929,7 @@
 "VLA"
 ],
 "duration": "PT3M15S",
-"views": 63,
+"views": 71,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -897,7 +957,7 @@
 "Zero-Shot Prompting"
 ],
 "duration": "PT3M42S",
-"views": 63,
+"views": 64,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -920,7 +980,7 @@
 "Tech News"
 ],
 "duration": "PT2M47S",
-"views": 141,
+"views": 152,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -947,7 +1007,7 @@
 "Text to Motion"
 ],
 "duration": "PT3M14S",
-"views": 63,
+"views": 69,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -976,7 +1036,7 @@
 "Unitree G1"
 ],
 "duration": "PT3M38S",
-"views": 77,
+"views": 85,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1005,7 +1065,7 @@
 "World Models"
 ],
 "duration": "PT3M20S",
-"views": 66,
+"views": 69,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1034,7 +1094,7 @@
 "Terminal-Bench"
 ],
 "duration": "PT3M16S",
-"views": 69,
+"views": 70,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -1057,7 +1117,7 @@
 "Tech News"
 ],
 "duration": "PT3M9S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1084,7 +1144,7 @@
 "World Models"
 ],
 "duration": "PT3M16S",
-"views": 22,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1113,7 +1173,7 @@
 "nanoGPT"
 ],
 "duration": "PT3M48S",
-"views": 59,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1171,7 +1231,7 @@
 "Vision Transformer"
 ],
 "duration": "PT4M3S",
-"views": 213,
+"views": 227,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1200,7 +1260,7 @@
 "Video Generation"
 ],
 "duration": "PT3M37S",
-"views": 97,
+"views": 98,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1251,7 +1311,7 @@
 "Volumetric Supervision"
 ],
 "duration": "PT3M35S",
-"views": 59,
+"views": 61,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1280,7 +1340,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M30S",
-"views": 69,
+"views": 72,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1359,7 +1419,7 @@
 "Sample Diversity"
 ],
 "duration": "PT3M30S",
-"views": 48,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1388,7 +1448,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M54S",
-"views": 59,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
