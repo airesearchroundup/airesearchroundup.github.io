@@ -123,6 +123,9 @@ background:radial-gradient(600px 220px at 0% 0%,hsl(var(--h,222) 85% 60% / .22),
 .player iframe{width:100%;height:100%;border:0;display:block}
 .summary,.transcript{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:4px 24px 12px;margin-top:20px}
 .transcript p{margin:0 0 12px}
+.infographic-image{display:block}
+.infographic-image img{display:block;width:100%;height:auto;border-radius:8px}
+.episode-infographic p{margin:10px 0 4px}
 .side{position:sticky;top:78px;display:grid;gap:14px;margin-top:18px}
 .panel,.paperbox{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
 .paperbox{display:flex;flex-direction:column;gap:6px;border-color:hsl(var(--h,222) 60% 60% / .35);background:linear-gradient(160deg,hsl(var(--h,222) 85% 60% / .14),transparent 70%),var(--card)}

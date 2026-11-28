@@ -109,7 +109,7 @@ def linkify_paragraphs(text):
 
 # ---------- site model ----------
 class Site:
-    def __init__(self, cfg, data, transcripts, out):
+    def __init__(self, cfg, data, transcripts, out, infographics):
         self.cfg, self.out = cfg, out
         self.base_url = cfg["base_url"].rstrip("/")
         self.base_path = cfg.get("base_path", "").rstrip("/")
@@ -118,6 +118,7 @@ class Site:
             p["slug"] = slugify(p["title"])
             p["hue"] = HUES[i % len(HUES)]
         self.transcripts = transcripts
+        self.infographics = infographics
         seen = set()  # one page per video ID (the uploads playlist can list a video twice)
         self.episodes = [e for e in data["episodes"] if not (e["id"] in seen or seen.add(e["id"]))]
         self.channel_url = cfg["channel_url"]
@@ -291,13 +292,28 @@ class Site:
             arx = f'<span class="muted">arXiv {E(e["arxiv"])}</span>' if e["arxiv"] else ""
             read = f'<a class="btn" href="{E(e["paper_url"])}" rel="noopener">Read the paper</a>' if e["paper_url"] else ""
             paper_box = f'<div class="paperbox"><span class="label">The paper</span><strong>{E(ptitle)}</strong>{arx}{read}</div>'
+        infographic = ""
+        if re.fullmatch(r"[A-Za-z0-9_-]{11}", e["id"]):
+            source = self.infographics / f"{e['id']}.jpg"
+            if source.is_file():
+                image_path = e["path"] + "infographic.jpg"
+                image_out = self.out / image_path.lstrip("/")
+                image_out.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(source, image_out)
+                image_url = E(self.url(image_path))
+                infographic = (
+                    '<section class="summary episode-infographic"><h2>Episode infographic</h2>'
+                    f'<a class="infographic-image" href="{image_url}" aria-label="Open full-size infographic">'
+                    f'<img src="{image_url}" alt="Infographic for {E(e["title"])}." loading="lazy" decoding="async"></a>'
+                    f'<p><a href="{image_url}" download>Download infographic</a></p></section>'
+                )
         body = f"""<p class="crumbs">{crumb_html}</p>
 <div class="ep-grid" style="--h:{hue}"><article class="episode"><div class="ep-head">{self.chip(e['primary'])}<h1>{E(e['title'])}</h1>
 <p class="meta">{fmt_date(e['published'])} · {iso_duration_to_text(e['duration'])}{' · arXiv ' + E(e['arxiv']) if e['arxiv'] else ''}</p></div>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/{e['id']}?rel=0" title="{E(e['title'])}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 <p class="ep-cta"><a class="btn sm" href="{self.channel_url}?sub_confirmation=1">Subscribe for daily papers</a> <a class="btn alt sm" href="{watch}">Watch on YouTube</a></p>
 <section class="summary"><h2>Summary</h2>{linkify_paragraphs(e['summary']) if e['summary'] else '<p>' + E(e['title']) + '</p>'}</section>
-{transcript}</article>
+{infographic}{transcript}</article>
 <aside class="side">{paper_box}<div class="panel"><span class="label">Links</span><p class="links">{''.join(links)}</p></div>
 {('<div class="panel"><span class="label">Topics</span><p>' + topics_html + '</p></div>') if topics_html else ''}
 <div class="panel subbox"><span class="label">Never miss a paper</span><p>New explainers every day.</p><a class="btn" href="{self.channel_url}?sub_confirmation=1">Subscribe on YouTube</a></div></aside></div>
@@ -440,7 +456,7 @@ def main():
     data = json.loads((Path(a.data) / "episodes.json").read_text(encoding="utf-8"))
     tp = Path(a.data) / "transcripts.json"
     transcripts = json.loads(tp.read_text(encoding="utf-8")) if tp.exists() else {}
-    Site(cfg, data, transcripts, Path(a.out)).build()
+    Site(cfg, data, transcripts, Path(a.out), Path(a.data) / "infographics").build()
 
 
 if __name__ == "__main__":
