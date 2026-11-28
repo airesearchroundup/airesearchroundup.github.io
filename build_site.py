@@ -8,6 +8,7 @@ Pure standard library so it runs unchanged in GitHub Actions.
 """
 import argparse
 import datetime as dt
+import hashlib
 import html
 import json
 import re
@@ -113,6 +114,7 @@ class Site:
         self.cfg, self.out = cfg, out
         self.base_url = cfg["base_url"].rstrip("/")
         self.base_path = cfg.get("base_path", "").rstrip("/")
+        self.style_version = hashlib.sha256((HERE / "assets" / "style.css").read_bytes()).hexdigest()[:12]
         self.playlists = {p["id"]: p for p in data["playlists"]}
         for i, p in enumerate(sorted(self.playlists.values(), key=lambda p: p["title"])):
             p["slug"] = slugify(p["title"])
@@ -187,7 +189,7 @@ class Site:
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="{E(name)}" href="{self.abs('/feed.xml')}">
 <link rel="icon" href="{self.url('/assets/favicon.svg')}" type="image/svg+xml">
-<link rel="stylesheet" href="{self.url('/assets/style.css')}">{ld}</head>
+<link rel="stylesheet" href="{self.url('/assets/style.css')}?v={self.style_version}">{ld}</head>
 <body><header class="top"><div class="wrap"><a class="brand" href="{self.url('/')}">{LOGO}<span>{E(name)}</span></a>
 <nav>{nav}<a class="sub" href="{self.channel_url}?sub_confirmation=1">Subscribe</a></nav></div></header>
 <main class="wrap">{body}</main>
