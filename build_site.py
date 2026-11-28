@@ -17,7 +17,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 E = html.escape
-SOURCE_PLAYLISTS = {"Huggingface trending papers", "Trending on X", "ICLR papers"}
+PAPER_PLAYLISTS = {"Huggingface trending papers", "Trending on X"}
+SOURCE_PLAYLISTS = PAPER_PLAYLISTS | {"ICLR papers"}
 PER_PAGE = 60
 PULSE_PLAYLIST = "The AI Pulse on X"
 HUES = [222, 268, 190, 152, 32, 340, 12, 200, 290, 48, 168, 236, 310, 100, 18, 255, 130]
@@ -139,6 +140,9 @@ class Site:
             e["primary"] = next((p for p in e["topics"] if self.playlists[p]["title"] not in SOURCE_PLAYLISTS),
                                 e["topics"][0] if e["topics"] else None)
             e["pulse"] = any(self.playlists[p]["title"] == PULSE_PLAYLIST for p in e["topics"]) or bool(PULSE_TITLE.match(e["title"]))
+            # The public RSS feed has descriptions but no playlist membership yet.
+            e["paper"] = (bool(ptitle or purl or re.search(r"(?m)^\s*Paper URL:\s*Local PDF:", body or ""))
+                          or any(self.playlists[p]["title"] in PAPER_PLAYLISTS for p in e["topics"]))
         self.by_playlist = defaultdict(list)
         for e in self.episodes:  # episodes are newest first
             for pid in e["topics"]:
@@ -359,10 +363,11 @@ class Site:
         if self.cfg.get("newsletter_url"):
             newsletter = f'<p class="cta"><a class="btn" href="{E(self.cfg["newsletter_url"])}">Get the weekly top papers by email</a></p>'
         intro = ('<header class="home-intro"><h1>AI research in under five minutes</h1>'
-                 '<p>Video explainers for new papers and a daily digest from X.</p></header>')
-        papers = [e for e in self.episodes if not e["pulse"]][:2]
-        pulse = next((e for e in self.episodes if e["pulse"]), None)
-        paper_section = (f'<section class="home-papers" aria-labelledby="new-videos"><h2 id="new-videos">New videos</h2>'
+                 '<p>Video explainers for new ArXiv papers and a daily digest of AI posts from X.</p></header>')
+        newest = sorted(self.episodes, key=lambda e: e["published"], reverse=True)
+        papers = [e for e in newest if e["paper"] and not e["pulse"]][:3]
+        pulse = [e for e in newest if e["pulse"]][:3]
+        paper_section = (f'<section aria-labelledby="new-videos"><h2 id="new-videos">Newest videos</h2>'
                          f'{self.cards(papers, show_topic=False)}</section>') if papers else ""
         pulse_section = ""
         if pulse:
@@ -372,22 +377,17 @@ class Site:
             if pulse_topic:
                 pulse_label = f'<a href="{self.url("/topics/" + pulse_topic["slug"] + "/")}">{pulse_label}</a>'
             pulse_section = (f'<section class="home-pulse" aria-labelledby="latest-pulse"><h2 id="latest-pulse">{pulse_label}</h2>'
-                             f'{self.cards([pulse], show_topic=False)}</section>')
+                             f'{self.cards(pulse, show_topic=False)}</section>')
         featured = f'<div class="home-featured">{paper_section}{pulse_section}</div>'
-        cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=60)).isoformat()
-        topics = [p for pid, p in self.ordered_topics()
-                  if p["title"] not in SOURCE_PLAYLISTS | {PULSE_PLAYLIST}
-                  and self.by_playlist[pid] and self.by_playlist[pid][0]["published"] >= cut][:6]
+        topics = [p for pid, p in self.ordered_topics() if self.by_playlist[pid]]
         topic_links = "".join(f'<li><a href="{self.url("/topics/" + p["slug"] + "/")}">{E(p["title"])}</a></li>'
                               for p in topics)
         browse = ('<nav class="home-topics" aria-labelledby="topics">'
-                  '<div class="home-topic-heading"><h2 id="topics">Browse by topic</h2>'
-                  f'<a href="{self.url("/topics/")}">All topics →</a></div><ul>{topic_links}</ul></nav>')
-        shown = {e["id"] for e in papers}
-        if pulse:
-            shown.add(pulse["id"])
-        older = [e for e in self.episodes if e["id"] not in shown][:24]
-        body = (intro + featured + browse + '<h2 class="sec">More episodes</h2>' + self.cards(older)
+                  f'<h2 id="topics">Browse by topic</h2><ul>{topic_links}</ul></nav>')
+        shown = {e["id"] for e in papers + pulse}
+        older = [e for e in newest if e["id"] not in shown][:24]
+        body = (intro + featured + browse + '<h2 class="sec home-more">More episodes</h2>'
+                + '<p class="home-order">Sorted by date, newest first.</p>' + self.cards(older)
                 + f'<p class="more"><a class="btn alt" href="{self.url("/archive/")}">All {len(self.episodes):,} episodes →</a></p>'
                 + newsletter)
         self.write("/", self.page("/", name, "Short explainers of new AI research papers: problem, method, results and limits in under five minutes. New episodes daily.",
