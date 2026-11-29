@@ -108,6 +108,33 @@
 ],
 "episodes": [
 {
+"id": "ObMfk1hJ78s",
+"title": "Near-Linear Shortest Paths: Beating the Sorting Barrier",
+"published": "2026-11-29T01:17:27Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Linear Single-Source Shortest Path, Almost' This paper gives a comparison-addition algorithm for single-source shortest paths in undirected graphs with nonnegative real edge lengths. Its expected running time is O(m + n log log log n), which is linear whenever m = Ω(n log log log n), and the bound does not depend on the ratio of edge lengths. The method cuts a minimum spanning tree into regions with pivots, uses random edge samples with a tree-embedding distance estimator to assign certificate weights, and builds an ordered hierarchy of strongly connected components to compute exact distances. The algorithm terminates almost surely, and every terminating run returns exact distances and a shortest-path tree on the reachable vertices. This breaks past the classic Dijkstra with Fibonacci heaps bound of O(m + n log n) for undirected graphs. Paper URL: https://arxiv.org/pdf/2611.34911 #AI #MachineLearning #DeepLearning #ShortestPath #GraphAlgorithms #Algorithms #Dijkstra #TheoreticalComputerScience",
+"tags": [
+"AI",
+"Algorithms",
+"DeepLearning",
+"Dijkstra",
+"GraphAlgorithms",
+"MachineLearning",
+"MinimumSpanningTree",
+"Podcast",
+"RandomizedAlgorithms",
+"Research",
+"SSSP",
+"ShortestPath",
+"SortingBarrier",
+"TheoreticalComputerScience"
+],
+"duration": "PT2M55S",
+"views": 0,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
+{
 "id": "j9hPtfXoDEc",
 "title": "Nov. 28, '26: Claude Sonnet Next Stealth Test Gets New Checkpoint",
 "published": "2026-11-28T10:55:35Z",
@@ -124,7 +151,7 @@
 "Tech News"
 ],
 "duration": "PT2M56S",
-"views": 9,
+"views": 13,
 "playlists": []
 },
 {
@@ -178,7 +205,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M58S",
-"views": 29,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -233,7 +260,7 @@
 "Zero-Shot Forecasting"
 ],
 "duration": "PT3M12S",
-"views": 21,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -651,7 +678,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M55S",
-"views": 26,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -816,7 +843,7 @@
 "Robotics"
 ],
 "duration": "PT3M29S",
-"views": 21,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -980,7 +1007,7 @@
 "Tech News"
 ],
 "duration": "PT2M47S",
-"views": 152,
+"views": 153,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
