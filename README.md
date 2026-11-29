@@ -9,7 +9,9 @@ narration transcript), topic hubs, monthly archive, RSS feed and sitemap. Built 
 - `update_from_rss.py` – adds new public episodes from the channel RSS feed (runs in GitHub Actions).
 - `.github/workflows/build.yml` – builds and deploys to GitHub Pages on push and every 2 hours.
 
-Only episodes with a transcript that are recent (90 days) or among the 300 most viewed are indexed;
-the rest are `noindex,follow` and left out of the sitemap.
+An episode is eligible for indexing and included in the sitemap when it has a transcript and
+either meets the fixed `index_since` date in `config.json` or falls within the configured
+`index_top_n` by views. Other episode pages use `noindex,follow`. Search Console reports
+actual indexing separately.
 
 Presenter Alex is an AI-generated voice and avatar.
