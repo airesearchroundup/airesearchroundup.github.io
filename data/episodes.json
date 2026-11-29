@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 59
+"count": 60
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -112,11 +112,20 @@
 "title": "Nov. 29, '26: Anthropic Denies Sabotage, Admits Capping Fable 5.2 Research Skills",
 "published": "2026-11-29T10:53:34Z",
 "description": "What the AI research community is buzzing about today (Nov 29, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Anthropic Sabotage Dispute\n00:26 - Antigravity Orchestrator Pairing\n00:42 - Inkling 2 Mini Variants\n01:04 - 27B Model on an 8GB CPU PC\n01:25 - Tencent Hy-MT3 in GGUF\n01:43 - Gemini 4 Neon on Epoch Index\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Anthropic Denies Sabotage, Admits Capping Fable 5.2 Research Skills\n• Discussion Thread: https://x.com/chatwithcharles/status/2126815779995910275\n• Paper / Code: https://xinyadu.github.io/blog/claude-code-sabotage.html\n• Also posted by: @Danmar_here, @IntCyberDigest, @Xinya16, @bebuu_ai\n\nStory 2: Antigravity Lets You Pair Neon Planner With Hydrogen Executor\n• Discussion Thread: https://x.com/antigravity/status/2126722791189660143\n\nStory 3: NokeepAI Ships Faster Inkling 2 Mini Variants\n• Discussion Thread: https://x.com/crazyMLguy/status/2126586916581802293\n• Paper / Code: https://huggingface.co/nokeepai/Inkling-2-Mini-Prime\n\nStory 4: 27B Ternary Model Runs on 8GB CPU-Only PC\n• Discussion Thread: https://x.com/TeksEdge/status/2126851638811910328\n\nStory 5: Tencent Releases Hy-MT3-30B-A3B Translation Model in GGUF\n• Discussion Thread: https://x.com/TencentHunyuan/status/2126261924803535020\n• Paper / Code: https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF\n\nStory 6: Gemini 4 Neon Debuts #2 on Epoch Index\n• Discussion Thread: https://x.com/lyraxana/status/2126406616840871968\n• Also posted by: @swyx\n\n🔎 HOW WE PICKED:\nWe fetched 436 posts from 319 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-29 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT2M12S",
 "views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": []
 },
 {
 "id": "ObMfk1hJ78s",
@@ -140,7 +149,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M55S",
-"views": 4,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -162,7 +171,7 @@
 "Tech News"
 ],
 "duration": "PT2M56S",
-"views": 23,
+"views": 26,
 "playlists": []
 },
 {
@@ -188,7 +197,7 @@
 "Yandex"
 ],
 "duration": "PT3M30S",
-"views": 53,
+"views": 56,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -216,7 +225,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M58S",
-"views": 32,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -244,7 +253,7 @@
 "VisualReasoning"
 ],
 "duration": "PT3M41S",
-"views": 49,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -299,7 +308,7 @@
 "Video Generation"
 ],
 "duration": "PT3M7S",
-"views": 34,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -322,7 +331,7 @@
 "Tech News"
 ],
 "duration": "PT2M53S",
-"views": 61,
+"views": 62,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -350,7 +359,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M17S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -379,7 +388,7 @@
 "Research"
 ],
 "duration": "PT3M13S",
-"views": 37,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -408,7 +417,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 36,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -436,7 +445,7 @@
 "Training Instability"
 ],
 "duration": "PT3M42S",
-"views": 54,
+"views": 55,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -465,7 +474,7 @@
 "Research"
 ],
 "duration": "PT3M28S",
-"views": 39,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -522,7 +531,7 @@
 "Video Understanding"
 ],
 "duration": "PT3M41S",
-"views": 30,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -602,7 +611,7 @@
 "Shanghai AI Laboratory"
 ],
 "duration": "PT3M25S",
-"views": 64,
+"views": 70,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y"
@@ -746,7 +755,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT1M36S",
-"views": 54,
+"views": 55,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -1018,7 +1027,7 @@
 "Tech News"
 ],
 "duration": "PT2M47S",
-"views": 153,
+"views": 154,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1045,7 +1054,7 @@
 "Text to Motion"
 ],
 "duration": "PT3M14S",
-"views": 69,
+"views": 70,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1103,7 +1112,7 @@
 "World Models"
 ],
 "duration": "PT3M20S",
-"views": 69,
+"views": 70,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1182,7 +1191,7 @@
 "World Models"
 ],
 "duration": "PT3M16S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1349,7 +1358,7 @@
 "Volumetric Supervision"
 ],
 "duration": "PT3M35S",
-"views": 61,
+"views": 65,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
