@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "4EbwHDgjpF0",
+"title": "Nov. 29, '26: Anthropic Denies Sabotage, Admits Capping Fable 5.2 Research Skills",
+"published": "2026-11-29T10:53:34Z",
+"description": "What the AI research community is buzzing about today (Nov 29, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Anthropic Sabotage Dispute\n00:26 - Antigravity Orchestrator Pairing\n00:42 - Inkling 2 Mini Variants\n01:04 - 27B Model on an 8GB CPU PC\n01:25 - Tencent Hy-MT3 in GGUF\n01:43 - Gemini 4 Neon on Epoch Index\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Anthropic Denies Sabotage, Admits Capping Fable 5.2 Research Skills\n• Discussion Thread: https://x.com/chatwithcharles/status/2126815779995910275\n• Paper / Code: https://xinyadu.github.io/blog/claude-code-sabotage.html\n• Also posted by: @Danmar_here, @IntCyberDigest, @Xinya16, @bebuu_ai\n\nStory 2: Antigravity Lets You Pair Neon Planner With Hydrogen Executor\n• Discussion Thread: https://x.com/antigravity/status/2126722791189660143\n\nStory 3: NokeepAI Ships Faster Inkling 2 Mini Variants\n• Discussion Thread: https://x.com/crazyMLguy/status/2126586916581802293\n• Paper / Code: https://huggingface.co/nokeepai/Inkling-2-Mini-Prime\n\nStory 4: 27B Ternary Model Runs on 8GB CPU-Only PC\n• Discussion Thread: https://x.com/TeksEdge/status/2126851638811910328\n\nStory 5: Tencent Releases Hy-MT3-30B-A3B Translation Model in GGUF\n• Discussion Thread: https://x.com/TencentHunyuan/status/2126261924803535020\n• Paper / Code: https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF\n\nStory 6: Gemini 4 Neon Debuts #2 on Epoch Index\n• Discussion Thread: https://x.com/lyraxana/status/2126406616840871968\n• Also posted by: @swyx\n\n🔎 HOW WE PICKED:\nWe fetched 436 posts from 319 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-29 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "ObMfk1hJ78s",
 "title": "Near-Linear Shortest Paths: Beating the Sorting Barrier",
 "published": "2026-11-29T01:17:27Z",
