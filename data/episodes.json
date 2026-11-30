@@ -19,7 +19,7 @@
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "title": "Robotics & World Models",
 "description": "Auto-curated \"Robotics & World Models\" playlist.",
-"count": 422
+"count": 423
 },
 {
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
@@ -31,7 +31,7 @@
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use",
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
-"count": 517
+"count": 518
 },
 {
 "id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1845
+"count": 1846
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2059
+"count": 2060
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -108,15 +108,59 @@
 ],
 "episodes": [
 {
+"id": "5CDnOkuR8xs",
+"title": "NOOA: LLM Agents Compact Their Own Context",
+"published": "2026-11-30T07:12:12Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Letting Models Manage Their Own Context: Where We Stand' This NVIDIA technical report compares harness-driven context compaction, where the harness summarizes history when the window fills, with model-driven context management, where the model decides when and what to compact through a context API in the NOOA open source agent harness. Tests on document research (OfficeQA Pro v2) and machine learning engineering (MLE-bench Lite) span context budgets from 8K to 512K tokens. Models that use the API effectively reach higher accuracy, often with fewer input tokens, especially at tight budgets, though models differ widely in how often and how aggressively they compact. The authors also show that reusing the KV cache of the unchanged suffix after an edit cuts prefill compute by up to 15% per request with no measurable change in accuracy. Paper URL: https://arxiv.org/pdf/2611.34147 #AI #MachineLearning #DeepLearning #LLMAgents #ContextManagement #KVCache #NOOA #ContextCompaction",
+"tags": [
+"AI",
+"DeepLearning",
+"KV cache",
+"LLM agents",
+"MLE-bench",
+"MachineLearning",
+"NOOA",
+"NVIDIA",
+"OfficeQA",
+"Podcast",
+"Research",
+"agent harness",
+"context compaction",
+"context management",
+"long context"
+],
+"duration": "PT3M10S",
+"views": 0,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
+{
 "id": "ndqlJkuB-Ns",
 "title": "BaseRSI: VLM Writes Its Own Prompts Into Weights",
 "published": "2026-11-30T06:08:58Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization' BaseRSI lets a base vision-language model improve its own harness (prompts, procedures, and image views) and then write what the harness adds directly into its weights through training-free edits, using only forward passes. Two components, ReGap and ReKey, supervise every transformer block with the teacher-student activation gap and write it into a few key-value neurons, choosing the edit site and step strength by measurement rather than presets. On Qwen3.8-27B, it raises the in-distribution average from 60.4 to 72.1 and the held-out average from 64.5 to 70.7, beating prompting, harness evolution methods, and fine-tuning like SFT and GRPO. The edited model without the harness even outperforms the base model with the harness in the request on all benchmarks. Paper URL: https://arxiv.org/abs/2611.24578 #AI #MachineLearning #DeepLearning #VisionLanguageModels #SelfImprovement #TrainingFree #ModelEditing #VLM\n\nResources:\n- GitHub: https://github.com/beita6969/BaseRSI\n- Hugging Face model: https://huggingface.co/beita6969/BaseRSI-27B",
-"views": 3,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"Benchmarks",
+"DeepLearning",
+"HarnessInternalization",
+"MachineLearning",
+"ModelEditing",
+"Multimodal",
+"Podcast",
+"Qwen",
+"RecursiveSelfImprovement",
+"Research",
+"TrainingFree",
+"VLM",
+"VisionLanguageModels"
+],
+"duration": "PT3M41S",
+"views": 4,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "jGY5ZW5RrSI",
@@ -140,7 +184,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M54S",
-"views": 0,
+"views": 5,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -167,7 +211,7 @@
 "vision language models"
 ],
 "duration": "PT3M42S",
-"views": 5,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -189,7 +233,7 @@
 "Tech News"
 ],
 "duration": "PT2M12S",
-"views": 40,
+"views": 50,
 "playlists": []
 },
 {
@@ -214,7 +258,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M55S",
-"views": 56,
+"views": 59,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -236,7 +280,7 @@
 "Tech News"
 ],
 "duration": "PT2M56S",
-"views": 33,
+"views": 34,
 "playlists": []
 },
 {
@@ -290,7 +334,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M58S",
-"views": 51,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -318,7 +362,7 @@
 "VisualReasoning"
 ],
 "duration": "PT3M41S",
-"views": 71,
+"views": 72,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -396,7 +440,7 @@
 "Tech News"
 ],
 "duration": "PT2M53S",
-"views": 71,
+"views": 80,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -453,7 +497,7 @@
 "Research"
 ],
 "duration": "PT3M13S",
-"views": 51,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -482,7 +526,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 42,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -510,7 +554,7 @@
 "Training Instability"
 ],
 "duration": "PT3M42S",
-"views": 64,
+"views": 69,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -567,7 +611,7 @@
 "Transformer Architecture"
 ],
 "duration": "PT3M20S",
-"views": 30,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -734,7 +778,7 @@
 "UNITE"
 ],
 "duration": "PT3M41S",
-"views": 64,
+"views": 65,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -820,7 +864,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT1M36S",
-"views": 56,
+"views": 57,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -956,7 +1000,7 @@
 "nanoAstra"
 ],
 "duration": "PT3M3S",
-"views": 51,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
