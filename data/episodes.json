@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 870
+"count": 872
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1847
+"count": 1848
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2061
+"count": 2062
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -108,6 +108,34 @@
 ],
 "episodes": [
 {
+"id": "oQcf7T98iiE",
+"title": "Platonic Representations: Noisy Captions Skew Alignment",
+"published": "2026-11-30T23:09:05Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment' This paper argues that measured alignment between vision and language models is biased downward because a single caption describes only part of a scene. The authors propose a measurement model that factorizes observed linear CKA into the alignment of scene-conditional mean representations and the reliability of each modality, generalizing the Spearman-Brown correction. Testing DINOv2-g against 16 language models on 3,200 COCO images and 5,000 MSR-VTT video clips, a prediction from just two captions matched alignment observed with many more captions to within 0.004. Correcting for reliability changed model rankings, with a small sentence encoder losing its lead over larger Pythia models on MSR-VTT. The findings suggest that claims of representational convergence cannot be interpreted soundly without accounting for observation noise. Paper URL: https://arxiv.org/pdf/2611.37526 #AI #MachineLearning #DeepLearning #PlatonicRepresentations #CKA #RepresentationAlignment #MultimodalLearning #DINOv2",
+"tags": [
+"AI",
+"CKA",
+"COCO",
+"Cross-Modal Alignment",
+"DINOv2",
+"DeepLearning",
+"Language Models",
+"MSR-VTT",
+"MachineLearning",
+"Multimodal Learning",
+"Platonic Representation Hypothesis",
+"Podcast",
+"Representation Alignment",
+"Research",
+"Spearman-Brown Correction"
+],
+"duration": "PT2M49S",
+"views": 0,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
+{
 "id": "40ZJW9uLFx4",
 "title": "Nov. 30, '26: Gemini 4 Helium Spotted on Arena as gemini-4-carbon-high",
 "published": "2026-11-30T10:54:52Z",
@@ -124,7 +152,7 @@
 "Tech News"
 ],
 "duration": "PT3M3S",
-"views": 3,
+"views": 53,
 "playlists": []
 },
 {
@@ -150,7 +178,7 @@
 "World Models"
 ],
 "duration": "PT3M34S",
-"views": 3,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -178,7 +206,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 4,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -206,7 +234,7 @@
 "nuScenes"
 ],
 "duration": "PT3M11S",
-"views": 1,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -234,7 +262,7 @@
 "long context"
 ],
 "duration": "PT3M10S",
-"views": 7,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -261,7 +289,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 19,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -288,7 +316,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M54S",
-"views": 16,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -315,7 +343,7 @@
 "vision language models"
 ],
 "duration": "PT3M42S",
-"views": 36,
+"views": 59,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -337,7 +365,7 @@
 "Tech News"
 ],
 "duration": "PT2M12S",
-"views": 54,
+"views": 61,
 "playlists": []
 },
 {
@@ -362,7 +390,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M55S",
-"views": 61,
+"views": 66,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -384,7 +412,7 @@
 "Tech News"
 ],
 "duration": "PT2M56S",
-"views": 35,
+"views": 38,
 "playlists": []
 },
 {
@@ -410,7 +438,7 @@
 "Yandex"
 ],
 "duration": "PT3M30S",
-"views": 58,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -438,7 +466,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M58S",
-"views": 52,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -466,7 +494,7 @@
 "VisualReasoning"
 ],
 "duration": "PT3M41S",
-"views": 72,
+"views": 75,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -521,7 +549,7 @@
 "Video Generation"
 ],
 "duration": "PT3M7S",
-"views": 38,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -544,7 +572,7 @@
 "Tech News"
 ],
 "duration": "PT2M53S",
-"views": 83,
+"views": 84,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -601,7 +629,7 @@
 "Research"
 ],
 "duration": "PT3M13S",
-"views": 54,
+"views": 55,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -630,7 +658,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 44,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -795,7 +823,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M46S",
-"views": 42,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -882,7 +910,7 @@
 "UNITE"
 ],
 "duration": "PT3M41S",
-"views": 65,
+"views": 66,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -940,7 +968,7 @@
 "Transformers"
 ],
 "duration": "PT3M34S",
-"views": 47,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -968,7 +996,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT1M36S",
-"views": 57,
+"views": 61,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -996,7 +1024,7 @@
 "Transformer"
 ],
 "duration": "PT3M14S",
-"views": 21,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9"
@@ -1240,7 +1268,7 @@
 "Tech News"
 ],
 "duration": "PT2M47S",
-"views": 154,
+"views": 156,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1267,7 +1295,7 @@
 "Text to Motion"
 ],
 "duration": "PT3M14S",
-"views": 75,
+"views": 78,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1325,7 +1353,7 @@
 "World Models"
 ],
 "duration": "PT3M20S",
-"views": 74,
+"views": 75,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
