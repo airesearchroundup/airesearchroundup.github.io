@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "ndqlJkuB-Ns",
+"title": "BaseRSI: VLM Writes Its Own Prompts Into Weights",
+"published": "2026-11-30T06:08:58Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization' BaseRSI lets a base vision-language model improve its own harness (prompts, procedures, and image views) and then write what the harness adds directly into its weights through training-free edits, using only forward passes. Two components, ReGap and ReKey, supervise every transformer block with the teacher-student activation gap and write it into a few key-value neurons, choosing the edit site and step strength by measurement rather than presets. On Qwen3.8-27B, it raises the in-distribution average from 60.4 to 72.1 and the held-out average from 64.5 to 70.7, beating prompting, harness evolution methods, and fine-tuning like SFT and GRPO. The edited model without the harness even outperforms the base model with the harness in the request on all benchmarks. Paper URL: https://arxiv.org/abs/2611.24578 #AI #MachineLearning #DeepLearning #VisionLanguageModels #SelfImprovement #TrainingFree #ModelEditing #VLM\n\nResources:\n- GitHub: https://github.com/beita6969/BaseRSI\n- Hugging Face model: https://huggingface.co/beita6969/BaseRSI-27B",
+"views": 3,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "jGY5ZW5RrSI",
 "title": "STOC 2027: Who Decides LLM Rules in Theory CS?",
 "published": "2026-11-30T05:07:45Z",
