@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 60
+"count": 61
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -108,15 +108,52 @@
 ],
 "episodes": [
 {
+"id": "40ZJW9uLFx4",
+"title": "Nov. 30, '26: Gemini 4 Helium Spotted on Arena as gemini-4-carbon-high",
+"published": "2026-11-30T10:54:52Z",
+"description": "What the AI research community is buzzing about today (Nov 30, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Anthropic Opus Next Checkpoint\n00:31 - Gemini 4 Helium on Arena\n00:55 - Google Account Lockout\n01:17 - DeepSeek V4.1-Flash-1017\n01:35 - GLM-5.5 Size Report\n01:54 - Qwen-Audio-3.1-Live\n02:09 - NVIDIA Nemotron VisualCreation\n02:24 - Nvidia Neocloud Demand Data\n02:38 - Amazon Trainium Direct Sales\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Anthropic Opus Next Checkpoint Doubles Effort Level in Stealth\n• Discussion Thread: https://x.com/legit_api/status/2126793229358059886\n• Also posted by: @DanielZambrini, @RezAIT00\n\nStory 2: Gemini 4 Helium Spotted on Arena as gemini-4-carbon-high\n• Discussion Thread: https://x.com/abhinavflac/status/2127015192857104663\n• Also posted by: @LuminaBench\n\nStory 3: Google Says Account Lockout Was Not Antigravity Usage\n• Discussion Thread: https://x.com/sundarpichai/status/2127253022636130380\n• Also posted by: @NewsFromGoogle\n\nStory 4: DeepSeek Releases V4.1-Flash-1017 With Shorter Outputs\n• Discussion Thread: https://x.com/teortaxesTex/status/2127213384722690268\n• Also posted by: @BenjaminBadejo\n\nStory 5: Goldman Note Says GLM-5.5 Will Be 4x Larger\n• Discussion Thread: https://x.com/ItsmeAjayKV/status/2127124566069907884\n• Also posted by: @refuselessai\n\nStory 6: Qwen Launches Full-Duplex Qwen-Audio-3.1-Live\n• Discussion Thread: https://x.com/Alibaba_Qwen/status/2127335657353969688\n• Paper / Code: https://www.qwencloud.com/models/qwen-audio-3.1-live?region=ap-southeast-1\n\nStory 7: NVIDIA Adds Nemotron-Labs-VisualCreation Image Agent\n• Discussion Thread: https://x.com/NVIDIAAI/status/2127086633287840172\n\nStory 8: Nvidia Demands Customer-Level Demand Data From Neoclouds\n• Discussion Thread: https://x.com/AIStockSavvy/status/2127116170629111989\n• Also posted by: @Kalshi_Finance\n\nStory 9: Amazon Plans to Sell Trainium Chips Directly by 2027\n• Discussion Thread: https://x.com/wallstengine/status/2127179500282896793\n• Also posted by: @WhaleInsider, @coinbureau\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• DeepMind Chief Credits Recursive Self-Improvement for Gemini Leap: https://x.com/LuminaBench/status/2127023439332401531\n• Musk Relays Unverified Claim Lab Cracked RSA-2048: https://x.com/Polymarket/status/2127150356685586850\n• Artificial Analysis Ranks Fable 5.2 First, Costliest: https://x.com/EinsteinBTC1/status/2127296571750625645\n\n🔎 HOW WE PICKED:\nWe fetched 451 posts from 333 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-30 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT3M3S",
+"views": 3,
+"playlists": []
+},
+{
 "id": "rjyc3lquV0k",
 "title": "LongWM-Bench: World Models Forget Scenes Over Time",
 "published": "2026-11-30T10:12:30Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction' LongWM-Bench tests whether interactive world models stay reliable during long use, since existing benchmarks mostly cover about 60 seconds or less. It offers 300 tasks, split between complex-control and revisit cases, with rollouts of 60-180 seconds, and scores five capabilities: perceptual quality, temporal consistency, revisit memory, physical and causal validity, and action controllability. Across twelve models, visual quality clusters narrowly, while coherent scene evolution is a shared weakness and strong camera control does not guarantee that a world is remembered. For example, Lyra 2.0 and Matrix-Game 2.0 have similar subject consistency but very different revisit memory. The automatic metrics agree closely with human judgments, with a mean Spearman correlation of 0.945. Paper URL: https://arxiv.org/abs/2611.36088 #AI #MachineLearning #DeepLearning #WorldModels #Benchmark #VideoGeneration #LongHorizon #InteractiveAI\n\nResources:\n- GitHub: https://github.com/NJU-LINK/LongWM-Bench",
+"tags": [
+"AI",
+"AI Research Roundup",
+"Benchmark",
+"Camera Control",
+"DeepLearning",
+"Genie 3",
+"Interactive World Models",
+"Long-Horizon",
+"LongWM-Bench",
+"MachineLearning",
+"Podcast",
+"Research",
+"Scene Memory",
+"Video Generation",
+"World Models"
+],
+"duration": "PT3M34S",
 "views": 3,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "3yQrdn1QXbY",
@@ -141,7 +178,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 0,
+"views": 4,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -197,7 +234,7 @@
 "long context"
 ],
 "duration": "PT3M10S",
-"views": 4,
+"views": 7,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -224,7 +261,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 4,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -251,7 +288,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M54S",
-"views": 8,
+"views": 16,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -278,7 +315,7 @@
 "vision language models"
 ],
 "duration": "PT3M42S",
-"views": 26,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -300,7 +337,7 @@
 "Tech News"
 ],
 "duration": "PT2M12S",
-"views": 51,
+"views": 54,
 "playlists": []
 },
 {
@@ -325,7 +362,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M55S",
-"views": 59,
+"views": 61,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -347,7 +384,7 @@
 "Tech News"
 ],
 "duration": "PT2M56S",
-"views": 34,
+"views": 35,
 "playlists": []
 },
 {
@@ -401,7 +438,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M58S",
-"views": 51,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -429,7 +466,7 @@
 "VisualReasoning"
 ],
 "duration": "PT3M41S",
-"views": 71,
+"views": 72,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -507,7 +544,7 @@
 "Tech News"
 ],
 "duration": "PT2M53S",
-"views": 82,
+"views": 83,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -564,7 +601,7 @@
 "Research"
 ],
 "duration": "PT3M13S",
-"views": 53,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -621,7 +658,7 @@
 "Training Instability"
 ],
 "duration": "PT3M42S",
-"views": 66,
+"views": 70,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1152,7 +1189,7 @@
 "VLA"
 ],
 "duration": "PT3M15S",
-"views": 71,
+"views": 72,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
