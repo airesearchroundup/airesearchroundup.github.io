@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "dT7X8JZpxcY",
+"title": "EponaX: Driving World Model Runs On a Real Car",
+"published": "2026-11-30T08:07:55Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'EponaX: Recipes for Training and Deploying World-Action Models in the Real World' EponaX is a world-action model for autonomous driving that runs its trajectory planner onboard a real vehicle within a limited compute budget. It keeps the front camera at full detail while compressing five surround views with a multi-view tokenizer, and it uses a TrajLoop mechanism so the planner refreshes its visual evidence at every flow step. Trained on about 35K hours of real-world driving video, it reaches 92.5 PDMS on NAVSIM v1 after GRPO post-training and 48.3 EPDMS on the harder navhard split. It also transfers zero-shot to nuScenes and Bench2Drive, and was tested on urban routes in Shanghai. Paper URL: https://arxiv.org/abs/2611.35081 #AI #MachineLearning #DeepLearning #AutonomousDriving #WorldModels #NAVSIM #FlowMatching\n\nResources:\n- GitHub: https://github.com/GarlicBa/EponaX",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "5CDnOkuR8xs",
 "title": "NOOA: LLM Agents Compact Their Own Context",
 "published": "2026-11-30T07:12:12Z",
