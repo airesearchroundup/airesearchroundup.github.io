@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "rjyc3lquV0k",
+"title": "LongWM-Bench: World Models Forget Scenes Over Time",
+"published": "2026-11-30T10:12:30Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction' LongWM-Bench tests whether interactive world models stay reliable during long use, since existing benchmarks mostly cover about 60 seconds or less. It offers 300 tasks, split between complex-control and revisit cases, with rollouts of 60-180 seconds, and scores five capabilities: perceptual quality, temporal consistency, revisit memory, physical and causal validity, and action controllability. Across twelve models, visual quality clusters narrowly, while coherent scene evolution is a shared weakness and strong camera control does not guarantee that a world is remembered. For example, Lyra 2.0 and Matrix-Game 2.0 have similar subject consistency but very different revisit memory. The automatic metrics agree closely with human judgments, with a mean Spearman correlation of 0.945. Paper URL: https://arxiv.org/abs/2611.36088 #AI #MachineLearning #DeepLearning #WorldModels #Benchmark #VideoGeneration #LongHorizon #InteractiveAI\n\nResources:\n- GitHub: https://github.com/NJU-LINK/LongWM-Bench",
+"views": 3,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "3yQrdn1QXbY",
 "title": "Libtt: Run JAX and PyTorch on Tenstorrent Chips",
 "published": "2026-11-30T09:18:05Z",
