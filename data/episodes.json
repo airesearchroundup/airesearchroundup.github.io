@@ -25,7 +25,7 @@
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "title": "Safety, Privacy & Alignment",
 "description": "Auto-curated \"Safety, Privacy & Alignment\" playlist.",
-"count": 192
+"count": 193
 },
 {
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1843
+"count": 1844
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -108,6 +108,33 @@
 ],
 "episodes": [
 {
+"id": "nxxuML8cyRU",
+"title": "RULES: LLMs Miss Exceptions to Everyday Rules",
+"published": "2026-11-30T01:10:25Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Can LLMs Understand Human Rules?' This paper introduces the RULES benchmark, built from 300 photographs of public signs in New York City and paired with 937 first-person scenarios. Models must decide whether a proposed action is acceptable, unacceptable, or a case where reasonable people disagree. Frontier models perform robustly on everyday cases, but they systematically miss widely accepted exceptions to rules. They also struggle to recognize genuine human disagreement, tending to label such actions as unacceptable. Ensembling diverse models begins to recover the disagreement signal, pointing to important limits for AI agent safety. Paper URL: https://arxiv.org/pdf/2611.30522 #AI #MachineLearning #DeepLearning #LLM #NormativeCompetence #AIAgentSafety #Benchmark #VisionLanguageModels",
+"tags": [
+"AI",
+"AI agent safety",
+"AI alignment",
+"DeepLearning",
+"Google DeepMind",
+"LLM",
+"MachineLearning",
+"Podcast",
+"RULES benchmark",
+"Research",
+"human rules",
+"model evaluation",
+"normative competence",
+"vision language models"
+],
+"duration": "PT3M42S",
+"views": 0,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
+{
 "id": "4EbwHDgjpF0",
 "title": "Nov. 29, '26: Anthropic Denies Sabotage, Admits Capping Fable 5.2 Research Skills",
 "published": "2026-11-29T10:53:34Z",
@@ -124,7 +151,7 @@
 "Tech News"
 ],
 "duration": "PT2M12S",
-"views": 1,
+"views": 37,
 "playlists": []
 },
 {
@@ -149,7 +176,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M55S",
-"views": 33,
+"views": 55,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -171,7 +198,7 @@
 "Tech News"
 ],
 "duration": "PT2M56S",
-"views": 26,
+"views": 33,
 "playlists": []
 },
 {
@@ -197,7 +224,7 @@
 "Yandex"
 ],
 "duration": "PT3M30S",
-"views": 56,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -225,7 +252,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M58S",
-"views": 40,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -253,7 +280,7 @@
 "VisualReasoning"
 ],
 "duration": "PT3M41S",
-"views": 58,
+"views": 70,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -331,7 +358,7 @@
 "Tech News"
 ],
 "duration": "PT2M53S",
-"views": 62,
+"views": 71,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -359,7 +386,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M17S",
-"views": 24,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -388,7 +415,7 @@
 "Research"
 ],
 "duration": "PT3M13S",
-"views": 38,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -417,7 +444,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 39,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -445,7 +472,7 @@
 "Training Instability"
 ],
 "duration": "PT3M42S",
-"views": 55,
+"views": 62,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -474,7 +501,7 @@
 "Research"
 ],
 "duration": "PT3M28S",
-"views": 40,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -502,7 +529,7 @@
 "Transformer Architecture"
 ],
 "duration": "PT3M20S",
-"views": 28,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -531,7 +558,7 @@
 "Video Understanding"
 ],
 "duration": "PT3M41S",
-"views": 32,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -582,7 +609,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M46S",
-"views": 40,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -611,7 +638,7 @@
 "Shanghai AI Laboratory"
 ],
 "duration": "PT3M25S",
-"views": 70,
+"views": 71,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y"
@@ -669,7 +696,7 @@
 "UNITE"
 ],
 "duration": "PT3M41S",
-"views": 63,
+"views": 64,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -755,7 +782,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT1M36S",
-"views": 55,
+"views": 56,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -783,7 +810,7 @@
 "Transformer"
 ],
 "duration": "PT3M14S",
-"views": 20,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9"
@@ -806,7 +833,7 @@
 "Tech News"
 ],
 "duration": "PT3M",
-"views": 100,
+"views": 102,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -834,7 +861,7 @@
 "Transformers"
 ],
 "duration": "PT3M57S",
-"views": 110,
+"views": 111,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1004,7 +1031,7 @@
 "Zero-Shot Prompting"
 ],
 "duration": "PT3M42S",
-"views": 64,
+"views": 66,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1054,7 +1081,7 @@
 "Text to Motion"
 ],
 "duration": "PT3M14S",
-"views": 70,
+"views": 75,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1083,7 +1110,7 @@
 "Unitree G1"
 ],
 "duration": "PT3M38S",
-"views": 86,
+"views": 87,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1112,7 +1139,7 @@
 "World Models"
 ],
 "duration": "PT3M20S",
-"views": 70,
+"views": 73,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1141,7 +1168,7 @@
 "Terminal-Bench"
 ],
 "duration": "PT3M16S",
-"views": 70,
+"views": 71,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -1278,7 +1305,7 @@
 "Vision Transformer"
 ],
 "duration": "PT4M3S",
-"views": 230,
+"views": 235,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1307,7 +1334,7 @@
 "Video Generation"
 ],
 "duration": "PT3M37S",
-"views": 98,
+"views": 99,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1358,7 +1385,7 @@
 "Volumetric Supervision"
 ],
 "duration": "PT3M35S",
-"views": 65,
+"views": 64,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1387,7 +1414,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M30S",
-"views": 72,
+"views": 73,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
