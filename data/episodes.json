@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "G6z8iaeyuzw",
+"title": "Skill-Venus: LLM Agents Search Skills Mid-Task",
+"published": "2026-12-01T06:04:30Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Skill-Venus: Towards Agent-Oriented Skill Search' Skill-Venus argues that existing skill search is user-oriented, retrieving skills once from the original task before execution, which ignores the needs that evolve as agents work and breaks down as repositories grow. The authors propose an agent-oriented paradigm where skill search is a meta-skill, letting agents write sub-queries, inspect candidates, fetch skills, and search again. To train the searcher, they build a 965K-skill corpus, synthesize nearly 100K executable tasks, and collect about 392,000 agent trajectories labeled by a rubric judge. Skill-Venus-Embedding-0.6B is trained with a masked InfoNCE objective and leads on SkillBench-Venus-S, improving Hit@1 by 12.2 percentage points over its Qwen3 base, while oracle skill access lifts full task completion on SkillBench-Venus-E from 13.87% to 58.97%. Paper URL: https://arxiv.org/abs/2611.38132 #AI #MachineLearning #DeepLearning #LLMAgents #SkillSearch #Retrieval #EmbeddingModels #AgentSkills\n\nResources:\n- GitHub: https://github.com/inclusionAI/Skill-Venus\n- Hugging Face model: https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B",
+"views": 4,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "5WjbWLH5qW4",
 "title": "MultiVerse: LLM Agents Skip Asking Users for Info",
 "published": "2026-12-01T05:09:24Z",
