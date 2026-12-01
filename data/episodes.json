@@ -112,11 +112,27 @@
 "title": "LoopTitan: Looping Layers Isn't Why MoEs Improve",
 "published": "2026-12-01T12:15:19Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?' Looped Mixture-of-Experts models reuse layer parameters across depths, and recent recipes report gains over standard MoEs at matched budgets. This report decomposes the recipe and finds that a non-revisit control with independent parameters keeps nearly all of the gain, so revisit itself adds only +0.7 mBPB under AdamW, within noise. Most of the improvement comes from network shape, while residual scaling is shown to be equivalent to an optimizer setting that helps under AdamW but vanishes under Muon. Switching from AdamW to Muon alone beats the whole recipe's gain, and for added compute a deeper non-revisit control gets most of what an extra visit does. Paper URL: https://arxiv.org/abs/2611.34821 #AI #MachineLearning #DeepLearning #MixtureOfExperts #LoopedTransformers #Muon #AdamW #LLM\n\nResources:\n- GitHub: https://github.com/datamllab/LoopTitan\n- Hugging Face model: https://huggingface.co/NaturalScale/LoopTitan-Looped-1.3B-A0.2B-Muon\n- Hugging Face model 2: https://huggingface.co/NaturalScale/LoopTitan-MoE12-1.3B-A0.2B-Muon\n- Hugging Face model 3: https://huggingface.co/NaturalScale/LoopTitan-MoE12-1.3B-A0.2B-AdamW",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AdamW",
+"DeepLearning",
+"LLM Pretraining",
+"Looped Transformers",
+"MachineLearning",
+"Mixture of Experts",
+"MoE",
+"Muon Optimizer",
+"Parameter Sharing",
+"Podcast",
+"Research",
+"Residual Scaling",
+"Scaling Laws"
+],
+"duration": "PT4M8S",
+"views": 3,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "FRoo9vSZCqo",
@@ -163,7 +179,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 0,
+"views": 6,
 "playlists": []
 },
 {
@@ -189,7 +205,7 @@
 "Vision Transformer"
 ],
 "duration": "PT3M44S",
-"views": 2,
+"views": 4,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -217,7 +233,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 6,
+"views": 14,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -272,7 +288,7 @@
 "Skill-Venus"
 ],
 "duration": "PT3M18S",
-"views": 7,
+"views": 10,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -300,7 +316,7 @@
 "user simulator"
 ],
 "duration": "PT3M20S",
-"views": 12,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -383,7 +399,7 @@
 "Spearman-Brown Correction"
 ],
 "duration": "PT2M49S",
-"views": 16,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -487,7 +503,7 @@
 "nuScenes"
 ],
 "duration": "PT3M11S",
-"views": 37,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -515,7 +531,7 @@
 "long context"
 ],
 "duration": "PT3M10S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -569,7 +585,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M54S",
-"views": 26,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
