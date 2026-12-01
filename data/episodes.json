@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "-Bj3DYzp458",
+"title": "LoopTitan: Looping Layers Isn't Why MoEs Improve",
+"published": "2026-12-01T12:15:19Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?' Looped Mixture-of-Experts models reuse layer parameters across depths, and recent recipes report gains over standard MoEs at matched budgets. This report decomposes the recipe and finds that a non-revisit control with independent parameters keeps nearly all of the gain, so revisit itself adds only +0.7 mBPB under AdamW, within noise. Most of the improvement comes from network shape, while residual scaling is shown to be equivalent to an optimizer setting that helps under AdamW but vanishes under Muon. Switching from AdamW to Muon alone beats the whole recipe's gain, and for added compute a deeper non-revisit control gets most of what an extra visit does. Paper URL: https://arxiv.org/abs/2611.34821 #AI #MachineLearning #DeepLearning #MixtureOfExperts #LoopedTransformers #Muon #AdamW #LLM\n\nResources:\n- GitHub: https://github.com/datamllab/LoopTitan\n- Hugging Face model: https://huggingface.co/NaturalScale/LoopTitan-Looped-1.3B-A0.2B-Muon\n- Hugging Face model 2: https://huggingface.co/NaturalScale/LoopTitan-MoE12-1.3B-A0.2B-Muon\n- Hugging Face model 3: https://huggingface.co/NaturalScale/LoopTitan-MoE12-1.3B-A0.2B-AdamW",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "FRoo9vSZCqo",
 "title": "J-Space: Vision and Language Models Share a Rotation",
 "published": "2026-12-01T11:06:00Z",
