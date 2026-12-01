@@ -61,13 +61,13 @@
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL",
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
-"count": 684
+"count": 685
 },
 {
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 873
+"count": 874
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1851
+"count": 1852
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2063
+"count": 2064
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -108,6 +108,34 @@
 ],
 "episodes": [
 {
+"id": "1shMuutodKg",
+"title": "SANA-Video 2.5: Makes Video With Sound in 2.9 s",
+"published": "2026-12-01T09:15:38Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation' SANA-Video 2.5 is a 16B joint audio-video model that scales a hybrid linear-attention backbone, with a 14B video stream and a 2B audio stream linked by time-aligned cross-attention at every layer. It is trained in stages, bootstrapping audio beside frozen LoRA-adapted video weights before training all parameters jointly. Cross-latent few-step distillation lets 4- and 8-step students learn from a stronger 33B teacher, and a Gauss-Newton pullback raises the cosine of the teacher's update from 0.33 to 0.88. On one GB200, the 4-step student generates a 5 s 768p clip with audio in 2.9 s, about 45x faster than the 50-step teacher, while still scoring higher on HPSv3. After fine-tuning with reference banks, the model also generates video and sound from multiple reference images, clips and sounds. Paper URL: https://arxiv.org/pdf/2611.37711 #AI #MachineLearning #DeepLearning #VideoGeneration #LinearAttention #AudioVideoGeneration #Distillation #DiffusionModels",
+"tags": [
+"AI",
+"AI Research Roundup",
+"AudioVideoGeneration",
+"DeepLearning",
+"DiffusionModels",
+"Efficient Inference",
+"FewStepDistillation",
+"Generative AI",
+"LinearAttention",
+"MachineLearning",
+"Podcast",
+"Research",
+"SANA-Video",
+"TextToVideo",
+"VideoGeneration"
+],
+"duration": "PT3M39S",
+"views": 0,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
+{
 "id": "kNh9jOeuPRc",
 "title": "Universal Scaling: Predicting LLM Training Curves",
 "published": "2026-12-01T07:08:35Z",
@@ -129,7 +157,7 @@
 "TrainingDynamics"
 ],
 "duration": "PT3M2S",
-"views": 1,
+"views": 4,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -157,7 +185,7 @@
 "Skill-Venus"
 ],
 "duration": "PT3M18S",
-"views": 4,
+"views": 7,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -185,7 +213,7 @@
 "user simulator"
 ],
 "duration": "PT3M20S",
-"views": 4,
+"views": 12,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -213,7 +241,7 @@
 "Synthetic Dataset"
 ],
 "duration": "PT2M59S",
-"views": 19,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -268,7 +296,7 @@
 "Spearman-Brown Correction"
 ],
 "duration": "PT2M49S",
-"views": 15,
+"views": 16,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -290,7 +318,7 @@
 "Tech News"
 ],
 "duration": "PT3M3S",
-"views": 104,
+"views": 107,
 "playlists": []
 },
 {
@@ -372,7 +400,7 @@
 "nuScenes"
 ],
 "duration": "PT3M11S",
-"views": 36,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -427,7 +455,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 43,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -796,7 +824,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 52,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -933,7 +961,7 @@
 "Tech News"
 ],
 "duration": "PT2M50S",
-"views": 74,
+"views": 75,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1077,7 +1105,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M55S",
-"views": 27,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
