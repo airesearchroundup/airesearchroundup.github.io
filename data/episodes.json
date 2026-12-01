@@ -61,7 +61,7 @@
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL",
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
-"count": 683
+"count": 684
 },
 {
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1850
+"count": 1851
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -108,15 +108,59 @@
 ],
 "episodes": [
 {
+"id": "kNh9jOeuPRc",
+"title": "Universal Scaling: Predicting LLM Training Curves",
+"published": "2026-12-01T07:08:35Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Universal scaling law' This paper proposes universal scaling laws for large language models and multi-modal language models that describe the full any-time, any-scale trajectories of losses, evaluation metrics, and parameter norms. Standard scaling laws only predict a single end-point cross-entropy loss at the final checkpoint, leaving training dynamics and other observables largely unexplored. The authors unify three pillars: conventional end-point scaling laws, convex optimization theory, and an enhanced collapse transformation. They validate the framework across different architectures, optimizers, hyperparameters, compute regimes, and modalities, offering a principled recipe for predicting training behavior at scale. Paper URL: https://arxiv.org/pdf/2611.35517 #AI #MachineLearning #DeepLearning #ScalingLaws #LLM #MultimodalModels #TrainingDynamics #ScalingCollapse",
+"tags": [
+"AI",
+"ConvexOptimization",
+"DeepLearning",
+"FoundationModels",
+"LLM",
+"LossCurves",
+"MachineLearning",
+"Meta",
+"MultimodalModels",
+"Podcast",
+"Research",
+"ScalingCollapse",
+"ScalingLaws",
+"TrainingDynamics"
+],
+"duration": "PT3M2S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
+{
 "id": "G6z8iaeyuzw",
 "title": "Skill-Venus: LLM Agents Search Skills Mid-Task",
 "published": "2026-12-01T06:04:30Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Skill-Venus: Towards Agent-Oriented Skill Search' Skill-Venus argues that existing skill search is user-oriented, retrieving skills once from the original task before execution, which ignores the needs that evolve as agents work and breaks down as repositories grow. The authors propose an agent-oriented paradigm where skill search is a meta-skill, letting agents write sub-queries, inspect candidates, fetch skills, and search again. To train the searcher, they build a 965K-skill corpus, synthesize nearly 100K executable tasks, and collect about 392,000 agent trajectories labeled by a rubric judge. Skill-Venus-Embedding-0.6B is trained with a masked InfoNCE objective and leads on SkillBench-Venus-S, improving Hit@1 by 12.2 percentage points over its Qwen3 base, while oracle skill access lifts full task completion on SkillBench-Venus-E from 13.87% to 58.97%. Paper URL: https://arxiv.org/abs/2611.38132 #AI #MachineLearning #DeepLearning #LLMAgents #SkillSearch #Retrieval #EmbeddingModels #AgentSkills\n\nResources:\n- GitHub: https://github.com/inclusionAI/Skill-Venus\n- Hugging Face model: https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B",
+"tags": [
+"AI",
+"AI Research Roundup",
+"Agent Tools",
+"Benchmarks",
+"DeepLearning",
+"Embedding Models",
+"InfoNCE",
+"LLM Agents",
+"MachineLearning",
+"Podcast",
+"Qwen3",
+"Research",
+"Retrieval",
+"Skill Search",
+"Skill-Venus"
+],
+"duration": "PT3M18S",
 "views": 4,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "5WjbWLH5qW4",
@@ -141,7 +185,7 @@
 "user simulator"
 ],
 "duration": "PT3M20S",
-"views": 1,
+"views": 4,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -169,7 +213,7 @@
 "Synthetic Dataset"
 ],
 "duration": "PT2M59S",
-"views": 12,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -196,7 +240,7 @@
 "VLM"
 ],
 "duration": "PT3M43S",
-"views": 8,
+"views": 15,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -224,7 +268,7 @@
 "Spearman-Brown Correction"
 ],
 "duration": "PT2M49S",
-"views": 8,
+"views": 15,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -246,7 +290,7 @@
 "Tech News"
 ],
 "duration": "PT3M3S",
-"views": 96,
+"views": 104,
 "playlists": []
 },
 {
@@ -272,7 +316,7 @@
 "World Models"
 ],
 "duration": "PT3M34S",
-"views": 33,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -300,7 +344,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 32,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -328,7 +372,7 @@
 "nuScenes"
 ],
 "duration": "PT3M11S",
-"views": 34,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -383,7 +427,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 42,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -410,7 +454,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M54S",
-"views": 25,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -437,7 +481,7 @@
 "vision language models"
 ],
 "duration": "PT3M42S",
-"views": 66,
+"views": 67,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -484,7 +528,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M55S",
-"views": 67,
+"views": 69,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -506,7 +550,7 @@
 "Tech News"
 ],
 "duration": "PT2M56S",
-"views": 38,
+"views": 39,
 "playlists": []
 },
 {
@@ -588,7 +632,7 @@
 "VisualReasoning"
 ],
 "duration": "PT3M41S",
-"views": 75,
+"views": 76,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -723,7 +767,7 @@
 "Research"
 ],
 "duration": "PT3M13S",
-"views": 57,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -752,7 +796,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 51,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -889,7 +933,7 @@
 "Tech News"
 ],
 "duration": "PT2M50S",
-"views": 73,
+"views": 74,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1004,7 +1048,7 @@
 "UNITE"
 ],
 "duration": "PT3M41S",
-"views": 66,
+"views": 68,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1226,7 +1270,7 @@
 "nanoAstra"
 ],
 "duration": "PT3M3S",
-"views": 52,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1311,7 +1355,7 @@
 "VLA"
 ],
 "duration": "PT3M15S",
-"views": 72,
+"views": 73,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
