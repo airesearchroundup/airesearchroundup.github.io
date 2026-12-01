@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "cEH4uZW9cmQ",
+"title": "MeT: Video ViTs Scale Memory Without Extra Cost",
+"published": "2026-12-01T10:08:26Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Native Scalable Memory Models with Transformers' The paper introduces Memory Transformer (MeT), a family of vision Transformers that interleave standard ViT blocks with hierarchical memory stages built on PreLN-GRU states for the CLS token and patch tokens. The GRU hidden width sets memory capacity independently of spatial width and depth, and the recurrent state does not grow with the number of frames, enabling causal framewise inference. Increasing memory capacity at a fixed backbone consistently improved accuracy on THUMOS14 and SSv2 while per-frame latency barely changed. MeT-Small surpasses ViT-Large with less than one-tenth of its parameters and per-frame FLOPs, and MeT-Large beats TRecViT-Large by 2.28 mAP on THUMOS14 with 92.7% less persistent state and about 3.0 times faster inference. On SSv2, MeT-Large reaches 58.48 Top-1, and ablations show that joint patch-and-CLS memory in a multi-stage hierarchy works best. Paper URL: https://arxiv.org/abs/2611.37432 #AI #MachineLearning #DeepLearning #VisionTransformers #VideoUnderstanding #MemoryTransformer #GRU #ActionDetection\n\nResources:\n- GitHub: https://github.com/hustvl/MeT",
+"views": 2,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "1shMuutodKg",
 "title": "SANA-Video 2.5: Makes Video With Sound in 2.9 s",
 "published": "2026-12-01T09:15:38Z",
