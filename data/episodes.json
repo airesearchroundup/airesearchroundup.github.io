@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 872
+"count": 873
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1848
+"count": 1849
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -108,15 +108,59 @@
 ],
 "episodes": [
 {
+"id": "6R8LucoSk7s",
+"title": "HABI-12K: 12,081 Indoor Scenes to Train 3D Models",
+"published": "2026-12-01T01:02:19Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'HABI-12K: A Synthetic Indoor World Dataset' HABI-12K is a large-scale synthetic dataset for scene-level 3D learning with 12,081 indoor scenes across 15 major and 75 minor categories, covering residential, commercial, and public spaces. The authors convert professionally authored interiors from 3ds Max and Unity into a common Blender format, using an agent-in-the-loop pipeline for scene repairs, camera trajectory planning, and deterministic quality checks. Along continuous camera trajectories, they render 2.16 million path-traced panoramas with metric ray depth, world-space shading normals, and exact camera poses. Full-sphere panoramas let researchers sample perspective views at different orientations and fields of view without re-rendering. The paper also introduces HABI-BENCH, which evaluates geometry and view synthesis models on 117 test scenes for camera estimation, depth prediction, and novel view synthesis. Paper URL: https://arxiv.org/pdf/2611.37118 #AI #MachineLearning #DeepLearning #SyntheticData #3DVision #NovelViewSynthesis #DepthEstimation #Dataset",
+"tags": [
+"3D Vision",
+"AI",
+"Benchmark",
+"Blender",
+"Camera Pose Estimation",
+"DeepLearning",
+"Depth Estimation",
+"HABI-12K",
+"Indoor Scenes",
+"MachineLearning",
+"Novel View Synthesis",
+"Panorama",
+"Podcast",
+"Research",
+"Synthetic Dataset"
+],
+"duration": "PT2M59S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
+{
 "id": "A0gOcMfqk40",
 "title": "CameraLogBench: VLMs Fail to Name Camera Log Curves",
 "published": "2026-12-01T00:13:27Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?' This paper introduces CameraLogBench, the first subset of MediaStormBench, built from 330 professionally shot clips with lost metadata that cover all 12 official Log curves and 20 camera bodies. Eleven multimodal models were tested, and on real footage the best accuracy was 0.20, barely above the 0.16 obtained by always answering D-Log, with 7 of 11 models falling below that baseline. When the correct curve was removed, most models almost never abstained and switched to a similar curve from the same brand. Giving models the vendor specification and a measurement guide raised the best score to 0.27, and on calibrated synthetic charts the specification lifted the best model from 0.46 to 0.82. The results suggest that models lean on semantic priors rather than measuring pixels. Paper URL: https://arxiv.org/abs/2611.32172 #AI #MachineLearning #DeepLearning #MultimodalModels #Benchmark #CameraLog #FilmProduction #ColorGrading\n\nResources:\n- GitHub: https://github.com/MediaStorm-Tech/MediaStormBench",
+"tags": [
+"AI",
+"Benchmark",
+"Camera Log Curve",
+"Color Grading",
+"DeepLearning",
+"Film Production",
+"MachineLearning",
+"MediaStormBench",
+"Model Evaluation",
+"Multimodal Models",
+"Podcast",
+"Post-Production",
+"Research",
+"VLM"
+],
+"duration": "PT3M43S",
 "views": 4,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "oQcf7T98iiE",
@@ -141,7 +185,7 @@
 "Spearman-Brown Correction"
 ],
 "duration": "PT2M49S",
-"views": 0,
+"views": 2,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -163,7 +207,7 @@
 "Tech News"
 ],
 "duration": "PT3M3S",
-"views": 53,
+"views": 85,
 "playlists": []
 },
 {
@@ -189,7 +233,7 @@
 "World Models"
 ],
 "duration": "PT3M34S",
-"views": 23,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -217,7 +261,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 25,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -245,7 +289,7 @@
 "nuScenes"
 ],
 "duration": "PT3M11S",
-"views": 30,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -273,7 +317,7 @@
 "long context"
 ],
 "duration": "PT3M10S",
-"views": 21,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -327,7 +371,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M54S",
-"views": 19,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -354,7 +398,7 @@
 "vision language models"
 ],
 "duration": "PT3M42S",
-"views": 59,
+"views": 63,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -376,7 +420,7 @@
 "Tech News"
 ],
 "duration": "PT2M12S",
-"views": 61,
+"views": 62,
 "playlists": []
 },
 {
@@ -669,7 +713,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 47,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -754,7 +798,7 @@
 "Transformer Architecture"
 ],
 "duration": "PT3M20S",
-"views": 31,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -892,7 +936,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M14S",
-"views": 35,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1007,7 +1051,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT1M36S",
-"views": 61,
+"views": 62,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -1364,7 +1408,7 @@
 "World Models"
 ],
 "duration": "PT3M20S",
-"views": 75,
+"views": 77,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
