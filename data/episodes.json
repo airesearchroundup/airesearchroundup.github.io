@@ -25,7 +25,7 @@
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "title": "Safety, Privacy & Alignment",
 "description": "Auto-curated \"Safety, Privacy & Alignment\" playlist.",
-"count": 193
+"count": 194
 },
 {
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1853
+"count": 1854
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -108,6 +108,33 @@
 ],
 "episodes": [
 {
+"id": "zXv_nTZZRgU",
+"title": "Abliterated Models: No Consistent Cyber Advantage",
+"published": "2026-12-01T23:03:27Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Abliterated, but Better? Paired Evaluations of Cybersecurity Agents' The paper asks whether abliterated models, which are used in authorized cybersecurity research to reduce refusals, actually perform better than stock models. The authors compare stock and third-party abliterated checkpoints from DeepSeek and GLM using paired evaluations on CVE-Bench and CyberGym. DeepSeek's differences were not statistically resolved, while the GLM abliterated checkpoint solved 36 of 120 CyberGym tasks versus 22 for stock, though provider-generated evaluations showed the opposite GLM ranking. A bounded trajectory analysis did not link the additional successes to stock refusals, and the tested abliterated releases showed no consistent advantage across benchmarks or settings. Paper URL: https://arxiv.org/pdf/2611.40063 #AI #MachineLearning #DeepLearning #Cybersecurity #Abliteration #CVEBench #CyberGym #LLMAgents",
+"tags": [
+"AI",
+"AI Safety",
+"Abliteration",
+"CVE-Bench",
+"CyberGym",
+"Cybersecurity",
+"DeepLearning",
+"DeepSeek",
+"GLM",
+"LLM Agents",
+"MachineLearning",
+"Podcast",
+"Refusal Behavior",
+"Research"
+],
+"duration": "PT3M8S",
+"views": 0,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
+{
 "id": "-Bj3DYzp458",
 "title": "LoopTitan: Looping Layers Isn't Why MoEs Improve",
 "published": "2026-12-01T12:15:19Z",
@@ -129,7 +156,7 @@
 "Scaling Laws"
 ],
 "duration": "PT4M8S",
-"views": 3,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -157,7 +184,7 @@
 "Vision-language models"
 ],
 "duration": "PT3M33S",
-"views": 1,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -179,7 +206,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 6,
+"views": 13,
 "playlists": []
 },
 {
@@ -205,7 +232,7 @@
 "Vision Transformer"
 ],
 "duration": "PT3M44S",
-"views": 4,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -233,7 +260,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 14,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -260,7 +287,7 @@
 "TrainingDynamics"
 ],
 "duration": "PT3M2S",
-"views": 11,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -288,7 +315,7 @@
 "Skill-Venus"
 ],
 "duration": "PT3M18S",
-"views": 10,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -316,7 +343,7 @@
 "user simulator"
 ],
 "duration": "PT3M20S",
-"views": 17,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -344,7 +371,7 @@
 "Synthetic Dataset"
 ],
 "duration": "PT2M59S",
-"views": 30,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -371,7 +398,7 @@
 "VLM"
 ],
 "duration": "PT3M43S",
-"views": 15,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -399,7 +426,7 @@
 "Spearman-Brown Correction"
 ],
 "duration": "PT2M49S",
-"views": 20,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -421,7 +448,7 @@
 "Tech News"
 ],
 "duration": "PT3M3S",
-"views": 111,
+"views": 123,
 "playlists": []
 },
 {
@@ -447,7 +474,7 @@
 "World Models"
 ],
 "duration": "PT3M34S",
-"views": 37,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -475,7 +502,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 36,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -531,7 +558,7 @@
 "long context"
 ],
 "duration": "PT3M10S",
-"views": 24,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -558,7 +585,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 44,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -585,7 +612,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M54S",
-"views": 27,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -612,7 +639,7 @@
 "vision language models"
 ],
 "duration": "PT3M42S",
-"views": 67,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -634,7 +661,7 @@
 "Tech News"
 ],
 "duration": "PT2M12S",
-"views": 63,
+"views": 68,
 "playlists": []
 },
 {
@@ -681,7 +708,7 @@
 "Tech News"
 ],
 "duration": "PT2M56S",
-"views": 39,
+"views": 41,
 "playlists": []
 },
 {
@@ -735,7 +762,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M58S",
-"views": 53,
+"views": 55,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -818,7 +845,7 @@
 "Video Generation"
 ],
 "duration": "PT3M7S",
-"views": 42,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -841,7 +868,7 @@
 "Tech News"
 ],
 "duration": "PT2M53S",
-"views": 84,
+"views": 85,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -898,7 +925,7 @@
 "Research"
 ],
 "duration": "PT3M13S",
-"views": 58,
+"views": 59,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -927,7 +954,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 53,
+"views": 56,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -984,7 +1011,7 @@
 "Research"
 ],
 "duration": "PT3M28S",
-"views": 44,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1012,7 +1039,7 @@
 "Transformer Architecture"
 ],
 "duration": "PT3M20S",
-"views": 33,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1121,7 +1148,7 @@
 "Shanghai AI Laboratory"
 ],
 "duration": "PT3M25S",
-"views": 74,
+"views": 75,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y"
@@ -1265,7 +1292,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT1M36S",
-"views": 62,
+"views": 63,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
