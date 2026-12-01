@@ -31,7 +31,7 @@
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use",
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
-"count": 518
+"count": 520
 },
 {
 "id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1849
+"count": 1850
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2062
+"count": 2063
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -107,6 +107,34 @@
 }
 ],
 "episodes": [
+{
+"id": "5WjbWLH5qW4",
+"title": "MultiVerse: LLM Agents Skip Asking Users for Info",
+"published": "2026-12-01T05:09:24Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses' MultiVerse simulates 35 real-world services with 809 tools in a self-contained sandbox to test how LLM agents handle delegated, cross-service tasks. Tasks include behavioral instructions and multi-turn settings where agents must seek missing information from a reticent user simulator. Nine proprietary and three open-weight models are compared under one bare harness and four end-user harnesses, with the strongest model-harness pair reaching a 70.0% mean success rate versus 52.4% for an open-weight model. Agents struggle to get user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user. The benchmark also separates agent failures from errors in infrastructure, harness integrations, user simulators, and verifiers. Paper URL: https://arxiv.org/pdf/2611.37957 #AI #MachineLearning #DeepLearning #LLMAgents #ToolUse #Benchmark #AgentHarness #TaskDelegation",
+"tags": [
+"AI",
+"DeepLearning",
+"Google DeepMind",
+"LLM agents",
+"MLCommons",
+"MachineLearning",
+"MultiVerse",
+"Podcast",
+"Research",
+"agent harness",
+"benchmark",
+"multi-turn dialogue",
+"task delegation",
+"tool use",
+"user simulator"
+],
+"duration": "PT3M20S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
 {
 "id": "6R8LucoSk7s",
 "title": "HABI-12K: 12,081 Indoor Scenes to Train 3D Models",
@@ -130,7 +158,7 @@
 "Synthetic Dataset"
 ],
 "duration": "PT2M59S",
-"views": 4,
+"views": 12,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -157,7 +185,7 @@
 "VLM"
 ],
 "duration": "PT3M43S",
-"views": 4,
+"views": 8,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -261,7 +289,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 30,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -289,7 +317,7 @@
 "nuScenes"
 ],
 "duration": "PT3M11S",
-"views": 33,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -344,7 +372,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 33,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -371,7 +399,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M54S",
-"views": 21,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -398,7 +426,7 @@
 "vision language models"
 ],
 "duration": "PT3M42S",
-"views": 63,
+"views": 66,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -420,7 +448,7 @@
 "Tech News"
 ],
 "duration": "PT2M12S",
-"views": 62,
+"views": 63,
 "playlists": []
 },
 {
@@ -684,7 +712,7 @@
 "Research"
 ],
 "duration": "PT3M13S",
-"views": 56,
+"views": 57,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -713,7 +741,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 50,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
