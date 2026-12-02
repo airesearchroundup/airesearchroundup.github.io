@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1854
+"count": 1855
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -107,6 +107,33 @@
 }
 ],
 "episodes": [
+{
+"id": "NcbbqV3x274",
+"title": "SHA-256 Collisions: Can 39 Steps Be Attacked Cheaply?",
+"published": "2026-12-02T05:06:03Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Free State Words, Claws and Lists: A Collision Attack on 39-Step SHA-256 in One MiB' Li et al. gave the first collision attack on 38-step SHA-256 and a 39-step differential characteristic, but judged their method ineffective at 39 steps. This paper shows the characteristic supports a two-block collision attack using one MiB of memory, by leaving the first two state words free and turning the W16 condition into a claw of a single 32-bit map. The authors report the cost rests on stated heuristic premises, the attack has not been run at full scale, and no collision has been found. They also report that the attack is 4.5 to 5.5 bits cheaper than the joint message-word pinning of Gong et al., which needs a 17 GiB table, and that for 39-step SHA-512 it lowers the best published estimate. Paper URL: https://arxiv.org/pdf/2611.38903 #AI #MachineLearning #DeepLearning #SHA256 #Cryptanalysis #CollisionAttack #HashFunctions #Cryptography",
+"tags": [
+"AI",
+"Claw Finding",
+"Collision Attack",
+"Cryptanalysis",
+"Cryptography",
+"DeepLearning",
+"Differential Cryptanalysis",
+"Hash Functions",
+"MachineLearning",
+"Message Modification",
+"Podcast",
+"Research",
+"SHA-256",
+"SHA-512"
+],
+"duration": "PT3M19S",
+"views": 3,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
 {
 "id": "jRFT59r_bJc",
 "title": "AAAWorld: Measuring Human-Rated Quality of AI Games",
@@ -156,7 +183,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 3,
+"views": 11,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -183,7 +210,7 @@
 "Scaling Laws"
 ],
 "duration": "PT4M8S",
-"views": 28,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -233,7 +260,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 20,
+"views": 26,
 "playlists": []
 },
 {
@@ -259,7 +286,7 @@
 "Vision Transformer"
 ],
 "duration": "PT3M44S",
-"views": 24,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -453,7 +480,7 @@
 "Spearman-Brown Correction"
 ],
 "duration": "PT2M49S",
-"views": 26,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -475,7 +502,7 @@
 "Tech News"
 ],
 "duration": "PT3M3S",
-"views": 128,
+"views": 129,
 "playlists": []
 },
 {
@@ -529,7 +556,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 51,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -557,7 +584,7 @@
 "nuScenes"
 ],
 "duration": "PT3M11S",
-"views": 46,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -585,7 +612,7 @@
 "long context"
 ],
 "duration": "PT3M10S",
-"views": 26,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -666,7 +693,7 @@
 "vision language models"
 ],
 "duration": "PT3M42S",
-"views": 53,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -688,7 +715,7 @@
 "Tech News"
 ],
 "duration": "PT2M12S",
-"views": 69,
+"views": 72,
 "playlists": []
 },
 {
@@ -713,7 +740,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M55S",
-"views": 71,
+"views": 74,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -1372,7 +1399,7 @@
 "Tech News"
 ],
 "duration": "PT3M",
-"views": 102,
+"views": 103,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
