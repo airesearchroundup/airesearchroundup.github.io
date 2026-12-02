@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "jRFT59r_bJc",
+"title": "AAAWorld: Measuring Human-Rated Quality of AI Games",
+"published": "2026-12-02T02:08:11Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?' AAAWorld is a human-grounded benchmark of 1,001 Steam-referenced games across 15 primary and 42 secondary genres, built to test whether LLM agents can generate playable games from a single prompt. Its play-before-judge protocol pairs gameplay recordings with human ratings to measure Reference Attainment, the percentage of quality achieved relative to the reference game. Certified annotators contributed 11,794 qualified evaluations over 979 playable versions, and GPT-6 Astra scored highest in all three OpenCode tiers despite lower automated checklist scores than Opus 5.5. Multi-round experiments show player feedback outperforming self-improvement guided by automated reports, and the authors also train a Game Reviewer Agent that scores closer to human judgments than frozen baselines. Paper URL: https://arxiv.org/abs/2611.38800 #AI #MachineLearning #DeepLearning #GameGeneration #LLMBenchmark #CodeGeneration #ThreeJS #HumanEvaluation\n\nResources:\n- GitHub: https://github.com/InfRec-Cardinal/AAAWorld",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "zXv_nTZZRgU",
 "title": "Abliterated Models: No Consistent Cyber Advantage",
 "published": "2026-12-01T23:03:27Z",
