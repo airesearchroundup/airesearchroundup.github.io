@@ -112,11 +112,27 @@
 "title": "Freehand: Can Minimal Agent Harnesses Beat Presets?",
 "published": "2026-12-02T12:08:32Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Freehand: The Bitter Lesson Comes to Agent Harnesses' The paper argues that mainstream agent harnesses such as Codex, Claude Code, and Gemini CLI make decisions about strategy, execution, and memory on the model's behalf through long prompts, many preset tools, and threshold auto-compaction. The authors propose Freehand, which gives the model a shell, its own editable memory in a transcript file, and a status meter, and lets it decide everything else. It uses a roughly 200-word prompt and a single bash tool where the model sets its own timeouts. The evaluation spans five benchmarks, three frontier model families, and 11 model-benchmark settings, comparing against first-party harnesses, OpenCode, Pi, DeepSeek Harness, and mini-swe-agent on accuracy, cost, and runtime. Ablations examine how much of the effect comes from removing prescribed prompts and tools versus self-managed memory. Paper URL: https://arxiv.org/abs/2612.02442 #AI #MachineLearning #DeepLearning #AgentHarness #LLMAgents #BitterLesson #CodingAgents\n\nResources:\n- GitHub: https://github.com/microsoft/FreeHand",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AgentHarness",
+"Benchmarks",
+"BitterLesson",
+"CodingAgents",
+"ContextManagement",
+"DeepLearning",
+"Freehand",
+"LLMAgents",
+"MachineLearning",
+"Microsoft Research",
+"Podcast",
+"Research",
+"ToolUse"
+],
+"duration": "PT3M37S",
+"views": 3,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "UySQfYDCcOc",
@@ -162,7 +178,7 @@
 "Tech News"
 ],
 "duration": "PT3M22S",
-"views": 0,
+"views": 4,
 "playlists": []
 },
 {
@@ -214,7 +230,7 @@
 "WorldModels"
 ],
 "duration": "PT3M40S",
-"views": 3,
+"views": 12,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -242,7 +258,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 8,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -269,7 +285,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 17,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -350,7 +366,7 @@
 "Scaling Laws"
 ],
 "duration": "PT4M8S",
-"views": 36,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -400,7 +416,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 28,
+"views": 30,
 "playlists": []
 },
 {
@@ -509,7 +525,7 @@
 "Skill-Venus"
 ],
 "duration": "PT3M18S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -833,7 +849,7 @@
 "vision language models"
 ],
 "duration": "PT3M42S",
-"views": 54,
+"views": 56,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -1150,7 +1166,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 64,
+"views": 66,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1207,7 +1223,7 @@
 "Research"
 ],
 "duration": "PT3M28S",
-"views": 45,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
