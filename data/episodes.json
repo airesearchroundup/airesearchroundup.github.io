@@ -31,7 +31,7 @@
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use",
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
-"count": 521
+"count": 522
 },
 {
 "id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 876
+"count": 877
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1858
+"count": 1859
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2319
+"count": 2320
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -108,6 +108,33 @@
 ],
 "episodes": [
 {
+"id": "SFnN1gHZBwE",
+"title": "Video Models: Can They Learn In Context?",
+"published": "2026-12-02T23:04:37Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Video models are in-context learners' This paper asks whether off-the-shelf generative video models can perform in-context learning, meaning they adapt to a task from input-output examples given at inference time, with no weight updates, adapters, or architectural changes. Prior in-context learning work in vision needed specialized training or modifications, and zero-shot prompting struggles with visual concepts that are hard to put into words, such as coordinate conventions, colormaps, and skeleton topologies. The authors test two frontier models, Gemini Omni 1.1 and Seedance 2.5, which accept large multimodal contexts with image and video references. The episode looks at how performance changes as more examples are supplied across computer vision and reasoning tasks, and how this relates to inference-time scaling. It also considers the broader parallel between language models and video models. Paper URL: https://arxiv.org/pdf/2611.40122 #AI #MachineLearning #DeepLearning #VideoModels #InContextLearning #GenerativeVideo #FoundationModels #FewShotLearning",
+"tags": [
+"AI",
+"ComputerVision",
+"DeepLearning",
+"DiffusionModels",
+"FewShotLearning",
+"FoundationModels",
+"GenerativeVideo",
+"GoogleDeepMind",
+"InContextLearning",
+"InferenceTimeScaling",
+"MachineLearning",
+"Podcast",
+"Research",
+"VideoModels"
+],
+"duration": "PT3M2S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
+{
 "id": "mlBH-tTOu2o",
 "title": "Freehand: Can Minimal Agent Harnesses Beat Presets?",
 "published": "2026-12-02T12:08:32Z",
@@ -129,7 +156,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 3,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -156,7 +183,7 @@
 "Theoretical Physics"
 ],
 "duration": "PT1M31S",
-"views": 2,
+"views": 16,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -178,7 +205,7 @@
 "Tech News"
 ],
 "duration": "PT3M22S",
-"views": 4,
+"views": 40,
 "playlists": []
 },
 {
@@ -203,7 +230,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 5,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -230,7 +257,7 @@
 "WorldModels"
 ],
 "duration": "PT3M40S",
-"views": 12,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -258,7 +285,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 17,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -285,7 +312,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 22,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -312,7 +339,7 @@
 "ThreeJS"
 ],
 "duration": "PT3M46S",
-"views": 56,
+"views": 64,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -339,7 +366,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 25,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -366,7 +393,7 @@
 "Scaling Laws"
 ],
 "duration": "PT4M8S",
-"views": 40,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -394,7 +421,7 @@
 "Vision-language models"
 ],
 "duration": "PT3M33S",
-"views": 30,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -416,7 +443,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 30,
+"views": 29,
 "playlists": []
 },
 {
@@ -442,7 +469,7 @@
 "Vision Transformer"
 ],
 "duration": "PT3M44S",
-"views": 30,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -470,7 +497,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 45,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -497,7 +524,7 @@
 "TrainingDynamics"
 ],
 "duration": "PT3M2S",
-"views": 38,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -553,7 +580,7 @@
 "user simulator"
 ],
 "duration": "PT3M20S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -608,7 +635,7 @@
 "VLM"
 ],
 "duration": "PT3M43S",
-"views": 17,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -636,7 +663,7 @@
 "Spearman-Brown Correction"
 ],
 "duration": "PT2M49S",
-"views": 31,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -658,7 +685,7 @@
 "Tech News"
 ],
 "duration": "PT3M3S",
-"views": 129,
+"views": 132,
 "playlists": []
 },
 {
@@ -684,7 +711,7 @@
 "World Models"
 ],
 "duration": "PT3M34S",
-"views": 35,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -712,7 +739,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 59,
+"views": 64,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -740,7 +767,7 @@
 "nuScenes"
 ],
 "duration": "PT3M11S",
-"views": 47,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -768,7 +795,7 @@
 "long context"
 ],
 "duration": "PT3M10S",
-"views": 28,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -795,7 +822,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 46,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -871,7 +898,7 @@
 "Tech News"
 ],
 "duration": "PT2M12S",
-"views": 76,
+"views": 77,
 "playlists": []
 },
 {
@@ -896,7 +923,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M55S",
-"views": 76,
+"views": 77,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -973,7 +1000,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M58S",
-"views": 58,
+"views": 57,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1166,7 +1193,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 66,
+"views": 68,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1223,7 +1250,7 @@
 "Research"
 ],
 "duration": "PT3M28S",
-"views": 46,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1360,7 +1387,7 @@
 "Shanghai AI Laboratory"
 ],
 "duration": "PT3M25S",
-"views": 76,
+"views": 77,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y"
