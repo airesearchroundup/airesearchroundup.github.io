@@ -112,11 +112,27 @@
 "title": "AAAWorld: Measuring Human-Rated Quality of AI Games",
 "published": "2026-12-02T02:08:11Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?' AAAWorld is a human-grounded benchmark of 1,001 Steam-referenced games across 15 primary and 42 secondary genres, built to test whether LLM agents can generate playable games from a single prompt. Its play-before-judge protocol pairs gameplay recordings with human ratings to measure Reference Attainment, the percentage of quality achieved relative to the reference game. Certified annotators contributed 11,794 qualified evaluations over 979 playable versions, and GPT-6 Astra scored highest in all three OpenCode tiers despite lower automated checklist scores than Opus 5.5. Multi-round experiments show player feedback outperforming self-improvement guided by automated reports, and the authors also train a Game Reviewer Agent that scores closer to human judgments than frozen baselines. Paper URL: https://arxiv.org/abs/2611.38800 #AI #MachineLearning #DeepLearning #GameGeneration #LLMBenchmark #CodeGeneration #ThreeJS #HumanEvaluation\n\nResources:\n- GitHub: https://github.com/InfRec-Cardinal/AAAWorld",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AAAWorld",
+"AI",
+"AIAgents",
+"CodeGeneration",
+"DeepLearning",
+"GameGeneration",
+"HumanEvaluation",
+"LLMBenchmark",
+"MachineLearning",
+"PlayerFeedback",
+"Podcast",
+"Research",
+"SpatialReasoning",
+"ThreeJS"
+],
+"duration": "PT3M46S",
+"views": 3,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "zXv_nTZZRgU",
@@ -167,7 +183,7 @@
 "Scaling Laws"
 ],
 "duration": "PT4M8S",
-"views": 26,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -217,7 +233,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 16,
+"views": 20,
 "playlists": []
 },
 {
@@ -243,7 +259,7 @@
 "Vision Transformer"
 ],
 "duration": "PT3M44S",
-"views": 25,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -271,7 +287,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 35,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -298,7 +314,7 @@
 "TrainingDynamics"
 ],
 "duration": "PT3M2S",
-"views": 34,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -513,7 +529,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 50,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -541,7 +557,7 @@
 "nuScenes"
 ],
 "duration": "PT3M11S",
-"views": 45,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -623,7 +639,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M54S",
-"views": 29,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -774,7 +790,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M58S",
-"views": 55,
+"views": 56,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -881,7 +897,7 @@
 "Tech News"
 ],
 "duration": "PT2M53S",
-"views": 85,
+"views": 86,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1384,7 +1400,7 @@
 "Transformers"
 ],
 "duration": "PT3M57S",
-"views": 113,
+"views": 112,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
