@@ -61,13 +61,13 @@
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL",
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
-"count": 686
+"count": 687
 },
 {
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 875
+"count": 876
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1855
+"count": 1856
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2317
+"count": 2318
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -108,6 +108,34 @@
 ],
 "episodes": [
 {
+"id": "wdnHaVH7wYE",
+"title": "PocketRL: Can RL Training Fit on One Consumer GPU?",
+"published": "2026-12-02T07:03:29Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090' This paper tackles the high memory cost of reinforcement learning with verifiable rewards (RLVR), a bottleneck for research and for post-training large language models. The authors introduce PocketRL, a code base that combines ActGRA, which projects each layer's gradient and optimizer state onto a small basis fitted to the layer's input activations with a QR factorisation, with 16-bit training weights plus a small extra per-weight correction for rounding error. The 16-bit weights are also reused for inference to save further memory. The authors report training a 7B model on a single RTX 5090 and a 27B model on four GPUs without CPU offloading, and they open-source the code. Alex walks through how the methods work and what they could mean for low-cost RLVR research. Paper URL: https://arxiv.org/pdf/2611.37942 #AI #MachineLearning #DeepLearning #ReinforcementLearning #RLVR #MemoryEfficientTraining #LLM #ConsumerGPU",
+"tags": [
+"AI",
+"ConsumerGPU",
+"DeepLearning",
+"GradientProjection",
+"LLM",
+"LanguageModels",
+"MachineLearning",
+"MemoryEfficientTraining",
+"Optimizer",
+"PocketRL",
+"Podcast",
+"RLVR",
+"RTX 5090",
+"ReinforcementLearning",
+"Research"
+],
+"duration": "PT3M41S",
+"views": 0,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
+{
 "id": "NcbbqV3x274",
 "title": "SHA-256 Collisions: Can 39 Steps Be Attacked Cheaply?",
 "published": "2026-12-02T05:06:03Z",
@@ -129,7 +157,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 3,
+"views": 7,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -156,7 +184,7 @@
 "ThreeJS"
 ],
 "duration": "PT3M46S",
-"views": 3,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -183,7 +211,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 11,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -210,7 +238,7 @@
 "Scaling Laws"
 ],
 "duration": "PT4M8S",
-"views": 29,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -238,7 +266,7 @@
 "Vision-language models"
 ],
 "duration": "PT3M33S",
-"views": 26,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -260,7 +288,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 26,
+"views": 27,
 "playlists": []
 },
 {
@@ -286,7 +314,7 @@
 "Vision Transformer"
 ],
 "duration": "PT3M44S",
-"views": 25,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -314,7 +342,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 40,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -341,7 +369,7 @@
 "TrainingDynamics"
 ],
 "duration": "PT3M2S",
-"views": 35,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -369,7 +397,7 @@
 "Skill-Venus"
 ],
 "duration": "PT3M18S",
-"views": 21,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -397,7 +425,7 @@
 "user simulator"
 ],
 "duration": "PT3M20S",
-"views": 22,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -480,7 +508,7 @@
 "Spearman-Brown Correction"
 ],
 "duration": "PT2M49S",
-"views": 29,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -556,7 +584,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 52,
+"views": 56,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -715,7 +743,7 @@
 "Tech News"
 ],
 "duration": "PT2M12S",
-"views": 72,
+"views": 73,
 "playlists": []
 },
 {
@@ -740,7 +768,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M55S",
-"views": 74,
+"views": 76,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -817,7 +845,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M58S",
-"views": 56,
+"views": 57,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1010,7 +1038,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 57,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
