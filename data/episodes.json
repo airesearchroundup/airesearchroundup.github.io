@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "HGIFKRcnHdI",
+"title": "Generative Renderers: Mapping Video Model Inputs?",
+"published": "2026-12-02T08:06:50Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond' This paper argues that video generation is shifting from open-ended content invention toward faithful conditional rendering, where a video model preserves content specified upstream and synthesizes the remaining visual detail. The authors organize external inputs along a specification ladder, from text prompts and subject references to composed images, clips, audio, and externally constructed structure that is either fixed or streamed from an evolving state. They synthesize over 340 works, compare 72 representative systems, and build a master table of 54 structure-conditioned renderers. They also formalize a renderer as a conditional generator with bounded visual memory and define a leakage rate for incidental condition traits copying into the output. The discussion covers why external specification is spreading, the trade-off between proxy detail and completion, and the open challenges in preservation and real-time streaming. Paper URL: https://arxiv.org/abs/2612.02428 #AI #MachineLearning #DeepLearning #VideoGeneration #GenerativeRenderer #WorldModels #ConditionalGeneration #TextToVideo\n\nResources:\n- GitHub: https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
+"views": 3,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "wdnHaVH7wYE",
 "title": "PocketRL: Can RL Training Fit on One Consumer GPU?",
 "published": "2026-12-02T07:03:29Z",
