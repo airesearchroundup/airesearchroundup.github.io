@@ -112,11 +112,15 @@
 "title": "Google's Gemini 4 Live and Live Translate: Faster Voice Agents and Live Translation",
 "published": "2026-12-03T13:45:00Z",
 "description": "Google has released Gemini 4 Live and Gemini 4 Live Translate, two real-time voice and speech translation models. We cover Google's latency, reasoning, task-completion and translation results, including where rivals score higher. We also look at the demos in AI Studio, Google Translate, Search Live and Antigravity.\n\nChapters\n00:00 Gemini 4 Live and Gemini 4 Live Translate\n00:28 AA Speech Reasoning vs. Speed\n01:05 Gemini 4 Live in AI Studio\n01:36 Translation quality vs initial wait time\n02:10 Aira proactive video prototype\n02:41 ProactiveVideoQA\n03:13 Antigravity voice mode\n03:30 Key takeaways\n\nSource: Introducing Gemini 4 Live and Gemini 4 Live Translate (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\n\nNarrated by Alex, an AI presenter.",
-"views": 2,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI Research Roundup",
+"AI research",
+"Gemini 4 Live and Gemini 4 Live Translate",
+"Google"
+],
+"duration": "PT3M42S",
+"views": 3,
+"playlists": []
 },
 {
 "id": "il7Tzg5OvTg",
@@ -141,7 +145,7 @@
 "Simulation"
 ],
 "duration": "PT3M41S",
-"views": 2,
+"views": 3,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -188,7 +192,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 6,
+"views": 15,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -216,7 +220,7 @@
 "UnrealEngine"
 ],
 "duration": "PT3M46S",
-"views": 11,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -243,7 +247,7 @@
 "self-evolving evaluators"
 ],
 "duration": "PT3M6S",
-"views": 11,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -271,7 +275,7 @@
 "Tool Use"
 ],
 "duration": "PT3M44S",
-"views": 17,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -325,7 +329,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 47,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -374,7 +378,7 @@
 "Tech News"
 ],
 "duration": "PT3M22S",
-"views": 72,
+"views": 73,
 "playlists": []
 },
 {
@@ -399,7 +403,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 36,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -426,7 +430,7 @@
 "WorldModels"
 ],
 "duration": "PT3M40S",
-"views": 26,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -454,7 +458,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 63,
+"views": 70,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -481,7 +485,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 39,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -666,7 +670,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 54,
+"views": 55,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -854,7 +858,7 @@
 "Tech News"
 ],
 "duration": "PT3M3S",
-"views": 134,
+"views": 135,
 "playlists": []
 },
 {
