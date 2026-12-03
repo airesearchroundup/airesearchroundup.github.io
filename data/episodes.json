@@ -31,7 +31,7 @@
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use",
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
-"count": 522
+"count": 523
 },
 {
 "id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2322
+"count": 2323
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -157,7 +157,7 @@
 "Tool Use"
 ],
 "duration": "PT3M44S",
-"views": 4,
+"views": 8,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -184,7 +184,7 @@
 "VideoModels"
 ],
 "duration": "PT3M2S",
-"views": 9,
+"views": 8,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -211,7 +211,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 27,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -260,7 +260,7 @@
 "Tech News"
 ],
 "duration": "PT3M22S",
-"views": 60,
+"views": 64,
 "playlists": []
 },
 {
@@ -312,7 +312,7 @@
 "WorldModels"
 ],
 "duration": "PT3M40S",
-"views": 20,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -340,7 +340,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 54,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -367,7 +367,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -394,7 +394,7 @@
 "ThreeJS"
 ],
 "duration": "PT3M46S",
-"views": 72,
+"views": 71,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -421,7 +421,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 39,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -498,7 +498,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 30,
+"views": 34,
 "playlists": []
 },
 {
@@ -552,7 +552,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 52,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -718,7 +718,7 @@
 "Spearman-Brown Correction"
 ],
 "duration": "PT2M49S",
-"views": 40,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -823,7 +823,7 @@
 "nuScenes"
 ],
 "duration": "PT3M11S",
-"views": 48,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1001,7 +1001,7 @@
 "Tech News"
 ],
 "duration": "PT2M56S",
-"views": 41,
+"views": 42,
 "playlists": []
 },
 {
@@ -1084,7 +1084,7 @@
 "VisualReasoning"
 ],
 "duration": "PT3M41S",
-"views": 76,
+"views": 77,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1163,7 +1163,7 @@
 "Tech News"
 ],
 "duration": "PT2M53S",
-"views": 86,
+"views": 85,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1220,7 +1220,7 @@
 "Research"
 ],
 "duration": "PT3M13S",
-"views": 59,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1249,7 +1249,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 71,
+"views": 70,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"

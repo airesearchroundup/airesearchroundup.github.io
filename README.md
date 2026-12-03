@@ -24,4 +24,4 @@ Read the processing status, last read and discovered URLs for each entry in the 
 
 If an entry says “Couldn't fetch” and its live test succeeds, check the submitted URL, response format, host, robots access and Search Console host availability. Check that the two files list the same URLs. Keep the existing submission while those checks pass. Correct a confirmed issue within the authorized scope, then resubmit only when the correction warrants it.
 
-Complete any requested diagnostics or consultations that can use current evidence. If a recheck was requested, keep it for the later processing result.
+Complete any requested diagnostics or consultations that can use current evidence. Carry out a requested recheck at its scheduled time and record the processing result. Close a one-time recheck after recording its outcome, even if the report is unchanged.
