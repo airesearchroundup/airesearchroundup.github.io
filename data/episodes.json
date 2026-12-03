@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "usXT9bNb6sk",
+"title": "3AGameFactory-GameBench: Testing LLM Game Development",
+"published": "2026-12-03T06:05:52Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: '3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities' The paper introduces a full-cycle benchmark that tests whether LLM-based agents and generative models can build complete, complex games. It splits game production into three stages: white-box construction, standalone asset generation, and playtesting with refinement, while keeping the final integrated game as the main evaluation target. The benchmark covers 60 game specifications across 12 genres and four engines, with evidence-based scripted evaluation of runtime behavior. The authors report that current systems remain far from reliably producing complete games, that reference consistency is generally weak, and that high-quality standalone assets do not guarantee successful integration into a playable game. Paper URL: https://arxiv.org/abs/2612.01413 #AI #MachineLearning #DeepLearning #GameDevelopment #LLMAgents #Benchmark #GenerativeAI #GameAI\n\nResources:\n- GitHub: https://github.com/OpenDCAI/GameFactory-3A",
+"views": 2,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "chHf-1eQMvY",
 "title": "EvalOpt: Can Evaluators Evolve From Human Feedback?",
 "published": "2026-12-03T02:04:27Z",
