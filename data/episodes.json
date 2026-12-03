@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 877
+"count": 878
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2323
+"count": 2324
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,11 +112,28 @@
 "title": "3AGameFactory-GameBench: Testing LLM Game Development",
 "published": "2026-12-03T06:05:52Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: '3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities' The paper introduces a full-cycle benchmark that tests whether LLM-based agents and generative models can build complete, complex games. It splits game production into three stages: white-box construction, standalone asset generation, and playtesting with refinement, while keeping the final integrated game as the main evaluation target. The benchmark covers 60 game specifications across 12 genres and four engines, with evidence-based scripted evaluation of runtime behavior. The authors report that current systems remain far from reliably producing complete games, that reference consistency is generally weak, and that high-quality standalone assets do not guarantee successful integration into a playable game. Paper URL: https://arxiv.org/abs/2612.01413 #AI #MachineLearning #DeepLearning #GameDevelopment #LLMAgents #Benchmark #GenerativeAI #GameAI\n\nResources:\n- GitHub: https://github.com/OpenDCAI/GameFactory-3A",
-"views": 2,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AIResearchRoundup",
+"AssetGeneration",
+"Benchmark",
+"DeepLearning",
+"GameAI",
+"GameDevelopment",
+"GenerativeAI",
+"LLMAgents",
+"MachineLearning",
+"Playtesting",
+"Podcast",
+"Research",
+"Unity",
+"UnrealEngine"
+],
+"duration": "PT3M46S",
+"views": 3,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "chHf-1eQMvY",
@@ -140,7 +157,7 @@
 "self-evolving evaluators"
 ],
 "duration": "PT3M6S",
-"views": 1,
+"views": 4,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -168,7 +185,7 @@
 "Tool Use"
 ],
 "duration": "PT3M44S",
-"views": 8,
+"views": 11,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -195,7 +212,7 @@
 "VideoModels"
 ],
 "duration": "PT3M2S",
-"views": 8,
+"views": 11,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -222,7 +239,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 32,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -249,7 +266,7 @@
 "Theoretical Physics"
 ],
 "duration": "PT1M31S",
-"views": 27,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -271,7 +288,7 @@
 "Tech News"
 ],
 "duration": "PT3M22S",
-"views": 64,
+"views": 65,
 "playlists": []
 },
 {
@@ -296,7 +313,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 32,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -323,7 +340,7 @@
 "WorldModels"
 ],
 "duration": "PT3M40S",
-"views": 23,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -351,7 +368,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 53,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -378,7 +395,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 32,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -405,7 +422,7 @@
 "ThreeJS"
 ],
 "duration": "PT3M46S",
-"views": 71,
+"views": 73,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -432,7 +449,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 46,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -459,7 +476,7 @@
 "Scaling Laws"
 ],
 "duration": "PT4M8S",
-"views": 54,
+"views": 55,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -487,7 +504,7 @@
 "Vision-language models"
 ],
 "duration": "PT3M33S",
-"views": 30,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -563,7 +580,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 53,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -729,7 +746,7 @@
 "Spearman-Brown Correction"
 ],
 "duration": "PT2M49S",
-"views": 38,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
