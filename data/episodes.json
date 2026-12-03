@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "il7Tzg5OvTg",
+"title": "EmbodiVerse: Testing Physical AI on Open-World Robots",
+"published": "2026-12-03T12:07:18Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments' Existing physical AI benchmarks cover a narrow range of robotic platforms and activities, which limits how well they assess unfamiliar embodiments in unexpected conditions. EmbodiVerse is a large-scale benchmark of 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and built through a real-to-sim pipeline. It also adds deployment disruptions such as missing configuration information, sensor faults and actuator faults, to test adaptation. Experiments with frontier foundation models show emerging embodiment awareness and online identification across manipulation and locomotion. Turning that understanding into reliable, safe action remains hard, especially for precise contact control and continuous dynamic stabilization. Paper URL: https://arxiv.org/abs/2612.04362 #AI #MachineLearning #DeepLearning #PhysicalAI #Robotics #EmbodiedAI #Benchmark #FoundationModels\n\nResources:\n- GitHub: https://github.com/MirroS-Lab/EmbodiVerse",
+"views": 2,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "ouBP9tUYUa4",
 "title": "Dec. 3, '26: Google Launches Gemini 4 Live and Live Translate",
 "published": "2026-12-03T10:55:47Z",
