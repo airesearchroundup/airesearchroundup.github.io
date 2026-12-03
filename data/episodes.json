@@ -112,11 +112,27 @@
 "title": "EvalOpt: Can Evaluators Evolve From Human Feedback?",
 "published": "2026-12-03T02:04:27Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback' EvalOpt is a framework for self-evolving evaluators of open-ended outputs that keeps base-model weights fixed and instead edits an explicit evaluation configuration, including prompts, tool use, component connections and scoring rules. It mines preference pairs where independent source groups disagree on quality dimensions, while keeping a random anchor to expose errors shared by all signals. Its depth-first evolution keeps a single improvement direction across revisions, with candidates confirmed, staged or rolled back and diagnostics retained after rejection. The authors test it across 19 domains in four task families and compare it with baselines such as GEPA, learned signal fusion, SkillOpt and Meta-Harness under matched feedback and search budgets. The episode covers the method, ablations on staging, scope and branching, and the role of mined versus random feedback. Paper URL: https://arxiv.org/abs/2612.02431 #AI #MachineLearning #DeepLearning #LLMEvaluation #HumanFeedback #EvaluatorEvolution #OpenEndedTasks #PreferenceMining\n\nResources:\n- GitHub: https://github.com/microsoft/EvalOpt",
+"tags": [
+"AI",
+"AI agents",
+"DeepLearning",
+"EvalOpt",
+"LLM as judge",
+"LLM evaluation",
+"MachineLearning",
+"Podcast",
+"Research",
+"human feedback",
+"open-ended tasks",
+"preference mining",
+"prompt optimization",
+"self-evolving evaluators"
+],
+"duration": "PT3M6S",
 "views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "j_ESlxL1cd8",
@@ -168,7 +184,7 @@
 "VideoModels"
 ],
 "duration": "PT3M2S",
-"views": 3,
+"views": 9,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -195,7 +211,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 25,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -222,7 +238,7 @@
 "Theoretical Physics"
 ],
 "duration": "PT1M31S",
-"views": 22,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -244,7 +260,7 @@
 "Tech News"
 ],
 "duration": "PT3M22S",
-"views": 45,
+"views": 60,
 "playlists": []
 },
 {
@@ -269,7 +285,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 30,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -324,7 +340,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 41,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -378,7 +394,7 @@
 "ThreeJS"
 ],
 "duration": "PT3M46S",
-"views": 68,
+"views": 72,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -536,7 +552,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 50,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -702,7 +718,7 @@
 "Spearman-Brown Correction"
 ],
 "duration": "PT2M49S",
-"views": 37,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -724,7 +740,7 @@
 "Tech News"
 ],
 "duration": "PT3M3S",
-"views": 132,
+"views": 134,
 "playlists": []
 },
 {
@@ -938,7 +954,7 @@
 "Tech News"
 ],
 "duration": "PT2M12S",
-"views": 77,
+"views": 78,
 "playlists": []
 },
 {
@@ -1233,7 +1249,7 @@
 "formal verification"
 ],
 "duration": "PT2M23S",
-"views": 68,
+"views": 71,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
