@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 63
+"count": 64
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -19,7 +19,7 @@
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "title": "Robotics & World Models",
 "description": "Auto-curated \"Robotics & World Models\" playlist.",
-"count": 424
+"count": 425
 },
 {
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2324
+"count": 2325
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -108,6 +108,26 @@
 ],
 "episodes": [
 {
+"id": "ouBP9tUYUa4",
+"title": "Dec. 3, '26: Google Launches Gemini 4 Live and Live Translate",
+"published": "2026-12-03T10:55:47Z",
+"description": "What the AI research community is buzzing about today (Dec 03, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Google Launches Gemini 4 Live and Live Translate\n00:33 - MiniMax M4 Early Testers Praise 3D and Coding\n00:55 - Claude Opus and Sonnet Next Stealth Routing Resumes\n01:13 - Claude and OpenAI Models Go On-Prem via AWS\n01:32 - OpenAI Rolls Out Dots to Plus Users Worldwide\n01:49 - DeepSeek Open-Sources Huawei Ascend Inference Stack\n02:07 - MisalignmentBench Measures Frontier Models Sabotaging Long Tasks\n02:21 - DOJ Subpoenas Nvidia in Chip Smuggling Probe\n02:39 - Amazon Ergo Gets Uncensored Variants and Cyber Tests\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Gemini 4 Live and Live Translate\n• Discussion Thread: https://x.com/sundarpichai/status/2128176058906399018\n• Paper / Code: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\n• Also posted by: @ArtificialAnlys, @Google, @GoogleAI, @GoogleAIStudio\n\nStory 2: MiniMax M4 Early Testers Praise 3D and Coding\n• Discussion Thread: https://x.com/thtbee_/status/2128385730674397341\n• Also posted by: @SPAC89, @hakmgpt\n\nStory 3: Claude Opus and Sonnet Next Stealth Routing Resumes\n• Discussion Thread: https://x.com/pankajkumar_dev/status/2128207290931286296\n• Also posted by: @TokenGremlin, @chetaslua, @legit_api, @synthwavedd\n\nStory 4: Claude and OpenAI Models Go On-Prem via AWS\n• Discussion Thread: https://x.com/claudeai/status/2128280613883162826\n• Paper / Code: https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories\n• Also posted by: @ClaudeDevs, @angjiang, @gdb\n\nStory 5: OpenAI Rolls Out Dots to Plus Users Worldwide\n• Discussion Thread: https://x.com/OpenAI/status/2128136924430991456\n• Paper / Code: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/\n• Also posted by: @sama, @testingcatalog\n\nStory 6: DeepSeek Open-Sources Huawei Ascend Inference Stack\n• Discussion Thread: https://x.com/superalesha/status/2128014135489179982\n• Also posted by: @teortaxesTex\n\nStory 7: MisalignmentBench Measures Frontier Models Sabotaging Long Tasks\n• Discussion Thread: https://x.com/antinuous_/status/2128223592383234203\n\nStory 8: DOJ Subpoenas Nvidia in Chip Smuggling Probe\n• Discussion Thread: https://x.com/FoxNews/status/2128175370255859823\n• Paper / Code: https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee\n• Also posted by: @ChaseWilliams_, @HouseForeignGOP, @cspan\n\nStory 9: Amazon Ergo Gets Uncensored Variants and Cyber Tests\n• Discussion Thread: https://x.com/crazyMLguy/status/2127929490601078930\n• Paper / Code: https://huggingface.co/OpenUncensored/Ergo-Uncensored\n• Also posted by: @OrcaRouter, @mdp_sec, @nmatt0\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Ai2 Releases MolmoWeb 2 Open Web Agents: https://x.com/allen_ai/status/2128163475713106245\n• Gemini 4 Models Reportedly Prove Cohen-Lenstra Case: https://x.com/AndrewCurran_/status/2128405131612078227\n• Sanders Declares AI a National Emergency: https://x.com/SenSanders/status/2128212932865507726\n\n🔎 HOW WE PICKED:\nWe fetched 563 posts from 392 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-03 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT3M7S",
+"views": 0,
+"playlists": []
+},
+{
 "id": "Jhf-f0u2sgE",
 "title": "Beers: Can a VLM Generate Pixels Without a VAE?",
 "published": "2026-12-03T08:04:36Z",
@@ -129,7 +149,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 4,
+"views": 6,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -157,7 +177,7 @@
 "UnrealEngine"
 ],
 "duration": "PT3M46S",
-"views": 4,
+"views": 5,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -184,7 +204,7 @@
 "self-evolving evaluators"
 ],
 "duration": "PT3M6S",
-"views": 4,
+"views": 5,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -293,7 +313,7 @@
 "Theoretical Physics"
 ],
 "duration": "PT1M31S",
-"views": 31,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -315,7 +335,7 @@
 "Tech News"
 ],
 "duration": "PT3M22S",
-"views": 65,
+"views": 72,
 "playlists": []
 },
 {
@@ -340,7 +360,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 35,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -395,7 +415,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 59,
+"views": 63,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -531,7 +551,7 @@
 "Vision-language models"
 ],
 "duration": "PT3M33S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -662,7 +682,7 @@
 "Skill-Venus"
 ],
 "duration": "PT3M18S",
-"views": 24,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1111,7 +1131,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M58S",
-"views": 57,
+"views": 59,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1275,7 +1295,7 @@
 "Research"
 ],
 "duration": "PT3M13S",
-"views": 58,
+"views": 59,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
