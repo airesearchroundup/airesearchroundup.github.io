@@ -25,7 +25,7 @@
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "title": "Safety, Privacy & Alignment",
 "description": "Auto-curated \"Safety, Privacy & Alignment\" playlist.",
-"count": 194
+"count": 195
 },
 {
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2320
+"count": 2322
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,11 +112,28 @@
 "title": "EnvOpt: Can Environments Be Optimized in a Loop?",
 "published": "2026-12-03T00:04:46Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training' The paper studies data-centric recursive self-improvement for tool-using agents, where the training data are executable environments. The authors find that a strong coding agent breaks the chain from observed behavior to training intent to executable environment to learning outcome. EnvOpt addresses this with three parts: a traceable behavioral map of trajectories, iterative environment construction with an independent reviewer, and target-conditioned context refinement that compares expected and observed effects across rounds. The framework is tested by training Qwen3 models with GRPO on tau2-Bench, BFCL-v4 multiturn, and AppWorld, against baselines such as a vanilla Codex agent, fixed environments, AWM, and EnvScaler. Paper URL: https://arxiv.org/abs/2611.41901 #AI #MachineLearning #DeepLearning #AIAgents #ReinforcementLearning #EnvironmentGeneration #ToolUse #GRPO\n\nResources:\n- GitHub: https://github.com/microsoft/EnvOpt",
-"views": 2,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AIAgents",
+"AppWorld",
+"DeepLearning",
+"EnvOpt",
+"Environment Generation",
+"GRPO",
+"MachineLearning",
+"Podcast",
+"Post-Training",
+"Qwen3",
+"ReinforcementLearning",
+"Research",
+"Self-Improvement",
+"Tool Use"
+],
+"duration": "PT3M44S",
+"views": 4,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "SFnN1gHZBwE",
@@ -140,7 +157,7 @@
 "VideoModels"
 ],
 "duration": "PT3M2S",
-"views": 1,
+"views": 3,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -167,7 +184,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 19,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -194,7 +211,7 @@
 "Theoretical Physics"
 ],
 "duration": "PT1M31S",
-"views": 16,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -216,7 +233,7 @@
 "Tech News"
 ],
 "duration": "PT3M22S",
-"views": 40,
+"views": 45,
 "playlists": []
 },
 {
@@ -241,7 +258,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 27,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -268,7 +285,7 @@
 "WorldModels"
 ],
 "duration": "PT3M40S",
-"views": 19,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -296,7 +313,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 35,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -323,7 +340,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 28,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -350,7 +367,7 @@
 "ThreeJS"
 ],
 "duration": "PT3M46S",
-"views": 64,
+"views": 68,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -377,7 +394,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 35,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -404,7 +421,7 @@
 "Scaling Laws"
 ],
 "duration": "PT4M8S",
-"views": 53,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -432,7 +449,7 @@
 "Vision-language models"
 ],
 "duration": "PT3M33S",
-"views": 29,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -454,7 +471,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 29,
+"views": 30,
 "playlists": []
 },
 {
@@ -508,7 +525,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 47,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -535,7 +552,7 @@
 "TrainingDynamics"
 ],
 "duration": "PT3M2S",
-"views": 40,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -619,7 +636,7 @@
 "Synthetic Dataset"
 ],
 "duration": "PT2M59S",
-"views": 42,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -674,7 +691,7 @@
 "Spearman-Brown Correction"
 ],
 "duration": "PT2M49S",
-"views": 35,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -750,8 +767,9 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 64,
+"views": 65,
 "playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
 },
@@ -833,7 +851,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 47,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
