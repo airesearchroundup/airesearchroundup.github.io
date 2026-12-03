@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1859
+"count": 1860
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -108,6 +108,33 @@
 ],
 "episodes": [
 {
+"id": "u0NGdt4GoqA",
+"title": "TSUMIKI: Can Local LLMs Lay Out Analog Chips?",
+"published": "2026-12-03T23:07:54Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'TSUMIKI: Local Open-Weight LLMs for Analog IC Layout Behind the Foundry Firewall' The paper addresses a practical barrier for LLM-driven analog IC layout: commercial PDKs are confidential, so cloud LLM APIs cannot be used, and open-weight models that script raw mask geometry fail badly. TSUMIKI changes the division of labor so the LLM writes a short Python program describing layout intent, while a deterministic compiler and router produce the GDS. An independent verifier grades only the GDS using DRC, LVS, analog constraints and post-layout simulation, and returns feedback for repair rounds. The authors fine-tune open-weight models on thousands of verified SKY130 layouts and repairs, and discuss composing verified subcircuits for larger subsystems. They also describe swapping only the compiler backend to target confidential commercial process nodes without retraining. Paper URL: https://arxiv.org/pdf/2612.03056 #AI #MachineLearning #DeepLearning #AnalogIC #EDA #LLM #ChipDesign #OpenWeightModels",
+"tags": [
+"AI",
+"Analog IC Layout",
+"Chip Design",
+"DRC",
+"DeepLearning",
+"EDA",
+"Fine-Tuning",
+"LLM",
+"LVS",
+"MachineLearning",
+"Open-Weight Models",
+"Podcast",
+"Research",
+"SKY130"
+],
+"duration": "PT4M1S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
+{
 "id": "T9IA4psr4OU",
 "title": "Google's Gemini 4 Live and Live Translate: Faster Voice Agents and Live Translation",
 "published": "2026-12-03T13:45:00Z",
@@ -119,7 +146,7 @@
 "Google"
 ],
 "duration": "PT3M42S",
-"views": 3,
+"views": 22,
 "playlists": []
 },
 {
@@ -145,7 +172,7 @@
 "Simulation"
 ],
 "duration": "PT3M41S",
-"views": 3,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -167,7 +194,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 2,
+"views": 11,
 "playlists": []
 },
 {
@@ -192,7 +219,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 15,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -220,7 +247,7 @@
 "UnrealEngine"
 ],
 "duration": "PT3M46S",
-"views": 17,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -247,7 +274,7 @@
 "self-evolving evaluators"
 ],
 "duration": "PT3M6S",
-"views": 18,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -275,7 +302,7 @@
 "Tool Use"
 ],
 "duration": "PT3M44S",
-"views": 22,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -302,7 +329,7 @@
 "VideoModels"
 ],
 "duration": "PT3M2S",
-"views": 16,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -329,7 +356,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 54,
+"views": 72,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -356,7 +383,7 @@
 "Theoretical Physics"
 ],
 "duration": "PT1M31S",
-"views": 36,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -378,7 +405,7 @@
 "Tech News"
 ],
 "duration": "PT3M22S",
-"views": 73,
+"views": 77,
 "playlists": []
 },
 {
@@ -403,7 +430,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 39,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -430,7 +457,7 @@
 "WorldModels"
 ],
 "duration": "PT3M40S",
-"views": 27,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -458,7 +485,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 70,
+"views": 63,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -485,7 +512,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 41,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -512,7 +539,7 @@
 "ThreeJS"
 ],
 "duration": "PT3M46S",
-"views": 77,
+"views": 78,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -539,7 +566,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 52,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -566,7 +593,7 @@
 "Scaling Laws"
 ],
 "duration": "PT4M8S",
-"views": 55,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -616,7 +643,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 37,
+"views": 40,
 "playlists": []
 },
 {
@@ -642,7 +669,7 @@
 "Vision Transformer"
 ],
 "duration": "PT3M44S",
-"views": 32,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -670,7 +697,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 55,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -753,7 +780,7 @@
 "user simulator"
 ],
 "duration": "PT3M20S",
-"views": 24,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -808,7 +835,7 @@
 "VLM"
 ],
 "duration": "PT3M43S",
-"views": 19,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -836,7 +863,7 @@
 "Spearman-Brown Correction"
 ],
 "duration": "PT2M49S",
-"views": 40,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -858,7 +885,7 @@
 "Tech News"
 ],
 "duration": "PT3M3S",
-"views": 135,
+"views": 138,
 "playlists": []
 },
 {
@@ -912,7 +939,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 65,
+"views": 67,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -941,7 +968,7 @@
 "nuScenes"
 ],
 "duration": "PT3M11S",
-"views": 49,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1257,7 +1284,7 @@
 "Video Generation"
 ],
 "duration": "PT3M7S",
-"views": 44,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
@@ -1281,7 +1308,7 @@
 "Tech News"
 ],
 "duration": "PT2M53S",
-"views": 85,
+"views": 86,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1338,7 +1365,7 @@
 "Research"
 ],
 "duration": "PT3M13S",
-"views": 60,
+"views": 59,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
