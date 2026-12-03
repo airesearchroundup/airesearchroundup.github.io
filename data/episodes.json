@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "j_ESlxL1cd8",
+"title": "EnvOpt: Can Environments Be Optimized in a Loop?",
+"published": "2026-12-03T00:04:46Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training' The paper studies data-centric recursive self-improvement for tool-using agents, where the training data are executable environments. The authors find that a strong coding agent breaks the chain from observed behavior to training intent to executable environment to learning outcome. EnvOpt addresses this with three parts: a traceable behavioral map of trajectories, iterative environment construction with an independent reviewer, and target-conditioned context refinement that compares expected and observed effects across rounds. The framework is tested by training Qwen3 models with GRPO on tau2-Bench, BFCL-v4 multiturn, and AppWorld, against baselines such as a vanilla Codex agent, fixed environments, AWM, and EnvScaler. Paper URL: https://arxiv.org/abs/2611.41901 #AI #MachineLearning #DeepLearning #AIAgents #ReinforcementLearning #EnvironmentGeneration #ToolUse #GRPO\n\nResources:\n- GitHub: https://github.com/microsoft/EnvOpt",
+"views": 2,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "SFnN1gHZBwE",
 "title": "Video Models: Can They Learn In Context?",
 "published": "2026-12-02T23:04:37Z",
