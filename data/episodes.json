@@ -112,11 +112,28 @@
 "title": "EmbodiVerse: Testing Physical AI on Open-World Robots",
 "published": "2026-12-03T12:07:18Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments' Existing physical AI benchmarks cover a narrow range of robotic platforms and activities, which limits how well they assess unfamiliar embodiments in unexpected conditions. EmbodiVerse is a large-scale benchmark of 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and built through a real-to-sim pipeline. It also adds deployment disruptions such as missing configuration information, sensor faults and actuator faults, to test adaptation. Experiments with frontier foundation models show emerging embodiment awareness and online identification across manipulation and locomotion. Turning that understanding into reliable, safe action remains hard, especially for precise contact control and continuous dynamic stabilization. Paper URL: https://arxiv.org/abs/2612.04362 #AI #MachineLearning #DeepLearning #PhysicalAI #Robotics #EmbodiedAI #Benchmark #FoundationModels\n\nResources:\n- GitHub: https://github.com/MirroS-Lab/EmbodiVerse",
+"tags": [
+"AI",
+"Benchmark",
+"DeepLearning",
+"EmbodiVerse",
+"EmbodiedAI",
+"FoundationModels",
+"Humanoids",
+"MachineLearning",
+"PhysicalAI",
+"Podcast",
+"RealToSim",
+"Research",
+"Robotics",
+"Sensor Faults",
+"Simulation"
+],
+"duration": "PT3M41S",
 "views": 2,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "ouBP9tUYUa4",
@@ -135,7 +152,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 0,
+"views": 2,
 "playlists": []
 },
 {
@@ -188,7 +205,7 @@
 "UnrealEngine"
 ],
 "duration": "PT3M46S",
-"views": 5,
+"views": 11,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -215,7 +232,7 @@
 "self-evolving evaluators"
 ],
 "duration": "PT3M6S",
-"views": 5,
+"views": 11,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -243,7 +260,7 @@
 "Tool Use"
 ],
 "duration": "PT3M44S",
-"views": 12,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -270,7 +287,7 @@
 "VideoModels"
 ],
 "duration": "PT3M2S",
-"views": 12,
+"views": 16,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -297,7 +314,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 38,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -324,7 +341,7 @@
 "Theoretical Physics"
 ],
 "duration": "PT1M31S",
-"views": 33,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -398,7 +415,7 @@
 "WorldModels"
 ],
 "duration": "PT3M40S",
-"views": 25,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -453,7 +470,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 34,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -480,7 +497,7 @@
 "ThreeJS"
 ],
 "duration": "PT3M46S",
-"views": 74,
+"views": 77,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -507,7 +524,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 49,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -584,7 +601,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 34,
+"views": 37,
 "playlists": []
 },
 {
@@ -1306,7 +1323,7 @@
 "Research"
 ],
 "duration": "PT3M13S",
-"views": 59,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
