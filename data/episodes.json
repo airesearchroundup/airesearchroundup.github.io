@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "Jhf-f0u2sgE",
+"title": "Beers: Can a VLM Generate Pixels Without a VAE?",
+"published": "2026-12-03T08:04:36Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model' Beers is an end-to-end unified multimodal model that keeps the native vision encoder and language backbone of Qwen3-VL-4B-Instruct and adds a roughly 0.5B pixel prediction head. It predicts RGB patches directly, with no VAE and no separate diffusion model, so one model handles understanding, text-to-image generation, and instruction-based editing. The authors add a Dimension Bottleneck to the gated detail-residual pathway and append three Transformer blocks to the head to address direct RGB prediction. A progressive training scheme with Masked Image Reconstruction and continued editing co-training is meant to reduce task conflicts and enable zero-shot multi-turn editing. The authors report state-of-the-art generation among UMMs of comparable scale while nearly fully preserving the VLM's understanding ability. Paper URL: https://arxiv.org/abs/2612.03216 #AI #MachineLearning #DeepLearning #UnifiedMultimodalModels #PixelSpaceGeneration #VisionLanguageModels #ImageEditing #FlowMatching\n\nResources:\n- GitHub: https://github.com/ernie-research/Beers",
+"views": 4,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "usXT9bNb6sk",
 "title": "3AGameFactory-GameBench: Testing LLM Game Development",
 "published": "2026-12-03T06:05:52Z",
