@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "T9IA4psr4OU",
+"title": "Google's Gemini 4 Live and Live Translate: Faster Voice Agents and Live Translation",
+"published": "2026-12-03T13:45:00Z",
+"description": "Google has released Gemini 4 Live and Gemini 4 Live Translate, two real-time voice and speech translation models. We cover Google's latency, reasoning, task-completion and translation results, including where rivals score higher. We also look at the demos in AI Studio, Google Translate, Search Live and Antigravity.\n\nChapters\n00:00 Gemini 4 Live and Gemini 4 Live Translate\n00:28 AA Speech Reasoning vs. Speed\n01:05 Gemini 4 Live in AI Studio\n01:36 Translation quality vs initial wait time\n02:10 Aira proactive video prototype\n02:41 ProactiveVideoQA\n03:13 Antigravity voice mode\n03:30 Key takeaways\n\nSource: Introducing Gemini 4 Live and Gemini 4 Live Translate (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\n\nNarrated by Alex, an AI presenter.",
+"views": 2,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "il7Tzg5OvTg",
 "title": "EmbodiVerse: Testing Physical AI on Open-World Robots",
 "published": "2026-12-03T12:07:18Z",
