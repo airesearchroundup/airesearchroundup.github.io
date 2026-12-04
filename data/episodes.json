@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "yJY2oFWvjUM",
+"title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+"published": "2026-12-04T02:05:43Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation' WeGen2 is a native unified foundation model for multimodal creation that works with text, images, and their surrounding context in a pixel-space architecture. It introduces an Asymmetrical Mixture-of-Transformers (A-MoT), which adds attention residuals and distinct expert designs to the understanding and generation branches to ease task conflict and raise capacity. It is trained with a Progressive Heterogeneous Training paradigm that combines heterogeneous task types with progressively higher visual resolutions across alignment and creation stages. With 61B total and 7B activated parameters, the authors report top-tier performance on 11 generation and editing benchmarks, plus creation results in several commercial application scenarios. Paper URL: https://arxiv.org/abs/2612.01618 #AI #MachineLearning #DeepLearning #MultimodalModels #MixtureOfTransformers #ImageGeneration #ImageEditing #UnifiedModels\n\nResources:\n- GitHub: https://github.com/WeChatCV/WeGen2\n- Hugging Face model: https://huggingface.co/GrayShine/WeGen2\n- Hugging Face model 2: https://huggingface.co/HDiffusion/WeGen2-NVFP4",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "u0NGdt4GoqA",
 "title": "TSUMIKI: Can Local LLMs Lay Out Analog Chips?",
 "published": "2026-12-03T23:07:54Z",
