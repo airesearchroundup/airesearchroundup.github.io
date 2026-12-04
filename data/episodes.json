@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "i3OqD962AOo",
+"title": "Seoul World Model 2: Can an Agent Simulate a City?",
+"published": "2026-12-04T08:05:19Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky' Seoul World Model 2 (SWM2) is an agentic world simulator that takes a natural-language query and decides what a hypothetical scenario implies at a real location, and where and from what height to observe it. Its workflow derives constraints from terrain, building and other geospatial records, plans a camera route at the right altitude, and edits retrieved reference images into a simulation draft that preserves the surrounding cityscape. The world model is trained jointly on street-level and aerial videos, with camera motion normalized to a shared scale so one camera control works at both altitudes, and flight videos are synthesized from sparse aerial panoramas. The authors report that SWM2 reduces street-level FVD by 27.3% and aerial camera error by 65.9% relative to SWM1, and achieves the best simulation performance among the evaluated video world models and video editing models. Paper URL: https://arxiv.org/abs/2612.05086 #AI #MachineLearning #DeepLearning #WorldModels #VideoGeneration #AgenticAI #Simulation #Geospatial\n\nResources:\n- GitHub: https://github.com/naver-ai/seoul-world-model-2",
+"views": 4,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "OAUDbKkGp0Y",
 "title": "Closing the Loop with Fixed-Point Self-Attention",
 "published": "2026-12-04T07:02:03Z",
