@@ -129,7 +129,12 @@ class Site:
         recent_cut = cfg.get("index_since") or (today - dt.timedelta(days=90)).date().isoformat()
         top_ids = {e["id"] for e in sorted(self.episodes, key=lambda e: -e.get("views", 0))[: cfg.get("index_top_n", 300)]}
         for e in self.episodes:
-            body, ptitle, purl, links = parse_description(e.get("description", ""))
+            e["path"] = f"/episodes/{e['id']}/"  # keyed on the video ID: title edits never break links
+            desc = e.get("description", "")
+            # The line appended to YouTube is redundant on its own episode page.
+            backlink = f"Episode page: {self.abs(e['path'])}"
+            desc = "\n".join(line for line in desc.splitlines() if line != backlink)
+            body, ptitle, purl, links = parse_description(desc)
             t = transcripts.get(e["id"], {})
             e["summary"] = re.sub(r"\n*Paper URL: Local PDF:[^\n]*", "", body or "").strip()
             e["paper_title"] = ptitle
@@ -137,7 +142,6 @@ class Site:
             e["arxiv"] = arxiv_id(e["paper_url"])
             e["links"] = [(l, u) for l, u in links if safe_url(u)]
             e["transcript"] = t.get("text")
-            e["path"] = f"/episodes/{e['id']}/"  # keyed on the video ID: title edits never break links
             e["indexable"] = bool(e["transcript"]) and (e["published"] >= recent_cut or e["id"] in top_ids)
             e["topics"] = [pid for pid in e.get("playlists", []) if pid in self.playlists]
             e["primary"] = next((p for p in e["topics"] if self.playlists[p]["title"] not in SOURCE_PLAYLISTS),
