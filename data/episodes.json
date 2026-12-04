@@ -111,7 +111,7 @@
 "id": "gLp_7QKFANo",
 "title": "Recurloop Transformer: Can Depth and Token Loops Combine?",
 "published": "2026-12-04T12:09:25Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Recurloop Transformer: Superposition Across Depth and Tokens' The paper introduces the Recurloop Transformer, which combines vertical depth loops that reuse shared layers within each token with horizontal cross-token loops that pass each position's final state to the next token. Naively merging both in a single stream creates a conflict between token identity and carried history, so the authors use gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule. Across 113M to 1.3B parameters, it outperforms standard and looped baselines under matched tokens and FLOPs, with up to 2.39x FLOP efficiency and 1.64x to 1.85x H100 wall-clock training speedups. At 1.3B it shows stronger entity tracking and scratchpad-free code execution, and surpasses Qwen3.5-2B-Base on the ten-task mean. Full-prefix decoding with Parallel KV caching adds 7.6 points at 1.3B while retaining 87% to 93% of single-pass decode speed. Paper URL: https://arxiv.org/abs/2612.03907 #AI #MachineLearning #DeepLearning #LoopedTransformer #RecurrentDepth #LanguageModels #KVCache #ComputeEfficiency\n\nResources:\n- GitHub: https://github.com/zgcagi/Recurloop\n- Hugging Face model: https://huggingface.co/zgcagi/Recurloop-113M\n- Hugging Face model 2: https://huggingface.co/zgcagi/Recurloop-1.3B\n- Hugging Face model 3: https://huggingface.co/zgcagi/Recurloop-400M",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Recurloop Transformer: Superposition Across Depth and Tokens' The paper introduces the Recurloop Transformer, which combines vertical depth loops that reuse shared layers within each token with horizontal cross-token loops that pass each position's final state to the next token. Naively merging both in a single stream creates a conflict between token identity and carried history, so the authors use gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule. Across 113M to 1.3B parameters, it outperforms standard and looped baselines under matched tokens and FLOPs, with up to 2.39x FLOP efficiency and 1.64x to 1.85x H100 wall-clock training speedups. At 1.3B it shows stronger entity tracking and scratchpad-free code execution, and surpasses Qwen3.5-2B-Base on the ten-task mean. Full-prefix decoding with Parallel KV caching adds 7.6 points at 1.3B while retaining 87% to 93% of single-pass decode speed. Paper URL: https://arxiv.org/abs/2612.03907 #AI #MachineLearning #DeepLearning #LoopedTransformer #RecurrentDepth #LanguageModels #KVCache #ComputeEfficiency\n\nResources:\n- GitHub: https://github.com/zgcagi/Recurloop\n- Hugging Face model: https://huggingface.co/zgcagi/Recurloop-113M\n- Hugging Face model 2: https://huggingface.co/zgcagi/Recurloop-1.3B\n- Hugging Face model 3: https://huggingface.co/zgcagi/Recurloop-400M\n\nEpisode page: https://airesearchroundup.github.io/episodes/gLp_7QKFANo/",
 "tags": [
 "AI",
 "DeepLearning",
@@ -129,7 +129,7 @@
 "Scaling Laws"
 ],
 "duration": "PT3M54S",
-"views": 1,
+"views": 2,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -152,7 +152,7 @@
 "Tech News"
 ],
 "duration": "PT3M18S",
-"views": 4,
+"views": 5,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -179,10 +179,10 @@
 "WorldModels"
 ],
 "duration": "PT3M38S",
-"views": 8,
+"views": 16,
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ]
 },
 {
@@ -208,7 +208,7 @@
 "Transformers"
 ],
 "duration": "PT3M5S",
-"views": 12,
+"views": 16,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -236,10 +236,10 @@
 "vision language models"
 ],
 "duration": "PT2M43S",
-"views": 6,
+"views": 11,
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ]
 },
 {
@@ -293,8 +293,8 @@
 "duration": "PT3M25S",
 "views": 24,
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ]
 },
 {
@@ -362,7 +362,7 @@
 "Simulation"
 ],
 "duration": "PT3M41S",
-"views": 34,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -414,8 +414,8 @@
 "duration": "PT3M41S",
 "views": 58,
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ]
 },
 {
@@ -443,8 +443,8 @@
 "duration": "PT3M46S",
 "views": 40,
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ]
 },
 {
@@ -471,8 +471,8 @@
 "duration": "PT3M6S",
 "views": 27,
 "playlists": [
-"PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x"
 ]
 },
 {
@@ -500,8 +500,8 @@
 "duration": "PT3M44S",
 "views": 27,
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ]
 },
 {
@@ -528,8 +528,8 @@
 "duration": "PT3M2S",
 "views": 21,
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ]
 },
 {
@@ -554,10 +554,10 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 100,
+"views": 105,
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ]
 },
 {
@@ -632,7 +632,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 61,
+"views": 62,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -662,8 +662,8 @@
 "duration": "PT3M40S",
 "views": 29,
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ]
 },
 {
@@ -830,8 +830,8 @@
 "duration": "PT3M33S",
 "views": 38,
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ]
 },
 {
@@ -910,8 +910,8 @@
 "duration": "PT3M39S",
 "views": 64,
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ]
 },
 {
@@ -967,8 +967,8 @@
 "duration": "PT3M18S",
 "views": 27,
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ]
 },
 {
@@ -1025,8 +1025,8 @@
 "duration": "PT2M59S",
 "views": 43,
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ]
 },
 {
@@ -1053,8 +1053,8 @@
 "duration": "PT3M43S",
 "views": 18,
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ]
 },
 {
@@ -1082,8 +1082,8 @@
 "duration": "PT2M49S",
 "views": 31,
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ]
 },
 {
@@ -1163,8 +1163,8 @@
 "views": 70,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
-"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
 },
 {
@@ -1249,8 +1249,8 @@
 "duration": "PT3M41S",
 "views": 50,
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ]
 },
 {
