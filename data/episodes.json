@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 64
+"count": 65
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -61,13 +61,13 @@
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL",
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
-"count": 688
+"count": 690
 },
 {
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 879
+"count": 880
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1861
+"count": 1862
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2327
+"count": 2329
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,44 +112,102 @@
 "title": "Dec. 4, '26: Qwen4-35B-A3B Opens Weights Under Apache 2.0",
 "published": "2026-12-04T10:56:33Z",
 "description": "What the AI research community is buzzing about today (Dec 04, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Qwen4-35B-A3B Opens Weights Under Apache 2.0\n00:35 - MiniMax M4 Launches: 2.74T Open Model Tops Agent Arena\n00:59 - NSA Reportedly Asks OpenAI, Anthropic to Pause Crypto Research\n01:22 - Newer Claude Opus Next Checkpoint Piloted in Stealth\n01:38 - Gemini 4 Krypton and gemini-5-preview Sightings Fuel Rumors\n01:58 - Google Releases MedGemma 2 Open Health Model\n02:16 - OpenBMB Releases MiniCPM5-15B-A2.5B for On-Device Agents\n02:33 - Warren Accuses Huang of Lying; Nvidia Shares Slide\n02:53 - OpenAI and SpaceX Deal Keeps Astra in Build\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Qwen4-35B-A3B Opens Weights Under Apache 2.0\n• Discussion Thread: https://x.com/Alibaba_Qwen/status/2128672205282435077\n• Paper / Code: https://huggingface.co/blog/qwen4\n• Also posted by: @AiBattle_, @ArtificialAnlys, @ModelScope2022, @OrcaCyberHQ\n\nStory 2: MiniMax M4 Launches: 2.74T Open Model Tops Agent Arena\n• Discussion Thread: https://x.com/MiniMax_AI/status/2128508504067436763\n• Paper / Code: https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf\n• Also posted by: @AI_Screening, @LuminaBench, @RyanLeeMiniMax, @SemiAnalysis_\n\nStory 3: NSA Reportedly Asks OpenAI, Anthropic to Pause Crypto Research\n• Discussion Thread: https://x.com/superalesha/status/2128585580569133217\n• Also posted by: @Rob1Ham\n\nStory 4: Newer Claude Opus Next Checkpoint Piloted in Stealth\n• Discussion Thread: https://x.com/synthwavedd/status/2128509059682984329\n• Also posted by: @AndrewCurran_, @RezAIT00, @TokenGremlin, @legit_api\n\nStory 5: Gemini 4 Krypton and gemini-5-preview Sightings Fuel Rumors\n• Discussion Thread: https://x.com/doe_naps/status/2128340527867457967\n• Also posted by: @camperaigg, @theaidesk_\n\nStory 6: Google Releases MedGemma 2 Open Health Model\n• Discussion Thread: https://x.com/sundarpichai/status/2128536733155479702\n• Also posted by: @EinsteinBTC1, @Google, @GoogleDeepMind, @GoogleResearch\n\nStory 7: OpenBMB Releases MiniCPM5-15B-A2.5B for On-Device Agents\n• Discussion Thread: https://x.com/OpenBMB/status/2128481966773452987\n• Paper / Code: http://huggingface.co/openbmb/MiniCPM5-15B-A2.5B\n• Also posted by: @atomic_chat_hq\n\nStory 8: Warren Accuses Huang of Lying; Nvidia Shares Slide\n• Discussion Thread: https://x.com/BloombergTV/status/2128589722410766517\n• Paper / Code: https://bloom.bg/48WJslC\n• Also posted by: @OurShallowState, @nicksortor, @overton_news\n\nStory 9: OpenAI and SpaceX Deal Keeps Astra in Build\n• Discussion Thread: https://x.com/OpenAI/status/2128275305320399293\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Gemini 4 Neon Rolls Out in Google Search AI Mode: https://x.com/rmstein/status/2128669477265170586\n• DeepSeek Publishes Frontier Risk Policy, Open-Weights Debate Follows: https://x.com/MyDaebakCafe/status/2128503859051950158\n• GLM-5.4 Scores 42 on Artificial Analysis Index: https://x.com/AiBattle_/status/2128762201729122702\n\n🔎 HOW WE PICKED:\nWe fetched 462 posts from 279 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-04 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT3M18S",
 "views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": []
 },
 {
 "id": "i3OqD962AOo",
 "title": "Seoul World Model 2: Can an Agent Simulate a City?",
 "published": "2026-12-04T08:05:19Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky' Seoul World Model 2 (SWM2) is an agentic world simulator that takes a natural-language query and decides what a hypothetical scenario implies at a real location, and where and from what height to observe it. Its workflow derives constraints from terrain, building and other geospatial records, plans a camera route at the right altitude, and edits retrieved reference images into a simulation draft that preserves the surrounding cityscape. The world model is trained jointly on street-level and aerial videos, with camera motion normalized to a shared scale so one camera control works at both altitudes, and flight videos are synthesized from sparse aerial panoramas. The authors report that SWM2 reduces street-level FVD by 27.3% and aerial camera error by 65.9% relative to SWM1, and achieves the best simulation performance among the evaluated video world models and video editing models. Paper URL: https://arxiv.org/abs/2612.05086 #AI #MachineLearning #DeepLearning #WorldModels #VideoGeneration #AgenticAI #Simulation #Geospatial\n\nResources:\n- GitHub: https://github.com/naver-ai/seoul-world-model-2",
-"views": 4,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"Aerial Video",
+"AgenticAI",
+"Computer Vision",
+"Cosmos",
+"DeepLearning",
+"Geospatial",
+"MachineLearning",
+"Podcast",
+"Research",
+"Seoul World Model",
+"Simulation",
+"VideoGeneration",
+"WorldModels"
+],
+"duration": "PT3M38S",
+"views": 8,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "OAUDbKkGp0Y",
 "title": "Closing the Loop with Fixed-Point Self-Attention",
 "published": "2026-12-04T07:02:03Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Closing the Loop with Fixed-Point Self-Attention' The paper proposes Fixed-Point Self-Attention (FPSA), which iterates the attention computation inside a layer until the representation approximately stabilizes, rather than computing attention once. Values are held fixed while queries and keys are recomputed from an evolving state, and the parameter count of the attention block is preserved. Easy inputs often settle in 2-3 iterations, while harder ones need more, with a median of 3-6 steps costing roughly 1.6x GFLOPs and 1.3-1.4x wall-clock time over a size-matched BERT-Base. The authors report gains on GLUE and SQuAD, consistent improvements on vision and vision-language tasks, and transfer to 7B decoder-only models under matched LoRA fine-tuning. Paper URL: https://arxiv.org/pdf/2611.40535 #AI #MachineLearning #DeepLearning #Transformers #SelfAttention #FixedPoint #AdaptiveComputation #LoRA",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AI Research Roundup",
+"AdaptiveComputation",
+"AttentionMechanism",
+"BERT",
+"DeepLearning",
+"FixedPoint",
+"GLUE",
+"LoRA",
+"MachineLearning",
+"Podcast",
+"Research",
+"SQuAD",
+"SelfAttention",
+"Transformers"
+],
+"duration": "PT3M5S",
+"views": 12,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "N8Kf0j4lzpU",
 "title": "ScreenSpot-Efficiency: Can GUI Agents Match Humans?",
 "published": "2026-12-04T06:03:58Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Time to Ground: Can GUI Grounding Match Human Efficiency?' The paper introduces ScreenSpot-Efficiency (SS-E), a benchmark of 9,160 tasks from real screen recordings across 36 scenario types and several devices, with human expert completion times annotated for each task. It also proposes H-GATE, a metric that scores accuracy and latency together against per-task human references. The evaluation covers 5 benchmarks, 7 GPU types, 14 model families, 38 models and 87 inference configurations. State-of-the-art agents approach human efficiency on simple tasks but lag substantially on small targets, complex interfaces and strict response-time requirements. Extended reasoning and zooming generally reduce efficiency, moderate visual-token reductions help some models, and mixture-of-experts models show strong efficiency potential. Paper URL: https://arxiv.org/abs/2611.41659 #AI #MachineLearning #DeepLearning #GUIAgents #VisualGrounding #Benchmark #ComputerUseAgents #Efficiency\n\nResources:\n- GitHub: https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"DeepLearning",
+"GUI agents",
+"GUI grounding",
+"H-GATE",
+"MachineLearning",
+"Podcast",
+"Research",
+"ScreenSpot-Efficiency",
+"benchmark",
+"computer use agents",
+"latency",
+"mixture of experts",
+"vision language models"
+],
+"duration": "PT2M43S",
+"views": 6,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "xZCZ4hQX_ws",
@@ -172,7 +230,7 @@
 "Surveillance"
 ],
 "duration": "PT3M30S",
-"views": 0,
+"views": 3,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -199,7 +257,7 @@
 "WeGen2"
 ],
 "duration": "PT3M25S",
-"views": 1,
+"views": 14,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -226,7 +284,7 @@
 "SKY130"
 ],
 "duration": "PT4M1S",
-"views": 7,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -243,7 +301,7 @@
 "Google"
 ],
 "duration": "PT3M42S",
-"views": 45,
+"views": 71,
 "playlists": []
 },
 {
@@ -269,7 +327,7 @@
 "Simulation"
 ],
 "duration": "PT3M41S",
-"views": 27,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -291,7 +349,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 12,
+"views": 16,
 "playlists": []
 },
 {
@@ -316,7 +374,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 54,
+"views": 56,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -371,7 +429,7 @@
 "self-evolving evaluators"
 ],
 "duration": "PT3M6S",
-"views": 24,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -399,7 +457,7 @@
 "Tool Use"
 ],
 "duration": "PT3M44S",
-"views": 25,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -426,7 +484,7 @@
 "VideoModels"
 ],
 "duration": "PT3M2S",
-"views": 20,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -453,7 +511,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 85,
+"views": 100,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -480,7 +538,7 @@
 "Theoretical Physics"
 ],
 "duration": "PT1M31S",
-"views": 38,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -502,7 +560,7 @@
 "Tech News"
 ],
 "duration": "PT3M22S",
-"views": 79,
+"views": 82,
 "playlists": []
 },
 {
@@ -527,7 +585,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 52,
+"views": 61,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -582,7 +640,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 64,
+"views": 66,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -609,7 +667,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 57,
+"views": 62,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -663,7 +721,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 62,
+"views": 63,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -690,7 +748,7 @@
 "Scaling Laws"
 ],
 "duration": "PT4M8S",
-"views": 60,
+"views": 68,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -718,7 +776,7 @@
 "Vision-language models"
 ],
 "duration": "PT3M33S",
-"views": 36,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -740,7 +798,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 42,
+"views": 43,
 "playlists": []
 },
 {
@@ -766,7 +824,7 @@
 "Vision Transformer"
 ],
 "duration": "PT3M44S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -794,7 +852,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 62,
+"views": 63,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -849,7 +907,7 @@
 "Skill-Venus"
 ],
 "duration": "PT3M18S",
-"views": 25,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -982,7 +1040,7 @@
 "Tech News"
 ],
 "duration": "PT3M3S",
-"views": 137,
+"views": 142,
 "playlists": []
 },
 {
@@ -1036,7 +1094,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 69,
+"views": 70,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1065,7 +1123,7 @@
 "nuScenes"
 ],
 "duration": "PT3M11S",
-"views": 52,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1093,7 +1151,7 @@
 "long context"
 ],
 "duration": "PT3M10S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -1174,7 +1232,7 @@
 "vision language models"
 ],
 "duration": "PT3M42S",
-"views": 56,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
