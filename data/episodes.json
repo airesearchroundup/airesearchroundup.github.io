@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "OAUDbKkGp0Y",
+"title": "Closing the Loop with Fixed-Point Self-Attention",
+"published": "2026-12-04T07:02:03Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Closing the Loop with Fixed-Point Self-Attention' The paper proposes Fixed-Point Self-Attention (FPSA), which iterates the attention computation inside a layer until the representation approximately stabilizes, rather than computing attention once. Values are held fixed while queries and keys are recomputed from an evolving state, and the parameter count of the attention block is preserved. Easy inputs often settle in 2-3 iterations, while harder ones need more, with a median of 3-6 steps costing roughly 1.6x GFLOPs and 1.3-1.4x wall-clock time over a size-matched BERT-Base. The authors report gains on GLUE and SQuAD, consistent improvements on vision and vision-language tasks, and transfer to 7B decoder-only models under matched LoRA fine-tuning. Paper URL: https://arxiv.org/pdf/2611.40535 #AI #MachineLearning #DeepLearning #Transformers #SelfAttention #FixedPoint #AdaptiveComputation #LoRA",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "N8Kf0j4lzpU",
 "title": "ScreenSpot-Efficiency: Can GUI Agents Match Humans?",
 "published": "2026-12-04T06:03:58Z",
