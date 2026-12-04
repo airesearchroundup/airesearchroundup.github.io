@@ -25,13 +25,13 @@
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "title": "Safety, Privacy & Alignment",
 "description": "Auto-curated \"Safety, Privacy & Alignment\" playlist.",
-"count": 195
+"count": 196
 },
 {
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use",
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
-"count": 523
+"count": 524
 },
 {
 "id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1860
+"count": 1861
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2326
+"count": 2327
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -107,6 +107,32 @@
 }
 ],
 "episodes": [
+{
+"id": "xZCZ4hQX_ws",
+"title": "AI Agent Dossiers: Can Agents Profile Private People?",
+"published": "2026-12-04T05:07:34Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'AI Agents Enable Mass Profiling' The authors argue that online privacy has long been protected by cost, since the average person was never worth the effort of an investigation. They build an agent that writes a dossier on a person using only sources anyone can query online. On intrusive questions about the family, relationships, and location of consenting volunteers, the agent matches professional investigators at 18× lower cost. Volunteers rated AI-generated dossiers about themselves as highly accurate and estimated a median of 30 hours of human work. The agent sometimes found evidence of affairs, hidden relatives, and home addresses using methods such as brute-forcing subdomains or inferring time zones from Git commits. Paper URL: https://arxiv.org/pdf/2612.02638 #AI #MachineLearning #DeepLearning #Privacy #AIAgents #Surveillance #LLMAgents #OSINT",
+"tags": [
+"AI",
+"AIAgents",
+"AISafety",
+"Cybersecurity",
+"DeepLearning",
+"LLMAgents",
+"MachineLearning",
+"MassProfiling",
+"OSINT",
+"Podcast",
+"Privacy",
+"Research",
+"Surveillance"
+],
+"duration": "PT3M30S",
+"views": 0,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
 {
 "id": "yJY2oFWvjUM",
 "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
@@ -156,7 +182,7 @@
 "SKY130"
 ],
 "duration": "PT4M1S",
-"views": 3,
+"views": 7,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -173,7 +199,7 @@
 "Google"
 ],
 "duration": "PT3M42S",
-"views": 32,
+"views": 45,
 "playlists": []
 },
 {
@@ -246,7 +272,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 53,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -329,7 +355,7 @@
 "Tool Use"
 ],
 "duration": "PT3M44S",
-"views": 24,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -383,7 +409,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 82,
+"views": 85,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -410,7 +436,7 @@
 "Theoretical Physics"
 ],
 "duration": "PT1M31S",
-"views": 37,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -457,7 +483,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 46,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -539,7 +565,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 51,
+"views": 57,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -593,7 +619,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 61,
+"views": 62,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -648,7 +674,7 @@
 "Vision-language models"
 ],
 "duration": "PT3M33S",
-"views": 33,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -724,7 +750,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 60,
+"views": 62,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -835,7 +861,7 @@
 "Synthetic Dataset"
 ],
 "duration": "PT2M59S",
-"views": 44,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -912,7 +938,7 @@
 "Tech News"
 ],
 "duration": "PT3M3S",
-"views": 138,
+"views": 137,
 "playlists": []
 },
 {
@@ -966,7 +992,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 68,
+"views": 69,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
