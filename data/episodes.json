@@ -112,11 +112,27 @@
 "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
 "published": "2026-12-04T02:05:43Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation' WeGen2 is a native unified foundation model for multimodal creation that works with text, images, and their surrounding context in a pixel-space architecture. It introduces an Asymmetrical Mixture-of-Transformers (A-MoT), which adds attention residuals and distinct expert designs to the understanding and generation branches to ease task conflict and raise capacity. It is trained with a Progressive Heterogeneous Training paradigm that combines heterogeneous task types with progressively higher visual resolutions across alignment and creation stages. With 61B total and 7B activated parameters, the authors report top-tier performance on 11 generation and editing benchmarks, plus creation results in several commercial application scenarios. Paper URL: https://arxiv.org/abs/2612.01618 #AI #MachineLearning #DeepLearning #MultimodalModels #MixtureOfTransformers #ImageGeneration #ImageEditing #UnifiedModels\n\nResources:\n- GitHub: https://github.com/WeChatCV/WeGen2\n- Hugging Face model: https://huggingface.co/GrayShine/WeGen2\n- Hugging Face model 2: https://huggingface.co/HDiffusion/WeGen2-NVFP4",
+"tags": [
+"AI",
+"DeepLearning",
+"Flow Matching",
+"Image Editing",
+"Image Generation",
+"MachineLearning",
+"Mixture of Experts",
+"Mixture of Transformers",
+"Multimodal AI",
+"Pixel-Space Modeling",
+"Podcast",
+"Research",
+"Unified Multimodal Models",
+"WeGen2"
+],
+"duration": "PT3M25S",
 "views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "u0NGdt4GoqA",
@@ -157,7 +173,7 @@
 "Google"
 ],
 "duration": "PT3M42S",
-"views": 22,
+"views": 32,
 "playlists": []
 },
 {
@@ -230,7 +246,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 51,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -258,7 +274,7 @@
 "UnrealEngine"
 ],
 "duration": "PT3M46S",
-"views": 37,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -313,7 +329,7 @@
 "Tool Use"
 ],
 "duration": "PT3M44S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -367,7 +383,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 80,
+"views": 82,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -416,7 +432,7 @@
 "Tech News"
 ],
 "duration": "PT3M22S",
-"views": 77,
+"views": 79,
 "playlists": []
 },
 {
@@ -496,7 +512,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 63,
+"views": 64,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -523,7 +539,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 52,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -577,7 +593,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 60,
+"views": 61,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -654,7 +670,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 40,
+"views": 42,
 "playlists": []
 },
 {
@@ -708,7 +724,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 58,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -819,7 +835,7 @@
 "Synthetic Dataset"
 ],
 "duration": "PT2M59S",
-"views": 43,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -950,7 +966,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 67,
+"views": 68,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -979,7 +995,7 @@
 "nuScenes"
 ],
 "duration": "PT3M11S",
-"views": 50,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1212,7 +1228,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M58S",
-"views": 59,
+"views": 61,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1295,7 +1311,7 @@
 "Video Generation"
 ],
 "duration": "PT3M7S",
-"views": 46,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
@@ -1319,7 +1335,7 @@
 "Tech News"
 ],
 "duration": "PT2M53S",
-"views": 86,
+"views": 87,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
