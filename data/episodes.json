@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "gLp_7QKFANo",
+"title": "Recurloop Transformer: Can Depth and Token Loops Combine?",
+"published": "2026-12-04T12:09:25Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Recurloop Transformer: Superposition Across Depth and Tokens' The paper introduces the Recurloop Transformer, which combines vertical depth loops that reuse shared layers within each token with horizontal cross-token loops that pass each position's final state to the next token. Naively merging both in a single stream creates a conflict between token identity and carried history, so the authors use gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule. Across 113M to 1.3B parameters, it outperforms standard and looped baselines under matched tokens and FLOPs, with up to 2.39x FLOP efficiency and 1.64x to 1.85x H100 wall-clock training speedups. At 1.3B it shows stronger entity tracking and scratchpad-free code execution, and surpasses Qwen3.5-2B-Base on the ten-task mean. Full-prefix decoding with Parallel KV caching adds 7.6 points at 1.3B while retaining 87% to 93% of single-pass decode speed. Paper URL: https://arxiv.org/abs/2612.03907 #AI #MachineLearning #DeepLearning #LoopedTransformer #RecurrentDepth #LanguageModels #KVCache #ComputeEfficiency\n\nResources:\n- GitHub: https://github.com/zgcagi/Recurloop\n- Hugging Face model: https://huggingface.co/zgcagi/Recurloop-113M\n- Hugging Face model 2: https://huggingface.co/zgcagi/Recurloop-1.3B\n- Hugging Face model 3: https://huggingface.co/zgcagi/Recurloop-400M",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "xl2otQeop4o",
 "title": "Dec. 4, '26: Qwen4-35B-A3B Opens Weights Under Apache 2.0",
 "published": "2026-12-04T10:56:33Z",
