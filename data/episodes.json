@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 878
+"count": 879
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2325
+"count": 2326
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -129,7 +129,7 @@
 "SKY130"
 ],
 "duration": "PT4M1S",
-"views": 1,
+"views": 3,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -172,7 +172,7 @@
 "Simulation"
 ],
 "duration": "PT3M41S",
-"views": 25,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -194,7 +194,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 11,
+"views": 12,
 "playlists": []
 },
 {
@@ -219,7 +219,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 42,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -274,7 +274,7 @@
 "self-evolving evaluators"
 ],
 "duration": "PT3M6S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -356,7 +356,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 72,
+"views": 80,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -430,7 +430,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 44,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -512,7 +512,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 47,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -566,7 +566,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 58,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -593,7 +593,7 @@
 "Scaling Laws"
 ],
 "duration": "PT4M8S",
-"views": 58,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -621,7 +621,7 @@
 "Vision-language models"
 ],
 "duration": "PT3M33S",
-"views": 32,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
