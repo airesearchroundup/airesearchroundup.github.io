@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "N8Kf0j4lzpU",
+"title": "ScreenSpot-Efficiency: Can GUI Agents Match Humans?",
+"published": "2026-12-04T06:03:58Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Time to Ground: Can GUI Grounding Match Human Efficiency?' The paper introduces ScreenSpot-Efficiency (SS-E), a benchmark of 9,160 tasks from real screen recordings across 36 scenario types and several devices, with human expert completion times annotated for each task. It also proposes H-GATE, a metric that scores accuracy and latency together against per-task human references. The evaluation covers 5 benchmarks, 7 GPU types, 14 model families, 38 models and 87 inference configurations. State-of-the-art agents approach human efficiency on simple tasks but lag substantially on small targets, complex interfaces and strict response-time requirements. Extended reasoning and zooming generally reduce efficiency, moderate visual-token reductions help some models, and mixture-of-experts models show strong efficiency potential. Paper URL: https://arxiv.org/abs/2611.41659 #AI #MachineLearning #DeepLearning #GUIAgents #VisualGrounding #Benchmark #ComputerUseAgents #Efficiency\n\nResources:\n- GitHub: https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "xZCZ4hQX_ws",
 "title": "AI Agent Dossiers: Can Agents Profile Private People?",
 "published": "2026-12-04T05:07:34Z",
