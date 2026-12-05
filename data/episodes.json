@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "-A83UB7iGKo",
+"title": "AnyFlow 2.0: Can Distillation Keep Video Diversity?",
+"published": "2026-12-05T06:03:19Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression' The paper targets diversity loss in few-step diffusion models distilled with joint trajectory and distribution supervision. The authors attribute it to weak guidance within large student transitions and to applying the two kinds of supervision on different states. Their single-stage method, distributional trajectory regression, uses a continuous curvature head to apply velocity regression and distribution matching to the same on-policy student states. They also add a parameterized fake score with local re-noising to reduce extrapolation errors and distribution mixing. The method is tested on models including FLUX.1-Dev, Wan2.1-T2V-14B and H3-T2VA-33B, with ablations and benchmark comparisons. Paper URL: https://arxiv.org/abs/2612.05524 #AI #MachineLearning #DeepLearning #DiffusionModels #VideoGeneration #Distillation #FewStepGeneration #DistributionMatching\n\nResources:\n- GitHub: https://github.com/NVlabs/AnyFlow\n- Hugging Face model: https://huggingface.co/dc-ai/AnyFlow2-LoRA-Collections",
+"views": 2,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "9e8CBud9TCw",
 "title": "Towards Training Your Language Flow Model from Scratch",
 "published": "2026-12-05T03:00:48Z",
