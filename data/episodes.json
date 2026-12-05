@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "5_eiYLZCogU",
+"title": "Agentic Geometric Perception: Can Agents Pick Inference?",
+"published": "2026-12-05T02:02:54Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agentic Geometric Perception' This paper looks at geometric perception, the recovery of 3D structure and motion from images and video, where existing feed-forward, optimization-based, or combined methods follow inference procedures fixed in advance. The authors introduce a formulation in which an agent uses test-time computation to search over the inference procedure itself. An off-the-shelf coding agent receives images or video, a natural language task description, and existing methods as tools, then writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal setup outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. The programs the agent builds also reveal useful combinations of information and geometric reasoning that may point to future methods. Paper URL: https://arxiv.org/abs/2612.06322 #AI #MachineLearning #DeepLearning #AIAgents #GeometricPerception #ComputerVision #3DVision #CodingAgents",
+"views": 2,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "i_S9NEAAY-M",
 "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
 "published": "2026-12-05T00:02:38Z",
