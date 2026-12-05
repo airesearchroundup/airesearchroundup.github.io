@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 65
+"count": 66
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -19,7 +19,7 @@
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "title": "Robotics & World Models",
 "description": "Auto-curated \"Robotics & World Models\" playlist.",
-"count": 426
+"count": 427
 },
 {
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
@@ -61,7 +61,7 @@
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL",
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
-"count": 691
+"count": 692
 },
 {
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2331
+"count": 2333
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,39 +112,82 @@
 "title": "Dec. 5, '26: Anthropic: Most 2026 Claude Models Used Under 1e26 FLOPs",
 "published": "2026-12-05T10:55:27Z",
 "description": "What the AI research community is buzzing about today (Dec 05, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Anthropic Training Compute\n00:29 - OpenAI Poincaré Claim\n00:53 - PreTrainBench\n01:14 - Claude Code Sonnet 5.5 Hint\n01:31 - Gemini 4 Neon Arena Route\n01:45 - Gemini 4 Neon Adoption\n02:05 - Qwen4 35B A3B\n02:22 - FLUNG 8B\n02:34 - Juice-1 Design Model\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Anthropic: Most 2026 Claude Models Used Under 1e26 FLOPs\n• Discussion Thread: https://x.com/AnthropicAI/status/2128932614069444731\n• Paper / Code: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\n• Also posted by: @Sam_McCandlish, @TokenGremlin, @Yuchenj_UW\n\nStory 2: OpenAI Model Reportedly Disproves Smooth 4D Poincaré Conjecture\n• Discussion Thread: https://x.com/lyraxana/status/2129043942922404302\n• Also posted by: @LuminaBench\n\nStory 3: PreTrainBench Tests Whether Agents Can Automate Pretraining\n• Discussion Thread: https://x.com/maksym_andr/status/2128897445673234587\n• Paper / Code: https://pretrainbench.org/\n\nStory 4: Claude Code Fallback Change Hints Sonnet 5.5 Release Near\n• Discussion Thread: https://x.com/kimmonismus/status/2128916494247473663\n\nStory 5: Gemini 4 Neon Arena Route Appears to Serve Something New\n• Discussion Thread: https://x.com/LuminaBench/status/2128838332125736962\n\nStory 6: Gemini 4 Neon Hits 100T Tokens in Two Weeks\n• Discussion Thread: https://x.com/sundarpichai/status/2129009868380279120\n• Also posted by: @OfficialLoganK\n\nStory 7: Qwen4-35B-A3B Tops Sub-150B Models on Artificial Analysis\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2128682939198374000\n• Also posted by: @Alibaba_Qwen, @UnslothAI, @atomic_chat_hq\n\nStory 8: Black Forest Labs Debuts FLUNG 8B Language Flow Model\n• Discussion Thread: https://x.com/adnenabdessaied/status/2128888838395461903\n• Paper / Code: https://bfl.ai/research/flung\n\nStory 9: Juice-1 Design Taste Model Claims to Beat Frontier Models\n• Discussion Thread: https://x.com/skirano/status/2128907172826288167\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Copilot Fusion Leads Coding Agent Index at Third the Cost: https://x.com/ArtificialAnlys/status/2128897423720202341\n• Fujitsu PHOTON Converts Transformers for 11x Throughput: https://x.com/choblin29/status/2128711681387934019\n• Mistral Unveils Crashtral Crash-Prediction Physics Model: https://x.com/MistralAI/status/2128490064321679480\n\n🔎 HOW WE PICKED:\nWe fetched 565 posts from 375 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-05 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT2M58S",
+"views": 6,
+"playlists": []
 },
 {
 "id": "O-a-607N6NA",
 "title": "USDCraft v2: Can Agents Build Simulatable Objects?",
 "published": "2026-12-05T08:05:48Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation' The paper presents USDCraft v2, a system where a coding agent writes executable part programs for everyday objects, typing each part as a rigid body, rod, shell, or volume and joining parts with couplings suited to each pair of types. The agent works inside a harness with stability rules, simulation-free validation, and in-simulation validation in Isaac Sim with PhysX. A self-improving loop turns failures found in simulation into updates to the harness, so each fix helps later objects. The authors also introduce DailyAct, a benchmark of 60 everyday objects tested over 130 actions, and report sim-to-real tests of policies trained on generated deformable assets on real robots. A stated limitation is that correct simulation does not guarantee realistic robot-gripper interaction. Paper URL: https://arxiv.org/abs/2612.03411 #AI #MachineLearning #DeepLearning #Simulation #Robotics #DeformableObjects #CodingAgents #Sim2Real\n\nResources:\n- GitHub: https://github.com/NVlabs/USDCraft",
-"views": 4,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"3D Asset Generation",
+"AI",
+"Benchmark",
+"CodingAgents",
+"DeepLearning",
+"DeformableObjects",
+"Isaac Sim",
+"MachineLearning",
+"PhysX",
+"Podcast",
+"Research",
+"Robotics",
+"Self-Improving Agents",
+"Sim2Real",
+"Simulation"
+],
+"duration": "PT3M45S",
+"views": 38,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "-A83UB7iGKo",
 "title": "AnyFlow 2.0: Can Distillation Keep Video Diversity?",
 "published": "2026-12-05T06:03:19Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression' The paper targets diversity loss in few-step diffusion models distilled with joint trajectory and distribution supervision. The authors attribute it to weak guidance within large student transitions and to applying the two kinds of supervision on different states. Their single-stage method, distributional trajectory regression, uses a continuous curvature head to apply velocity regression and distribution matching to the same on-policy student states. They also add a parameterized fake score with local re-noising to reduce extrapolation errors and distribution mixing. The method is tested on models including FLUX.1-Dev, Wan2.1-T2V-14B and H3-T2VA-33B, with ablations and benchmark comparisons. Paper URL: https://arxiv.org/abs/2612.05524 #AI #MachineLearning #DeepLearning #DiffusionModels #VideoGeneration #Distillation #FewStepGeneration #DistributionMatching\n\nResources:\n- GitHub: https://github.com/NVlabs/AnyFlow\n- Hugging Face model: https://huggingface.co/dc-ai/AnyFlow2-LoRA-Collections",
-"views": 2,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AnyFlow 2.0",
+"DeepLearning",
+"Diffusion Distillation",
+"Diffusion Models",
+"Distribution Matching",
+"FLUX",
+"Few-Step Generation",
+"MachineLearning",
+"Podcast",
+"Research",
+"Text-to-Video",
+"Trajectory Regression",
+"Video Generation",
+"Wan2.1"
+],
+"duration": "PT3M25S",
+"views": 16,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "9e8CBud9TCw",
 "title": "Towards Training Your Language Flow Model from Scratch",
 "published": "2026-12-05T03:00:48Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Towards Training Your Language Flow Model from Scratch' The authors present a scalable recipe for training language flow models from scratch, designed around the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. Using variational flow matching, they train FLUNG 8B on roughly 1T tokens of open-source text. In a controlled 1B comparison with identical data, tokenizer and training budget, the flow model keeps its quality under parallel decoding far better than discrete diffusion. The 8B model is competitive with open-source discrete diffusion baselines in math reasoning, code generation and instruction following, and it can be distilled for speed-ups of up to 13x. Paper URL: https://arxiv.org/pdf/2612.06003 #AI #MachineLearning #DeepLearning #LanguageModels #FlowMatching #DiffusionLanguageModels #ParallelDecoding",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Towards Training Your Language Flow Model from Scratch' The authors present a scalable recipe for training language flow models from scratch, designed around the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. Using variational flow matching, they train FLUNG 8B on roughly 1T tokens of open-source text. In a controlled 1B comparison with identical data, tokenizer and training budget, the flow model keeps its quality under parallel decoding far better than discrete diffusion. The 8B model is competitive with open-source discrete diffusion baselines in math reasoning, code generation and instruction following, and it can be distilled for speed-ups of up to 13x. Paper URL: https://arxiv.org/pdf/2612.06003 #AI #MachineLearning #DeepLearning #LanguageModels #FlowMatching #DiffusionLanguageModels #ParallelDecoding\n\nEpisode page: https://airesearchroundup.github.io/episodes/9e8CBud9TCw/",
 "tags": [
 "AI",
 "AIResearchRoundup",
@@ -162,7 +205,7 @@
 "VariationalFlowMatching"
 ],
 "duration": "PT2M56S",
-"views": 0,
+"views": 13,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -171,7 +214,7 @@
 "id": "5_eiYLZCogU",
 "title": "Agentic Geometric Perception: Can Agents Pick Inference?",
 "published": "2026-12-05T02:02:54Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agentic Geometric Perception' This paper looks at geometric perception, the recovery of 3D structure and motion from images and video, where existing feed-forward, optimization-based, or combined methods follow inference procedures fixed in advance. The authors introduce a formulation in which an agent uses test-time computation to search over the inference procedure itself. An off-the-shelf coding agent receives images or video, a natural language task description, and existing methods as tools, then writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal setup outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. The programs the agent builds also reveal useful combinations of information and geometric reasoning that may point to future methods. Paper URL: https://arxiv.org/abs/2612.06322 #AI #MachineLearning #DeepLearning #AIAgents #GeometricPerception #ComputerVision #3DVision #CodingAgents",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agentic Geometric Perception' This paper looks at geometric perception, the recovery of 3D structure and motion from images and video, where existing feed-forward, optimization-based, or combined methods follow inference procedures fixed in advance. The authors introduce a formulation in which an agent uses test-time computation to search over the inference procedure itself. An off-the-shelf coding agent receives images or video, a natural language task description, and existing methods as tools, then writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal setup outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. The programs the agent builds also reveal useful combinations of information and geometric reasoning that may point to future methods. Paper URL: https://arxiv.org/abs/2612.06322 #AI #MachineLearning #DeepLearning #AIAgents #GeometricPerception #ComputerVision #3DVision #CodingAgents\n\nEpisode page: https://airesearchroundup.github.io/episodes/5_eiYLZCogU/",
 "tags": [
 "3DVision",
 "AI",
@@ -189,7 +232,7 @@
 "ViewSynthesis"
 ],
 "duration": "PT3M15S",
-"views": 2,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -216,7 +259,7 @@
 "SpatialReasoning"
 ],
 "duration": "PT3M3S",
-"views": 4,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -243,7 +286,7 @@
 "Scaling Laws"
 ],
 "duration": "PT3M54S",
-"views": 25,
+"views": 81,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -266,7 +309,7 @@
 "Tech News"
 ],
 "duration": "PT3M18S",
-"views": 13,
+"views": 19,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -293,7 +336,7 @@
 "WorldModels"
 ],
 "duration": "PT3M38S",
-"views": 41,
+"views": 55,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -322,7 +365,7 @@
 "Transformers"
 ],
 "duration": "PT3M5S",
-"views": 34,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -350,7 +393,7 @@
 "vision language models"
 ],
 "duration": "PT2M43S",
-"views": 15,
+"views": 16,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -377,7 +420,7 @@
 "Surveillance"
 ],
 "duration": "PT3M30S",
-"views": 25,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -405,7 +448,7 @@
 "WeGen2"
 ],
 "duration": "PT3M25S",
-"views": 31,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -433,7 +476,7 @@
 "SKY130"
 ],
 "duration": "PT4M1S",
-"views": 31,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -450,7 +493,7 @@
 "Google"
 ],
 "duration": "PT3M42S",
-"views": 108,
+"views": 131,
 "playlists": []
 },
 {
@@ -476,7 +519,7 @@
 "Simulation"
 ],
 "duration": "PT3M41S",
-"views": 40,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -526,7 +569,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 66,
+"views": 79,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -555,7 +598,7 @@
 "UnrealEngine"
 ],
 "duration": "PT3M46S",
-"views": 44,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -583,7 +626,7 @@
 "self-evolving evaluators"
 ],
 "duration": "PT3M6S",
-"views": 26,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x"
@@ -612,7 +655,7 @@
 "Tool Use"
 ],
 "duration": "PT3M44S",
-"views": 29,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -640,7 +683,7 @@
 "VideoModels"
 ],
 "duration": "PT3M2S",
-"views": 23,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -668,7 +711,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 164,
+"views": 216,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -696,7 +739,7 @@
 "Theoretical Physics"
 ],
 "duration": "PT1M31S",
-"views": 70,
+"views": 72,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -719,7 +762,7 @@
 "Tech News"
 ],
 "duration": "PT3M22S",
-"views": 85,
+"views": 87,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -746,7 +789,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 61,
+"views": 63,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -774,7 +817,7 @@
 "WorldModels"
 ],
 "duration": "PT3M40S",
-"views": 31,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -803,7 +846,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 73,
+"views": 75,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -858,7 +901,7 @@
 "ThreeJS"
 ],
 "duration": "PT3M46S",
-"views": 86,
+"views": 89,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -885,7 +928,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 69,
+"views": 74,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -913,7 +956,7 @@
 "Scaling Laws"
 ],
 "duration": "PT4M8S",
-"views": 68,
+"views": 69,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -942,7 +985,7 @@
 "Vision-language models"
 ],
 "duration": "PT3M33S",
-"views": 42,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -965,7 +1008,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 47,
+"views": 48,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1022,7 +1065,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 74,
+"views": 80,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1050,7 +1093,7 @@
 "TrainingDynamics"
 ],
 "duration": "PT3M2S",
-"views": 41,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1079,7 +1122,7 @@
 "Skill-Venus"
 ],
 "duration": "PT3M18S",
-"views": 27,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1108,7 +1151,7 @@
 "user simulator"
 ],
 "duration": "PT3M20S",
-"views": 24,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1137,7 +1180,7 @@
 "Synthetic Dataset"
 ],
 "duration": "PT2M59S",
-"views": 43,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1165,7 +1208,7 @@
 "VLM"
 ],
 "duration": "PT3M43S",
-"views": 20,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1217,7 +1260,7 @@
 "Tech News"
 ],
 "duration": "PT3M3S",
-"views": 142,
+"views": 146,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1274,7 +1317,7 @@
 "XLA"
 ],
 "duration": "PT3M14S",
-"views": 72,
+"views": 81,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -1304,7 +1347,7 @@
 "nuScenes"
 ],
 "duration": "PT3M11S",
-"views": 53,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1333,7 +1376,7 @@
 "long context"
 ],
 "duration": "PT3M10S",
-"views": 32,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1361,7 +1404,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 50,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1389,7 +1432,7 @@
 "TheoreticalComputerScience"
 ],
 "duration": "PT2M54S",
-"views": 30,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]

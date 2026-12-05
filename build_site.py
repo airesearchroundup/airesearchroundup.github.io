@@ -139,7 +139,6 @@ class Site:
             e["summary"] = re.sub(r"\n*Paper URL: Local PDF:[^\n]*", "", body or "").strip()
             e["paper_title"] = ptitle
             e["paper_url"] = safe_url(purl) or safe_url(t.get("paper_url"))
-            e["arxiv"] = arxiv_id(e["paper_url"])
             e["links"] = [(l, u) for l, u in links if safe_url(u)]
             e["transcript"] = t.get("text")
             e["indexable"] = bool(e["transcript"]) and (e["published"] >= recent_cut or e["id"] in top_ids)
@@ -147,6 +146,11 @@ class Site:
             e["primary"] = next((p for p in e["topics"] if self.playlists[p]["title"] not in SOURCE_PLAYLISTS),
                                 e["topics"][0] if e["topics"] else None)
             e["pulse"] = any(self.playlists[p]["title"] == PULSE_PLAYLIST for p in e["topics"]) or bool(PULSE_TITLE.match(e["title"]))
+            e["brief"] = t.get("brief") if not e["pulse"] else None
+            if e["brief"]:
+                e["paper_title"] = e["brief"]["paper_title"]
+                e["paper_url"] = safe_url(e["brief"].get("paper_url")) or e["paper_url"]
+            e["arxiv"] = arxiv_id(e["paper_url"])
             # The public RSS feed has descriptions but no playlist membership yet.
             e["paper"] = (bool(ptitle or purl or re.search(r"(?m)^\s*Paper URL:\s*Local PDF:", body or ""))
                           or any(self.playlists[p]["title"] in PAPER_PLAYLISTS for p in e["topics"]))
@@ -315,6 +319,16 @@ class Site:
                     f'<a href="{image_url}" download>Download infographic</a></div></section>'
                 )
         layout = "ep-grid has-infographic" if infographic else "ep-grid"
+        brief = e["brief"]
+        if brief:
+            labels = (("problem", "Problem"), ("approach", "Approach"),
+                      ("result", "What the authors report"), ("limitation", "Limitations"))
+            bullets = "".join(f'<li><strong>{label}.</strong> {E(brief[key])}</li>'
+                              for key, label in labels if brief.get(key))
+            summary = f'<section class="summary"><h2>Paper brief</h2><ul>{bullets}</ul></section>'
+        else:
+            prose = linkify_paragraphs(e["summary"]) if e["summary"] else f'<p>{E(e["title"])}</p>'
+            summary = f'<section class="summary"><h2>Summary</h2>{prose}</section>'
         body = f"""<p class="crumbs">{crumb_html}</p>
 <div class="{layout}" style="--h:{hue}"><div class="ep-head">{self.chip(e['primary'])}<h1>{E(e['title'])}</h1>
 <p class="meta">{fmt_date(e['published'])} · {iso_duration_to_text(e['duration'])}{' · arXiv ' + E(e['arxiv']) if e['arxiv'] else ''}</p></div>
@@ -323,7 +337,7 @@ class Site:
 <p class="ep-cta"><a class="btn sm" href="{self.channel_url}?sub_confirmation=1">Subscribe for daily papers</a> <a class="btn alt sm" href="{watch}">Watch on YouTube</a></p>
 </div>{infographic}</div>
 <article class="episode">
-<section class="summary"><h2>Summary</h2>{linkify_paragraphs(e['summary']) if e['summary'] else '<p>' + E(e['title']) + '</p>'}</section>
+{summary}
 {transcript}</article>
 <aside class="side">{paper_box}<div class="panel"><span class="label">Links</span><p class="links">{''.join(links)}</p></div>
 {('<div class="panel"><span class="label">Topics</span><p>' + topics_html + '</p></div>') if topics_html else ''}

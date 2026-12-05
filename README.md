@@ -16,6 +16,20 @@ actual indexing separately.
 
 Presenter Alex is an AI-generated voice and avatar.
 
+For new research-paper episodes, the local sync adds a paper brief below the video using the selected production narration and the existing paper summary. `web_briefs_since` sets the start timestamp for collecting new briefs. A verified source folder must match the public video ID. Pages fall back to the existing summary when a brief is unavailable. Saved briefs survive a later sync when the production folder is unavailable.
+
+## Scheduled sync and verification
+
+The Dell's `ARR site sync` Windows task calls [sync_local.py](sync_local.py) every two hours. The sync imports public videos and adds transcripts before publishing through [publish.py](publish.py). [collect_transcripts.py](collect_transcripts.py) reads canonical AI Pulse runs under `AIResearchRoundup/twitter_pulse/runs`, matching timed narration to the public video ID through upload receipts. For a missing Pulse transcript, check the receipt and `audio/audio_timing_manifest.json` in the matching run. Keep ambiguous or unverified narration out of the site.
+
+Compare `sync.log` with `job_health.json` in the local promotion state directory. A `site-sync` status of `skipped` preserves the last real success. When diagnosing an overlap, verify the running task or OS-held lock. The `sync.lock` file can remain after the lock has been released. Verify the resulting deployment and the affected episode page when checking a fix.
+
+### YouTube episode links
+
+The owner authorized [episode_description_links.py](episode_description_links.py) to append one episode URL to videos published on or after December 4, 2026 at 12:28:21 Oslo (11:28:21 UTC). Keep older videos outside the update. Before writing, the sync verifies the live canonical page and matching video embed, then checks the video's identity, channel, visibility and current metadata. The write preserves the existing description and other metadata and requires readback.
+
+Check `episode-links` health and `episode_description_links.json` separately from site-sync success. A page still deploying can wait for a later sync. If a write remains `attempting` or its readback is unconfirmed, inspect the current YouTube description and compare it with the intended append before any retry. Keep the receipt until the outcome is reconciled. `EPISODE_LINKS_STOP` pauses description writes in the same state directory.
+
 ## Sitemap diagnostics
 
 The builder writes `/sitemap.xml` with `lastmod` and `/sitemap.txt` with one absolute URL per line from the same eligible URL list. Keep both formats deployed and submitted in the existing URL-prefix property. The `robots.txt` file advertises the XML URL.
