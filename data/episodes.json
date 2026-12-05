@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "i_S9NEAAY-M",
+"title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+"published": "2026-12-05T00:02:38Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act' This paper introduces an interactive 3D escape-room benchmark built in OmniGibson, with 94 validated levels and six capability dimensions, to test whether multimodal large language models can explore an environment, gather scattered clues, and carry out multi-stage physical actions. Levels are arranged in four tiers by crossing exploration scope with puzzle complexity, and human volunteers playtested every level. Six frontier models are evaluated from a first-person RGB view using sixteen metrics covering task completion, interaction reliability, feedback awareness, and cost. The authors report a gap between solving puzzles as standalone text or images and solving the same puzzles inside interactive rooms. They also examine failed physical interactions, visual failure perception, and long-horizon planning as limiting factors. Paper URL: https://arxiv.org/abs/2612.00725 #AI #MachineLearning #DeepLearning #MultimodalLLM #EmbodiedAI #Benchmark #EscapeRoom #AgentEvaluation\n\nResources:\n- GitHub: https://github.com/r1234chen/PuzzleMixEscape",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "gLp_7QKFANo",
 "title": "Recurloop Transformer: Can Depth and Token Loops Combine?",
 "published": "2026-12-04T12:09:25Z",
