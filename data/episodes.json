@@ -61,7 +61,7 @@
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL",
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
-"count": 690
+"count": 691
 },
 {
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1862
+"count": 1863
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -112,28 +112,60 @@
 "title": "Towards Training Your Language Flow Model from Scratch",
 "published": "2026-12-05T03:00:48Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Towards Training Your Language Flow Model from Scratch' The authors present a scalable recipe for training language flow models from scratch, designed around the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. Using variational flow matching, they train FLUNG 8B on roughly 1T tokens of open-source text. In a controlled 1B comparison with identical data, tokenizer and training budget, the flow model keeps its quality under parallel decoding far better than discrete diffusion. The 8B model is competitive with open-source discrete diffusion baselines in math reasoning, code generation and instruction following, and it can be distilled for speed-ups of up to 13x. Paper URL: https://arxiv.org/pdf/2612.06003 #AI #MachineLearning #DeepLearning #LanguageModels #FlowMatching #DiffusionLanguageModels #ParallelDecoding",
+"tags": [
+"AI",
+"AIResearchRoundup",
+"CodeGeneration",
+"DeepLearning",
+"DiscreteDiffusion",
+"Distillation",
+"FLUNG",
+"FlowMatching",
+"LanguageModels",
+"MachineLearning",
+"ParallelDecoding",
+"Podcast",
+"Research",
+"VariationalFlowMatching"
+],
+"duration": "PT2M56S",
 "views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "5_eiYLZCogU",
 "title": "Agentic Geometric Perception: Can Agents Pick Inference?",
 "published": "2026-12-05T02:02:54Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agentic Geometric Perception' This paper looks at geometric perception, the recovery of 3D structure and motion from images and video, where existing feed-forward, optimization-based, or combined methods follow inference procedures fixed in advance. The authors introduce a formulation in which an agent uses test-time computation to search over the inference procedure itself. An off-the-shelf coding agent receives images or video, a natural language task description, and existing methods as tools, then writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal setup outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. The programs the agent builds also reveal useful combinations of information and geometric reasoning that may point to future methods. Paper URL: https://arxiv.org/abs/2612.06322 #AI #MachineLearning #DeepLearning #AIAgents #GeometricPerception #ComputerVision #3DVision #CodingAgents",
+"tags": [
+"3DVision",
+"AI",
+"AIAgents",
+"CodingAgents",
+"ComputerVision",
+"DeepLearning",
+"GeometricPerception",
+"MachineLearning",
+"Podcast",
+"PointTracking",
+"PoseEstimation",
+"Research",
+"TestTimeCompute",
+"ViewSynthesis"
+],
+"duration": "PT3M15S",
 "views": 2,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "i_S9NEAAY-M",
 "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
 "published": "2026-12-05T00:02:38Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act' This paper introduces an interactive 3D escape-room benchmark built in OmniGibson, with 94 validated levels and six capability dimensions, to test whether multimodal large language models can explore an environment, gather scattered clues, and carry out multi-stage physical actions. Levels are arranged in four tiers by crossing exploration scope with puzzle complexity, and human volunteers playtested every level. Six frontier models are evaluated from a first-person RGB view using sixteen metrics covering task completion, interaction reliability, feedback awareness, and cost. The authors report a gap between solving puzzles as standalone text or images and solving the same puzzles inside interactive rooms. They also examine failed physical interactions, visual failure perception, and long-horizon planning as limiting factors. Paper URL: https://arxiv.org/abs/2612.00725 #AI #MachineLearning #DeepLearning #MultimodalLLM #EmbodiedAI #Benchmark #EscapeRoom #AgentEvaluation\n\nResources:\n- GitHub: https://github.com/r1234chen/PuzzleMixEscape",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act' This paper introduces an interactive 3D escape-room benchmark built in OmniGibson, with 94 validated levels and six capability dimensions, to test whether multimodal large language models can explore an environment, gather scattered clues, and carry out multi-stage physical actions. Levels are arranged in four tiers by crossing exploration scope with puzzle complexity, and human volunteers playtested every level. Six frontier models are evaluated from a first-person RGB view using sixteen metrics covering task completion, interaction reliability, feedback awareness, and cost. The authors report a gap between solving puzzles as standalone text or images and solving the same puzzles inside interactive rooms. They also examine failed physical interactions, visual failure perception, and long-horizon planning as limiting factors. Paper URL: https://arxiv.org/abs/2612.00725 #AI #MachineLearning #DeepLearning #MultimodalLLM #EmbodiedAI #Benchmark #EscapeRoom #AgentEvaluation\n\nResources:\n- GitHub: https://github.com/r1234chen/PuzzleMixEscape\n\nEpisode page: https://airesearchroundup.github.io/episodes/i_S9NEAAY-M/",
 "tags": [
 "AI",
 "AIAgents",
@@ -151,7 +183,7 @@
 "SpatialReasoning"
 ],
 "duration": "PT3M3S",
-"views": 3,
+"views": 4,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -178,7 +210,7 @@
 "Scaling Laws"
 ],
 "duration": "PT3M54S",
-"views": 22,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -201,7 +233,7 @@
 "Tech News"
 ],
 "duration": "PT3M18S",
-"views": 11,
+"views": 13,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -257,7 +289,7 @@
 "Transformers"
 ],
 "duration": "PT3M5S",
-"views": 32,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -461,7 +493,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 61,
+"views": 66,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -603,7 +635,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 152,
+"views": 164,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -631,7 +663,7 @@
 "Theoretical Physics"
 ],
 "duration": "PT1M31S",
-"views": 68,
+"views": 70,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -820,7 +852,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 68,
+"views": 69,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1180,7 +1212,7 @@
 "World Models"
 ],
 "duration": "PT3M34S",
-"views": 36,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
