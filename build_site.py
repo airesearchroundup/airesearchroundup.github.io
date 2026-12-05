@@ -88,9 +88,14 @@ def fmt_date(iso):
 
 
 def arxiv_id(url):
-    if not url:
+    if not isinstance(url, str):
         return None
-    m = re.search(r"arxiv\.org/(?:abs|pdf|html)/(\d{4}\.\d{4,5})", url)
+    m = re.fullmatch(
+        r"https?://(?:www\.)?arxiv\.org/(?:abs|pdf|html)/(\d{4}\.\d{4,5})"
+        r"(?:v\d+)?(?:\.pdf)?(?:[?#][^\s]*)?",
+        url,
+        flags=re.I,
+    )
     return m.group(1) if m else None
 
 
@@ -136,9 +141,10 @@ class Site:
             desc = "\n".join(line for line in desc.splitlines() if line != backlink)
             body, ptitle, purl, links = parse_description(desc)
             t = transcripts.get(e["id"], {})
+            brief = t.get("brief")
             e["summary"] = re.sub(r"\n*Paper URL: Local PDF:[^\n]*", "", body or "").strip()
             e["paper_title"] = ptitle
-            e["paper_url"] = safe_url(purl) or safe_url(t.get("paper_url"))
+            e["paper_url"] = safe_url(purl) or (None if brief else safe_url(t.get("paper_url")))
             e["links"] = [(l, u) for l, u in links if safe_url(u)]
             e["transcript"] = t.get("text")
             e["indexable"] = bool(e["transcript"]) and (e["published"] >= recent_cut or e["id"] in top_ids)
@@ -146,11 +152,20 @@ class Site:
             e["primary"] = next((p for p in e["topics"] if self.playlists[p]["title"] not in SOURCE_PLAYLISTS),
                                 e["topics"][0] if e["topics"] else None)
             e["pulse"] = any(self.playlists[p]["title"] == PULSE_PLAYLIST for p in e["topics"]) or bool(PULSE_TITLE.match(e["title"]))
-            e["brief"] = t.get("brief") if not e["pulse"] else None
-            if e["brief"]:
-                e["paper_title"] = e["brief"]["paper_title"]
-                e["paper_url"] = safe_url(e["brief"].get("paper_url")) or e["paper_url"]
             e["arxiv"] = arxiv_id(e["paper_url"])
+            e["brief"] = None
+            if brief and not e["pulse"]:
+                paper_title = brief["paper_title"]
+                titles_match = ptitle and re.sub(r"[^\w]", "", ptitle.casefold()) == re.sub(
+                    r"[^\w]", "", paper_title.casefold()
+                )
+                if brief.get("arxiv_id") and e["paper_url"]:
+                    matches = brief["arxiv_id"] == e["arxiv"]
+                else:
+                    matches = titles_match or (not ptitle and not e["paper_url"])
+                if matches:
+                    e["brief"] = brief
+                    e["paper_title"] = paper_title
             # The public RSS feed has descriptions but no playlist membership yet.
             e["paper"] = (bool(ptitle or purl or re.search(r"(?m)^\s*Paper URL:\s*Local PDF:", body or ""))
                           or any(self.playlists[p]["title"] in PAPER_PLAYLISTS for p in e["topics"]))
@@ -321,8 +336,8 @@ class Site:
         layout = "ep-grid has-infographic" if infographic else "ep-grid"
         brief = e["brief"]
         if brief:
-            labels = (("problem", "Problem"), ("approach", "Approach"),
-                      ("result", "What the authors report"), ("limitation", "Limitations"))
+            labels = (("problem", "Problem"), ("findings", "Approach and findings"),
+                      ("limitation", "Limitations"))
             bullets = "".join(f'<li><strong>{label}.</strong> {E(brief[key])}</li>'
                               for key, label in labels if brief.get(key))
             summary = f'<section class="summary"><h2>Paper brief</h2><ul>{bullets}</ul></section>'
