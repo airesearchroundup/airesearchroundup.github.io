@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "O-a-607N6NA",
+"title": "USDCraft v2: Can Agents Build Simulatable Objects?",
+"published": "2026-12-05T08:05:48Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation' The paper presents USDCraft v2, a system where a coding agent writes executable part programs for everyday objects, typing each part as a rigid body, rod, shell, or volume and joining parts with couplings suited to each pair of types. The agent works inside a harness with stability rules, simulation-free validation, and in-simulation validation in Isaac Sim with PhysX. A self-improving loop turns failures found in simulation into updates to the harness, so each fix helps later objects. The authors also introduce DailyAct, a benchmark of 60 everyday objects tested over 130 actions, and report sim-to-real tests of policies trained on generated deformable assets on real robots. A stated limitation is that correct simulation does not guarantee realistic robot-gripper interaction. Paper URL: https://arxiv.org/abs/2612.03411 #AI #MachineLearning #DeepLearning #Simulation #Robotics #DeformableObjects #CodingAgents #Sim2Real\n\nResources:\n- GitHub: https://github.com/NVlabs/USDCraft",
+"views": 4,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "-A83UB7iGKo",
 "title": "AnyFlow 2.0: Can Distillation Keep Video Diversity?",
 "published": "2026-12-05T06:03:19Z",
