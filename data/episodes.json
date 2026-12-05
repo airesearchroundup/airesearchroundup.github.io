@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "9e8CBud9TCw",
+"title": "Towards Training Your Language Flow Model from Scratch",
+"published": "2026-12-05T03:00:48Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Towards Training Your Language Flow Model from Scratch' The authors present a scalable recipe for training language flow models from scratch, designed around the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. Using variational flow matching, they train FLUNG 8B on roughly 1T tokens of open-source text. In a controlled 1B comparison with identical data, tokenizer and training budget, the flow model keeps its quality under parallel decoding far better than discrete diffusion. The 8B model is competitive with open-source discrete diffusion baselines in math reasoning, code generation and instruction following, and it can be distilled for speed-ups of up to 13x. Paper URL: https://arxiv.org/pdf/2612.06003 #AI #MachineLearning #DeepLearning #LanguageModels #FlowMatching #DiffusionLanguageModels #ParallelDecoding",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "5_eiYLZCogU",
 "title": "Agentic Geometric Perception: Can Agents Pick Inference?",
 "published": "2026-12-05T02:02:54Z",
