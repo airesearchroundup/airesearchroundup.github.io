@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "vOnzvnBs5pw",
+"title": "Dec. 6, '26: Sonnet 5.6 Early Testers Praise Visual Coding",
+"published": "2026-12-06T10:09:58Z",
+"description": "What the AI research community is buzzing about today (Dec 06, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Sonnet 5.6 Early Testers Praise Visual Coding\n00:34 - 22.8 MB Loop Adapter Boosts Qwen4-35B Coding\n01:01 - Gemini 4 Krypton and Cobalt Found in Google Extension\n01:20 - DeepMind Audits Math Papers in Lean 4\n01:39 - Google Details Gemini Decisions API Pricing\n01:56 - Antigravity Hits 5M Weekly Users, Resets Quota\n02:14 - Copilot Fusion Tops Coding Agent Index\n02:29 - GPT-6.3 Astra Reportedly Routed in Stealth Testing\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Sonnet 5.6 Early Testers Praise Visual Coding\n• Discussion Thread: https://x.com/Mr_Salio/status/2128921207835599160\n• Also posted by: @RezAIT00, @dummerspast39\n\nStory 2: 22.8 MB Loop Adapter Boosts Qwen4-35B Coding\n• Discussion Thread: https://x.com/jasontitus/status/2129020596189274305\n• Also posted by: @0xBakeer, @QwenAIFans, @coldniko, @rapidmlx\n\nStory 3: Gemini 4 Krypton and Cobalt Found in Google Extension\n• Discussion Thread: https://x.com/testingcatalog/status/2129207672251543903\n• Also posted by: @AI_Screening, @kimmonismus\n\nStory 4: DeepMind Audits Math Papers in Lean 4\n• Discussion Thread: https://x.com/LuminaBench/status/2129244341763785093\n• Paper / Code: https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2501.15767\n• Also posted by: @mmaaz_98\n\nStory 5: Google Details Gemini Decisions API Pricing\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2128941754313269431\n• Paper / Code: https://ai.studio/learn/getting-started-with-gemini-decisions-api\n\nStory 6: Antigravity Hits 5M Weekly Users, Resets Quota\n• Discussion Thread: https://x.com/sundarpichai/status/2129340863381942277\n• Also posted by: @david_zhang_sf, @testingcatalog, @thtbee_\n\nStory 7: Copilot Fusion Tops Coding Agent Index\n• Discussion Thread: https://x.com/satyanadella/status/2128913324612219128\n\nStory 8: GPT-6.3 Astra Reportedly Routed in Stealth Testing\n• Discussion Thread: https://x.com/AiBattle_/status/2129285418357240190\n• Also posted by: @TokenGremlin, @pankajkumar_dev\n\n🔎 HOW WE PICKED:\nWe fetched 558 posts from 414 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-06 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "5N8mvUIL5L8",
 "title": "Dec. 5, '26: Anthropic: Most 2026 Claude Models Used Under 1e26 FLOPs",
 "published": "2026-12-05T10:55:27Z",
