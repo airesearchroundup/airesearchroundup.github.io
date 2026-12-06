@@ -16,13 +16,17 @@ actual indexing separately.
 
 Presenter Alex is an AI-generated voice and avatar.
 
-For new research-paper episodes, the local sync adds a paper brief below the video using the selected production narration and the existing paper summary. `web_briefs_since` sets the start timestamp for collecting new briefs. A verified source folder must match the public video ID. Pages fall back to the existing summary when a brief is unavailable. Saved briefs survive a later sync when the production folder is unavailable.
+## Paper briefs
+
+Starting December 5, 2026 (Oslo time), the local sync adds a paper brief below the video for eligible Emergent Mind, Hugging Face and PDF research-paper episodes. It uses the selected production narration and saved source material without a separate model call. `web_briefs_since` sets the publication cutoff. The source folder must match the public video ID, and the production receipt must match the paper. The page uses the standard summary if the brief is unavailable or its paper identity fails validation. Saved briefs survive a later sync when the production folder is unavailable.
 
 ## Scheduled sync and verification
 
 The Dell's `ARR site sync` Windows task calls [sync_local.py](sync_local.py) every two hours. The sync imports public videos and adds transcripts before publishing through [publish.py](publish.py). [collect_transcripts.py](collect_transcripts.py) reads canonical AI Pulse runs under `AIResearchRoundup/twitter_pulse/runs`, matching timed narration to the public video ID through upload receipts. For a missing Pulse transcript, check the receipt and `audio/audio_timing_manifest.json` in the matching run. Keep ambiguous or unverified narration out of the site.
 
 Compare `sync.log` with `job_health.json` in the local promotion state directory. A `site-sync` status of `skipped` preserves the last real success. When diagnosing an overlap, verify the running task or OS-held lock. The `sync.lock` file can remain after the lock has been released. Verify the resulting deployment and the affected episode page when checking a fix.
+
+The publisher includes this README in the public payload. Keep machine-local paths, personal identifiers and credentials out of allowlisted files. If the payload scan blocks a sync, use its file and reason to remove the flagged entry, then verify the next successful publish and Pages deployment. Keep the payload scan enabled.
 
 ### YouTube episode links
 
@@ -36,6 +40,6 @@ The builder writes `/sitemap.xml` with `lastmod` and `/sitemap.txt` with one abs
 
 Read the processing status, last read and discovered URLs for each entry in the Sitemaps report. Use URL Inspection's live test on each sitemap URL to check fetchability. Inspect individual pages to check actual indexing.
 
-If an entry says “Couldn't fetch” and its live test succeeds, check the submitted URL, response format, host, robots access and Search Console host availability. Check that the two files list the same URLs. Keep the existing submission while those checks pass. Correct a confirmed issue within the authorized scope, then resubmit only when the correction warrants it.
+If an entry says “Couldn't fetch” and its live test succeeds, check the submitted URL, response format, host, robots access and Search Console host availability. Check that the two files list the same URLs. If the property already has authorized read access through the Search Console API, check `isPending`, `lastDownloaded` and `errors` for each sitemap. When the last processing state is unclear, record it as unresolved. Keep existing submissions while delivery checks pass. Correct a confirmed issue within the authorized scope, then resubmit only when the correction warrants it. [Search Console Sitemap resource](https://developers.google.com/webmaster-tools/v1/sitemaps).
 
 Complete any requested diagnostics or consultations that can use current evidence. Carry out a requested recheck at its scheduled time and record the processing result. Close a one-time recheck after recording its outcome, even if the report is unchanged.
