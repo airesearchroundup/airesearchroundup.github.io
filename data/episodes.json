@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 66
+"count": 67
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -112,11 +112,20 @@
 "title": "Dec. 6, '26: Sonnet 5.6 Early Testers Praise Visual Coding",
 "published": "2026-12-06T10:09:58Z",
 "description": "What the AI research community is buzzing about today (Dec 06, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Sonnet 5.6 Early Testers Praise Visual Coding\n00:34 - 22.8 MB Loop Adapter Boosts Qwen4-35B Coding\n01:01 - Gemini 4 Krypton and Cobalt Found in Google Extension\n01:20 - DeepMind Audits Math Papers in Lean 4\n01:39 - Google Details Gemini Decisions API Pricing\n01:56 - Antigravity Hits 5M Weekly Users, Resets Quota\n02:14 - Copilot Fusion Tops Coding Agent Index\n02:29 - GPT-6.3 Astra Reportedly Routed in Stealth Testing\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Sonnet 5.6 Early Testers Praise Visual Coding\n• Discussion Thread: https://x.com/Mr_Salio/status/2128921207835599160\n• Also posted by: @RezAIT00, @dummerspast39\n\nStory 2: 22.8 MB Loop Adapter Boosts Qwen4-35B Coding\n• Discussion Thread: https://x.com/jasontitus/status/2129020596189274305\n• Also posted by: @0xBakeer, @QwenAIFans, @coldniko, @rapidmlx\n\nStory 3: Gemini 4 Krypton and Cobalt Found in Google Extension\n• Discussion Thread: https://x.com/testingcatalog/status/2129207672251543903\n• Also posted by: @AI_Screening, @kimmonismus\n\nStory 4: DeepMind Audits Math Papers in Lean 4\n• Discussion Thread: https://x.com/LuminaBench/status/2129244341763785093\n• Paper / Code: https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2501.15767\n• Also posted by: @mmaaz_98\n\nStory 5: Google Details Gemini Decisions API Pricing\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2128941754313269431\n• Paper / Code: https://ai.studio/learn/getting-started-with-gemini-decisions-api\n\nStory 6: Antigravity Hits 5M Weekly Users, Resets Quota\n• Discussion Thread: https://x.com/sundarpichai/status/2129340863381942277\n• Also posted by: @david_zhang_sf, @testingcatalog, @thtbee_\n\nStory 7: Copilot Fusion Tops Coding Agent Index\n• Discussion Thread: https://x.com/satyanadella/status/2128913324612219128\n\nStory 8: GPT-6.3 Astra Reportedly Routed in Stealth Testing\n• Discussion Thread: https://x.com/AiBattle_/status/2129285418357240190\n• Also posted by: @TokenGremlin, @pankajkumar_dev\n\n🔎 HOW WE PICKED:\nWe fetched 558 posts from 414 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-06 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT2M55S",
+"views": 2,
+"playlists": []
 },
 {
 "id": "5N8mvUIL5L8",
@@ -135,7 +144,7 @@
 "Tech News"
 ],
 "duration": "PT2M58S",
-"views": 8,
+"views": 10,
 "playlists": []
 },
 {
@@ -161,7 +170,7 @@
 "Simulation"
 ],
 "duration": "PT3M45S",
-"views": 53,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -189,7 +198,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 18,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -243,7 +252,7 @@
 "ViewSynthesis"
 ],
 "duration": "PT3M15S",
-"views": 26,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -270,7 +279,7 @@
 "SpatialReasoning"
 ],
 "duration": "PT3M3S",
-"views": 19,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -297,7 +306,7 @@
 "Scaling Laws"
 ],
 "duration": "PT3M54S",
-"views": 94,
+"views": 98,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -347,7 +356,7 @@
 "WorldModels"
 ],
 "duration": "PT3M38S",
-"views": 62,
+"views": 65,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -504,7 +513,7 @@
 "Google"
 ],
 "duration": "PT3M42S",
-"views": 132,
+"views": 136,
 "playlists": []
 },
 {
@@ -553,7 +562,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 16,
+"views": 18,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -580,7 +589,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 90,
+"views": 91,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -609,7 +618,7 @@
 "UnrealEngine"
 ],
 "duration": "PT3M46S",
-"views": 51,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -637,7 +646,7 @@
 "self-evolving evaluators"
 ],
 "duration": "PT3M6S",
-"views": 32,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x"
@@ -694,7 +703,7 @@
 "VideoModels"
 ],
 "duration": "PT3M2S",
-"views": 29,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -722,7 +731,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 254,
+"views": 259,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -750,7 +759,7 @@
 "Theoretical Physics"
 ],
 "duration": "PT1M31S",
-"views": 73,
+"views": 69,
 "playlists": [
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -773,7 +782,7 @@
 "Tech News"
 ],
 "duration": "PT3M22S",
-"views": 89,
+"views": 91,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -885,7 +894,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 68,
+"views": 69,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -912,7 +921,7 @@
 "ThreeJS"
 ],
 "duration": "PT3M46S",
-"views": 89,
+"views": 86,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -967,7 +976,7 @@
 "Scaling Laws"
 ],
 "duration": "PT4M8S",
-"views": 69,
+"views": 72,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -996,7 +1005,7 @@
 "Vision-language models"
 ],
 "duration": "PT3M33S",
-"views": 45,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1019,7 +1028,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 49,
+"views": 47,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1076,7 +1085,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 82,
+"views": 98,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
