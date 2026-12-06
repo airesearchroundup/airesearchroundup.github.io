@@ -111,7 +111,7 @@
 "id": "vOnzvnBs5pw",
 "title": "Dec. 6, '26: Sonnet 5.6 Early Testers Praise Visual Coding",
 "published": "2026-12-06T10:09:58Z",
-"description": "What the AI research community is buzzing about today (Dec 06, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Sonnet 5.6 Early Testers Praise Visual Coding\n00:34 - 22.8 MB Loop Adapter Boosts Qwen4-35B Coding\n01:01 - Gemini 4 Krypton and Cobalt Found in Google Extension\n01:20 - DeepMind Audits Math Papers in Lean 4\n01:39 - Google Details Gemini Decisions API Pricing\n01:56 - Antigravity Hits 5M Weekly Users, Resets Quota\n02:14 - Copilot Fusion Tops Coding Agent Index\n02:29 - GPT-6.3 Astra Reportedly Routed in Stealth Testing\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Sonnet 5.6 Early Testers Praise Visual Coding\n• Discussion Thread: https://x.com/Mr_Salio/status/2128921207835599160\n• Also posted by: @RezAIT00, @dummerspast39\n\nStory 2: 22.8 MB Loop Adapter Boosts Qwen4-35B Coding\n• Discussion Thread: https://x.com/jasontitus/status/2129020596189274305\n• Also posted by: @0xBakeer, @QwenAIFans, @coldniko, @rapidmlx\n\nStory 3: Gemini 4 Krypton and Cobalt Found in Google Extension\n• Discussion Thread: https://x.com/testingcatalog/status/2129207672251543903\n• Also posted by: @AI_Screening, @kimmonismus\n\nStory 4: DeepMind Audits Math Papers in Lean 4\n• Discussion Thread: https://x.com/LuminaBench/status/2129244341763785093\n• Paper / Code: https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2501.15767\n• Also posted by: @mmaaz_98\n\nStory 5: Google Details Gemini Decisions API Pricing\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2128941754313269431\n• Paper / Code: https://ai.studio/learn/getting-started-with-gemini-decisions-api\n\nStory 6: Antigravity Hits 5M Weekly Users, Resets Quota\n• Discussion Thread: https://x.com/sundarpichai/status/2129340863381942277\n• Also posted by: @david_zhang_sf, @testingcatalog, @thtbee_\n\nStory 7: Copilot Fusion Tops Coding Agent Index\n• Discussion Thread: https://x.com/satyanadella/status/2128913324612219128\n\nStory 8: GPT-6.3 Astra Reportedly Routed in Stealth Testing\n• Discussion Thread: https://x.com/AiBattle_/status/2129285418357240190\n• Also posted by: @TokenGremlin, @pankajkumar_dev\n\n🔎 HOW WE PICKED:\nWe fetched 558 posts from 414 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-06 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"description": "What the AI research community is buzzing about today (Dec 06, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Sonnet 5.6 Early Testers Praise Visual Coding\n00:34 - 22.8 MB Loop Adapter Boosts Qwen4-35B Coding\n01:01 - Gemini 4 Krypton and Cobalt Found in Google Extension\n01:20 - DeepMind Audits Math Papers in Lean 4\n01:39 - Google Details Gemini Decisions API Pricing\n01:56 - Antigravity Hits 5M Weekly Users, Resets Quota\n02:14 - Copilot Fusion Tops Coding Agent Index\n02:29 - GPT-6.3 Astra Reportedly Routed in Stealth Testing\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Sonnet 5.6 Early Testers Praise Visual Coding\n• Discussion Thread: https://x.com/Mr_Salio/status/2128921207835599160\n• Also posted by: @RezAIT00, @dummerspast39\n\nStory 2: 22.8 MB Loop Adapter Boosts Qwen4-35B Coding\n• Discussion Thread: https://x.com/jasontitus/status/2129020596189274305\n• Also posted by: @0xBakeer, @QwenAIFans, @coldniko, @rapidmlx\n\nStory 3: Gemini 4 Krypton and Cobalt Found in Google Extension\n• Discussion Thread: https://x.com/testingcatalog/status/2129207672251543903\n• Also posted by: @AI_Screening, @kimmonismus\n\nStory 4: DeepMind Audits Math Papers in Lean 4\n• Discussion Thread: https://x.com/LuminaBench/status/2129244341763785093\n• Paper / Code: https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2501.15767\n• Also posted by: @mmaaz_98\n\nStory 5: Google Details Gemini Decisions API Pricing\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2128941754313269431\n• Paper / Code: https://ai.studio/learn/getting-started-with-gemini-decisions-api\n\nStory 6: Antigravity Hits 5M Weekly Users, Resets Quota\n• Discussion Thread: https://x.com/sundarpichai/status/2129340863381942277\n• Also posted by: @david_zhang_sf, @testingcatalog, @thtbee_\n\nStory 7: Copilot Fusion Tops Coding Agent Index\n• Discussion Thread: https://x.com/satyanadella/status/2128913324612219128\n\nStory 8: GPT-6.3 Astra Reportedly Routed in Stealth Testing\n• Discussion Thread: https://x.com/AiBattle_/status/2129285418357240190\n• Also posted by: @TokenGremlin, @pankajkumar_dev\n\n🔎 HOW WE PICKED:\nWe fetched 558 posts from 414 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-06 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/vOnzvnBs5pw/",
 "tags": [
 "AI Research",
 "AI Research Roundup",
@@ -124,7 +124,7 @@
 "Tech News"
 ],
 "duration": "PT2M55S",
-"views": 2,
+"views": 6,
 "playlists": []
 },
 {
@@ -170,7 +170,7 @@
 "Simulation"
 ],
 "duration": "PT3M45S",
-"views": 58,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -198,7 +198,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 21,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -306,7 +306,7 @@
 "Scaling Laws"
 ],
 "duration": "PT3M54S",
-"views": 98,
+"views": 100,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -356,7 +356,7 @@
 "WorldModels"
 ],
 "duration": "PT3M38S",
-"views": 65,
+"views": 68,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -385,7 +385,7 @@
 "Transformers"
 ],
 "duration": "PT3M5S",
-"views": 41,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -413,7 +413,7 @@
 "vision language models"
 ],
 "duration": "PT2M43S",
-"views": 16,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -513,7 +513,7 @@
 "Google"
 ],
 "duration": "PT3M42S",
-"views": 136,
+"views": 138,
 "playlists": []
 },
 {
@@ -589,7 +589,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 91,
+"views": 96,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -731,7 +731,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 259,
+"views": 270,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -809,7 +809,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 63,
+"views": 65,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -948,7 +948,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 75,
+"views": 77,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1085,7 +1085,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 98,
+"views": 112,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1142,7 +1142,7 @@
 "Skill-Venus"
 ],
 "duration": "PT3M18S",
-"views": 29,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
