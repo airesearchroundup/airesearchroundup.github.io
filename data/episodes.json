@@ -111,7 +111,7 @@
 "id": "31zqCE5zp9g",
 "title": "Dec. 7, '26: Early users call Claude Sonnet 5.6 insane",
 "published": "2026-12-07T10:09:37Z",
-"description": "What the AI research community is buzzing about today (Dec 07, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:05 - Sonnet 5.6 Reactions\n00:21 - Browser Image Generation\n00:38 - Loop Adapter for Qwen4\n00:58 - OpenAI Poincaré Vetting\n01:20 - Simplify Vibecoded Projects\n01:37 - LeCun on Coding Agents\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Early users call Claude Sonnet 5.6 insane\n• Discussion Thread: https://x.com/argofowl/status/2129285822667264387\n\nStory 2: Image generation now runs in your browser via WebGPU\n• Discussion Thread: https://x.com/Enzoooai/status/2129596521461236154\n• Paper / Code: https://huggingface.co/spaces/webml-community/bonsai-image-webgpu\n\nStory 3: 22.8MB loop adapter lifts Qwen4-35B-A3B coding by 18 points\n• Discussion Thread: https://x.com/crazyMLguy/status/2129260013302718962\n• Paper / Code: https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B\n\nStory 4: OpenAI's 4D Poincaré disproof faces slow vetting\n• Discussion Thread: https://x.com/KalshiAI/status/2129768198606033255\n\nStory 5: A prompt to make vibecoded projects ruthlessly simpler\n• Discussion Thread: https://x.com/gabriel1/status/2129588890600423774\n\nStory 6: LeCun: coding agents shine because code is easy to verify\n• Discussion Thread: https://x.com/ylecun/status/2129812176093520298\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"description": "What the AI research community is buzzing about today (Dec 07, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:05 - Sonnet 5.6 Reactions\n00:21 - Browser Image Generation\n00:38 - Loop Adapter for Qwen4\n00:58 - OpenAI Poincaré Vetting\n01:20 - Simplify Vibecoded Projects\n01:37 - LeCun on Coding Agents\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Early users call Claude Sonnet 5.6 insane\n• Discussion Thread: https://x.com/argofowl/status/2129285822667264387\n\nStory 2: Image generation now runs in your browser via WebGPU\n• Discussion Thread: https://x.com/Enzoooai/status/2129596521461236154\n• Paper / Code: https://huggingface.co/spaces/webml-community/bonsai-image-webgpu\n\nStory 3: 22.8MB loop adapter lifts Qwen4-35B-A3B coding by 18 points\n• Discussion Thread: https://x.com/crazyMLguy/status/2129260013302718962\n• Paper / Code: https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B\n\nStory 4: OpenAI's 4D Poincaré disproof faces slow vetting\n• Discussion Thread: https://x.com/KalshiAI/status/2129768198606033255\n\nStory 5: A prompt to make vibecoded projects ruthlessly simpler\n• Discussion Thread: https://x.com/gabriel1/status/2129588890600423774\n\nStory 6: LeCun: coding agents shine because code is easy to verify\n• Discussion Thread: https://x.com/ylecun/status/2129812176093520298\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/31zqCE5zp9g/",
 "tags": [
 "AI Research",
 "AI Research Roundup",
@@ -124,7 +124,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 2,
+"views": 9,
 "playlists": []
 },
 {
@@ -177,7 +177,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M9S",
-"views": 9,
+"views": 14,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -199,7 +199,7 @@
 "Tech News"
 ],
 "duration": "PT2M55S",
-"views": 33,
+"views": 35,
 "playlists": []
 },
 {
@@ -381,7 +381,7 @@
 "Scaling Laws"
 ],
 "duration": "PT3M54S",
-"views": 107,
+"views": 108,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -488,7 +488,7 @@
 "vision language models"
 ],
 "duration": "PT2M43S",
-"views": 17,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -588,7 +588,7 @@
 "Google"
 ],
 "duration": "PT3M42S",
-"views": 160,
+"views": 162,
 "playlists": []
 },
 {
@@ -721,7 +721,7 @@
 "self-evolving evaluators"
 ],
 "duration": "PT3M6S",
-"views": 34,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x"
@@ -1160,7 +1160,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 143,
+"views": 146,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
