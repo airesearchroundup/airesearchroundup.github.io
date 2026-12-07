@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "mrJh_97TT2I",
+"title": "CodeV: Taming Video Generation via Agentic Coding",
+"published": "2026-12-07T07:30:52Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'CodeV: Taming Video Generation via Agentic Coding' CodeV is a framework for controllable video generation under complex, compositional constraints such as fine-grained intent, motion dynamics, and scene-state consistency across shots. Instead of relying on implicit text prompts, it uses executable code as a verifiable symbolic bridge, with a team of agents building a spatiotemporal proxy that handles structure. A Generalized Proxy Renderer based on video diffusion then handles photorealistic appearance, using Cross-Granularity Proxy Training and proxy-prompt alignment to generalize across proxies of varying geometric complexity. The authors also introduce CodeVid-Bench, a benchmark with intertwined action, camera, and scene-state constraints, and report that CodeV outperforms open-source models and is comparable to leading closed-source models. Paper URL: https://arxiv.org/abs/2612.07890 #AI #MachineLearning #DeepLearning #VideoGeneration #AgenticCoding #DiffusionModels #ControllableGeneration #CodeVidBench\n\nResources:\n- GitHub: https://github.com/robingg1/CodeV",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "vOnzvnBs5pw",
 "title": "Dec. 6, '26: Sonnet 5.6 Early Testers Praise Visual Coding",
 "published": "2026-12-06T10:09:58Z",
