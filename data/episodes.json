@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 67
+"count": 68
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -112,17 +112,26 @@
 "title": "Dec. 7, '26: Early users call Claude Sonnet 5.6 insane",
 "published": "2026-12-07T10:09:37Z",
 "description": "What the AI research community is buzzing about today (Dec 07, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:05 - Sonnet 5.6 Reactions\n00:21 - Browser Image Generation\n00:38 - Loop Adapter for Qwen4\n00:58 - OpenAI Poincaré Vetting\n01:20 - Simplify Vibecoded Projects\n01:37 - LeCun on Coding Agents\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Early users call Claude Sonnet 5.6 insane\n• Discussion Thread: https://x.com/argofowl/status/2129285822667264387\n\nStory 2: Image generation now runs in your browser via WebGPU\n• Discussion Thread: https://x.com/Enzoooai/status/2129596521461236154\n• Paper / Code: https://huggingface.co/spaces/webml-community/bonsai-image-webgpu\n\nStory 3: 22.8MB loop adapter lifts Qwen4-35B-A3B coding by 18 points\n• Discussion Thread: https://x.com/crazyMLguy/status/2129260013302718962\n• Paper / Code: https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B\n\nStory 4: OpenAI's 4D Poincaré disproof faces slow vetting\n• Discussion Thread: https://x.com/KalshiAI/status/2129768198606033255\n\nStory 5: A prompt to make vibecoded projects ruthlessly simpler\n• Discussion Thread: https://x.com/gabriel1/status/2129588890600423774\n\nStory 6: LeCun: coding agents shine because code is easy to verify\n• Discussion Thread: https://x.com/ylecun/status/2129812176093520298\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT2M2S",
+"views": 2,
+"playlists": []
 },
 {
 "id": "V4J-oZIjXwk",
 "title": "SealKV: 3.44x Decode Throughput at 2-Bit KV Cache",
 "published": "2026-12-07T08:30:41Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference' SealKV targets the key-value cache, which is re-read at every decoding step and grows with each generated token, limiting decoding speed and concurrency. The method brings trellis-coded quantization to a growing cache by coding tokens in sealed blocks, which exposes a per-channel offset that can be subtracted and allows a shorter trellis to be used online. Fused dequantization-attention kernels read the codes directly and reconstruct values in registers. Without calibration, the authors report effectively lossless results at three bits and above, and a 6.6x memory reduction at two bits with a loss of as little as 0.37 points on Qwen3-14B. Integrated into vLLM, it raises peak decode throughput at 64K context to 2.81x that of BF16 at 4 bits and 3.44x at 2 bits. Paper URL: https://arxiv.org/pdf/2612.02036 #AI #MachineLearning #DeepLearning #KVCache #Quantization #LLMInference #vLLM #TrellisCoding",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference' SealKV targets the key-value cache, which is re-read at every decoding step and grows with each generated token, limiting decoding speed and concurrency. The method brings trellis-coded quantization to a growing cache by coding tokens in sealed blocks, which exposes a per-channel offset that can be subtracted and allows a shorter trellis to be used online. Fused dequantization-attention kernels read the codes directly and reconstruct values in registers. Without calibration, the authors report effectively lossless results at three bits and above, and a 6.6x memory reduction at two bits with a loss of as little as 0.37 points on Qwen3-14B. Integrated into vLLM, it raises peak decode throughput at 64K context to 2.81x that of BF16 at 4 bits and 3.44x at 2 bits. Paper URL: https://arxiv.org/pdf/2612.02036 #AI #MachineLearning #DeepLearning #KVCache #Quantization #LLMInference #vLLM #TrellisCoding\n\nEpisode page: https://airesearchroundup.github.io/episodes/V4J-oZIjXwk/",
 "tags": [
 "AI",
 "Decoding throughput",
@@ -140,7 +149,7 @@
 "vLLM"
 ],
 "duration": "PT3M3S",
-"views": 1,
+"views": 5,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -149,7 +158,7 @@
 "id": "mrJh_97TT2I",
 "title": "CodeV: Taming Video Generation via Agentic Coding",
 "published": "2026-12-07T07:30:52Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'CodeV: Taming Video Generation via Agentic Coding' CodeV is a framework for controllable video generation under complex, compositional constraints such as fine-grained intent, motion dynamics, and scene-state consistency across shots. Instead of relying on implicit text prompts, it uses executable code as a verifiable symbolic bridge, with a team of agents building a spatiotemporal proxy that handles structure. A Generalized Proxy Renderer based on video diffusion then handles photorealistic appearance, using Cross-Granularity Proxy Training and proxy-prompt alignment to generalize across proxies of varying geometric complexity. The authors also introduce CodeVid-Bench, a benchmark with intertwined action, camera, and scene-state constraints, and report that CodeV outperforms open-source models and is comparable to leading closed-source models. Paper URL: https://arxiv.org/abs/2612.07890 #AI #MachineLearning #DeepLearning #VideoGeneration #AgenticCoding #DiffusionModels #ControllableGeneration #CodeVidBench\n\nResources:\n- GitHub: https://github.com/robingg1/CodeV",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'CodeV: Taming Video Generation via Agentic Coding' CodeV is a framework for controllable video generation under complex, compositional constraints such as fine-grained intent, motion dynamics, and scene-state consistency across shots. Instead of relying on implicit text prompts, it uses executable code as a verifiable symbolic bridge, with a team of agents building a spatiotemporal proxy that handles structure. A Generalized Proxy Renderer based on video diffusion then handles photorealistic appearance, using Cross-Granularity Proxy Training and proxy-prompt alignment to generalize across proxies of varying geometric complexity. The authors also introduce CodeVid-Bench, a benchmark with intertwined action, camera, and scene-state constraints, and report that CodeV outperforms open-source models and is comparable to leading closed-source models. Paper URL: https://arxiv.org/abs/2612.07890 #AI #MachineLearning #DeepLearning #VideoGeneration #AgenticCoding #DiffusionModels #ControllableGeneration #CodeVidBench\n\nResources:\n- GitHub: https://github.com/robingg1/CodeV\n\nEpisode page: https://airesearchroundup.github.io/episodes/mrJh_97TT2I/",
 "tags": [
 "AI",
 "AgenticCoding",
@@ -168,7 +177,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M9S",
-"views": 1,
+"views": 9,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -318,7 +327,7 @@
 "ViewSynthesis"
 ],
 "duration": "PT3M15S",
-"views": 41,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -422,7 +431,7 @@
 "WorldModels"
 ],
 "duration": "PT3M38S",
-"views": 77,
+"views": 78,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -579,7 +588,7 @@
 "Google"
 ],
 "duration": "PT3M42S",
-"views": 156,
+"views": 160,
 "playlists": []
 },
 {
@@ -797,7 +806,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 316,
+"views": 328,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1151,7 +1160,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 137,
+"views": 143,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
