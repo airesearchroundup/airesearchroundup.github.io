@@ -30,7 +30,7 @@ The publisher includes this README in the public payload. Keep machine-local pat
 
 ### YouTube episode links
 
-The owner authorized [episode_description_links.py](episode_description_links.py) to append one episode URL to videos published on or after December 4, 2026 at 12:28:21 Oslo (11:28:21 UTC). Keep older videos outside the update. Before writing, the sync verifies the live canonical page and matching video embed, then checks the video's identity, channel, visibility and current metadata. The write preserves the existing description and other metadata and requires readback.
+The scheduled sync uses [episode_description_links.py](episode_description_links.py) to append one episode URL to videos published on or after December 4, 2026 at 12:28:21 Oslo (11:28:21 UTC). Before writing, the sync verifies the live canonical page and matching video embed, then checks the video's identity, channel, visibility and current metadata. The write preserves the existing description and other metadata and requires readback.
 
 Check `episode-links` health and `episode_description_links.json` separately from site-sync success. A page still deploying can wait for a later sync. If a write remains `attempting` or its readback is unconfirmed, inspect the current YouTube description and compare it with the intended append before any retry. Keep the receipt until the outcome is reconciled. `EPISODE_LINKS_STOP` pauses description writes in the same state directory.
 
