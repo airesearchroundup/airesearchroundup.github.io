@@ -61,7 +61,7 @@
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL",
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
-"count": 692
+"count": 693
 },
 {
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1863
+"count": 1864
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -112,22 +112,55 @@
 "title": "SealKV: 3.44x Decode Throughput at 2-Bit KV Cache",
 "published": "2026-12-07T08:30:41Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference' SealKV targets the key-value cache, which is re-read at every decoding step and grows with each generated token, limiting decoding speed and concurrency. The method brings trellis-coded quantization to a growing cache by coding tokens in sealed blocks, which exposes a per-channel offset that can be subtracted and allows a shorter trellis to be used online. Fused dequantization-attention kernels read the codes directly and reconstruct values in registers. Without calibration, the authors report effectively lossless results at three bits and above, and a 6.6x memory reduction at two bits with a loss of as little as 0.37 points on Qwen3-14B. Integrated into vLLM, it raises peak decode throughput at 64K context to 2.81x that of BF16 at 4 bits and 3.44x at 2 bits. Paper URL: https://arxiv.org/pdf/2612.02036 #AI #MachineLearning #DeepLearning #KVCache #Quantization #LLMInference #vLLM #TrellisCoding",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"Decoding throughput",
+"DeepLearning",
+"GPU kernels",
+"KV cache",
+"LLM inference",
+"Long context",
+"MachineLearning",
+"Model compression",
+"Podcast",
+"Quantization",
+"Research",
+"Trellis coded quantization",
+"vLLM"
+],
+"duration": "PT3M3S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "mrJh_97TT2I",
 "title": "CodeV: Taming Video Generation via Agentic Coding",
 "published": "2026-12-07T07:30:52Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'CodeV: Taming Video Generation via Agentic Coding' CodeV is a framework for controllable video generation under complex, compositional constraints such as fine-grained intent, motion dynamics, and scene-state consistency across shots. Instead of relying on implicit text prompts, it uses executable code as a verifiable symbolic bridge, with a team of agents building a spatiotemporal proxy that handles structure. A Generalized Proxy Renderer based on video diffusion then handles photorealistic appearance, using Cross-Granularity Proxy Training and proxy-prompt alignment to generalize across proxies of varying geometric complexity. The authors also introduce CodeVid-Bench, a benchmark with intertwined action, camera, and scene-state constraints, and report that CodeV outperforms open-source models and is comparable to leading closed-source models. Paper URL: https://arxiv.org/abs/2612.07890 #AI #MachineLearning #DeepLearning #VideoGeneration #AgenticCoding #DiffusionModels #ControllableGeneration #CodeVidBench\n\nResources:\n- GitHub: https://github.com/robingg1/CodeV",
+"tags": [
+"AI",
+"AgenticCoding",
+"Benchmark",
+"CameraControl",
+"CodeV",
+"ComputerVision",
+"ControllableVideo",
+"DeepLearning",
+"DiffusionModels",
+"LLMAgents",
+"MachineLearning",
+"Podcast",
+"Research",
+"Three.js",
+"VideoGeneration"
+],
+"duration": "PT3M9S",
 "views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "vOnzvnBs5pw",
@@ -146,7 +179,7 @@
 "Tech News"
 ],
 "duration": "PT2M55S",
-"views": 31,
+"views": 33,
 "playlists": []
 },
 {
@@ -166,7 +199,7 @@
 "Tech News"
 ],
 "duration": "PT2M58S",
-"views": 14,
+"views": 15,
 "playlists": []
 },
 {
@@ -192,7 +225,7 @@
 "Simulation"
 ],
 "duration": "PT3M45S",
-"views": 69,
+"views": 70,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -301,7 +334,7 @@
 "SpatialReasoning"
 ],
 "duration": "PT3M3S",
-"views": 21,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -378,7 +411,7 @@
 "WorldModels"
 ],
 "duration": "PT3M38S",
-"views": 76,
+"views": 77,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -535,7 +568,7 @@
 "Google"
 ],
 "duration": "PT3M42S",
-"views": 151,
+"views": 156,
 "playlists": []
 },
 {
@@ -561,7 +594,7 @@
 "Simulation"
 ],
 "duration": "PT3M41S",
-"views": 53,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1107,7 +1140,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 133,
+"views": 137,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
