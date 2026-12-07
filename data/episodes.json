@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "V4J-oZIjXwk",
+"title": "SealKV: 3.44x Decode Throughput at 2-Bit KV Cache",
+"published": "2026-12-07T08:30:41Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference' SealKV targets the key-value cache, which is re-read at every decoding step and grows with each generated token, limiting decoding speed and concurrency. The method brings trellis-coded quantization to a growing cache by coding tokens in sealed blocks, which exposes a per-channel offset that can be subtracted and allows a shorter trellis to be used online. Fused dequantization-attention kernels read the codes directly and reconstruct values in registers. Without calibration, the authors report effectively lossless results at three bits and above, and a 6.6x memory reduction at two bits with a loss of as little as 0.37 points on Qwen3-14B. Integrated into vLLM, it raises peak decode throughput at 64K context to 2.81x that of BF16 at 4 bits and 3.44x at 2 bits. Paper URL: https://arxiv.org/pdf/2612.02036 #AI #MachineLearning #DeepLearning #KVCache #Quantization #LLMInference #vLLM #TrellisCoding",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "mrJh_97TT2I",
 "title": "CodeV: Taming Video Generation via Agentic Coding",
 "published": "2026-12-07T07:30:52Z",
