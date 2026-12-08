@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "3-qFFSiXTuY",
+"title": "ORGWorld: Claude Fable 5.2 Solves 69.6% of Workdays",
+"published": "2026-12-08T01:42:11Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments' ORGWorld is a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, so agents must infer obligations, reprioritize, and coordinate under time constraints. Scoring uses programmatic checks of business outcomes, prohibited actions, and temporal constraints, and a workday counts as solved only when all required responsibilities are completed with no prohibited action. Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4%, while 13 models remain below 20%, revealing a substantial gap to reliable autonomous organizational work. Paper URL: https://arxiv.org/abs/2612.04464 #AI #MachineLearning #DeepLearning #AIAgents #Benchmark #WorkplaceAutomation #LLMAgents #AgentEvaluation\n\nResources:\n- GitHub: https://github.com/SecondAct-AI/ORGWorld",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "31zqCE5zp9g",
 "title": "Dec. 7, '26: Early users call Claude Sonnet 5.6 insane",
 "published": "2026-12-07T10:09:37Z",
