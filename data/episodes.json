@@ -112,17 +112,33 @@
 "title": "Embodied Intelligence Levels: Can Robots Self-Evolve?",
 "published": "2026-12-08T07:33:20Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots' The paper introduces Levels of Embodied Intelligence (LoEI), a six-level framework describing how deployed embodied systems acquire and retain capabilities, from programmed control to improvement of the learning process itself. Its evaluation protocol measures gains on held-out tasks across operating periods, uses a matched control with the update held fixed, and records the human effort involved in practice, resets, and approval. The authors audited public evidence for 24 selected systems and found none met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The roadmap proposes experiments comparing learning in service with further offline training, testing retention of earlier skills, and assessing revised learning procedures on fresh learners. Paper URL: https://arxiv.org/abs/2612.05701 #AI #MachineLearning #DeepLearning #EmbodiedAI #Robotics #ContinualLearning #SelfEvolvingRobots #LifelongLearning\n\nResources:\n- GitHub: https://github.com/Roban-AI/levels-of-embodied-intelligence",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AIResearchRoundup",
+"Benchmarking",
+"ContinualLearning",
+"DeepLearning",
+"EmbodiedAI",
+"Evaluation",
+"LifelongLearning",
+"MachineLearning",
+"Podcast",
+"Research",
+"RobotLearning",
+"Robotics",
+"SelfEvolvingRobots"
+],
+"duration": "PT3M18S",
+"views": 4,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "5IbmaxDeBQA",
 "title": "Vidu S3: Can Video Models Run in Real Time?",
 "published": "2026-12-08T05:39:00Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming' Vidu S3 is a family of three models for character interaction (Avatar), streaming video editing (Editing), and code-driven gaming (Game). Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Avatar generates character videos from speech, text instructions, and visual references, while Editing handles clothing changes, style transfer, background and subject replacement, local editing, and visual effects on incoming streams. In Game, agents write and update game code while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Paper URL: https://arxiv.org/abs/2612.05429 #AI #MachineLearning #DeepLearning #VideoGeneration #RealTimeAI #MixtureOfExperts #VideoEditing #AIGaming\n\nResources:\n- GitHub: https://github.com/shengshu-ai/Vidu-S3\n- Hugging Face model: https://huggingface.co/GensPI/Vidu-S3\n- Hugging Face model 2: https://huggingface.co/ryg81/Vidu-S3\n- Hugging Face model 3: https://huggingface.co/ml-resources/Vidu-S3",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming' Vidu S3 is a family of three models for character interaction (Avatar), streaming video editing (Editing), and code-driven gaming (Game). Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Avatar generates character videos from speech, text instructions, and visual references, while Editing handles clothing changes, style transfer, background and subject replacement, local editing, and visual effects on incoming streams. In Game, agents write and update game code while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Paper URL: https://arxiv.org/abs/2612.05429 #AI #MachineLearning #DeepLearning #VideoGeneration #RealTimeAI #MixtureOfExperts #VideoEditing #AIGaming\n\nResources:\n- GitHub: https://github.com/shengshu-ai/Vidu-S3\n- Hugging Face model: https://huggingface.co/GensPI/Vidu-S3\n- Hugging Face model 2: https://huggingface.co/ryg81/Vidu-S3\n- Hugging Face model 3: https://huggingface.co/ml-resources/Vidu-S3\n\nEpisode page: https://airesearchroundup.github.io/episodes/5IbmaxDeBQA/",
 "tags": [
 "AI",
 "AI Avatar",
@@ -140,7 +156,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 4,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -217,7 +233,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 31,
+"views": 35,
 "playlists": []
 },
 {
@@ -270,7 +286,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M9S",
-"views": 33,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -366,7 +382,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 51,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -681,7 +697,7 @@
 "Google"
 ],
 "duration": "PT3M42S",
-"views": 168,
+"views": 169,
 "playlists": []
 },
 {
@@ -786,7 +802,7 @@
 "UnrealEngine"
 ],
 "duration": "PT3M46S",
-"views": 55,
+"views": 56,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1089,7 +1105,7 @@
 "ThreeJS"
 ],
 "duration": "PT3M46S",
-"views": 87,
+"views": 86,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1253,7 +1269,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 179,
+"views": 184,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
