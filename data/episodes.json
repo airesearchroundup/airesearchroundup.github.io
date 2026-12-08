@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "jbg8JVXCXtQ",
+"title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+"published": "2026-12-08T02:38:45Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems' Many large LLM multi-agent systems rely on a single coordinator that reads every report and gives every order, so its load grows with team size and its failure halts the team. The authors test coordination mechanisms drawn from leaderless animal groups in three test beds with up to 1,024 agents: animal collective decisions, a drone wildfire rescue and an epidemic response. They compare a coordinator with designs that each use one mechanism, and with NatureSwarm, an adaptive organization that adopts such mechanisms by task and follows a coordinator only while it serves the team promptly. Coordinators run by smaller LLMs fell behind as teams grew, and NatureSwarm held up better when radio range was cut or the base went silent. When organizations were allowed to evolve, smaller models dropped the coordinator while a frontier model with 16 drones kept it. Paper URL: https://arxiv.org/pdf/2612.06455 #AI #MachineLearning #DeepLearning #MultiAgentSystems #LLMAgents #SwarmIntelligence #DecentralizedCoordination #BioInspiredAI",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "3-qFFSiXTuY",
 "title": "ORGWorld: Claude Fable 5.2 Solves 69.6% of Workdays",
 "published": "2026-12-08T01:42:11Z",
