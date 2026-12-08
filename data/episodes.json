@@ -31,7 +31,7 @@
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use",
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
-"count": 526
+"count": 527
 },
 {
 "id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1864
+"count": 1865
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -112,22 +112,54 @@
 "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
 "published": "2026-12-08T02:38:45Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems' Many large LLM multi-agent systems rely on a single coordinator that reads every report and gives every order, so its load grows with team size and its failure halts the team. The authors test coordination mechanisms drawn from leaderless animal groups in three test beds with up to 1,024 agents: animal collective decisions, a drone wildfire rescue and an epidemic response. They compare a coordinator with designs that each use one mechanism, and with NatureSwarm, an adaptive organization that adopts such mechanisms by task and follows a coordinator only while it serves the team promptly. Coordinators run by smaller LLMs fell behind as teams grew, and NatureSwarm held up better when radio range was cut or the base went silent. When organizations were allowed to evolve, smaller models dropped the coordinator while a frontier model with 16 drones kept it. Paper URL: https://arxiv.org/pdf/2612.06455 #AI #MachineLearning #DeepLearning #MultiAgentSystems #LLMAgents #SwarmIntelligence #DecentralizedCoordination #BioInspiredAI",
+"tags": [
+"AI",
+"AgentOrchestration",
+"BioInspiredAI",
+"DecentralizedCoordination",
+"DeepLearning",
+"DroneRescue",
+"LLMAgents",
+"MachineLearning",
+"MultiAgentSystems",
+"NatureSwarm",
+"Podcast",
+"Research",
+"Scalability",
+"SwarmIntelligence"
+],
+"duration": "PT3M38S",
 "views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "3-qFFSiXTuY",
 "title": "ORGWorld: Claude Fable 5.2 Solves 69.6% of Workdays",
 "published": "2026-12-08T01:42:11Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments' ORGWorld is a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, so agents must infer obligations, reprioritize, and coordinate under time constraints. Scoring uses programmatic checks of business outcomes, prohibited actions, and temporal constraints, and a workday counts as solved only when all required responsibilities are completed with no prohibited action. Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4%, while 13 models remain below 20%, revealing a substantial gap to reliable autonomous organizational work. Paper URL: https://arxiv.org/abs/2612.04464 #AI #MachineLearning #DeepLearning #AIAgents #Benchmark #WorkplaceAutomation #LLMAgents #AgentEvaluation\n\nResources:\n- GitHub: https://github.com/SecondAct-AI/ORGWorld",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AIAgents",
+"AgentEvaluation",
+"Benchmark",
+"DeepLearning",
+"EnterpriseAI",
+"FrontierModels",
+"LLMAgents",
+"MachineLearning",
+"MultiAgentCoordination",
+"ORGWorld",
+"Podcast",
+"Research",
+"WorkplaceAutomation"
+],
+"duration": "PT3M24S",
+"views": 4,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "31zqCE5zp9g",
@@ -146,7 +178,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 23,
+"views": 28,
 "playlists": []
 },
 {
@@ -171,7 +203,7 @@
 "vLLM"
 ],
 "duration": "PT3M3S",
-"views": 30,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -221,7 +253,7 @@
 "Tech News"
 ],
 "duration": "PT2M55S",
-"views": 37,
+"views": 40,
 "playlists": []
 },
 {
@@ -295,7 +327,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 34,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -510,7 +542,7 @@
 "vision language models"
 ],
 "duration": "PT2M43S",
-"views": 18,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -828,7 +860,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 464,
+"views": 474,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1153,7 +1185,7 @@
 "Vision Transformer"
 ],
 "duration": "PT3M44S",
-"views": 35,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
