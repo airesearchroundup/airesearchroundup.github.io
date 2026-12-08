@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "5IbmaxDeBQA",
+"title": "Vidu S3: Can Video Models Run in Real Time?",
+"published": "2026-12-08T05:39:00Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming' Vidu S3 is a family of three models for character interaction (Avatar), streaming video editing (Editing), and code-driven gaming (Game). Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Avatar generates character videos from speech, text instructions, and visual references, while Editing handles clothing changes, style transfer, background and subject replacement, local editing, and visual effects on incoming streams. In Game, agents write and update game code while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Paper URL: https://arxiv.org/abs/2612.05429 #AI #MachineLearning #DeepLearning #VideoGeneration #RealTimeAI #MixtureOfExperts #VideoEditing #AIGaming\n\nResources:\n- GitHub: https://github.com/shengshu-ai/Vidu-S3\n- Hugging Face model: https://huggingface.co/GensPI/Vidu-S3\n- Hugging Face model 2: https://huggingface.co/ryg81/Vidu-S3\n- Hugging Face model 3: https://huggingface.co/ml-resources/Vidu-S3",
+"views": 2,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "jbg8JVXCXtQ",
 "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
 "published": "2026-12-08T02:38:45Z",
