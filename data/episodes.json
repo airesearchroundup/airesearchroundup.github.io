@@ -108,6 +108,28 @@
 ],
 "episodes": [
 {
+"id": "rPRMlk-bNUU",
+"title": "SimpleFold2: Can Plain Transformers Do Co-folding?",
+"published": "2026-12-08T10:34:49Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'SimpleFold2: Efficient Biomolecular Co-folding with Transformers' The paper asks whether biomolecular co-folding models, which jointly predict the 3D atomic structure of proteins interacting with other proteins, ligands, and nucleic acids, really need AlphaFold-style components such as pair representations, triangle updates, and deep MSA encodings. The authors introduce SimpleFold2, a flow matching model built only from general purpose transformer blocks, with pre-trained protein language models providing the sequence information. The design leaves out triangle updates, template stacks, recycling, and equivariant modules, which avoids the cubic scaling of pair-based designs. The episode covers how this architecture relates to memory use, speed, the size of complexes that can be folded, and test-time scaling. Paper URL: https://arxiv.org/pdf/2612.08478 #AI #MachineLearning #DeepLearning #ProteinFolding #Cofolding #FlowMatching #Transformers #StructuralBiology",
+"views": 2,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
+"id": "h3zOe_i-skk",
+"title": "Dec. 8, '26: Nano Banana 3 Spotted on LMArena and Google Cloud",
+"published": "2026-12-08T10:10:38Z",
+"description": "What the AI research community is buzzing about today (Dec 08, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Nano Banana 3 Spotted\n00:34 - GPT-6.3 Sol Early Access\n01:00 - Cohere Transcribe 2\n01:23 - MiniMax Restricts M4 Access\n01:43 - Feynman-0 Flash\n02:01 - Qwen4-35B on a 12GB GPU\n02:25 - Majorana-1 Compression\n02:41 - NYT on ECC Weakness\n02:57 - FrontierExperiment Benchmark\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Nano Banana 3 Spotted on LMArena and Google Cloud\n• Discussion Thread: https://x.com/lyraxana/status/2130072644246462506\n• Also posted by: @AiBattle_, @testingcatalog\n\nStory 2: GPT-6.3 Sol Early Access Hints at Cheaper Plus Tier\n• Discussion Thread: https://x.com/kimmonismus/status/2130044516593799441\n• Also posted by: @TokenGremlin, @shownotover\n\nStory 3: Cohere Releases Transcribe 2, Top Open ASR Model\n• Discussion Thread: https://x.com/Cohere_Labs/status/2129995593850466657\n• Paper / Code: https://cohere.link/Dx3iV04\n• Also posted by: @simonw, @victormustar, @vllm_project\n\nStory 4: MiniMax Restricts M4 Access, Delays Open Weights\n• Discussion Thread: https://x.com/vince_chow1/status/2129958362255356054\n• Paper / Code: https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head?module=top_story&pgtype=section\n\nStory 5: Feynman-0 Flash Open Model Claims Pareto Frontier\n• Discussion Thread: https://x.com/xdotli/status/2130067430261371068\n\nStory 6: Qwen4-35B Runs 1M Context on a 12GB GPU\n• Discussion Thread: https://x.com/DogukanUrker/status/2129542368403845427\n• Also posted by: @redp314\n\nStory 7: Majorana-1 Squeezes Inkling 2 Mini to 5.5GB\n• Discussion Thread: https://x.com/syzygyeng/status/2130043992213704902\n\nStory 8: NYT: Anthropic and OpenAI Found ECC Weakness\n• Discussion Thread: https://x.com/AndrewCurran_/status/2130207214120169839\n• Also posted by: @LindellYehuda\n\nStory 9: FrontierExperiment: Best Agent Passes Only 28%\n• Discussion Thread: https://x.com/chenru_duan/status/2129923820127686950\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Gemini 4 Carbon Learns From Practice Best, Epoch Finds: https://x.com/EpochAIResearch/status/2130058155665334578\n• California Proposes ASSURE Act for Embedded AI Auditors: https://x.com/_NathanCalvin/status/2130006681752838145\n• Nvidia Counsel's Testimony Contradicts Huang on Megaspeed: https://x.com/hugolowell/status/2130067529922126250\n\n🔎 HOW WE PICKED:\nWe fetched 296 posts from 192 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-08 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "5TLs5AdIf80",
 "title": "Embodied Intelligence Levels: Can Robots Self-Evolve?",
 "published": "2026-12-08T07:33:20Z",
