@@ -7,13 +7,13 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 68
+"count": 69
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
 "title": "Healthcare, Bio & Medical",
 "description": "Auto-curated \"Healthcare, Bio & Medical\" playlist.",
-"count": 59
+"count": 60
 },
 {
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1865
+"count": 1866
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -112,28 +112,53 @@
 "title": "SimpleFold2: Can Plain Transformers Do Co-folding?",
 "published": "2026-12-08T10:34:49Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'SimpleFold2: Efficient Biomolecular Co-folding with Transformers' The paper asks whether biomolecular co-folding models, which jointly predict the 3D atomic structure of proteins interacting with other proteins, ligands, and nucleic acids, really need AlphaFold-style components such as pair representations, triangle updates, and deep MSA encodings. The authors introduce SimpleFold2, a flow matching model built only from general purpose transformer blocks, with pre-trained protein language models providing the sequence information. The design leaves out triangle updates, template stacks, recycling, and equivariant modules, which avoids the cubic scaling of pair-based designs. The episode covers how this architecture relates to memory use, speed, the size of complexes that can be folded, and test-time scaling. Paper URL: https://arxiv.org/pdf/2612.08478 #AI #MachineLearning #DeepLearning #ProteinFolding #Cofolding #FlowMatching #Transformers #StructuralBiology",
+"tags": [
+"AI",
+"AlphaFold",
+"Co-folding",
+"Computational Biology",
+"DeepLearning",
+"Drug Discovery",
+"Flow Matching",
+"MachineLearning",
+"Podcast",
+"Protein Language Models",
+"Protein Structure Prediction",
+"Research",
+"SimpleFold2",
+"Transformers"
+],
+"duration": "PT3M8S",
 "views": 2,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "h3zOe_i-skk",
 "title": "Dec. 8, '26: Nano Banana 3 Spotted on LMArena and Google Cloud",
 "published": "2026-12-08T10:10:38Z",
 "description": "What the AI research community is buzzing about today (Dec 08, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Nano Banana 3 Spotted\n00:34 - GPT-6.3 Sol Early Access\n01:00 - Cohere Transcribe 2\n01:23 - MiniMax Restricts M4 Access\n01:43 - Feynman-0 Flash\n02:01 - Qwen4-35B on a 12GB GPU\n02:25 - Majorana-1 Compression\n02:41 - NYT on ECC Weakness\n02:57 - FrontierExperiment Benchmark\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Nano Banana 3 Spotted on LMArena and Google Cloud\n• Discussion Thread: https://x.com/lyraxana/status/2130072644246462506\n• Also posted by: @AiBattle_, @testingcatalog\n\nStory 2: GPT-6.3 Sol Early Access Hints at Cheaper Plus Tier\n• Discussion Thread: https://x.com/kimmonismus/status/2130044516593799441\n• Also posted by: @TokenGremlin, @shownotover\n\nStory 3: Cohere Releases Transcribe 2, Top Open ASR Model\n• Discussion Thread: https://x.com/Cohere_Labs/status/2129995593850466657\n• Paper / Code: https://cohere.link/Dx3iV04\n• Also posted by: @simonw, @victormustar, @vllm_project\n\nStory 4: MiniMax Restricts M4 Access, Delays Open Weights\n• Discussion Thread: https://x.com/vince_chow1/status/2129958362255356054\n• Paper / Code: https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head?module=top_story&pgtype=section\n\nStory 5: Feynman-0 Flash Open Model Claims Pareto Frontier\n• Discussion Thread: https://x.com/xdotli/status/2130067430261371068\n\nStory 6: Qwen4-35B Runs 1M Context on a 12GB GPU\n• Discussion Thread: https://x.com/DogukanUrker/status/2129542368403845427\n• Also posted by: @redp314\n\nStory 7: Majorana-1 Squeezes Inkling 2 Mini to 5.5GB\n• Discussion Thread: https://x.com/syzygyeng/status/2130043992213704902\n\nStory 8: NYT: Anthropic and OpenAI Found ECC Weakness\n• Discussion Thread: https://x.com/AndrewCurran_/status/2130207214120169839\n• Also posted by: @LindellYehuda\n\nStory 9: FrontierExperiment: Best Agent Passes Only 28%\n• Discussion Thread: https://x.com/chenru_duan/status/2129923820127686950\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Gemini 4 Carbon Learns From Practice Best, Epoch Finds: https://x.com/EpochAIResearch/status/2130058155665334578\n• California Proposes ASSURE Act for Embedded AI Auditors: https://x.com/_NathanCalvin/status/2130006681752838145\n• Nvidia Counsel's Testimony Contradicts Huang on Megaspeed: https://x.com/hugolowell/status/2130067529922126250\n\n🔎 HOW WE PICKED:\nWe fetched 296 posts from 192 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-08 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT3M23S",
+"views": 4,
+"playlists": []
 },
 {
 "id": "5TLs5AdIf80",
 "title": "Embodied Intelligence Levels: Can Robots Self-Evolve?",
 "published": "2026-12-08T07:33:20Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots' The paper introduces Levels of Embodied Intelligence (LoEI), a six-level framework describing how deployed embodied systems acquire and retain capabilities, from programmed control to improvement of the learning process itself. Its evaluation protocol measures gains on held-out tasks across operating periods, uses a matched control with the update held fixed, and records the human effort involved in practice, resets, and approval. The authors audited public evidence for 24 selected systems and found none met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The roadmap proposes experiments comparing learning in service with further offline training, testing retention of earlier skills, and assessing revised learning procedures on fresh learners. Paper URL: https://arxiv.org/abs/2612.05701 #AI #MachineLearning #DeepLearning #EmbodiedAI #Robotics #ContinualLearning #SelfEvolvingRobots #LifelongLearning\n\nResources:\n- GitHub: https://github.com/Roban-AI/levels-of-embodied-intelligence",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots' The paper introduces Levels of Embodied Intelligence (LoEI), a six-level framework describing how deployed embodied systems acquire and retain capabilities, from programmed control to improvement of the learning process itself. Its evaluation protocol measures gains on held-out tasks across operating periods, uses a matched control with the update held fixed, and records the human effort involved in practice, resets, and approval. The authors audited public evidence for 24 selected systems and found none met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The roadmap proposes experiments comparing learning in service with further offline training, testing retention of earlier skills, and assessing revised learning procedures on fresh learners. Paper URL: https://arxiv.org/abs/2612.05701 #AI #MachineLearning #DeepLearning #EmbodiedAI #Robotics #ContinualLearning #SelfEvolvingRobots #LifelongLearning\n\nResources:\n- GitHub: https://github.com/Roban-AI/levels-of-embodied-intelligence\n\nEpisode page: https://airesearchroundup.github.io/episodes/5TLs5AdIf80/",
 "tags": [
 "AI",
 "AIResearchRoundup",
@@ -151,7 +176,7 @@
 "SelfEvolvingRobots"
 ],
 "duration": "PT3M18S",
-"views": 4,
+"views": 5,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -178,7 +203,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 24,
+"views": 64,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -206,7 +231,7 @@
 "SwarmIntelligence"
 ],
 "duration": "PT3M38S",
-"views": 7,
+"views": 13,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -233,7 +258,7 @@
 "WorkplaceAutomation"
 ],
 "duration": "PT3M24S",
-"views": 16,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -255,7 +280,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 35,
+"views": 36,
 "playlists": []
 },
 {
@@ -280,7 +305,7 @@
 "vLLM"
 ],
 "duration": "PT3M3S",
-"views": 36,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -308,7 +333,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M9S",
-"views": 34,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -376,7 +401,7 @@
 "Simulation"
 ],
 "duration": "PT3M45S",
-"views": 77,
+"views": 78,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -404,7 +429,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 52,
+"views": 63,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -431,7 +456,7 @@
 "VariationalFlowMatching"
 ],
 "duration": "PT2M56S",
-"views": 22,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -458,7 +483,7 @@
 "ViewSynthesis"
 ],
 "duration": "PT3M15S",
-"views": 46,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -512,7 +537,7 @@
 "Scaling Laws"
 ],
 "duration": "PT3M54S",
-"views": 108,
+"views": 111,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -562,7 +587,7 @@
 "WorldModels"
 ],
 "duration": "PT3M38S",
-"views": 80,
+"views": 85,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -619,7 +644,7 @@
 "vision language models"
 ],
 "duration": "PT2M43S",
-"views": 20,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -937,7 +962,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 512,
+"views": 543,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1015,7 +1040,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 66,
+"views": 68,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1100,7 +1125,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 70,
+"views": 69,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -1154,7 +1179,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 85,
+"views": 86,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1291,7 +1316,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 184,
+"views": 191,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
