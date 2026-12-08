@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "5TLs5AdIf80",
+"title": "Embodied Intelligence Levels: Can Robots Self-Evolve?",
+"published": "2026-12-08T07:33:20Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots' The paper introduces Levels of Embodied Intelligence (LoEI), a six-level framework describing how deployed embodied systems acquire and retain capabilities, from programmed control to improvement of the learning process itself. Its evaluation protocol measures gains on held-out tasks across operating periods, uses a matched control with the update held fixed, and records the human effort involved in practice, resets, and approval. The authors audited public evidence for 24 selected systems and found none met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The roadmap proposes experiments comparing learning in service with further offline training, testing retention of earlier skills, and assessing revised learning procedures on fresh learners. Paper URL: https://arxiv.org/abs/2612.05701 #AI #MachineLearning #DeepLearning #EmbodiedAI #Robotics #ContinualLearning #SelfEvolvingRobots #LifelongLearning\n\nResources:\n- GitHub: https://github.com/Roban-AI/levels-of-embodied-intelligence",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "5IbmaxDeBQA",
 "title": "Vidu S3: Can Video Models Run in Real Time?",
 "published": "2026-12-08T05:39:00Z",
