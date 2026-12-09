@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "WPQi0J0m5F8",
+"title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a…",
+"published": "2026-12-09T07:37:04Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model' The paper tackles the tension in voice assistants between replying within about a second and needing seconds of reasoning for hard questions. Borrowing from live television, the authors build an anchor that keeps speaking clause by clause while an executive producer role reasons privately, all inside one 27B full-duplex audio-language model on a single GPU. A commitment policy stops the anchor from stating a verdict or number until the reasoning supports it, raising spoken accuracy on Big Bench Audio from 83.1% to 97.6% at 0.34 s of extra delay. Against answering directly, the full structure lifts Big Bench Audio from 52.7% to 97.6%, while the first sound arrives 4.4 s earlier than thinking first. The authors also note costs, including lower instruction following on written formats and little gain on short factual recall. Paper URL: https://arxiv.org/abs/2612.12517 #AI #MachineLearning #DeepLearning #VoiceAssistants #FullDuplex #AudioLanguageModels #SpeechAI #Reasoning\n\nResources:\n- GitHub: https://github.com/adventists-ai/sophon-realtime\n- Hugging Face model: https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B\n- Hugging Face model 2: https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B-4bit\n- Hugging Face model 3: https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B-GGUF",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "qtt7i7dfMmQ",
 "title": "Code-Any-Shape: Can One Pass Generate 3D Programs?",
 "published": "2026-12-09T05:36:11Z",
