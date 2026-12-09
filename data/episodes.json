@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "IuIbfdzEI3A",
+"title": "Self-Distillation: Can Entropy Calibration Stop Collapse?",
+"published": "2026-12-09T23:33:57Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ECOS: Exploration-Calibrated On-Policy Self-Distillation' On-policy self-distillation gives a student model dense token-level supervision on its own trajectories, and reward extrapolation amplifies teacher-student log-probability gaps to make that supervision more discriminative. The authors observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within a few steps as generation entropy drops and outputs become short and degenerate. ECOS estimates how each extrapolated target would change generation entropy, keeps targets whose entropy reduction stays consistent with the teacher, and recalibrates those that would reduce entropy too aggressively. Experiments across fifteen task-scale settings show superior task performance with improved cross-seed stability. Paper URL: https://arxiv.org/abs/2612.09310 #AI #MachineLearning #DeepLearning #SelfDistillation #OnPolicyLearning #EntropyCollapse #LLMTraining\n\nResources:\n- GitHub: https://github.com/AMAP-ML/ECOS",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "2sRFY_IdiA8",
 "title": "OpenAI and Mazda: Astra AI Agents Redesign a Crash Can and Cut Simulated Car Drag",
 "published": "2026-12-09T16:36:49Z",
