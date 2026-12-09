@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 69
+"count": 70
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -31,7 +31,7 @@
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use",
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
-"count": 527
+"count": 528
 },
 {
 "id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2341
+"count": 2342
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,28 +112,53 @@
 "title": "Dec. 9, '26: Google Launches Nano Banana 3 With Layer Editing",
 "published": "2026-12-09T10:11:25Z",
 "description": "What the AI research community is buzzing about today (Dec 09, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Google Nano Banana 3\n00:34 - AISI Kimi K3.1 Pro\n01:00 - Epoch Gemini 4 Carbon\n01:18 - World Labs Atlas\n01:35 - Meta Muse Ember 1.1\n01:57 - OpenAI Codenames in Amp\n02:16 - Vidu S3 Open Source\n02:33 - Microsoft AI Safety Limits\n02:50 - DOJ Nvidia Chip Indictment\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Nano Banana 3 With Layer Editing\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2130348356534739312\n• Paper / Code: https://ai.studio/nanobanana3\n• Also posted by: @FlowbyGoogle, @GeminiApp, @Google, @GoogleAI\n\nStory 2: UK AISI: Open Kimi K3.1 Pro Matches Claude Mythos 5\n• Discussion Thread: https://x.com/AISecurityInst/status/2130331607638872158\n• Also posted by: @GoodfireAI\n\nStory 3: Epoch: Gemini 4 Carbon Learns Most From Practice\n• Discussion Thread: https://x.com/EpochAIResearch/status/2130058155665334578\n\nStory 4: World Labs Details Atlas, Plans Open-Sourcing\n• Discussion Thread: https://x.com/drfeifei/status/2130364010222797031\n\nStory 5: Meta Releases Muse Ember 1.1 at Lower Prices\n• Discussion Thread: https://x.com/AIatMeta/status/2130332900449001661\n• Paper / Code: https://go.meta.me/ember\n• Also posted by: @ArtificialAnlys, @kimmonismus\n\nStory 6: New OpenAI Codenames Found in Amp CLI\n• Discussion Thread: https://x.com/LuminaBench/status/2130266515521847436\n• Also posted by: @Kairovth, @imjustnewatai\n\nStory 7: Vidu S3 Real-Time Video Models Go Open Source\n• Discussion Thread: https://x.com/ViduAI_official/status/2129940341440786600\n• Paper / Code: https://github.com/shengshu-ai/Vidu-S3\n• Also posted by: @Jintao_Zhang_\n\nStory 8: Microsoft Calls for Legal Limits on Dangerous AI\n• Discussion Thread: https://x.com/satyanadella/status/2130308889682063790\n• Paper / Code: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/\n• Also posted by: @IOHK_Charles\n\nStory 9: DOJ Indicts Three Over Nvidia Chip Diversion to China\n• Discussion Thread: https://x.com/TheJusticeDept/status/2130346270585675967\n• Paper / Code: https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china\n• Also posted by: @MeidasTouch, @kylegriffin1\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Codex Helps Trace Serious .NET Vulnerability: https://x.com/OpenAI/status/2130429982266843333\n• MiniMax Open-Sources MFlashKV SSD Cache Engine: https://x.com/kimmonismus/status/2130073870648611023\n• Claude Opus 5.6 Next Demos Show Long Autonomous Builds: https://x.com/Jimosax/status/2130502729143587229\n\n🔎 HOW WE PICKED:\nWe fetched 453 posts from 314 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-09 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT3M20S",
+"views": 2,
+"playlists": []
 },
 {
 "id": "RhtdSZHBMeE",
 "title": "ZGCM-1.5-27B: Testing Benchmark-Guided Post-Training",
 "published": "2026-12-09T09:35:30Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training' The paper studies benchmaxxing, where public benchmarks are used to find capability gaps and then guide post-training on newly built, contamination-screened tasks. The authors post-train ZGCM-1.5-27B from Qwen3.8-27B with an iterative loop that turns model failures into executable tasks and environments, then collects verified trajectories for supervised fine-tuning from teacher distillation, skill-assisted distillation, and skill-assisted self-distillation. Training covers software engineering, terminal operation, and scientific and professional workflows, and the work also reports training speedups and a quantization-aware MXFP4 recipe for cheaper serving. Results span in-distribution and out-of-distribution benchmarks, with gains in many settings and drops in a few. The authors also describe side effects such as over-reasoning, excess tool calls, and brittleness under evaluator updates. Paper URL: https://arxiv.org/abs/2612.09708 #AI #MachineLearning #DeepLearning #PostTraining #Benchmaxxing #Distillation #SupervisedFineTuning #Quantization\n\nResources:\n- GitHub: https://github.com/zgcagi/ZGCM-1.5\n- Hugging Face model: https://huggingface.co/zgcagi/ZGCM-1.5-27B",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"Benchmaxxing",
+"DeepLearning",
+"Distillation",
+"LLMAgents",
+"MachineLearning",
+"OpenModels",
+"Podcast",
+"PostTraining",
+"Quantization",
+"Qwen",
+"Research",
+"SelfDistillation",
+"SupervisedFineTuning"
+],
+"duration": "PT4M",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "WPQi0J0m5F8",
 "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a…",
 "published": "2026-12-09T07:37:04Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model' The paper tackles the tension in voice assistants between replying within about a second and needing seconds of reasoning for hard questions. Borrowing from live television, the authors build an anchor that keeps speaking clause by clause while an executive producer role reasons privately, all inside one 27B full-duplex audio-language model on a single GPU. A commitment policy stops the anchor from stating a verdict or number until the reasoning supports it, raising spoken accuracy on Big Bench Audio from 83.1% to 97.6% at 0.34 s of extra delay. Against answering directly, the full structure lifts Big Bench Audio from 52.7% to 97.6%, while the first sound arrives 4.4 s earlier than thinking first. The authors also note costs, including lower instruction following on written formats and little gain on short factual recall. Paper URL: https://arxiv.org/abs/2612.12517 #AI #MachineLearning #DeepLearning #VoiceAssistants #FullDuplex #AudioLanguageModels #SpeechAI #Reasoning\n\nResources:\n- GitHub: https://github.com/adventists-ai/sophon-realtime\n- Hugging Face model: https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B\n- Hugging Face model 2: https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B-4bit\n- Hugging Face model 3: https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B-GGUF",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model' The paper tackles the tension in voice assistants between replying within about a second and needing seconds of reasoning for hard questions. Borrowing from live television, the authors build an anchor that keeps speaking clause by clause while an executive producer role reasons privately, all inside one 27B full-duplex audio-language model on a single GPU. A commitment policy stops the anchor from stating a verdict or number until the reasoning supports it, raising spoken accuracy on Big Bench Audio from 83.1% to 97.6% at 0.34 s of extra delay. Against answering directly, the full structure lifts Big Bench Audio from 52.7% to 97.6%, while the first sound arrives 4.4 s earlier than thinking first. The authors also note costs, including lower instruction following on written formats and little gain on short factual recall. Paper URL: https://arxiv.org/abs/2612.12517 #AI #MachineLearning #DeepLearning #VoiceAssistants #FullDuplex #AudioLanguageModels #SpeechAI #Reasoning\n\nResources:\n- GitHub: https://github.com/adventists-ai/sophon-realtime\n- Hugging Face model: https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B\n- Hugging Face model 2: https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B-4bit\n- Hugging Face model 3: https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B-GGUF\n\nEpisode page: https://airesearchroundup.github.io/episodes/WPQi0J0m5F8/",
 "tags": [
 "AI",
 "AudioLanguageModels",
@@ -151,7 +176,7 @@
 "VoiceAssistants"
 ],
 "duration": "PT3M29S",
-"views": 3,
+"views": 10,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -160,7 +185,7 @@
 "id": "qtt7i7dfMmQ",
 "title": "Code-Any-Shape: Can One Pass Generate 3D Programs?",
 "published": "2026-12-09T05:36:11Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Code Any Shape: Feedforward 3D Program Generation from a Single Image' Code-Any-Shape is a vision-language model that generates editable, image-aligned 3D programs from a single image in one forward pass, instead of relying on iterative render-and-compare agents. The authors introduce GeoFunc, a unified general-purpose geometry language, and CAS-600K, a corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, along with the CAS-Bench benchmark. The model is trained with supervised fine-tuning and then reinforcement learning with hierarchical execution-grounded rewards. According to the authors, it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200 times lower cost, and reaches state-of-the-art results on CAS-Bench and three external benchmarks. Paper URL: https://arxiv.org/abs/2612.11712 #AI #MachineLearning #DeepLearning #3DGeneration #ProgramSynthesis #VisionLanguageModels #CAD #ReinforcementLearning\n\nResources:\n- GitHub: https://github.com/dyfcalid/code-any-shape\n- Hugging Face model: https://huggingface.co/Dyfcalid/code-any-shape-4b",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Code Any Shape: Feedforward 3D Program Generation from a Single Image' Code-Any-Shape is a vision-language model that generates editable, image-aligned 3D programs from a single image in one forward pass, instead of relying on iterative render-and-compare agents. The authors introduce GeoFunc, a unified general-purpose geometry language, and CAS-600K, a corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, along with the CAS-Bench benchmark. The model is trained with supervised fine-tuning and then reinforcement learning with hierarchical execution-grounded rewards. According to the authors, it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200 times lower cost, and reaches state-of-the-art results on CAS-Bench and three external benchmarks. Paper URL: https://arxiv.org/abs/2612.11712 #AI #MachineLearning #DeepLearning #3DGeneration #ProgramSynthesis #VisionLanguageModels #CAD #ReinforcementLearning\n\nResources:\n- GitHub: https://github.com/dyfcalid/code-any-shape\n- Hugging Face model: https://huggingface.co/Dyfcalid/code-any-shape-4b\n\nEpisode page: https://airesearchroundup.github.io/episodes/qtt7i7dfMmQ/",
 "tags": [
 "3D Generation",
 "AI",
@@ -178,7 +203,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 5,
+"views": 15,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -206,7 +231,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 18,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -233,7 +258,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 17,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -282,7 +307,7 @@
 "Tech News"
 ],
 "duration": "PT3M23S",
-"views": 169,
+"views": 174,
 "playlists": []
 },
 {
@@ -334,7 +359,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 255,
+"views": 279,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -362,7 +387,7 @@
 "SwarmIntelligence"
 ],
 "duration": "PT3M38S",
-"views": 18,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -436,7 +461,7 @@
 "vLLM"
 ],
 "duration": "PT3M3S",
-"views": 51,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -486,7 +511,7 @@
 "Tech News"
 ],
 "duration": "PT2M55S",
-"views": 45,
+"views": 48,
 "playlists": []
 },
 {
@@ -560,7 +585,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 107,
+"views": 109,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -614,7 +639,7 @@
 "ViewSynthesis"
 ],
 "duration": "PT3M15S",
-"views": 47,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -718,7 +743,7 @@
 "WorldModels"
 ],
 "duration": "PT3M38S",
-"views": 91,
+"views": 92,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -802,7 +827,7 @@
 "Surveillance"
 ],
 "duration": "PT3M30S",
-"views": 32,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -830,7 +855,7 @@
 "WeGen2"
 ],
 "duration": "PT3M25S",
-"views": 36,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -951,7 +976,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 103,
+"views": 104,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1093,7 +1118,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 716,
+"views": 739,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
