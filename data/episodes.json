@@ -61,7 +61,7 @@
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL",
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
-"count": 693
+"count": 694
 },
 {
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2337
+"count": 2338
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -129,7 +129,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 4,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -151,7 +151,7 @@
 "Tech News"
 ],
 "duration": "PT3M23S",
-"views": 6,
+"views": 149,
 "playlists": []
 },
 {
@@ -176,7 +176,7 @@
 "SelfEvolvingRobots"
 ],
 "duration": "PT3M18S",
-"views": 10,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -203,7 +203,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 87,
+"views": 218,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -231,7 +231,7 @@
 "SwarmIntelligence"
 ],
 "duration": "PT3M38S",
-"views": 13,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -258,7 +258,7 @@
 "WorkplaceAutomation"
 ],
 "duration": "PT3M24S",
-"views": 30,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -280,7 +280,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 42,
+"views": 56,
 "playlists": []
 },
 {
@@ -305,7 +305,7 @@
 "vLLM"
 ],
 "duration": "PT3M3S",
-"views": 38,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -333,7 +333,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M9S",
-"views": 36,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -355,7 +355,7 @@
 "Tech News"
 ],
 "duration": "PT2M55S",
-"views": 42,
+"views": 45,
 "playlists": []
 },
 {
@@ -375,7 +375,7 @@
 "Tech News"
 ],
 "duration": "PT2M58S",
-"views": 16,
+"views": 17,
 "playlists": []
 },
 {
@@ -401,7 +401,7 @@
 "Simulation"
 ],
 "duration": "PT3M45S",
-"views": 78,
+"views": 79,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -429,7 +429,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 63,
+"views": 99,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -456,7 +456,7 @@
 "VariationalFlowMatching"
 ],
 "duration": "PT2M56S",
-"views": 23,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -537,7 +537,7 @@
 "Scaling Laws"
 ],
 "duration": "PT3M54S",
-"views": 111,
+"views": 115,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -587,7 +587,7 @@
 "WorldModels"
 ],
 "duration": "PT3M38S",
-"views": 87,
+"views": 90,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -644,7 +644,7 @@
 "vision language models"
 ],
 "duration": "PT2M43S",
-"views": 21,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -699,7 +699,7 @@
 "WeGen2"
 ],
 "duration": "PT3M25S",
-"views": 35,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -727,7 +727,7 @@
 "SKY130"
 ],
 "duration": "PT4M1S",
-"views": 44,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -744,7 +744,7 @@
 "Google"
 ],
 "duration": "PT3M42S",
-"views": 169,
+"views": 170,
 "playlists": []
 },
 {
@@ -770,7 +770,7 @@
 "Simulation"
 ],
 "duration": "PT3M41S",
-"views": 56,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -820,7 +820,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 102,
+"views": 103,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -849,7 +849,7 @@
 "UnrealEngine"
 ],
 "duration": "PT3M46S",
-"views": 57,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -877,7 +877,7 @@
 "self-evolving evaluators"
 ],
 "duration": "PT3M6S",
-"views": 35,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x"
@@ -934,7 +934,7 @@
 "VideoModels"
 ],
 "duration": "PT3M2S",
-"views": 27,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -962,7 +962,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 572,
+"views": 673,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1040,7 +1040,7 @@
 "Train-Inference Mismatch"
 ],
 "duration": "PT3M44S",
-"views": 68,
+"views": 69,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1068,7 +1068,7 @@
 "WorldModels"
 ],
 "duration": "PT3M40S",
-"views": 36,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1097,7 +1097,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 77,
+"views": 78,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1125,7 +1125,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 69,
+"views": 70,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -1179,7 +1179,7 @@
 "Research"
 ],
 "duration": "PT3M8S",
-"views": 86,
+"views": 87,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1316,7 +1316,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M39S",
-"views": 196,
+"views": 229,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
