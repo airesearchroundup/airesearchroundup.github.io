@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "umXe9xNijUY",
+"title": "RSI-Exam 1.0: Testing If Agent Gains Hold on Hidden Data",
+"published": "2026-12-09T11:41:10Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research' The paper introduces RSI-Exam 1.0, a benchmark of 80 research tasks across six domains, with 35 public and 45 private tasks contributed by more than 130 domain experts from 50 institutions. Each agent has up to 12 hours to improve a working method using a self-check on visible inputs, and a separate verifier then runs the submitted method once on hidden inputs to test whether the improvement generalizes. Across 19 model-harness systems, the strongest, GPT-6.2 Astra with Codex, reaches a mean score of 48.7 out of 100, leaving substantial room for improvement. Every system scores lower on hidden inputs than on visible ones, with the smallest decrease for the Claude models. Stronger systems still improve many tasks when starting from the strongest available submission, while weaker systems rarely do. Paper URL: https://arxiv.org/abs/2612.12838 #AI #MachineLearning #DeepLearning #LLMAgents #Benchmarks #RecursiveSelfImprovement #AIResearchAgents #Generalization\n\nResources:\n- GitHub: https://github.com/aiming-lab/RSI-Exam",
+"views": 2,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "Za_L4T-A1BQ",
 "title": "Dec. 9, '26: Google Launches Nano Banana 3 With Layer Editing",
 "published": "2026-12-09T10:11:25Z",
