@@ -111,7 +111,7 @@
 "id": "2sRFY_IdiA8",
 "title": "OpenAI and Mazda: Astra AI Agents Redesign a Crash Can and Cut Simulated Car Drag",
 "published": "2026-12-09T16:36:49Z",
-"description": "OpenAI worked with Mazda's crash safety and aerodynamics teams so its Astra agent could run real engineering software and simulations on its own. We cover the crash can redesign, a nose-panel win that raised whole-car drag, agent teams on a Mazda CX-5, and fast predictive models with their limits. All results are simulation figures reported by OpenAI.\n\nChapters\n00:00 Mazda and OpenAI are rethinking automotive design with Astra\n00:29 Nose panel optimization\n01:00 CX-5 airflow with design edits\n01:25 Surrogate-powered design search\n02:00 Key takeaways\n\nSource: How Mazda and OpenAI are rethinking automotive design with Astra (OpenAI)\nhttps://openai.com/index/mazda-openai-automotive-design-astra/\n\nNarrated by Alex, an AI presenter.",
+"description": "OpenAI worked with Mazda's crash safety and aerodynamics teams so its Astra agent could run real engineering software and simulations on its own. We cover the crash can redesign, a nose-panel win that raised whole-car drag, agent teams on a Mazda CX-5, and fast predictive models with their limits. All results are simulation figures reported by OpenAI.\n\nChapters\n00:00 Mazda and OpenAI are rethinking automotive design with Astra\n00:29 Nose panel optimization\n01:00 CX-5 airflow with design edits\n01:25 Surrogate-powered design search\n02:00 Key takeaways\n\nSource: How Mazda and OpenAI are rethinking automotive design with Astra (OpenAI)\nhttps://openai.com/index/mazda-openai-automotive-design-astra/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/2sRFY_IdiA8/",
 "tags": [
 "AI Research Roundup",
 "AI research",
@@ -119,7 +119,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 0,
+"views": 4,
 "playlists": []
 },
 {
@@ -144,7 +144,7 @@
 "Research"
 ],
 "duration": "PT3M40S",
-"views": 19,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -166,7 +166,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 6,
+"views": 10,
 "playlists": []
 },
 {
@@ -191,7 +191,7 @@
 "SupervisedFineTuning"
 ],
 "duration": "PT4M",
-"views": 8,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -218,7 +218,7 @@
 "VoiceAssistants"
 ],
 "duration": "PT3M29S",
-"views": 34,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -245,7 +245,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 38,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -273,7 +273,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 34,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -300,7 +300,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 31,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -327,7 +327,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 35,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -349,7 +349,7 @@
 "Tech News"
 ],
 "duration": "PT3M23S",
-"views": 176,
+"views": 179,
 "playlists": []
 },
 {
@@ -401,7 +401,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 308,
+"views": 321,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -478,7 +478,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 64,
+"views": 68,
 "playlists": []
 },
 {
@@ -503,7 +503,7 @@
 "vLLM"
 ],
 "duration": "PT3M3S",
-"views": 56,
+"views": 59,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -531,7 +531,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M9S",
-"views": 37,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -627,7 +627,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 116,
+"views": 119,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -681,7 +681,7 @@
 "ViewSynthesis"
 ],
 "duration": "PT3M15S",
-"views": 48,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -758,7 +758,7 @@
 "Tech News"
 ],
 "duration": "PT3M18S",
-"views": 25,
+"views": 26,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -869,7 +869,7 @@
 "Surveillance"
 ],
 "duration": "PT3M30S",
-"views": 34,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -925,7 +925,7 @@
 "SKY130"
 ],
 "duration": "PT4M1S",
-"views": 46,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -1047,7 +1047,7 @@
 "UnrealEngine"
 ],
 "duration": "PT3M46S",
-"views": 60,
+"views": 61,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1104,7 +1104,7 @@
 "Tool Use"
 ],
 "duration": "PT3M44S",
-"views": 32,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1132,7 +1132,7 @@
 "VideoModels"
 ],
 "duration": "PT3M2S",
-"views": 28,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1160,7 +1160,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 771,
+"views": 783,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
