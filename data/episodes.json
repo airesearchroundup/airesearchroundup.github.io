@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 881
+"count": 882
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2338
+"count": 2339
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -111,7 +111,7 @@
 "id": "vVO1D7EhDq0",
 "title": "On-Policy RL: Can We Trace Behavior to Training Events?",
 "published": "2026-12-09T02:34:49Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'On-Policy Counterfactual Influence' The paper tackles how to attribute a trained policy's behavior to individual training events when training is on-policy, as in reinforcement learning for language models. In this setting, a training event changes the policy update, which changes future action samples and later updates, a cascade that standard influence functions do not account for. The authors derive an influence measure that captures this policy-data interaction, stays tractable for practical setups such as LM finetuning with optimizers like AdamW, and costs scale linearly in the number of training events. Experiments show it predicts the true effect of ablating specific RL events where traditional methods fail, and it identifies helpful and harmful events, enabling performance gains through influence-weighted retraining. Paper URL: https://arxiv.org/pdf/2612.10058 #AI #MachineLearning #DeepLearning #ReinforcementLearning #InfluenceFunctions #OnPolicyLearning #LanguageModels #DataAttribution",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'On-Policy Counterfactual Influence' The paper tackles how to attribute a trained policy's behavior to individual training events when training is on-policy, as in reinforcement learning for language models. In this setting, a training event changes the policy update, which changes future action samples and later updates, a cascade that standard influence functions do not account for. The authors derive an influence measure that captures this policy-data interaction, stays tractable for practical setups such as LM finetuning with optimizers like AdamW, and costs scale linearly in the number of training events. Experiments show it predicts the true effect of ablating specific RL events where traditional methods fail, and it identifies helpful and harmful events, enabling performance gains through influence-weighted retraining. Paper URL: https://arxiv.org/pdf/2612.10058 #AI #MachineLearning #DeepLearning #ReinforcementLearning #InfluenceFunctions #OnPolicyLearning #LanguageModels #DataAttribution\n\nEpisode page: https://airesearchroundup.github.io/episodes/vVO1D7EhDq0/",
 "tags": [
 "AI",
 "AdamW",
@@ -130,7 +130,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 1,
+"views": 2,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -139,7 +139,7 @@
 "id": "HH_cAgyJZ6Y",
 "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
 "published": "2026-12-09T01:34:37Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'LoopMax: Aggressive Speculative Decoding for Looped Transformers' Looped Transformers reuse a shared stack of blocks across recurrent depths to get strong performance with few parameters, but this recurrence makes decoding slow. LoopMax is a speculative decoding framework that builds a drafter from the target model's own pretrained weights and final-loop prefix KV cache, drafting multiple tokens in parallel at shallow depth. It also introduces speculative verification across recurrent depths, so the drafter can propose several blocks for a single full-depth verification pass, which raises the mean acceptance length. Across three looped transformers and seven benchmarks, the authors report a 9.9x average speedup over autoregressive decoding, with a mean acceptance length above 16 tokens. Paper URL: https://arxiv.org/abs/2612.11533 #AI #MachineLearning #DeepLearning #SpeculativeDecoding #LoopedTransformers #LLMInference #Ouro #Huginn\n\nResources:\n- GitHub: https://github.com/haiquanlu/LoopMax",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'LoopMax: Aggressive Speculative Decoding for Looped Transformers' Looped Transformers reuse a shared stack of blocks across recurrent depths to get strong performance with few parameters, but this recurrence makes decoding slow. LoopMax is a speculative decoding framework that builds a drafter from the target model's own pretrained weights and final-loop prefix KV cache, drafting multiple tokens in parallel at shallow depth. It also introduces speculative verification across recurrent depths, so the drafter can propose several blocks for a single full-depth verification pass, which raises the mean acceptance length. Across three looped transformers and seven benchmarks, the authors report a 9.9x average speedup over autoregressive decoding, with a mean acceptance length above 16 tokens. Paper URL: https://arxiv.org/abs/2612.11533 #AI #MachineLearning #DeepLearning #SpeculativeDecoding #LoopedTransformers #LLMInference #Ouro #Huginn\n\nResources:\n- GitHub: https://github.com/haiquanlu/LoopMax\n\nEpisode page: https://airesearchroundup.github.io/episodes/HH_cAgyJZ6Y/",
 "tags": [
 "AI",
 "DecodingLatency",
@@ -157,7 +157,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 3,
+"views": 5,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -184,7 +184,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 25,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -206,7 +206,7 @@
 "Tech News"
 ],
 "duration": "PT3M23S",
-"views": 156,
+"views": 167,
 "playlists": []
 },
 {
@@ -258,7 +258,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 219,
+"views": 245,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -360,7 +360,7 @@
 "vLLM"
 ],
 "duration": "PT3M3S",
-"views": 45,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -825,7 +825,7 @@
 "Simulation"
 ],
 "duration": "PT3M41S",
-"views": 58,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -904,7 +904,7 @@
 "UnrealEngine"
 ],
 "duration": "PT3M46S",
-"views": 58,
+"views": 59,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1017,7 +1017,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 689,
+"views": 692,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1180,7 +1180,7 @@
 "SHA-512"
 ],
 "duration": "PT3M19S",
-"views": 69,
+"views": 70,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -1314,7 +1314,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 45,
+"views": 46,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
