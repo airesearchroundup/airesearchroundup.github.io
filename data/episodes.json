@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "vVO1D7EhDq0",
+"title": "On-Policy RL: Can We Trace Behavior to Training Events?",
+"published": "2026-12-09T02:34:49Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'On-Policy Counterfactual Influence' The paper tackles how to attribute a trained policy's behavior to individual training events when training is on-policy, as in reinforcement learning for language models. In this setting, a training event changes the policy update, which changes future action samples and later updates, a cascade that standard influence functions do not account for. The authors derive an influence measure that captures this policy-data interaction, stays tractable for practical setups such as LM finetuning with optimizers like AdamW, and costs scale linearly in the number of training events. Experiments show it predicts the true effect of ablating specific RL events where traditional methods fail, and it identifies helpful and harmful events, enabling performance gains through influence-weighted retraining. Paper URL: https://arxiv.org/pdf/2612.10058 #AI #MachineLearning #DeepLearning #ReinforcementLearning #InfluenceFunctions #OnPolicyLearning #LanguageModels #DataAttribution",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "HH_cAgyJZ6Y",
 "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
 "published": "2026-12-09T01:34:37Z",
