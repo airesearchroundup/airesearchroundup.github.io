@@ -111,7 +111,7 @@
 "id": "umXe9xNijUY",
 "title": "RSI-Exam 1.0: Testing If Agent Gains Hold on Hidden Data",
 "published": "2026-12-09T11:41:10Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research' The paper introduces RSI-Exam 1.0, a benchmark of 80 research tasks across six domains, with 35 public and 45 private tasks contributed by more than 130 domain experts from 50 institutions. Each agent has up to 12 hours to improve a working method using a self-check on visible inputs, and a separate verifier then runs the submitted method once on hidden inputs to test whether the improvement generalizes. Across 19 model-harness systems, the strongest, GPT-6.2 Astra with Codex, reaches a mean score of 48.7 out of 100, leaving substantial room for improvement. Every system scores lower on hidden inputs than on visible ones, with the smallest decrease for the Claude models. Stronger systems still improve many tasks when starting from the strongest available submission, while weaker systems rarely do. Paper URL: https://arxiv.org/abs/2612.12838 #AI #MachineLearning #DeepLearning #LLMAgents #Benchmarks #RecursiveSelfImprovement #AIResearchAgents #Generalization\n\nResources:\n- GitHub: https://github.com/aiming-lab/RSI-Exam",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research' The paper introduces RSI-Exam 1.0, a benchmark of 80 research tasks across six domains, with 35 public and 45 private tasks contributed by more than 130 domain experts from 50 institutions. Each agent has up to 12 hours to improve a working method using a self-check on visible inputs, and a separate verifier then runs the submitted method once on hidden inputs to test whether the improvement generalizes. Across 19 model-harness systems, the strongest, GPT-6.2 Astra with Codex, reaches a mean score of 48.7 out of 100, leaving substantial room for improvement. Every system scores lower on hidden inputs than on visible ones, with the smallest decrease for the Claude models. Stronger systems still improve many tasks when starting from the strongest available submission, while weaker systems rarely do. Paper URL: https://arxiv.org/abs/2612.12838 #AI #MachineLearning #DeepLearning #LLMAgents #Benchmarks #RecursiveSelfImprovement #AIResearchAgents #Generalization\n\nResources:\n- GitHub: https://github.com/aiming-lab/RSI-Exam\n\nEpisode page: https://airesearchroundup.github.io/episodes/umXe9xNijUY/",
 "tags": [
 "AI",
 "AI research agents",
@@ -129,7 +129,7 @@
 "Research"
 ],
 "duration": "PT3M40S",
-"views": 2,
+"views": 5,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -151,7 +151,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 2,
+"views": 6,
 "playlists": []
 },
 {
@@ -176,7 +176,7 @@
 "SupervisedFineTuning"
 ],
 "duration": "PT4M",
-"views": 4,
+"views": 8,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -203,7 +203,7 @@
 "VoiceAssistants"
 ],
 "duration": "PT3M29S",
-"views": 10,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -258,7 +258,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 27,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -334,7 +334,7 @@
 "Tech News"
 ],
 "duration": "PT3M23S",
-"views": 174,
+"views": 176,
 "playlists": []
 },
 {
@@ -463,7 +463,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 61,
+"views": 64,
 "playlists": []
 },
 {
@@ -488,7 +488,7 @@
 "vLLM"
 ],
 "duration": "PT3M3S",
-"views": 53,
+"views": 56,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -612,7 +612,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 109,
+"views": 116,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -770,7 +770,7 @@
 "WorldModels"
 ],
 "duration": "PT3M38S",
-"views": 92,
+"views": 93,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1032,7 +1032,7 @@
 "UnrealEngine"
 ],
 "duration": "PT3M46S",
-"views": 59,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1145,7 +1145,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 750,
+"views": 766,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
