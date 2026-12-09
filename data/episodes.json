@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "HH_cAgyJZ6Y",
+"title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+"published": "2026-12-09T01:34:37Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'LoopMax: Aggressive Speculative Decoding for Looped Transformers' Looped Transformers reuse a shared stack of blocks across recurrent depths to get strong performance with few parameters, but this recurrence makes decoding slow. LoopMax is a speculative decoding framework that builds a drafter from the target model's own pretrained weights and final-loop prefix KV cache, drafting multiple tokens in parallel at shallow depth. It also introduces speculative verification across recurrent depths, so the drafter can propose several blocks for a single full-depth verification pass, which raises the mean acceptance length. Across three looped transformers and seven benchmarks, the authors report a 9.9x average speedup over autoregressive decoding, with a mean acceptance length above 16 tokens. Paper URL: https://arxiv.org/abs/2612.11533 #AI #MachineLearning #DeepLearning #SpeculativeDecoding #LoopedTransformers #LLMInference #Ouro #Huginn\n\nResources:\n- GitHub: https://github.com/haiquanlu/LoopMax",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "rPRMlk-bNUU",
 "title": "SimpleFold2: Can Plain Transformers Do Co-folding?",
 "published": "2026-12-08T10:34:49Z",
