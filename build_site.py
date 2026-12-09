@@ -211,6 +211,7 @@ class Site:
 <meta property="og:type" content="{og_type}"><meta property="og:image" content="{og_img}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="{E(name)}" href="{self.abs('/feed.xml')}">
+<link rel="icon" href="{self.url('/favicon.ico')}" sizes="any">
 <link rel="icon" href="{self.url('/assets/favicon.svg')}" type="image/svg+xml">
 <link rel="stylesheet" href="{self.url('/assets/style.css')}?v={self.style_version}">{ld}</head>
 <body><header class="top"><div class="wrap"><a class="brand" href="{self.url('/')}">{LOGO}<span>{E(name)}</span></a>
@@ -361,13 +362,18 @@ class Site:
         self.write(e["path"], self.page(e["path"], e["title"], desc, body, index=e["indexable"], lastmod=e["published"],
                                         jsonld=[video_ld, crumb_ld], og_image=f"https://i.ytimg.com/vi/{e['id']}/maxresdefault.jpg", og_type="video.other"))
 
-    def build_listing(self, base, title, intro_html, eps, description, index_first=True, hue=222, top_html=""):
+    def link_list(self, eps):
+        # plain text links: lets crawlers reach indexable episodes without noindex pagination
+        return '<ul class="topics-list ep-links">' + "".join(
+            f'<li><a href="{self.url(e["path"])}">{E(e["title"])}</a></li>' for e in eps) + "</ul>"
+
+    def build_listing(self, base, title, intro_html, eps, description, index_first=True, hue=222, top_html="", bottom_html=""):
         pages = max(1, -(-len(eps) // PER_PAGE))
         for page in range(1, pages + 1):
             path = base if page == 1 else f"{base}page/{page}/"
             chunk = eps[(page - 1) * PER_PAGE: page * PER_PAGE]
             body = (f'<section class="banner" style="--h:{hue}"><h1>{E(title)}</h1>{intro_html if page == 1 else ""}</section>'
-                    f"{top_html if page == 1 else ''}{self.cards(chunk)}{self.pager(base, page, pages)}")
+                    f"{top_html if page == 1 else ''}{self.cards(chunk)}{self.pager(base, page, pages)}{bottom_html if page == 1 else ''}")
             self.write(path, self.page(path, title if page == 1 else f"{title} (page {page})", description, body,
                                        index=index_first and page == 1, lastmod=eps[0]["published"] if eps else None))
 
@@ -377,6 +383,8 @@ class Site:
         (self.out / "assets").mkdir(parents=True)
         for f in (HERE / "assets").iterdir():
             shutil.copy2(f, self.out / "assets" / f.name)
+        if (HERE / "assets" / "favicon.ico").is_file():  # browsers and crawlers request /favicon.ico at the root
+            shutil.copy2(HERE / "assets" / "favicon.ico", self.out / "favicon.ico")
         name = self.cfg["site_name"]
         idx_in_topic = {(pid, e["id"]): i for pid, lst in self.by_playlist.items() for i, e in enumerate(lst)}
         for e in self.episodes:
@@ -395,7 +403,10 @@ class Site:
                 top_html = '<h2 class="sec">Most watched</h2>' + self.cards(top) + '<h2 class="sec">All episodes, newest first</h2>'
             else:
                 top_html = ""
-            self.build_listing(f"/topics/{p['slug']}/", p["title"], intro, eps, top_html=top_html, description=
+            shown = {x["id"] for x in eps[:PER_PAGE]} | ({x["id"] for x in top} if top_html else set())
+            rest = [x for x in eps if x["indexable"] and x["id"] not in shown]
+            bottom_html = (f'<h2 class="sec">More {E(p["title"])} episodes</h2>' + self.link_list(rest)) if rest else ""
+            self.build_listing(f"/topics/{p['slug']}/", p["title"], intro, eps, top_html=top_html, bottom_html=bottom_html, description=
                                p.get("description") or f"{p['title']}: AI research paper explainers from {name}.", hue=p["hue"])
         self.write("/topics/", self.page("/topics/", "Topics", f"Browse {name} episodes by research topic.",
                                          f'<section class="banner"><h1>Topics</h1><p class="lead">Every episode, grouped by research area and by where the paper was trending.</p></section>{self.topic_tiles()}'))
@@ -409,8 +420,15 @@ class Site:
             self.build_listing(f"/archive/{m}/", f"Episodes from {label}", "", months[m],
                                f"All {name} episodes published in {label}.", index_first=False)
             month_items.append(f'<li><a href="{self.url("/archive/" + m + "/")}">{label}</a> <span class="muted">{len(months[m])}</span></li>')
+        listed = []
+        for m in sorted(months, reverse=True):
+            idx = [x for x in months[m] if x["indexable"]]
+            if idx:
+                label = dt.datetime.strptime(m, "%Y-%m").strftime("%B %Y")
+                listed.append(f'<h3>{label}</h3>' + self.link_list(idx))
         self.write("/archive/", self.page("/archive/", "Archive", f"Every {name} episode by month.",
-                                          f'<h1>Archive</h1><p>{len(self.episodes)} episodes.</p><ul class="topics-list">{"".join(month_items)}</ul>'))
+                                          f'<h1>Archive</h1><p>{len(self.episodes)} episodes.</p><ul class="topics-list">{"".join(month_items)}</ul>'
+                                          + (f'<h2 class="sec">Episode pages</h2>{"".join(listed)}' if listed else "")))
         # home
         org_ld = {"@context": "https://schema.org", "@type": "Organization", "name": name, "url": self.abs("/"),
                   "logo": self.abs("/assets/og.png"), "sameAs": [self.channel_url] + self.cfg.get("same_as", [])}
