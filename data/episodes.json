@@ -112,17 +112,33 @@
 "title": "RSI-Exam 1.0: Testing If Agent Gains Hold on Hidden Data",
 "published": "2026-12-09T11:41:10Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research' The paper introduces RSI-Exam 1.0, a benchmark of 80 research tasks across six domains, with 35 public and 45 private tasks contributed by more than 130 domain experts from 50 institutions. Each agent has up to 12 hours to improve a working method using a self-check on visible inputs, and a separate verifier then runs the submitted method once on hidden inputs to test whether the improvement generalizes. Across 19 model-harness systems, the strongest, GPT-6.2 Astra with Codex, reaches a mean score of 48.7 out of 100, leaving substantial room for improvement. Every system scores lower on hidden inputs than on visible ones, with the smallest decrease for the Claude models. Stronger systems still improve many tasks when starting from the strongest available submission, while weaker systems rarely do. Paper URL: https://arxiv.org/abs/2612.12838 #AI #MachineLearning #DeepLearning #LLMAgents #Benchmarks #RecursiveSelfImprovement #AIResearchAgents #Generalization\n\nResources:\n- GitHub: https://github.com/aiming-lab/RSI-Exam",
+"tags": [
+"AI",
+"AI research agents",
+"Agent evaluation",
+"Benchmarks",
+"Codex",
+"DeepLearning",
+"Generalization",
+"Hidden data evaluation",
+"LLM agents",
+"MachineLearning",
+"Podcast",
+"RSI-Exam",
+"Recursive self-improvement",
+"Research"
+],
+"duration": "PT3M40S",
 "views": 2,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "Za_L4T-A1BQ",
 "title": "Dec. 9, '26: Google Launches Nano Banana 3 With Layer Editing",
 "published": "2026-12-09T10:11:25Z",
-"description": "What the AI research community is buzzing about today (Dec 09, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Google Nano Banana 3\n00:34 - AISI Kimi K3.1 Pro\n01:00 - Epoch Gemini 4 Carbon\n01:18 - World Labs Atlas\n01:35 - Meta Muse Ember 1.1\n01:57 - OpenAI Codenames in Amp\n02:16 - Vidu S3 Open Source\n02:33 - Microsoft AI Safety Limits\n02:50 - DOJ Nvidia Chip Indictment\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Nano Banana 3 With Layer Editing\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2130348356534739312\n• Paper / Code: https://ai.studio/nanobanana3\n• Also posted by: @FlowbyGoogle, @GeminiApp, @Google, @GoogleAI\n\nStory 2: UK AISI: Open Kimi K3.1 Pro Matches Claude Mythos 5\n• Discussion Thread: https://x.com/AISecurityInst/status/2130331607638872158\n• Also posted by: @GoodfireAI\n\nStory 3: Epoch: Gemini 4 Carbon Learns Most From Practice\n• Discussion Thread: https://x.com/EpochAIResearch/status/2130058155665334578\n\nStory 4: World Labs Details Atlas, Plans Open-Sourcing\n• Discussion Thread: https://x.com/drfeifei/status/2130364010222797031\n\nStory 5: Meta Releases Muse Ember 1.1 at Lower Prices\n• Discussion Thread: https://x.com/AIatMeta/status/2130332900449001661\n• Paper / Code: https://go.meta.me/ember\n• Also posted by: @ArtificialAnlys, @kimmonismus\n\nStory 6: New OpenAI Codenames Found in Amp CLI\n• Discussion Thread: https://x.com/LuminaBench/status/2130266515521847436\n• Also posted by: @Kairovth, @imjustnewatai\n\nStory 7: Vidu S3 Real-Time Video Models Go Open Source\n• Discussion Thread: https://x.com/ViduAI_official/status/2129940341440786600\n• Paper / Code: https://github.com/shengshu-ai/Vidu-S3\n• Also posted by: @Jintao_Zhang_\n\nStory 8: Microsoft Calls for Legal Limits on Dangerous AI\n• Discussion Thread: https://x.com/satyanadella/status/2130308889682063790\n• Paper / Code: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/\n• Also posted by: @IOHK_Charles\n\nStory 9: DOJ Indicts Three Over Nvidia Chip Diversion to China\n• Discussion Thread: https://x.com/TheJusticeDept/status/2130346270585675967\n• Paper / Code: https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china\n• Also posted by: @MeidasTouch, @kylegriffin1\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Codex Helps Trace Serious .NET Vulnerability: https://x.com/OpenAI/status/2130429982266843333\n• MiniMax Open-Sources MFlashKV SSD Cache Engine: https://x.com/kimmonismus/status/2130073870648611023\n• Claude Opus 5.6 Next Demos Show Long Autonomous Builds: https://x.com/Jimosax/status/2130502729143587229\n\n🔎 HOW WE PICKED:\nWe fetched 453 posts from 314 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-09 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"description": "What the AI research community is buzzing about today (Dec 09, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Google Nano Banana 3\n00:34 - AISI Kimi K3.1 Pro\n01:00 - Epoch Gemini 4 Carbon\n01:18 - World Labs Atlas\n01:35 - Meta Muse Ember 1.1\n01:57 - OpenAI Codenames in Amp\n02:16 - Vidu S3 Open Source\n02:33 - Microsoft AI Safety Limits\n02:50 - DOJ Nvidia Chip Indictment\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Nano Banana 3 With Layer Editing\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2130348356534739312\n• Paper / Code: https://ai.studio/nanobanana3\n• Also posted by: @FlowbyGoogle, @GeminiApp, @Google, @GoogleAI\n\nStory 2: UK AISI: Open Kimi K3.1 Pro Matches Claude Mythos 5\n• Discussion Thread: https://x.com/AISecurityInst/status/2130331607638872158\n• Also posted by: @GoodfireAI\n\nStory 3: Epoch: Gemini 4 Carbon Learns Most From Practice\n• Discussion Thread: https://x.com/EpochAIResearch/status/2130058155665334578\n\nStory 4: World Labs Details Atlas, Plans Open-Sourcing\n• Discussion Thread: https://x.com/drfeifei/status/2130364010222797031\n\nStory 5: Meta Releases Muse Ember 1.1 at Lower Prices\n• Discussion Thread: https://x.com/AIatMeta/status/2130332900449001661\n• Paper / Code: https://go.meta.me/ember\n• Also posted by: @ArtificialAnlys, @kimmonismus\n\nStory 6: New OpenAI Codenames Found in Amp CLI\n• Discussion Thread: https://x.com/LuminaBench/status/2130266515521847436\n• Also posted by: @Kairovth, @imjustnewatai\n\nStory 7: Vidu S3 Real-Time Video Models Go Open Source\n• Discussion Thread: https://x.com/ViduAI_official/status/2129940341440786600\n• Paper / Code: https://github.com/shengshu-ai/Vidu-S3\n• Also posted by: @Jintao_Zhang_\n\nStory 8: Microsoft Calls for Legal Limits on Dangerous AI\n• Discussion Thread: https://x.com/satyanadella/status/2130308889682063790\n• Paper / Code: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/\n• Also posted by: @IOHK_Charles\n\nStory 9: DOJ Indicts Three Over Nvidia Chip Diversion to China\n• Discussion Thread: https://x.com/TheJusticeDept/status/2130346270585675967\n• Paper / Code: https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china\n• Also posted by: @MeidasTouch, @kylegriffin1\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Codex Helps Trace Serious .NET Vulnerability: https://x.com/OpenAI/status/2130429982266843333\n• MiniMax Open-Sources MFlashKV SSD Cache Engine: https://x.com/kimmonismus/status/2130073870648611023\n• Claude Opus 5.6 Next Demos Show Long Autonomous Builds: https://x.com/Jimosax/status/2130502729143587229\n\n🔎 HOW WE PICKED:\nWe fetched 453 posts from 314 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-09 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/Za_L4T-A1BQ/",
 "tags": [
 "AI Research",
 "AI Research Roundup",
@@ -142,7 +158,7 @@
 "id": "RhtdSZHBMeE",
 "title": "ZGCM-1.5-27B: Testing Benchmark-Guided Post-Training",
 "published": "2026-12-09T09:35:30Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training' The paper studies benchmaxxing, where public benchmarks are used to find capability gaps and then guide post-training on newly built, contamination-screened tasks. The authors post-train ZGCM-1.5-27B from Qwen3.8-27B with an iterative loop that turns model failures into executable tasks and environments, then collects verified trajectories for supervised fine-tuning from teacher distillation, skill-assisted distillation, and skill-assisted self-distillation. Training covers software engineering, terminal operation, and scientific and professional workflows, and the work also reports training speedups and a quantization-aware MXFP4 recipe for cheaper serving. Results span in-distribution and out-of-distribution benchmarks, with gains in many settings and drops in a few. The authors also describe side effects such as over-reasoning, excess tool calls, and brittleness under evaluator updates. Paper URL: https://arxiv.org/abs/2612.09708 #AI #MachineLearning #DeepLearning #PostTraining #Benchmaxxing #Distillation #SupervisedFineTuning #Quantization\n\nResources:\n- GitHub: https://github.com/zgcagi/ZGCM-1.5\n- Hugging Face model: https://huggingface.co/zgcagi/ZGCM-1.5-27B",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training' The paper studies benchmaxxing, where public benchmarks are used to find capability gaps and then guide post-training on newly built, contamination-screened tasks. The authors post-train ZGCM-1.5-27B from Qwen3.8-27B with an iterative loop that turns model failures into executable tasks and environments, then collects verified trajectories for supervised fine-tuning from teacher distillation, skill-assisted distillation, and skill-assisted self-distillation. Training covers software engineering, terminal operation, and scientific and professional workflows, and the work also reports training speedups and a quantization-aware MXFP4 recipe for cheaper serving. Results span in-distribution and out-of-distribution benchmarks, with gains in many settings and drops in a few. The authors also describe side effects such as over-reasoning, excess tool calls, and brittleness under evaluator updates. Paper URL: https://arxiv.org/abs/2612.09708 #AI #MachineLearning #DeepLearning #PostTraining #Benchmaxxing #Distillation #SupervisedFineTuning #Quantization\n\nResources:\n- GitHub: https://github.com/zgcagi/ZGCM-1.5\n- Hugging Face model: https://huggingface.co/zgcagi/ZGCM-1.5-27B\n\nEpisode page: https://airesearchroundup.github.io/episodes/RhtdSZHBMeE/",
 "tags": [
 "AI",
 "Benchmaxxing",
@@ -160,7 +176,7 @@
 "SupervisedFineTuning"
 ],
 "duration": "PT4M",
-"views": 2,
+"views": 4,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -214,7 +230,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 15,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -269,7 +285,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 25,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -296,7 +312,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 33,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -370,7 +386,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 279,
+"views": 289,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -425,7 +441,7 @@
 "WorkplaceAutomation"
 ],
 "duration": "PT3M24S",
-"views": 45,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -447,7 +463,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 60,
+"views": 61,
 "playlists": []
 },
 {
@@ -838,7 +854,7 @@
 "Surveillance"
 ],
 "duration": "PT3M30S",
-"views": 33,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1129,7 +1145,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 739,
+"views": 750,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"

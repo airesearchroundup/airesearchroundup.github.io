@@ -14,6 +14,10 @@ either meets the fixed `index_since` date in `config.json` or falls within the c
 `index_top_n` by views. Other episode pages use `noindex,follow`. Search Console reports
 actual indexing separately.
 
+The `/archive/` page and page 1 of each topic hub link every indexable episode directly as plain text links
+(added December 9, 2026), so crawlers reach them without the `noindex` month and pagination pages.
+The builder also copies `assets/favicon.ico` to `/favicon.ico`.
+
 Presenter Alex is an AI-generated voice and avatar.
 
 ## Paper briefs
