@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "RhtdSZHBMeE",
+"title": "ZGCM-1.5-27B: Testing Benchmark-Guided Post-Training",
+"published": "2026-12-09T09:35:30Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training' The paper studies benchmaxxing, where public benchmarks are used to find capability gaps and then guide post-training on newly built, contamination-screened tasks. The authors post-train ZGCM-1.5-27B from Qwen3.8-27B with an iterative loop that turns model failures into executable tasks and environments, then collects verified trajectories for supervised fine-tuning from teacher distillation, skill-assisted distillation, and skill-assisted self-distillation. Training covers software engineering, terminal operation, and scientific and professional workflows, and the work also reports training speedups and a quantization-aware MXFP4 recipe for cheaper serving. Results span in-distribution and out-of-distribution benchmarks, with gains in many settings and drops in a few. The authors also describe side effects such as over-reasoning, excess tool calls, and brittleness under evaluator updates. Paper URL: https://arxiv.org/abs/2612.09708 #AI #MachineLearning #DeepLearning #PostTraining #Benchmaxxing #Distillation #SupervisedFineTuning #Quantization\n\nResources:\n- GitHub: https://github.com/zgcagi/ZGCM-1.5\n- Hugging Face model: https://huggingface.co/zgcagi/ZGCM-1.5-27B",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "WPQi0J0m5F8",
 "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a…",
 "published": "2026-12-09T07:37:04Z",
