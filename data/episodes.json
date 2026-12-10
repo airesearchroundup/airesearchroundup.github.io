@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "caPLI78GGoU",
+"title": "MiniMax Code: Does Harness Design Affect Agent Cost?",
+"published": "2026-12-10T22:38:06Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'MiniMax Code: Harness Engineering for Agent Efficiency' The paper challenges the idea that coding-agent harnesses are thin wrappers around a model. The authors ran the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks and report that top scores are close while per-task token cost varies nearly threefold. They define whole-system efficiency as accepted work per unit of scarce resource under a quality gate, covering token efficiency, attention efficiency and leverage efficiency. They present MiniMax Code, an open-source harness released under the MIT license, built to improve across all three layers. Paper URL: https://arxiv.org/pdf/2612.13801 #AI #MachineLearning #DeepLearning #CodingAgents #AgentHarness #TokenEfficiency #LLMAgents #OpenSource",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "RiBYDY4gRCk",
 "title": "CausalViT: 2.23x LLM Prefill Speedup at 256K Context",
 "published": "2026-12-10T11:38:24Z",
