@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 883
+"count": 884
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2346
+"count": 2347
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,17 +112,31 @@
 "title": "Coding2Anything",
 "published": "2026-12-10T07:37:26Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Coding2Anything' The paper argues that coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. The authors review representative systems, methods, and benchmarks across seven domains, examining what generated code controls, how it is executed, and how its outcomes are evaluated. The analysis distinguishes successful execution from task completion and checks whether requirements are preserved across revisions. The paper closes with an outlook on interactive worlds that evolve during use and physical workflows that adapt to new observations. Paper URL: https://arxiv.org/abs/2612.11844 #AI #MachineLearning #DeepLearning #CodingAgents #CodeGeneration #ToolUse #AgentEvaluation\n\nResources:\n- GitHub: https://github.com/OpenDCAI/Coding2Anything",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AgentEvaluation",
+"CodeGeneration",
+"Coding2Anything",
+"CodingAgents",
+"DeepLearning",
+"ExecutableRepresentations",
+"LLMAgents",
+"MachineLearning",
+"Podcast",
+"Research",
+"ToolUse"
+],
+"duration": "PT3M46S",
+"views": 5,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "PwQMeEHw0QM",
 "title": "Dex-DAgger: Can a Compliant Glove Correct Robot Hands?",
 "published": "2026-12-10T06:32:56Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove' The paper tackles human-in-the-loop DAgger for dexterous robot hands, where standard takeovers replace the policy's command and reveal nothing about its intention. Commands can jump and disturb a grasped object, and the human may introduce large changes in motion strategy. Dex-DAgger uses compliance control to render policy-intention and environment-contact feedback through a 16-degree-of-freedom active glove that is kinematically matched to the robot hand. The human can correct the hand while the policy keeps running and return toward it before hand-back. With 20 corrective episodes per task on six real-robot tasks, average success of a GR00T 2 model rose from 0.29 to 0.69, versus 0.30 for extra demonstrations and 0.48 for takeover DAgger. Paper URL: https://arxiv.org/pdf/2612.10550 #AI #MachineLearning #DeepLearning #Robotics #DexterousManipulation #ImitationLearning #DAgger #HapticFeedback",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove' The paper tackles human-in-the-loop DAgger for dexterous robot hands, where standard takeovers replace the policy's command and reveal nothing about its intention. Commands can jump and disturb a grasped object, and the human may introduce large changes in motion strategy. Dex-DAgger uses compliance control to render policy-intention and environment-contact feedback through a 16-degree-of-freedom active glove that is kinematically matched to the robot hand. The human can correct the hand while the policy keeps running and return toward it before hand-back. With 20 corrective episodes per task on six real-robot tasks, average success of a GR00T 2 model rose from 0.29 to 0.69, versus 0.30 for extra demonstrations and 0.48 for takeover DAgger. Paper URL: https://arxiv.org/pdf/2612.10550 #AI #MachineLearning #DeepLearning #Robotics #DexterousManipulation #ImitationLearning #DAgger #HapticFeedback\n\nEpisode page: https://airesearchroundup.github.io/episodes/PwQMeEHw0QM/",
 "tags": [
 "AI",
 "ComplianceControl",
@@ -140,7 +154,7 @@
 "Robotics"
 ],
 "duration": "PT3M9S",
-"views": 1,
+"views": 7,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -149,7 +163,7 @@
 "id": "5P0qCM57wDc",
 "title": "OpticsLab: Can LLM Agents Run Lab Experiments?",
 "published": "2026-12-10T05:38:30Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'OpticsLab: Can LLM Agents Run Laboratory Experiments?' OpticsLab is an interactive benchmark that tests whether LLM agents can run optics experiments at the bench, rather than only reasoning about them. It uses a four-layer forward-physics engine covering geometric routing, field propagation, light-matter coupling, and detection with noise and glitches, spread across 20 optics laboratories. Tasks are procedurally generated with hidden physical states, so grading is deterministic and checks whether reported error bars cover the truth. The authors evaluated 18 closed- and open-weight models over 3,600 episodes and describe a knowing-doing gap between procedural adherence and actual pass rates. The episode also covers how different models handle uncertainty and what strategies they use. Paper URL: https://arxiv.org/abs/2612.13082 #AI #MachineLearning #DeepLearning #LLMAgents #Benchmark #Optics #ScientificDiscovery #LabAutomation\n\nResources:\n- GitHub: https://github.com/qhjqhj00/OpticsLab",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'OpticsLab: Can LLM Agents Run Laboratory Experiments?' OpticsLab is an interactive benchmark that tests whether LLM agents can run optics experiments at the bench, rather than only reasoning about them. It uses a four-layer forward-physics engine covering geometric routing, field propagation, light-matter coupling, and detection with noise and glitches, spread across 20 optics laboratories. Tasks are procedurally generated with hidden physical states, so grading is deterministic and checks whether reported error bars cover the truth. The authors evaluated 18 closed- and open-weight models over 3,600 episodes and describe a knowing-doing gap between procedural adherence and actual pass rates. The episode also covers how different models handle uncertainty and what strategies they use. Paper URL: https://arxiv.org/abs/2612.13082 #AI #MachineLearning #DeepLearning #LLMAgents #Benchmark #Optics #ScientificDiscovery #LabAutomation\n\nResources:\n- GitHub: https://github.com/qhjqhj00/OpticsLab\n\nEpisode page: https://airesearchroundup.github.io/episodes/5P0qCM57wDc/",
 "tags": [
 "AI",
 "AI agents",
@@ -167,7 +181,7 @@
 "Uncertainty calibration"
 ],
 "duration": "PT3M11S",
-"views": 3,
+"views": 6,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -221,7 +235,7 @@
 "Verification"
 ],
 "duration": "PT3M15S",
-"views": 15,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -418,7 +432,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 48,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -547,7 +561,7 @@
 "SelfEvolvingRobots"
 ],
 "duration": "PT3M18S",
-"views": 32,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -574,7 +588,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 363,
+"views": 360,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -602,7 +616,7 @@
 "SwarmIntelligence"
 ],
 "duration": "PT3M38S",
-"views": 21,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
