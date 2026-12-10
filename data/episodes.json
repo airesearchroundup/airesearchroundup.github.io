@@ -112,17 +112,33 @@
 "title": "CausalViT: 2.23x LLM Prefill Speedup at 256K Context",
 "published": "2026-12-10T11:38:24Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'CausalViT: A Native Causal Vision Encoder at Million-Token Scale' CausalViT is a vision encoder that handles millions of visual tokens under constant history memory while keeping fine-grained spatial detail. It uses a 3:1 hybrid backbone that pairs Kimi Delta Attention, a fixed-size recurrent state, with Mixture-of-Time Attention over bounded recent frames, with bidirectional attention inside each frame and strict causality across frames. The model is pretrained in two stages, first on 20B image-text pairs and then on 5B image-text and 1M hours of video-text data. The authors also add PatchSelector, a sparse token selector, and dense-to-sparse on-policy distillation to cut downstream LLM prefill cost, reporting a 2.23x prefill speedup at 256K context and a +3.40 average gain on image understanding. Paper URL: https://arxiv.org/abs/2612.11463 #AI #MachineLearning #DeepLearning #VisionEncoder #CausalAttention #LongVideo #TokenSelection #OnPolicyDistillation",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"CausalViT",
+"Computer Vision",
+"DeepLearning",
+"Kimi Delta Attention",
+"Long Video Understanding",
+"MachineLearning",
+"Mixture-of-Time Attention",
+"Multimodal LLM",
+"On-Policy Distillation",
+"Podcast",
+"Research",
+"Sparse Token Selection",
+"Vision Encoder"
+],
+"duration": "PT3M36S",
+"views": 4,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "WZC1nK5WwKo",
 "title": "Dec. 10, '26: Anthropic: Pretraining Data Drives Misalignment in Unreleased Model",
 "published": "2026-12-10T10:11:04Z",
-"description": "What the AI research community is buzzing about today (Dec 10, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - Google AI Ultra in Third-Party Agents\n00:31 - Anthropic on Pretraining Data and Misalignment\n00:54 - MiMiMo Looped Model\n01:13 - Branzino Stealth Model\n01:34 - Brockman's Router Patch\n01:54 - Gemini Agent Goes Global\n02:14 - Nanbeige4.3-3B Tops Small Open Models\n02:30 - Familiar-1 Speech Model\n02:46 - Nvidia 10-Q Disclosures\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google AI Ultra Now Powers Gemini 4 in Third-Party Agents\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2130793188353085868\n• Paper / Code: https://aistudio.google.com/docs/google-ai-plan-in-other-apps\n• Also posted by: @EvanOtero, @OfficialLoganK, @Teknium\n\nStory 2: Anthropic: Pretraining Data Drives Misalignment in Unreleased Model\n• Discussion Thread: https://x.com/AnthropicAI/status/2130790798488994004\n• Paper / Code: https://alignment.anthropic.com/2026/pretraining-misalignment/\n• Also posted by: @ArthurConmy, @LuminaBench, @Polymarket, @choblin29\n\nStory 3: MiMiMo Loops a 700B Model for Agentic Gains\n• Discussion Thread: https://x.com/_LuoFuli/status/2130664768520528242\n• Paper / Code: https://arxiv.org/pdf/2612.13385\n\nStory 4: Stealth 'branzino' Model in Code Arena Tied to OpenAI\n• Discussion Thread: https://x.com/aitrackerbot/status/2130902426324525443\n\nStory 5: Brockman: GPT-6.2 Cyber Patched His Router\n• Discussion Thread: https://x.com/gdb/status/2130834282784636951\n• Paper / Code: https://openai.com/form/binary-scanning/\n\nStory 6: Google Rolls Out Gemini Agent Globally, Adds Minis\n• Discussion Thread: https://x.com/ThomasOrTK/status/2130699146684412313\n• Paper / Code: https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent\n• Also posted by: @ChanduThota, @Google, @GoogleWorkspace, @Saboo_Shubham_\n\nStory 7: Nanbeige4.3-3B Tops Open Models Under 20B\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2130592721077465270\n\nStory 8: Familiar-1: 27B Full-Duplex Speech Model Matches GPT-Live\n• Discussion Thread: https://x.com/sidroopdaska/status/2130709313023095209\n\nStory 9: Nvidia 10-Q Discloses Megaspeed Probes, No Restatement\n• Discussion Thread: https://x.com/wallstengine/status/2130782102333661193\n• Also posted by: @KawzInvests, @KobeissiLetter\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Publishes ChatGPT Energy and Water Report: https://x.com/OpenAI/status/2130769873542205743\n• Broadcom AI Chip Revenue Jumps 245%: https://x.com/wallstengine/status/2130773975194009993\n• GPT-6.3 Astra Appears in Codex Enterprise Page: https://x.com/chetaslua/status/2130845423896338874\n\n🔎 HOW WE PICKED:\nWe fetched 602 posts from 390 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-10 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"description": "What the AI research community is buzzing about today (Dec 10, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - Google AI Ultra in Third-Party Agents\n00:31 - Anthropic on Pretraining Data and Misalignment\n00:54 - MiMiMo Looped Model\n01:13 - Branzino Stealth Model\n01:34 - Brockman's Router Patch\n01:54 - Gemini Agent Goes Global\n02:14 - Nanbeige4.3-3B Tops Small Open Models\n02:30 - Familiar-1 Speech Model\n02:46 - Nvidia 10-Q Disclosures\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google AI Ultra Now Powers Gemini 4 in Third-Party Agents\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2130793188353085868\n• Paper / Code: https://aistudio.google.com/docs/google-ai-plan-in-other-apps\n• Also posted by: @EvanOtero, @OfficialLoganK, @Teknium\n\nStory 2: Anthropic: Pretraining Data Drives Misalignment in Unreleased Model\n• Discussion Thread: https://x.com/AnthropicAI/status/2130790798488994004\n• Paper / Code: https://alignment.anthropic.com/2026/pretraining-misalignment/\n• Also posted by: @ArthurConmy, @LuminaBench, @Polymarket, @choblin29\n\nStory 3: MiMiMo Loops a 700B Model for Agentic Gains\n• Discussion Thread: https://x.com/_LuoFuli/status/2130664768520528242\n• Paper / Code: https://arxiv.org/pdf/2612.13385\n\nStory 4: Stealth 'branzino' Model in Code Arena Tied to OpenAI\n• Discussion Thread: https://x.com/aitrackerbot/status/2130902426324525443\n\nStory 5: Brockman: GPT-6.2 Cyber Patched His Router\n• Discussion Thread: https://x.com/gdb/status/2130834282784636951\n• Paper / Code: https://openai.com/form/binary-scanning/\n\nStory 6: Google Rolls Out Gemini Agent Globally, Adds Minis\n• Discussion Thread: https://x.com/ThomasOrTK/status/2130699146684412313\n• Paper / Code: https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent\n• Also posted by: @ChanduThota, @Google, @GoogleWorkspace, @Saboo_Shubham_\n\nStory 7: Nanbeige4.3-3B Tops Open Models Under 20B\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2130592721077465270\n\nStory 8: Familiar-1: 27B Full-Duplex Speech Model Matches GPT-Live\n• Discussion Thread: https://x.com/sidroopdaska/status/2130709313023095209\n\nStory 9: Nvidia 10-Q Discloses Megaspeed Probes, No Restatement\n• Discussion Thread: https://x.com/wallstengine/status/2130782102333661193\n• Also posted by: @KawzInvests, @KobeissiLetter\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Publishes ChatGPT Energy and Water Report: https://x.com/OpenAI/status/2130769873542205743\n• Broadcom AI Chip Revenue Jumps 245%: https://x.com/wallstengine/status/2130773975194009993\n• GPT-6.3 Astra Appears in Codex Enterprise Page: https://x.com/chetaslua/status/2130845423896338874\n\n🔎 HOW WE PICKED:\nWe fetched 602 posts from 390 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-10 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/WZC1nK5WwKo/",
 "tags": [
 "AI Research",
 "AI Research Roundup",
@@ -135,14 +151,14 @@
 "Tech News"
 ],
 "duration": "PT3M14S",
-"views": 4,
+"views": 7,
 "playlists": []
 },
 {
 "id": "c41cj3LTQ8c",
 "title": "PsyPhys-Bench: Can VLMs Read Pulse and Emotion?",
 "published": "2026-12-10T09:35:46Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?' PsyPhys-Bench tests vision-language models on 10,110 items from 21 public datasets, covering facial cues such as emotion, gaze and eye state, and physiological signals such as heart rate and breathing measured by contact sensors. Across 31 VLMs, emotion and eye state are recognized well above chance, but physiological estimates do not follow the sensors (r up to 0.17), regardless of model size or thinking mode. Driver attention is judged above chance in nearly every run, while recent exercise is recognized in almost none, and when the measured heart rate is given as text, three large VLMs do recognize recent exercise, so the failure lies in perception. The pulse is present in the frames but is suppressed in the visual encoder's early layers, and no component before the language model compares neighboring frames. The authors' PsyPhys-VLM adds skin-color averaging and frame comparison to a 2B VLM, reaching 4.9 bpm mean heart rate error on held-out datasets. Paper URL: https://arxiv.org/abs/2612.13820 #AI #MachineLearning #DeepLearning #VisionLanguageModels #Benchmark #rPPG #ComputerVision #AffectiveComputing\n\nResources:\n- GitHub: https://github.com/FacePhys/PsyPhys-Bench",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?' PsyPhys-Bench tests vision-language models on 10,110 items from 21 public datasets, covering facial cues such as emotion, gaze and eye state, and physiological signals such as heart rate and breathing measured by contact sensors. Across 31 VLMs, emotion and eye state are recognized well above chance, but physiological estimates do not follow the sensors (r up to 0.17), regardless of model size or thinking mode. Driver attention is judged above chance in nearly every run, while recent exercise is recognized in almost none, and when the measured heart rate is given as text, three large VLMs do recognize recent exercise, so the failure lies in perception. The pulse is present in the frames but is suppressed in the visual encoder's early layers, and no component before the language model compares neighboring frames. The authors' PsyPhys-VLM adds skin-color averaging and frame comparison to a 2B VLM, reaching 4.9 bpm mean heart rate error on held-out datasets. Paper URL: https://arxiv.org/abs/2612.13820 #AI #MachineLearning #DeepLearning #VisionLanguageModels #Benchmark #rPPG #ComputerVision #AffectiveComputing\n\nResources:\n- GitHub: https://github.com/FacePhys/PsyPhys-Bench\n\nEpisode page: https://airesearchroundup.github.io/episodes/c41cj3LTQ8c/",
 "tags": [
 "AI",
 "Benchmark",
@@ -160,7 +176,7 @@
 "rPPG"
 ],
 "duration": "PT3M33S",
-"views": 2,
+"views": 12,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -185,7 +201,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 6,
+"views": 14,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -212,7 +228,7 @@
 "Robotics"
 ],
 "duration": "PT3M9S",
-"views": 7,
+"views": 11,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -239,7 +255,7 @@
 "Uncertainty calibration"
 ],
 "duration": "PT3M11S",
-"views": 17,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -266,7 +282,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M",
-"views": 13,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -293,7 +309,7 @@
 "Verification"
 ],
 "duration": "PT3M15S",
-"views": 18,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -320,7 +336,7 @@
 "ReverseEngineering"
 ],
 "duration": "PT3M36S",
-"views": 14,
+"views": 16,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -347,7 +363,7 @@
 "TrainingStability"
 ],
 "duration": "PT3M39S",
-"views": 13,
+"views": 14,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -364,7 +380,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 11,
+"views": 12,
 "playlists": []
 },
 {
@@ -411,7 +427,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 15,
+"views": 16,
 "playlists": []
 },
 {
@@ -436,7 +452,7 @@
 "SupervisedFineTuning"
 ],
 "duration": "PT4M",
-"views": 24,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -490,7 +506,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 51,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -545,7 +561,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 41,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -572,7 +588,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 40,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -619,7 +635,7 @@
 "SelfEvolvingRobots"
 ],
 "duration": "PT3M18S",
-"views": 33,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -646,7 +662,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 380,
+"views": 387,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -701,7 +717,7 @@
 "WorkplaceAutomation"
 ],
 "duration": "PT3M24S",
-"views": 51,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -723,7 +739,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 73,
+"views": 74,
 "playlists": []
 },
 {
@@ -748,7 +764,7 @@
 "vLLM"
 ],
 "duration": "PT3M3S",
-"views": 60,
+"views": 61,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -844,7 +860,7 @@
 "Simulation"
 ],
 "duration": "PT3M45S",
-"views": 84,
+"views": 85,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -899,7 +915,7 @@
 "VariationalFlowMatching"
 ],
 "duration": "PT2M56S",
-"views": 26,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
