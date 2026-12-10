@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "5sgzcz0HAXw",
+"title": "Nanolize Code with Agents",
+"published": "2026-12-10T02:36:57Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Nanolize Code with Agents' The paper introduces nanolize, a method where an agent rewrites a software repository from scratch into a compact version, using a behavioral specification of the original. Rewriting is kept separate from verification: tests and baseline outputs from the original repository are strengthened and frozen as behavior checks before any new code is tested. Across nine open-source repositories, including Detectron2, code size measured in tokens fell by 45.3% on average while all 715 frozen checks passed. On 14 more repositories across seven languages, including C, C++, Rust and Go, code size dropped by 58.8% on average with all 603 checks passing. In separate Detectron2 understanding tasks, agents used 36.5% fewer tokens with the rewrite than with the original. Paper URL: https://arxiv.org/pdf/2612.10354 #AI #MachineLearning #DeepLearning #CodingAgents #CodeRefactoring #LLMAgents #SoftwareEngineering #TokenEfficiency",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "5D3ihCreW68",
 "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
 "published": "2026-12-10T01:33:37Z",
