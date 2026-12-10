@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "c41cj3LTQ8c",
+"title": "PsyPhys-Bench: Can VLMs Read Pulse and Emotion?",
+"published": "2026-12-10T09:35:46Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?' PsyPhys-Bench tests vision-language models on 10,110 items from 21 public datasets, covering facial cues such as emotion, gaze and eye state, and physiological signals such as heart rate and breathing measured by contact sensors. Across 31 VLMs, emotion and eye state are recognized well above chance, but physiological estimates do not follow the sensors (r up to 0.17), regardless of model size or thinking mode. Driver attention is judged above chance in nearly every run, while recent exercise is recognized in almost none, and when the measured heart rate is given as text, three large VLMs do recognize recent exercise, so the failure lies in perception. The pulse is present in the frames but is suppressed in the visual encoder's early layers, and no component before the language model compares neighboring frames. The authors' PsyPhys-VLM adds skin-color averaging and frame comparison to a 2B VLM, reaching 4.9 bpm mean heart rate error on held-out datasets. Paper URL: https://arxiv.org/abs/2612.13820 #AI #MachineLearning #DeepLearning #VisionLanguageModels #Benchmark #rPPG #ComputerVision #AffectiveComputing\n\nResources:\n- GitHub: https://github.com/FacePhys/PsyPhys-Bench",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "QG1Y9RHkHbI",
 "title": "Coding2Anything",
 "published": "2026-12-10T07:37:26Z",
