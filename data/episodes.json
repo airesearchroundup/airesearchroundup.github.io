@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 70
+"count": 71
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 884
+"count": 885
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2347
+"count": 2348
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,28 +112,53 @@
 "title": "Dec. 10, '26: Anthropic: Pretraining Data Drives Misalignment in Unreleased Model",
 "published": "2026-12-10T10:11:04Z",
 "description": "What the AI research community is buzzing about today (Dec 10, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - Google AI Ultra in Third-Party Agents\n00:31 - Anthropic on Pretraining Data and Misalignment\n00:54 - MiMiMo Looped Model\n01:13 - Branzino Stealth Model\n01:34 - Brockman's Router Patch\n01:54 - Gemini Agent Goes Global\n02:14 - Nanbeige4.3-3B Tops Small Open Models\n02:30 - Familiar-1 Speech Model\n02:46 - Nvidia 10-Q Disclosures\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google AI Ultra Now Powers Gemini 4 in Third-Party Agents\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2130793188353085868\n• Paper / Code: https://aistudio.google.com/docs/google-ai-plan-in-other-apps\n• Also posted by: @EvanOtero, @OfficialLoganK, @Teknium\n\nStory 2: Anthropic: Pretraining Data Drives Misalignment in Unreleased Model\n• Discussion Thread: https://x.com/AnthropicAI/status/2130790798488994004\n• Paper / Code: https://alignment.anthropic.com/2026/pretraining-misalignment/\n• Also posted by: @ArthurConmy, @LuminaBench, @Polymarket, @choblin29\n\nStory 3: MiMiMo Loops a 700B Model for Agentic Gains\n• Discussion Thread: https://x.com/_LuoFuli/status/2130664768520528242\n• Paper / Code: https://arxiv.org/pdf/2612.13385\n\nStory 4: Stealth 'branzino' Model in Code Arena Tied to OpenAI\n• Discussion Thread: https://x.com/aitrackerbot/status/2130902426324525443\n\nStory 5: Brockman: GPT-6.2 Cyber Patched His Router\n• Discussion Thread: https://x.com/gdb/status/2130834282784636951\n• Paper / Code: https://openai.com/form/binary-scanning/\n\nStory 6: Google Rolls Out Gemini Agent Globally, Adds Minis\n• Discussion Thread: https://x.com/ThomasOrTK/status/2130699146684412313\n• Paper / Code: https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent\n• Also posted by: @ChanduThota, @Google, @GoogleWorkspace, @Saboo_Shubham_\n\nStory 7: Nanbeige4.3-3B Tops Open Models Under 20B\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2130592721077465270\n\nStory 8: Familiar-1: 27B Full-Duplex Speech Model Matches GPT-Live\n• Discussion Thread: https://x.com/sidroopdaska/status/2130709313023095209\n\nStory 9: Nvidia 10-Q Discloses Megaspeed Probes, No Restatement\n• Discussion Thread: https://x.com/wallstengine/status/2130782102333661193\n• Also posted by: @KawzInvests, @KobeissiLetter\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Publishes ChatGPT Energy and Water Report: https://x.com/OpenAI/status/2130769873542205743\n• Broadcom AI Chip Revenue Jumps 245%: https://x.com/wallstengine/status/2130773975194009993\n• GPT-6.3 Astra Appears in Codex Enterprise Page: https://x.com/chetaslua/status/2130845423896338874\n\n🔎 HOW WE PICKED:\nWe fetched 602 posts from 390 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-10 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT3M14S",
 "views": 4,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": []
 },
 {
 "id": "c41cj3LTQ8c",
 "title": "PsyPhys-Bench: Can VLMs Read Pulse and Emotion?",
 "published": "2026-12-10T09:35:46Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?' PsyPhys-Bench tests vision-language models on 10,110 items from 21 public datasets, covering facial cues such as emotion, gaze and eye state, and physiological signals such as heart rate and breathing measured by contact sensors. Across 31 VLMs, emotion and eye state are recognized well above chance, but physiological estimates do not follow the sensors (r up to 0.17), regardless of model size or thinking mode. Driver attention is judged above chance in nearly every run, while recent exercise is recognized in almost none, and when the measured heart rate is given as text, three large VLMs do recognize recent exercise, so the failure lies in perception. The pulse is present in the frames but is suppressed in the visual encoder's early layers, and no component before the language model compares neighboring frames. The authors' PsyPhys-VLM adds skin-color averaging and frame comparison to a 2B VLM, reaching 4.9 bpm mean heart rate error on held-out datasets. Paper URL: https://arxiv.org/abs/2612.13820 #AI #MachineLearning #DeepLearning #VisionLanguageModels #Benchmark #rPPG #ComputerVision #AffectiveComputing\n\nResources:\n- GitHub: https://github.com/FacePhys/PsyPhys-Bench",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"Benchmark",
+"ComputerVision",
+"DeepLearning",
+"DriverMonitoring",
+"EmotionRecognition",
+"HeartRateEstimation",
+"MachineLearning",
+"Podcast",
+"PsyPhysBench",
+"Research",
+"VLM",
+"VisionLanguageModels",
+"rPPG"
+],
+"duration": "PT3M33S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "QG1Y9RHkHbI",
 "title": "Coding2Anything",
 "published": "2026-12-10T07:37:26Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Coding2Anything' The paper argues that coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. The authors review representative systems, methods, and benchmarks across seven domains, examining what generated code controls, how it is executed, and how its outcomes are evaluated. The analysis distinguishes successful execution from task completion and checks whether requirements are preserved across revisions. The paper closes with an outlook on interactive worlds that evolve during use and physical workflows that adapt to new observations. Paper URL: https://arxiv.org/abs/2612.11844 #AI #MachineLearning #DeepLearning #CodingAgents #CodeGeneration #ToolUse #AgentEvaluation\n\nResources:\n- GitHub: https://github.com/OpenDCAI/Coding2Anything",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Coding2Anything' The paper argues that coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. The authors review representative systems, methods, and benchmarks across seven domains, examining what generated code controls, how it is executed, and how its outcomes are evaluated. The analysis distinguishes successful execution from task completion and checks whether requirements are preserved across revisions. The paper closes with an outlook on interactive worlds that evolve during use and physical workflows that adapt to new observations. Paper URL: https://arxiv.org/abs/2612.11844 #AI #MachineLearning #DeepLearning #CodingAgents #CodeGeneration #ToolUse #AgentEvaluation\n\nResources:\n- GitHub: https://github.com/OpenDCAI/Coding2Anything\n\nEpisode page: https://airesearchroundup.github.io/episodes/QG1Y9RHkHbI/",
 "tags": [
 "AI",
 "AgentEvaluation",
@@ -149,7 +174,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 5,
+"views": 6,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -203,7 +228,7 @@
 "Uncertainty calibration"
 ],
 "duration": "PT3M11S",
-"views": 6,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -230,7 +255,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M",
-"views": 10,
+"views": 13,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -257,7 +282,7 @@
 "Verification"
 ],
 "duration": "PT3M15S",
-"views": 17,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -284,7 +309,7 @@
 "ReverseEngineering"
 ],
 "duration": "PT3M36S",
-"views": 10,
+"views": 14,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -311,7 +336,7 @@
 "TrainingStability"
 ],
 "duration": "PT3M39S",
-"views": 12,
+"views": 13,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -328,7 +353,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 9,
+"views": 11,
 "playlists": []
 },
 {
@@ -353,7 +378,7 @@
 "Research"
 ],
 "duration": "PT3M40S",
-"views": 42,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -454,7 +479,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 49,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -509,7 +534,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 40,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -610,7 +635,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 360,
+"views": 380,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -665,7 +690,7 @@
 "WorkplaceAutomation"
 ],
 "duration": "PT3M24S",
-"views": 50,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -687,7 +712,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 71,
+"views": 73,
 "playlists": []
 },
 {
@@ -762,7 +787,7 @@
 "Tech News"
 ],
 "duration": "PT2M55S",
-"views": 49,
+"views": 50,
 "playlists": []
 },
 {
@@ -808,7 +833,7 @@
 "Simulation"
 ],
 "duration": "PT3M45S",
-"views": 82,
+"views": 84,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1078,7 +1103,7 @@
 "Surveillance"
 ],
 "duration": "PT3M30S",
-"views": 36,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
