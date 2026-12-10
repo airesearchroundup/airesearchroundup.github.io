@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "GCWPWpn1flY",
+"title": "Rosetta: 85.37% Re-execution on Stripped Binaries",
+"published": "2026-12-10T00:35:46Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution' Rosetta is a family of rank-32 LoRA adapters on Inkling-2-Mini that refines Ghidra decompiler output into cleaner C. It is trained with four-stage reinforcement learning and graded in a sandbox by a verifier that combines differential fuzzing, AddressSanitizer and UBSan, Crash Parity, readability and anti-invention checks. On HumanEval-Decompile Track B it passes re-execution tests on 85.37% of stripped binaries versus 76.83% for the base model, with 62% fewer tokens. On 454 out-of-distribution builds it reaches 91.41%, and an optional repair loop lifts results further without ground-truth signatures. Paper URL: https://arxiv.org/pdf/2612.12500 #AI #MachineLearning #DeepLearning #Decompilation #ReinforcementLearning #BinaryAnalysis #LLM #Security",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "IuIbfdzEI3A",
 "title": "Self-Distillation: Can Entropy Calibration Stop Collapse?",
 "published": "2026-12-09T23:33:57Z",
