@@ -19,7 +19,7 @@
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "title": "Robotics & World Models",
 "description": "Auto-curated \"Robotics & World Models\" playlist.",
-"count": 428
+"count": 429
 },
 {
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
@@ -31,7 +31,7 @@
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use",
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
-"count": 529
+"count": 530
 },
 {
 "id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1869
+"count": 1870
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2345
+"count": 2346
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,22 +112,54 @@
 "title": "Dex-DAgger: Can a Compliant Glove Correct Robot Hands?",
 "published": "2026-12-10T06:32:56Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove' The paper tackles human-in-the-loop DAgger for dexterous robot hands, where standard takeovers replace the policy's command and reveal nothing about its intention. Commands can jump and disturb a grasped object, and the human may introduce large changes in motion strategy. Dex-DAgger uses compliance control to render policy-intention and environment-contact feedback through a 16-degree-of-freedom active glove that is kinematically matched to the robot hand. The human can correct the hand while the policy keeps running and return toward it before hand-back. With 20 corrective episodes per task on six real-robot tasks, average success of a GR00T 2 model rose from 0.29 to 0.69, versus 0.30 for extra demonstrations and 0.48 for takeover DAgger. Paper URL: https://arxiv.org/pdf/2612.10550 #AI #MachineLearning #DeepLearning #Robotics #DexterousManipulation #ImitationLearning #DAgger #HapticFeedback",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"ComplianceControl",
+"DAgger",
+"DeepLearning",
+"DexterousManipulation",
+"GR00T",
+"HapticGlove",
+"HumanInTheLoop",
+"ImitationLearning",
+"MachineLearning",
+"Podcast",
+"Research",
+"RobotLearning",
+"Robotics"
+],
+"duration": "PT3M9S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "5P0qCM57wDc",
 "title": "OpticsLab: Can LLM Agents Run Lab Experiments?",
 "published": "2026-12-10T05:38:30Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'OpticsLab: Can LLM Agents Run Laboratory Experiments?' OpticsLab is an interactive benchmark that tests whether LLM agents can run optics experiments at the bench, rather than only reasoning about them. It uses a four-layer forward-physics engine covering geometric routing, field propagation, light-matter coupling, and detection with noise and glitches, spread across 20 optics laboratories. Tasks are procedurally generated with hidden physical states, so grading is deterministic and checks whether reported error bars cover the truth. The authors evaluated 18 closed- and open-weight models over 3,600 episodes and describe a knowing-doing gap between procedural adherence and actual pass rates. The episode also covers how different models handle uncertainty and what strategies they use. Paper URL: https://arxiv.org/abs/2612.13082 #AI #MachineLearning #DeepLearning #LLMAgents #Benchmark #Optics #ScientificDiscovery #LabAutomation\n\nResources:\n- GitHub: https://github.com/qhjqhj00/OpticsLab",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AI agents",
+"Benchmark",
+"DeepLearning",
+"LLM agents",
+"Laboratory experiments",
+"MachineLearning",
+"Optics",
+"OpticsLab",
+"Physics simulation",
+"Podcast",
+"Research",
+"Scientific discovery",
+"Uncertainty calibration"
+],
+"duration": "PT3M11S",
+"views": 3,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "5sgzcz0HAXw",
@@ -151,7 +183,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M",
-"views": 3,
+"views": 10,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -178,7 +210,7 @@
 "Verification"
 ],
 "duration": "PT3M15S",
-"views": 5,
+"views": 15,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -205,7 +237,7 @@
 "ReverseEngineering"
 ],
 "duration": "PT3M36S",
-"views": 1,
+"views": 10,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -232,7 +264,7 @@
 "TrainingStability"
 ],
 "duration": "PT3M39S",
-"views": 9,
+"views": 12,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -249,7 +281,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 8,
+"views": 9,
 "playlists": []
 },
 {
@@ -274,7 +306,7 @@
 "Research"
 ],
 "duration": "PT3M40S",
-"views": 38,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -296,7 +328,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 14,
+"views": 15,
 "playlists": []
 },
 {
@@ -321,7 +353,7 @@
 "SupervisedFineTuning"
 ],
 "duration": "PT4M",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -348,7 +380,7 @@
 "VoiceAssistants"
 ],
 "duration": "PT3M29S",
-"views": 37,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -375,7 +407,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 46,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -403,7 +435,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 51,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -430,7 +462,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 38,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -457,7 +489,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 37,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -531,7 +563,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 338,
+"views": 363,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -559,7 +591,7 @@
 "SwarmIntelligence"
 ],
 "duration": "PT3M38S",
-"views": 20,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -586,7 +618,7 @@
 "WorkplaceAutomation"
 ],
 "duration": "PT3M24S",
-"views": 49,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -608,7 +640,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 70,
+"views": 71,
 "playlists": []
 },
 {
@@ -633,7 +665,7 @@
 "vLLM"
 ],
 "duration": "PT3M3S",
-"views": 59,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -661,7 +693,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M9S",
-"views": 42,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -729,7 +761,7 @@
 "Simulation"
 ],
 "duration": "PT3M45S",
-"views": 80,
+"views": 82,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -757,7 +789,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 121,
+"views": 122,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -865,7 +897,7 @@
 "Scaling Laws"
 ],
 "duration": "PT3M54S",
-"views": 117,
+"views": 118,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -915,7 +947,7 @@
 "WorldModels"
 ],
 "duration": "PT3M38S",
-"views": 94,
+"views": 95,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1055,7 +1087,7 @@
 "SKY130"
 ],
 "duration": "PT4M1S",
-"views": 48,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -1290,7 +1322,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 799,
+"views": 802,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
