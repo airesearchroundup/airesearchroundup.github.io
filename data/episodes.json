@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "5D3ihCreW68",
+"title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+"published": "2026-12-10T01:33:37Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Armil: Verifiable Recursive Self-Improvement of AI Infrastructure' Armil is a system in which a self-hosted optimizer improves the execution stack that runs it, and each new version is promoted only after independent operator verification by Aritheia and an automated controller. The authors argue that gating on aggregate metrics lets silent numerical errors into the baseline, and these errors can compound across generations and block later valid repairs. In serving, DeepSeek V4.1 Flash improved its own eight-GPU stack across 11 promoted versions, with throughput rising from 75.40 to 766.51 correct answers per minute at concurrency 128. On VRSI-Bench, four controlled faulty candidates passed replay or output tolerances but failed Aritheia, while the valid fusion was accepted. In a three-generation training test, replay screening locked in a faulty kernel and raised final validation loss by 9.1 to 9.5 percent, whereas Aritheia rejected the fault in generation 1. Paper URL: https://arxiv.org/abs/2612.11567 #AI #MachineLearning #DeepLearning #RecursiveSelfImprovement #AIInfrastructure #Verification #KernelOptimization #LLMServing\n\nResources:\n- GitHub: https://github.com/INTOSYN/aritheia",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "GCWPWpn1flY",
 "title": "Rosetta: 85.37% Re-execution on Stripped Binaries",
 "published": "2026-12-10T00:35:46Z",
