@@ -61,7 +61,7 @@
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL",
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
-"count": 697
+"count": 699
 },
 {
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1867
+"count": 1868
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2343
+"count": 2344
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,22 +112,54 @@
 "title": "Rosetta: 85.37% Re-execution on Stripped Binaries",
 "published": "2026-12-10T00:35:46Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution' Rosetta is a family of rank-32 LoRA adapters on Inkling-2-Mini that refines Ghidra decompiler output into cleaner C. It is trained with four-stage reinforcement learning and graded in a sandbox by a verifier that combines differential fuzzing, AddressSanitizer and UBSan, Crash Parity, readability and anti-invention checks. On HumanEval-Decompile Track B it passes re-execution tests on 85.37% of stripped binaries versus 76.83% for the base model, with 62% fewer tokens. On 454 out-of-distribution builds it reaches 91.41%, and an optional repair loop lifts results further without ground-truth signatures. Paper URL: https://arxiv.org/pdf/2612.12500 #AI #MachineLearning #DeepLearning #Decompilation #ReinforcementLearning #BinaryAnalysis #LLM #Security",
+"tags": [
+"AI",
+"BinaryAnalysis",
+"Cybersecurity",
+"Decompilation",
+"DeepLearning",
+"Fuzzing",
+"Ghidra",
+"LLM",
+"LoRA",
+"MachineLearning",
+"Podcast",
+"ReinforcementLearning",
+"Research",
+"ReverseEngineering"
+],
+"duration": "PT3M36S",
 "views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "IuIbfdzEI3A",
 "title": "Self-Distillation: Can Entropy Calibration Stop Collapse?",
 "published": "2026-12-09T23:33:57Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ECOS: Exploration-Calibrated On-Policy Self-Distillation' On-policy self-distillation gives a student model dense token-level supervision on its own trajectories, and reward extrapolation amplifies teacher-student log-probability gaps to make that supervision more discriminative. The authors observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within a few steps as generation entropy drops and outputs become short and degenerate. ECOS estimates how each extrapolated target would change generation entropy, keeps targets whose entropy reduction stays consistent with the teacher, and recalibrates those that would reduce entropy too aggressively. Experiments across fifteen task-scale settings show superior task performance with improved cross-seed stability. Paper URL: https://arxiv.org/abs/2612.09310 #AI #MachineLearning #DeepLearning #SelfDistillation #OnPolicyLearning #EntropyCollapse #LLMTraining\n\nResources:\n- GitHub: https://github.com/AMAP-ML/ECOS",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"DeepLearning",
+"ECOS",
+"EntropyCollapse",
+"Exploration",
+"LLMTraining",
+"MachineLearning",
+"OnPolicyDistillation",
+"Podcast",
+"Qwen3",
+"Research",
+"RewardExtrapolation",
+"SelfDistillation",
+"TrainingStability"
+],
+"duration": "PT3M39S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "2sRFY_IdiA8",
@@ -166,7 +198,7 @@
 "Research"
 ],
 "duration": "PT3M40S",
-"views": 30,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -213,7 +245,7 @@
 "SupervisedFineTuning"
 ],
 "duration": "PT4M",
-"views": 20,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -295,7 +327,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 43,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -322,7 +354,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 36,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -396,7 +428,7 @@
 "SelfEvolvingRobots"
 ],
 "duration": "PT3M18S",
-"views": 30,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -423,7 +455,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 328,
+"views": 327,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -451,7 +483,7 @@
 "SwarmIntelligence"
 ],
 "duration": "PT3M38S",
-"views": 19,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -500,7 +532,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 66,
+"views": 69,
 "playlists": []
 },
 {
@@ -553,7 +585,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M9S",
-"views": 40,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -757,7 +789,7 @@
 "Scaling Laws"
 ],
 "duration": "PT3M54S",
-"views": 117,
+"views": 116,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -836,7 +868,7 @@
 "Transformers"
 ],
 "duration": "PT3M5S",
-"views": 45,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -891,7 +923,7 @@
 "Surveillance"
 ],
 "duration": "PT3M30S",
-"views": 36,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -964,7 +996,7 @@
 "Google"
 ],
 "duration": "PT3M42S",
-"views": 172,
+"views": 171,
 "playlists": []
 },
 {
