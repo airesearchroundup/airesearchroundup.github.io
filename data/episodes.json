@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "PwQMeEHw0QM",
+"title": "Dex-DAgger: Can a Compliant Glove Correct Robot Hands?",
+"published": "2026-12-10T06:32:56Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove' The paper tackles human-in-the-loop DAgger for dexterous robot hands, where standard takeovers replace the policy's command and reveal nothing about its intention. Commands can jump and disturb a grasped object, and the human may introduce large changes in motion strategy. Dex-DAgger uses compliance control to render policy-intention and environment-contact feedback through a 16-degree-of-freedom active glove that is kinematically matched to the robot hand. The human can correct the hand while the policy keeps running and return toward it before hand-back. With 20 corrective episodes per task on six real-robot tasks, average success of a GR00T 2 model rose from 0.29 to 0.69, versus 0.30 for extra demonstrations and 0.48 for takeover DAgger. Paper URL: https://arxiv.org/pdf/2612.10550 #AI #MachineLearning #DeepLearning #Robotics #DexterousManipulation #ImitationLearning #DAgger #HapticFeedback",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "5P0qCM57wDc",
 "title": "OpticsLab: Can LLM Agents Run Lab Experiments?",
 "published": "2026-12-10T05:38:30Z",
