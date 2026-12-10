@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "qVyhisATa0w",
+"title": "WeMM-Embedding-Omni: 35B-A3B Reaches 65.4 on MMEB-v3",
+"published": "2026-12-10T23:36:06Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales' WeMM-Embedding-Omni is a family of omnimodal embedding models from WeChat Vision at Tencent that handle text, images, visual documents, audio, and audio-visual video, including interleaved inputs. The models range from 0.9B to 35B-A3B parameters and are trained in three stages: omnimodal alignment, multi-teacher distillation, and joint training with closed-set decision tasks in a single bi-encoder. The authors report that the 35B-A3B model reaches 65.4 on MMEB-v3 and that the family outperforms baselines by nearly 10 points on the MAEB audio and MVEB audio-visual benchmarks. Joint audio-visual encoding consistently improves over visual-only representations. Model weights and code are released. Paper URL: https://arxiv.org/abs/2612.15097 #AI #MachineLearning #DeepLearning #OmnimodalEmbedding #AudioVisual #Retrieval #MatryoshkaEmbeddings #Distillation\n\nResources:\n- GitHub: https://github.com/Tencent/WeMM-Embedding\n- Hugging Face model: https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B\n- Hugging Face model 2: https://huggingface.co/tencent/WeMM-Embedding-Omni-9B\n- Hugging Face model 3: https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "caPLI78GGoU",
 "title": "MiniMax Code: Does Harness Design Affect Agent Cost?",
 "published": "2026-12-10T22:38:06Z",
