@@ -31,7 +31,7 @@
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use",
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
-"count": 528
+"count": 529
 },
 {
 "id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1868
+"count": 1869
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -112,28 +112,60 @@
 "title": "Nanolize Code with Agents",
 "published": "2026-12-10T02:36:57Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Nanolize Code with Agents' The paper introduces nanolize, a method where an agent rewrites a software repository from scratch into a compact version, using a behavioral specification of the original. Rewriting is kept separate from verification: tests and baseline outputs from the original repository are strengthened and frozen as behavior checks before any new code is tested. Across nine open-source repositories, including Detectron2, code size measured in tokens fell by 45.3% on average while all 715 frozen checks passed. On 14 more repositories across seven languages, including C, C++, Rust and Go, code size dropped by 58.8% on average with all 603 checks passing. In separate Detectron2 understanding tasks, agents used 36.5% fewer tokens with the rewrite than with the original. Paper URL: https://arxiv.org/pdf/2612.10354 #AI #MachineLearning #DeepLearning #CodingAgents #CodeRefactoring #LLMAgents #SoftwareEngineering #TokenEfficiency",
+"tags": [
+"AI",
+"CodeGeneration",
+"CodeRefactoring",
+"CodingAgents",
+"DeepLearning",
+"Detectron2",
+"LLMAgents",
+"MachineLearning",
+"Nanolize",
+"OpenSource",
+"Podcast",
+"Research",
+"SoftwareEngineering",
+"TokenEfficiency"
+],
+"duration": "PT3M",
 "views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "5D3ihCreW68",
 "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
 "published": "2026-12-10T01:33:37Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Armil: Verifiable Recursive Self-Improvement of AI Infrastructure' Armil is a system in which a self-hosted optimizer improves the execution stack that runs it, and each new version is promoted only after independent operator verification by Aritheia and an automated controller. The authors argue that gating on aggregate metrics lets silent numerical errors into the baseline, and these errors can compound across generations and block later valid repairs. In serving, DeepSeek V4.1 Flash improved its own eight-GPU stack across 11 promoted versions, with throughput rising from 75.40 to 766.51 correct answers per minute at concurrency 128. On VRSI-Bench, four controlled faulty candidates passed replay or output tolerances but failed Aritheia, while the valid fusion was accepted. In a three-generation training test, replay screening locked in a faulty kernel and raised final validation loss by 9.1 to 9.5 percent, whereas Aritheia rejected the fault in generation 1. Paper URL: https://arxiv.org/abs/2612.11567 #AI #MachineLearning #DeepLearning #RecursiveSelfImprovement #AIInfrastructure #Verification #KernelOptimization #LLMServing\n\nResources:\n- GitHub: https://github.com/INTOSYN/aritheia",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AIInfrastructure",
+"AISafety",
+"Aritheia",
+"Armil",
+"DeepLearning",
+"GPUKernels",
+"KernelOptimization",
+"LLMServing",
+"MachineLearning",
+"Podcast",
+"RecursiveSelfImprovement",
+"Research",
+"Verification"
+],
+"duration": "PT3M15S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "GCWPWpn1flY",
 "title": "Rosetta: 85.37% Re-execution on Stripped Binaries",
 "published": "2026-12-10T00:35:46Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution' Rosetta is a family of rank-32 LoRA adapters on Inkling-2-Mini that refines Ghidra decompiler output into cleaner C. It is trained with four-stage reinforcement learning and graded in a sandbox by a verifier that combines differential fuzzing, AddressSanitizer and UBSan, Crash Parity, readability and anti-invention checks. On HumanEval-Decompile Track B it passes re-execution tests on 85.37% of stripped binaries versus 76.83% for the base model, with 62% fewer tokens. On 454 out-of-distribution builds it reaches 91.41%, and an optional repair loop lifts results further without ground-truth signatures. Paper URL: https://arxiv.org/pdf/2612.12500 #AI #MachineLearning #DeepLearning #Decompilation #ReinforcementLearning #BinaryAnalysis #LLM #Security",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution' Rosetta is a family of rank-32 LoRA adapters on Inkling-2-Mini that refines Ghidra decompiler output into cleaner C. It is trained with four-stage reinforcement learning and graded in a sandbox by a verifier that combines differential fuzzing, AddressSanitizer and UBSan, Crash Parity, readability and anti-invention checks. On HumanEval-Decompile Track B it passes re-execution tests on 85.37% of stripped binaries versus 76.83% for the base model, with 62% fewer tokens. On 454 out-of-distribution builds it reaches 91.41%, and an optional repair loop lifts results further without ground-truth signatures. Paper URL: https://arxiv.org/pdf/2612.12500 #AI #MachineLearning #DeepLearning #Decompilation #ReinforcementLearning #BinaryAnalysis #LLM #Security\n\nEpisode page: https://airesearchroundup.github.io/episodes/GCWPWpn1flY/",
 "tags": [
 "AI",
 "BinaryAnalysis",
@@ -151,7 +183,7 @@
 "ReverseEngineering"
 ],
 "duration": "PT3M36S",
-"views": 0,
+"views": 1,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -160,7 +192,7 @@
 "id": "IuIbfdzEI3A",
 "title": "Self-Distillation: Can Entropy Calibration Stop Collapse?",
 "published": "2026-12-09T23:33:57Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ECOS: Exploration-Calibrated On-Policy Self-Distillation' On-policy self-distillation gives a student model dense token-level supervision on its own trajectories, and reward extrapolation amplifies teacher-student log-probability gaps to make that supervision more discriminative. The authors observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within a few steps as generation entropy drops and outputs become short and degenerate. ECOS estimates how each extrapolated target would change generation entropy, keeps targets whose entropy reduction stays consistent with the teacher, and recalibrates those that would reduce entropy too aggressively. Experiments across fifteen task-scale settings show superior task performance with improved cross-seed stability. Paper URL: https://arxiv.org/abs/2612.09310 #AI #MachineLearning #DeepLearning #SelfDistillation #OnPolicyLearning #EntropyCollapse #LLMTraining\n\nResources:\n- GitHub: https://github.com/AMAP-ML/ECOS",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ECOS: Exploration-Calibrated On-Policy Self-Distillation' On-policy self-distillation gives a student model dense token-level supervision on its own trajectories, and reward extrapolation amplifies teacher-student log-probability gaps to make that supervision more discriminative. The authors observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within a few steps as generation entropy drops and outputs become short and degenerate. ECOS estimates how each extrapolated target would change generation entropy, keeps targets whose entropy reduction stays consistent with the teacher, and recalibrates those that would reduce entropy too aggressively. Experiments across fifteen task-scale settings show superior task performance with improved cross-seed stability. Paper URL: https://arxiv.org/abs/2612.09310 #AI #MachineLearning #DeepLearning #SelfDistillation #OnPolicyLearning #EntropyCollapse #LLMTraining\n\nResources:\n- GitHub: https://github.com/AMAP-ML/ECOS\n\nEpisode page: https://airesearchroundup.github.io/episodes/IuIbfdzEI3A/",
 "tags": [
 "AI",
 "DeepLearning",
@@ -178,7 +210,7 @@
 "TrainingStability"
 ],
 "duration": "PT3M39S",
-"views": 1,
+"views": 4,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -195,7 +227,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 7,
+"views": 8,
 "playlists": []
 },
 {
@@ -220,7 +252,7 @@
 "Research"
 ],
 "duration": "PT3M40S",
-"views": 33,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -242,7 +274,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 12,
+"views": 14,
 "playlists": []
 },
 {
@@ -321,7 +353,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 45,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -349,7 +381,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 51,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -376,7 +408,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 37,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -477,7 +509,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 327,
+"views": 338,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -532,7 +564,7 @@
 "WorkplaceAutomation"
 ],
 "duration": "PT3M24S",
-"views": 48,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -607,7 +639,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M9S",
-"views": 41,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -675,7 +707,7 @@
 "Simulation"
 ],
 "duration": "PT3M45S",
-"views": 79,
+"views": 80,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -757,7 +789,7 @@
 "ViewSynthesis"
 ],
 "duration": "PT3M15S",
-"views": 50,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -811,7 +843,7 @@
 "Scaling Laws"
 ],
 "duration": "PT3M54S",
-"views": 116,
+"views": 117,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -890,7 +922,7 @@
 "Transformers"
 ],
 "duration": "PT3M5S",
-"views": 44,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -945,7 +977,7 @@
 "Surveillance"
 ],
 "duration": "PT3M30S",
-"views": 35,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1018,7 +1050,7 @@
 "Google"
 ],
 "duration": "PT3M42S",
-"views": 171,
+"views": 172,
 "playlists": []
 },
 {
@@ -1123,7 +1155,7 @@
 "UnrealEngine"
 ],
 "duration": "PT3M46S",
-"views": 62,
+"views": 63,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1236,7 +1268,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 783,
+"views": 797,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
