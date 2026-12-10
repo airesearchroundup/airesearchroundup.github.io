@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "5P0qCM57wDc",
+"title": "OpticsLab: Can LLM Agents Run Lab Experiments?",
+"published": "2026-12-10T05:38:30Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'OpticsLab: Can LLM Agents Run Laboratory Experiments?' OpticsLab is an interactive benchmark that tests whether LLM agents can run optics experiments at the bench, rather than only reasoning about them. It uses a four-layer forward-physics engine covering geometric routing, field propagation, light-matter coupling, and detection with noise and glitches, spread across 20 optics laboratories. Tasks are procedurally generated with hidden physical states, so grading is deterministic and checks whether reported error bars cover the truth. The authors evaluated 18 closed- and open-weight models over 3,600 episodes and describe a knowing-doing gap between procedural adherence and actual pass rates. The episode also covers how different models handle uncertainty and what strategies they use. Paper URL: https://arxiv.org/abs/2612.13082 #AI #MachineLearning #DeepLearning #LLMAgents #Benchmark #Optics #ScientificDiscovery #LabAutomation\n\nResources:\n- GitHub: https://github.com/qhjqhj00/OpticsLab",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "5sgzcz0HAXw",
 "title": "Nanolize Code with Agents",
 "published": "2026-12-10T02:36:57Z",
