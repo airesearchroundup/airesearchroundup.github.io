@@ -111,7 +111,7 @@
 "id": "RiBYDY4gRCk",
 "title": "CausalViT: 2.23x LLM Prefill Speedup at 256K Context",
 "published": "2026-12-10T11:38:24Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'CausalViT: A Native Causal Vision Encoder at Million-Token Scale' CausalViT is a vision encoder that handles millions of visual tokens under constant history memory while keeping fine-grained spatial detail. It uses a 3:1 hybrid backbone that pairs Kimi Delta Attention, a fixed-size recurrent state, with Mixture-of-Time Attention over bounded recent frames, with bidirectional attention inside each frame and strict causality across frames. The model is pretrained in two stages, first on 20B image-text pairs and then on 5B image-text and 1M hours of video-text data. The authors also add PatchSelector, a sparse token selector, and dense-to-sparse on-policy distillation to cut downstream LLM prefill cost, reporting a 2.23x prefill speedup at 256K context and a +3.40 average gain on image understanding. Paper URL: https://arxiv.org/abs/2612.11463 #AI #MachineLearning #DeepLearning #VisionEncoder #CausalAttention #LongVideo #TokenSelection #OnPolicyDistillation",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'CausalViT: A Native Causal Vision Encoder at Million-Token Scale' CausalViT is a vision encoder that handles millions of visual tokens under constant history memory while keeping fine-grained spatial detail. It uses a 3:1 hybrid backbone that pairs Kimi Delta Attention, a fixed-size recurrent state, with Mixture-of-Time Attention over bounded recent frames, with bidirectional attention inside each frame and strict causality across frames. The model is pretrained in two stages, first on 20B image-text pairs and then on 5B image-text and 1M hours of video-text data. The authors also add PatchSelector, a sparse token selector, and dense-to-sparse on-policy distillation to cut downstream LLM prefill cost, reporting a 2.23x prefill speedup at 256K context and a +3.40 average gain on image understanding. Paper URL: https://arxiv.org/abs/2612.11463 #AI #MachineLearning #DeepLearning #VisionEncoder #CausalAttention #LongVideo #TokenSelection #OnPolicyDistillation\n\nEpisode page: https://airesearchroundup.github.io/episodes/RiBYDY4gRCk/",
 "tags": [
 "AI",
 "CausalViT",
@@ -129,7 +129,7 @@
 "Vision Encoder"
 ],
 "duration": "PT3M36S",
-"views": 4,
+"views": 11,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -176,7 +176,7 @@
 "rPPG"
 ],
 "duration": "PT3M33S",
-"views": 12,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -228,7 +228,7 @@
 "Robotics"
 ],
 "duration": "PT3M9S",
-"views": 11,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -255,7 +255,7 @@
 "Uncertainty calibration"
 ],
 "duration": "PT3M11S",
-"views": 24,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -309,7 +309,7 @@
 "Verification"
 ],
 "duration": "PT3M15S",
-"views": 20,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -405,7 +405,7 @@
 "Research"
 ],
 "duration": "PT3M40S",
-"views": 43,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -452,7 +452,7 @@
 "SupervisedFineTuning"
 ],
 "duration": "PT4M",
-"views": 25,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -506,7 +506,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 52,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -534,7 +534,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 54,
+"views": 56,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -561,7 +561,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 43,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -662,7 +662,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 387,
+"views": 394,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -764,7 +764,7 @@
 "vLLM"
 ],
 "duration": "PT3M3S",
-"views": 61,
+"views": 62,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -860,7 +860,7 @@
 "Simulation"
 ],
 "duration": "PT3M45S",
-"views": 85,
+"views": 87,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -942,7 +942,7 @@
 "ViewSynthesis"
 ],
 "duration": "PT3M15S",
-"views": 51,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1046,7 +1046,7 @@
 "WorldModels"
 ],
 "duration": "PT3M38S",
-"views": 95,
+"views": 98,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1130,7 +1130,7 @@
 "Surveillance"
 ],
 "duration": "PT3M30S",
-"views": 38,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1186,7 +1186,7 @@
 "SKY130"
 ],
 "duration": "PT4M1S",
-"views": 49,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
