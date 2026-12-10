@@ -41,7 +41,13 @@ def main(path):
     data = json.loads(path.read_text(encoding="utf-8"))
     cfg = json.loads((HERE / "config.json").read_text(encoding="utf-8"))
     known = {e["id"] for e in data["episodes"]}
-    new = [dict(e, tags=[], duration="", playlists=[], source="rss") for e in parse_rss(fetch_rss(cfg["channel_id"]))
+    try:
+        entries = parse_rss(fetch_rss(cfg["channel_id"]))
+    except (OSError, ET.ParseError) as ex:  # urllib errors are OSError; YouTube's feed has short outages
+        # This step is only a fallback for the local sync: build from the existing data instead of failing the deploy.
+        print(f"::warning::rss: feed unavailable ({type(ex).__name__}: {ex}); building from existing data")
+        return
+    new = [dict(e, tags=[], duration="", playlists=[], source="rss") for e in entries
            if e["id"] and e["id"] not in known]
     if not new:
         print("rss: no new episodes")
