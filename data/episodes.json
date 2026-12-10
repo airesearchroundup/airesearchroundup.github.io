@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "RiBYDY4gRCk",
+"title": "CausalViT: 2.23x LLM Prefill Speedup at 256K Context",
+"published": "2026-12-10T11:38:24Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'CausalViT: A Native Causal Vision Encoder at Million-Token Scale' CausalViT is a vision encoder that handles millions of visual tokens under constant history memory while keeping fine-grained spatial detail. It uses a 3:1 hybrid backbone that pairs Kimi Delta Attention, a fixed-size recurrent state, with Mixture-of-Time Attention over bounded recent frames, with bidirectional attention inside each frame and strict causality across frames. The model is pretrained in two stages, first on 20B image-text pairs and then on 5B image-text and 1M hours of video-text data. The authors also add PatchSelector, a sparse token selector, and dense-to-sparse on-policy distillation to cut downstream LLM prefill cost, reporting a 2.23x prefill speedup at 256K context and a +3.40 average gain on image understanding. Paper URL: https://arxiv.org/abs/2612.11463 #AI #MachineLearning #DeepLearning #VisionEncoder #CausalAttention #LongVideo #TokenSelection #OnPolicyDistillation",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "WZC1nK5WwKo",
 "title": "Dec. 10, '26: Anthropic: Pretraining Data Drives Misalignment in Unreleased Model",
 "published": "2026-12-10T10:11:04Z",
