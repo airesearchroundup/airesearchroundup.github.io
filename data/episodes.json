@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "QG1Y9RHkHbI",
+"title": "Coding2Anything",
+"published": "2026-12-10T07:37:26Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Coding2Anything' The paper argues that coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. The authors review representative systems, methods, and benchmarks across seven domains, examining what generated code controls, how it is executed, and how its outcomes are evaluated. The analysis distinguishes successful execution from task completion and checks whether requirements are preserved across revisions. The paper closes with an outlook on interactive worlds that evolve during use and physical workflows that adapt to new observations. Paper URL: https://arxiv.org/abs/2612.11844 #AI #MachineLearning #DeepLearning #CodingAgents #CodeGeneration #ToolUse #AgentEvaluation\n\nResources:\n- GitHub: https://github.com/OpenDCAI/Coding2Anything",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "PwQMeEHw0QM",
 "title": "Dex-DAgger: Can a Compliant Glove Correct Robot Hands?",
 "published": "2026-12-10T06:32:56Z",
