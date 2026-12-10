@@ -31,7 +31,7 @@
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use",
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
-"count": 530
+"count": 531
 },
 {
 "id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 885
+"count": 886
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1870
+"count": 1871
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2348
+"count": 2349
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,11 +112,26 @@
 "title": "MiniMax Code: Does Harness Design Affect Agent Cost?",
 "published": "2026-12-10T22:38:06Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'MiniMax Code: Harness Engineering for Agent Efficiency' The paper challenges the idea that coding-agent harnesses are thin wrappers around a model. The authors ran the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks and report that top scores are close while per-task token cost varies nearly threefold. They define whole-system efficiency as accepted work per unit of scarce resource under a quality gate, covering token efficiency, attention efficiency and leverage efficiency. They present MiniMax Code, an open-source harness released under the MIT license, built to improve across all three layers. Paper URL: https://arxiv.org/pdf/2612.13801 #AI #MachineLearning #DeepLearning #CodingAgents #AgentHarness #TokenEfficiency #LLMAgents #OpenSource",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AgentEfficiency",
+"AgentHarness",
+"CodingAgents",
+"DeepLearning",
+"LLMAgents",
+"MachineLearning",
+"MiniMax Code",
+"OpenSource",
+"Podcast",
+"Research",
+"SoftwareEngineering",
+"TokenEfficiency"
+],
+"duration": "PT3M10S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "RiBYDY4gRCk",
@@ -140,7 +155,7 @@
 "Vision Encoder"
 ],
 "duration": "PT3M36S",
-"views": 11,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -162,7 +177,7 @@
 "Tech News"
 ],
 "duration": "PT3M14S",
-"views": 7,
+"views": 16,
 "playlists": []
 },
 {
@@ -187,7 +202,7 @@
 "rPPG"
 ],
 "duration": "PT3M33S",
-"views": 20,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -212,7 +227,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 14,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -239,7 +254,7 @@
 "Robotics"
 ],
 "duration": "PT3M9S",
-"views": 18,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -266,7 +281,7 @@
 "Uncertainty calibration"
 ],
 "duration": "PT3M11S",
-"views": 26,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -293,7 +308,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M",
-"views": 19,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -347,7 +362,7 @@
 "ReverseEngineering"
 ],
 "duration": "PT3M36S",
-"views": 16,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -391,7 +406,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 12,
+"views": 98,
 "playlists": []
 },
 {
@@ -416,7 +431,7 @@
 "Research"
 ],
 "duration": "PT3M40S",
-"views": 45,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -438,7 +453,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 16,
+"views": 17,
 "playlists": []
 },
 {
@@ -463,7 +478,7 @@
 "SupervisedFineTuning"
 ],
 "duration": "PT4M",
-"views": 26,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -545,7 +560,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 56,
+"views": 59,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -572,7 +587,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 46,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -599,7 +614,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 41,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -621,7 +636,7 @@
 "Tech News"
 ],
 "duration": "PT3M23S",
-"views": 183,
+"views": 182,
 "playlists": []
 },
 {
@@ -646,7 +661,7 @@
 "SelfEvolvingRobots"
 ],
 "duration": "PT3M18S",
-"views": 34,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -673,7 +688,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 394,
+"views": 430,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -701,7 +716,7 @@
 "SwarmIntelligence"
 ],
 "duration": "PT3M38S",
-"views": 22,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -728,7 +743,7 @@
 "WorkplaceAutomation"
 ],
 "duration": "PT3M24S",
-"views": 53,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -750,7 +765,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 74,
+"views": 80,
 "playlists": []
 },
 {
@@ -775,7 +790,7 @@
 "vLLM"
 ],
 "duration": "PT3M3S",
-"views": 62,
+"views": 64,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -803,7 +818,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M9S",
-"views": 43,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -871,7 +886,7 @@
 "Simulation"
 ],
 "duration": "PT3M45S",
-"views": 87,
+"views": 89,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -899,7 +914,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 122,
+"views": 125,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1141,7 +1156,7 @@
 "Surveillance"
 ],
 "duration": "PT3M30S",
-"views": 39,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1197,7 +1212,7 @@
 "SKY130"
 ],
 "duration": "PT4M1S",
-"views": 51,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -1240,7 +1255,7 @@
 "Simulation"
 ],
 "duration": "PT3M41S",
-"views": 63,
+"views": 66,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
