@@ -55,7 +55,7 @@
 "id": "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "title": "Science & Math",
 "description": "Auto-curated \"Science & Math\" playlist.",
-"count": 195
+"count": 196
 },
 {
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2344
+"count": 2345
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -111,7 +111,7 @@
 "id": "5sgzcz0HAXw",
 "title": "Nanolize Code with Agents",
 "published": "2026-12-10T02:36:57Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Nanolize Code with Agents' The paper introduces nanolize, a method where an agent rewrites a software repository from scratch into a compact version, using a behavioral specification of the original. Rewriting is kept separate from verification: tests and baseline outputs from the original repository are strengthened and frozen as behavior checks before any new code is tested. Across nine open-source repositories, including Detectron2, code size measured in tokens fell by 45.3% on average while all 715 frozen checks passed. On 14 more repositories across seven languages, including C, C++, Rust and Go, code size dropped by 58.8% on average with all 603 checks passing. In separate Detectron2 understanding tasks, agents used 36.5% fewer tokens with the rewrite than with the original. Paper URL: https://arxiv.org/pdf/2612.10354 #AI #MachineLearning #DeepLearning #CodingAgents #CodeRefactoring #LLMAgents #SoftwareEngineering #TokenEfficiency",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Nanolize Code with Agents' The paper introduces nanolize, a method where an agent rewrites a software repository from scratch into a compact version, using a behavioral specification of the original. Rewriting is kept separate from verification: tests and baseline outputs from the original repository are strengthened and frozen as behavior checks before any new code is tested. Across nine open-source repositories, including Detectron2, code size measured in tokens fell by 45.3% on average while all 715 frozen checks passed. On 14 more repositories across seven languages, including C, C++, Rust and Go, code size dropped by 58.8% on average with all 603 checks passing. In separate Detectron2 understanding tasks, agents used 36.5% fewer tokens with the rewrite than with the original. Paper URL: https://arxiv.org/pdf/2612.10354 #AI #MachineLearning #DeepLearning #CodingAgents #CodeRefactoring #LLMAgents #SoftwareEngineering #TokenEfficiency\n\nEpisode page: https://airesearchroundup.github.io/episodes/5sgzcz0HAXw/",
 "tags": [
 "AI",
 "CodeGeneration",
@@ -129,7 +129,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M",
-"views": 1,
+"views": 3,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -138,7 +138,7 @@
 "id": "5D3ihCreW68",
 "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
 "published": "2026-12-10T01:33:37Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Armil: Verifiable Recursive Self-Improvement of AI Infrastructure' Armil is a system in which a self-hosted optimizer improves the execution stack that runs it, and each new version is promoted only after independent operator verification by Aritheia and an automated controller. The authors argue that gating on aggregate metrics lets silent numerical errors into the baseline, and these errors can compound across generations and block later valid repairs. In serving, DeepSeek V4.1 Flash improved its own eight-GPU stack across 11 promoted versions, with throughput rising from 75.40 to 766.51 correct answers per minute at concurrency 128. On VRSI-Bench, four controlled faulty candidates passed replay or output tolerances but failed Aritheia, while the valid fusion was accepted. In a three-generation training test, replay screening locked in a faulty kernel and raised final validation loss by 9.1 to 9.5 percent, whereas Aritheia rejected the fault in generation 1. Paper URL: https://arxiv.org/abs/2612.11567 #AI #MachineLearning #DeepLearning #RecursiveSelfImprovement #AIInfrastructure #Verification #KernelOptimization #LLMServing\n\nResources:\n- GitHub: https://github.com/INTOSYN/aritheia",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Armil: Verifiable Recursive Self-Improvement of AI Infrastructure' Armil is a system in which a self-hosted optimizer improves the execution stack that runs it, and each new version is promoted only after independent operator verification by Aritheia and an automated controller. The authors argue that gating on aggregate metrics lets silent numerical errors into the baseline, and these errors can compound across generations and block later valid repairs. In serving, DeepSeek V4.1 Flash improved its own eight-GPU stack across 11 promoted versions, with throughput rising from 75.40 to 766.51 correct answers per minute at concurrency 128. On VRSI-Bench, four controlled faulty candidates passed replay or output tolerances but failed Aritheia, while the valid fusion was accepted. In a three-generation training test, replay screening locked in a faulty kernel and raised final validation loss by 9.1 to 9.5 percent, whereas Aritheia rejected the fault in generation 1. Paper URL: https://arxiv.org/abs/2612.11567 #AI #MachineLearning #DeepLearning #RecursiveSelfImprovement #AIInfrastructure #Verification #KernelOptimization #LLMServing\n\nResources:\n- GitHub: https://github.com/INTOSYN/aritheia\n\nEpisode page: https://airesearchroundup.github.io/episodes/5D3ihCreW68/",
 "tags": [
 "AI",
 "AIInfrastructure",
@@ -156,7 +156,7 @@
 "Verification"
 ],
 "duration": "PT3M15S",
-"views": 2,
+"views": 5,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -210,7 +210,7 @@
 "TrainingStability"
 ],
 "duration": "PT3M39S",
-"views": 4,
+"views": 9,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -299,7 +299,7 @@
 "SupervisedFineTuning"
 ],
 "duration": "PT4M",
-"views": 22,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -381,7 +381,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 50,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -586,7 +586,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 69,
+"views": 70,
 "playlists": []
 },
 {
@@ -661,7 +661,7 @@
 "Tech News"
 ],
 "duration": "PT2M55S",
-"views": 48,
+"views": 49,
 "playlists": []
 },
 {
@@ -735,7 +735,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 119,
+"views": 121,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1099,7 +1099,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 19,
+"views": 20,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1212,7 +1212,7 @@
 "Tool Use"
 ],
 "duration": "PT3M44S",
-"views": 34,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1268,7 +1268,7 @@
 "ToolUse"
 ],
 "duration": "PT3M37S",
-"views": 797,
+"views": 799,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
