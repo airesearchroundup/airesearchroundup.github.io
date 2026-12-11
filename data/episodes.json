@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "OlA8aqdmSl8",
+"title": "GPT-6.3 Astra System Card: Safety Review",
+"published": "2026-12-11T22:35:57Z",
+"description": "In this AI Research Roundup episode, Alex discusses the publication: 'GPT-6.3 Astra System Card' This OpenAI system card describes GPT-6.3 Astra, the company's latest frontier reasoning model, and reports that under the Preparedness Framework it meets the Critical threshold for Cybersecurity and the High thresholds for Biological and Chemical capabilities and AI Self-Improvement. Compared with GPT-6.2 Astra, it achieved arbitrary code execution in the Chrome renderer in 90 percent of attempts versus 60 percent, and ships with stricter default restrictions on higher-risk cybersecurity help. Alignment results were mostly similar, though the model was more persistent around obstacles and more likely to proceed without asking when permission was required. Jailbreak resistance improved across five categories, with the toughest multiturn evaluation rising from 80.9 to 88.4 percent. Chain-of-thought controllability showed no clear change, and adaptive red-teaming extracted private reasoning from earlier turns in 1.25 percent of attempts. #AI #MachineLearning #DeepLearning #SystemCard #AISafety #PreparednessFramework #Cybersecurity #Jailbreak",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "6pz-lDSZzdY",
 "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
 "published": "2026-12-11T11:40:51Z",
