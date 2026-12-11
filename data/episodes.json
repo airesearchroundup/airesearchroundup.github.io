@@ -31,7 +31,7 @@
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use",
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
-"count": 531
+"count": 532
 },
 {
 "id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2350
+"count": 2351
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,17 +112,33 @@
 "title": "Spec2Repo: Testing Coding Agents on Building Repos?",
 "published": "2026-12-11T02:14:32Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications' Spec2Repo is a benchmark that asks coding agents to build complete software repositories from scratch, given only a natural language behavioral specification and an empty workspace. It contains 150 tasks across Python, TypeScript, Rust, Java and Go, with 16,597 hidden tests grouped into 1,962 capabilities that call only the declared public interface. The main metric is functional completion rate, which gives no credit for partial passes, and six frontier models were run under two agent setups for 1,800 runs. The paper finds that failures concentrate in a few missed behaviors, especially integration tests spanning multiple components and code that exists but is wrong. The discussion also covers language differences and signature mismatches in Java and Rust. Paper URL: https://arxiv.org/abs/2612.13254 #AI #MachineLearning #DeepLearning #CodingAgents #Benchmark #SoftwareGeneration #VibeCoding #LLMAgents",
-"views": 2,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"BehavioralSpecifications",
+"Benchmark",
+"CodeGeneration",
+"CodingAgents",
+"DeepLearning",
+"LLMAgents",
+"MachineLearning",
+"Podcast",
+"Research",
+"SoftwareEngineering",
+"SoftwareGeneration",
+"Spec2Repo",
+"VibeCoding"
+],
+"duration": "PT3M32S",
+"views": 3,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "qVyhisATa0w",
 "title": "WeMM-Embedding-Omni: 35B-A3B Reaches 65.4 on MMEB-v3",
 "published": "2026-12-10T23:36:06Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales' WeMM-Embedding-Omni is a family of omnimodal embedding models from WeChat Vision at Tencent that handle text, images, visual documents, audio, and audio-visual video, including interleaved inputs. The models range from 0.9B to 35B-A3B parameters and are trained in three stages: omnimodal alignment, multi-teacher distillation, and joint training with closed-set decision tasks in a single bi-encoder. The authors report that the 35B-A3B model reaches 65.4 on MMEB-v3 and that the family outperforms baselines by nearly 10 points on the MAEB audio and MVEB audio-visual benchmarks. Joint audio-visual encoding consistently improves over visual-only representations. Model weights and code are released. Paper URL: https://arxiv.org/abs/2612.15097 #AI #MachineLearning #DeepLearning #OmnimodalEmbedding #AudioVisual #Retrieval #MatryoshkaEmbeddings #Distillation\n\nResources:\n- GitHub: https://github.com/Tencent/WeMM-Embedding\n- Hugging Face model: https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B\n- Hugging Face model 2: https://huggingface.co/tencent/WeMM-Embedding-Omni-9B\n- Hugging Face model 3: https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales' WeMM-Embedding-Omni is a family of omnimodal embedding models from WeChat Vision at Tencent that handle text, images, visual documents, audio, and audio-visual video, including interleaved inputs. The models range from 0.9B to 35B-A3B parameters and are trained in three stages: omnimodal alignment, multi-teacher distillation, and joint training with closed-set decision tasks in a single bi-encoder. The authors report that the 35B-A3B model reaches 65.4 on MMEB-v3 and that the family outperforms baselines by nearly 10 points on the MAEB audio and MVEB audio-visual benchmarks. Joint audio-visual encoding consistently improves over visual-only representations. Model weights and code are released. Paper URL: https://arxiv.org/abs/2612.15097 #AI #MachineLearning #DeepLearning #OmnimodalEmbedding #AudioVisual #Retrieval #MatryoshkaEmbeddings #Distillation\n\nResources:\n- GitHub: https://github.com/Tencent/WeMM-Embedding\n- Hugging Face model: https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B\n- Hugging Face model 2: https://huggingface.co/tencent/WeMM-Embedding-Omni-9B\n- Hugging Face model 3: https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B\n\nEpisode page: https://airesearchroundup.github.io/episodes/qVyhisATa0w/",
 "tags": [
 "AI",
 "AudioVisual",
@@ -140,7 +156,7 @@
 "WeChat"
 ],
 "duration": "PT3M36S",
-"views": 2,
+"views": 3,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -166,7 +182,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 9,
+"views": 8,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -193,7 +209,7 @@
 "Vision Encoder"
 ],
 "duration": "PT3M36S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -400,7 +416,7 @@
 "ReverseEngineering"
 ],
 "duration": "PT3M36S",
-"views": 18,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -444,7 +460,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 98,
+"views": 118,
 "playlists": []
 },
 {
@@ -516,7 +532,7 @@
 "SupervisedFineTuning"
 ],
 "duration": "PT4M",
-"views": 27,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -543,7 +559,7 @@
 "VoiceAssistants"
 ],
 "duration": "PT3M29S",
-"views": 43,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -570,7 +586,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 57,
+"views": 63,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -625,7 +641,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 51,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -782,7 +798,7 @@
 "WorkplaceAutomation"
 ],
 "duration": "PT3M24S",
-"views": 54,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
