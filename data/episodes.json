@@ -108,6 +108,28 @@
 ],
 "episodes": [
 {
+"id": "xZ_sfRpUWDg",
+"title": "GPT-6.3 Astra: OpenAI's New Flagship LLM",
+"published": "2026-12-11T23:49:53Z",
+"description": "In this AI Research Roundup episode, Alex discusses the publication: 'Introducing GPT-6.3 Astra' This is OpenAI's official announcement of GPT-6.3 Astra, a new flagship language model positioned for demanding work in coding, visual design, and professional tasks. The release compares Astra with Claude Opus 5.5, Claude Fable 5.2, and Gemini 4 Neon across nine frontier benchmarks, and Astra leads on seven. Reported results include 67.3% on Terminal-Bench 4.1 at $4.40 per task, versus 65.8% at $49.98 for Claude Fable 5.2, plus 89.6% on Vals Code Migration. Reviewers also preferred Astra's generated websites over GPT-6.2 Astra's in nearly four out of five comparisons across 855 prompts. Note that this is an announcement page rather than a formal paper, with safety details in a separate system card. #AI #MachineLearning #DeepLearning #GPT63Astra #OpenAI #LLM #CodingBenchmarks #FrontierModels",
+"views": 2,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
+"id": "lvsapoOwTEg",
+"title": "Qwen-SVG: Can Code Unify Vision, Language and Audio?",
+"published": "2026-12-11T23:39:15Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation' The paper starts from a semantic gap: language has explicit meaning at the level of words, while images, video and audio are usually compressed into latent representations that must be aligned with language. The authors propose executable code as a shared representation, so that vision, language and audio generation become a single code generation problem. Their system covers CodeLanguage for typeset or calligraphic text, CodeImage for paths and gradients, CodeVideo for motion, and CodeAudio, a compact representation built on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains and band energies stored in the code. The paper demonstrates nine tasks, mostly through qualitative examples rather than quantitative benchmarks. Paper URL: https://arxiv.org/abs/2612.15631 #AI #MachineLearning #DeepLearning #MultimodalAI #SVG #CodeGeneration #AudioGeneration #Qwen\n\nResources:\n- GitHub: https://github.com/QwenLM/Qwen-SVG",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "OlA8aqdmSl8",
 "title": "GPT-6.3 Astra System Card: Safety Review",
 "published": "2026-12-11T22:35:57Z",
