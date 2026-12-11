@@ -49,7 +49,7 @@
 "id": "PLaqtT9NC6DWIemmOv8MzimR_I8CQYAmqQ",
 "title": "LLM Reasoning, Planning & RAG",
 "description": "Auto-curated \"LLM Reasoning, Planning & RAG\" playlist.",
-"count": 373
+"count": 374
 },
 {
 "id": "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2353
+"count": 2354
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,17 +112,33 @@
 "title": "PyRUA-Coder: 57.1% on Unseen RoboTwin 2.0 Robot",
 "published": "2026-12-11T07:32:22Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent' The paper tackles the tension between real-time execution and open-world generalization in robot-use agents. The authors argue that explicit chain-of-thought is tied to text-based action representation, and that executable code already captures spatial relationships, temporal dependencies, and compositional logic. They introduce Residual Contextual Reasoning, which replaces standalone reasoning with line-level semantic annotations, and train an open 27B agent only in simulation using Residual Context Distillation and reinforcement learning. Across five simulation benchmarks it uses 18 to 45 times fewer tokens than an equally sized reasoning agent, reaches about 1 s per turn, and operates zero-shot on an unseen physical dual-arm robot. Paper URL: https://arxiv.org/abs/2612.17172 #AI #MachineLearning #DeepLearning #Robotics #CodeAsAction #RobotAgents #ReinforcementLearning #ZeroShot",
-"views": 2,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"Code as Action",
+"DeepLearning",
+"Embodied AI",
+"MachineLearning",
+"Podcast",
+"Reinforcement Learning",
+"Research",
+"Residual Contextual Reasoning",
+"Robot-Use Agent",
+"Robotics",
+"Simulation to Real",
+"Vision-Language-Action",
+"Zero-Shot Generalization"
+],
+"duration": "PT3M35S",
+"views": 5,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "2Da6t8e5r4Q",
 "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
 "published": "2026-12-11T05:34:55Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Object Anchor:Scaling Instance-Centric Generative Video Rendering' The paper tackles generative rendering, which turns coarse 3D renderings into photorealistic videos. Geometric conditioning controls where objects appear but does not establish object correspondence across views and time, so appearance becomes inconsistent under motion and scene revisits. The authors propose Object Anchor, which gives each object a fixed anchor in world coordinates, and InstRoPE, a rotary position embedding extension that adds instance identity and the 6-DoF camera-to-anchor transform. They also build HyperScene, a dataset of artist-modeled indoor scenes with instance-level meshes and annotations, including short and long videos with physically simulated motion. The approach is tested on MiniMax-H3 and Wan2.1-I2V-14B and evaluated on PROWBench. Paper URL: https://arxiv.org/abs/2612.14777 #AI #MachineLearning #DeepLearning #VideoGeneration #GenerativeRendering #PositionalEncoding #InstRoPE #3DGraphics\n\nResources:\n- GitHub: https://github.com/GenuX-Tech/ObjectAnchor\n- Hugging Face model: https://huggingface.co/GenuX-Tech/object-anchor",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Object Anchor:Scaling Instance-Centric Generative Video Rendering' The paper tackles generative rendering, which turns coarse 3D renderings into photorealistic videos. Geometric conditioning controls where objects appear but does not establish object correspondence across views and time, so appearance becomes inconsistent under motion and scene revisits. The authors propose Object Anchor, which gives each object a fixed anchor in world coordinates, and InstRoPE, a rotary position embedding extension that adds instance identity and the 6-DoF camera-to-anchor transform. They also build HyperScene, a dataset of artist-modeled indoor scenes with instance-level meshes and annotations, including short and long videos with physically simulated motion. The approach is tested on MiniMax-H3 and Wan2.1-I2V-14B and evaluated on PROWBench. Paper URL: https://arxiv.org/abs/2612.14777 #AI #MachineLearning #DeepLearning #VideoGeneration #GenerativeRendering #PositionalEncoding #InstRoPE #3DGraphics\n\nResources:\n- GitHub: https://github.com/GenuX-Tech/ObjectAnchor\n- Hugging Face model: https://huggingface.co/GenuX-Tech/object-anchor\n\nEpisode page: https://airesearchroundup.github.io/episodes/2Da6t8e5r4Q/",
 "tags": [
 "3D Graphics",
 "AI",
@@ -140,7 +156,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M29S",
-"views": 1,
+"views": 9,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -167,7 +183,7 @@
 "VibeCoding"
 ],
 "duration": "PT3M32S",
-"views": 6,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -194,7 +210,7 @@
 "WeChat"
 ],
 "duration": "PT3M36S",
-"views": 16,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -220,7 +236,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 19,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -269,7 +285,7 @@
 "Tech News"
 ],
 "duration": "PT3M14S",
-"views": 26,
+"views": 27,
 "playlists": []
 },
 {
@@ -319,7 +335,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 39,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -400,7 +416,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M",
-"views": 26,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -498,7 +514,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 170,
+"views": 195,
 "playlists": []
 },
 {
@@ -523,7 +539,7 @@
 "Research"
 ],
 "duration": "PT3M40S",
-"views": 51,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -597,7 +613,7 @@
 "VoiceAssistants"
 ],
 "duration": "PT3M29S",
-"views": 45,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -729,7 +745,7 @@
 "Tech News"
 ],
 "duration": "PT3M23S",
-"views": 184,
+"views": 186,
 "playlists": []
 },
 {
@@ -781,7 +797,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 494,
+"views": 493,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -809,7 +825,7 @@
 "SwarmIntelligence"
 ],
 "duration": "PT3M38S",
-"views": 24,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
