@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "lEQSg57aQTM",
+"title": "PyRUA-Coder: 57.1% on Unseen RoboTwin 2.0 Robot",
+"published": "2026-12-11T07:32:22Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent' The paper tackles the tension between real-time execution and open-world generalization in robot-use agents. The authors argue that explicit chain-of-thought is tied to text-based action representation, and that executable code already captures spatial relationships, temporal dependencies, and compositional logic. They introduce Residual Contextual Reasoning, which replaces standalone reasoning with line-level semantic annotations, and train an open 27B agent only in simulation using Residual Context Distillation and reinforcement learning. Across five simulation benchmarks it uses 18 to 45 times fewer tokens than an equally sized reasoning agent, reaches about 1 s per turn, and operates zero-shot on an unseen physical dual-arm robot. Paper URL: https://arxiv.org/abs/2612.17172 #AI #MachineLearning #DeepLearning #Robotics #CodeAsAction #RobotAgents #ReinforcementLearning #ZeroShot",
+"views": 2,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "2Da6t8e5r4Q",
 "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
 "published": "2026-12-11T05:34:55Z",
