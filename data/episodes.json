@@ -25,7 +25,7 @@
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "title": "Safety, Privacy & Alignment",
 "description": "Auto-curated \"Safety, Privacy & Alignment\" playlist.",
-"count": 196
+"count": 197
 },
 {
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1871
+"count": 1872
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -129,7 +129,7 @@
 "Research"
 ],
 "duration": "PT4M3S",
-"views": 8,
+"views": 14,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -152,7 +152,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 9,
+"views": 13,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -180,7 +180,7 @@
 "Research"
 ],
 "duration": "PT3M4S",
-"views": 18,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIemmOv8MzimR_I8CQYAmqQ",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -208,7 +208,7 @@
 "Zero-Shot Generalization"
 ],
 "duration": "PT3M35S",
-"views": 29,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -236,7 +236,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M29S",
-"views": 21,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -292,7 +292,7 @@
 "WeChat"
 ],
 "duration": "PT3M36S",
-"views": 28,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -347,7 +347,7 @@
 "Vision Encoder"
 ],
 "duration": "PT3M36S",
-"views": 32,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -397,7 +397,7 @@
 "rPPG"
 ],
 "duration": "PT3M33S",
-"views": 49,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -563,7 +563,7 @@
 "ReverseEngineering"
 ],
 "duration": "PT3M36S",
-"views": 21,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -591,7 +591,7 @@
 "TrainingStability"
 ],
 "duration": "PT3M39S",
-"views": 17,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -609,7 +609,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 284,
+"views": 331,
 "playlists": []
 },
 {
@@ -684,7 +684,7 @@
 "SupervisedFineTuning"
 ],
 "duration": "PT4M",
-"views": 32,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -797,7 +797,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 62,
+"views": 68,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -904,7 +904,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 544,
+"views": 551,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -932,7 +932,7 @@
 "SwarmIntelligence"
 ],
 "duration": "PT3M38S",
-"views": 24,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1112,7 +1112,7 @@
 "Simulation"
 ],
 "duration": "PT3M45S",
-"views": 89,
+"views": 90,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1141,7 +1141,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 127,
+"views": 137,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1197,7 +1197,7 @@
 "ViewSynthesis"
 ],
 "duration": "PT3M15S",
-"views": 54,
+"views": 55,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1303,7 +1303,7 @@
 "WorldModels"
 ],
 "duration": "PT3M38S",
-"views": 99,
+"views": 100,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
