@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "2Da6t8e5r4Q",
+"title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+"published": "2026-12-11T05:34:55Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Object Anchor:Scaling Instance-Centric Generative Video Rendering' The paper tackles generative rendering, which turns coarse 3D renderings into photorealistic videos. Geometric conditioning controls where objects appear but does not establish object correspondence across views and time, so appearance becomes inconsistent under motion and scene revisits. The authors propose Object Anchor, which gives each object a fixed anchor in world coordinates, and InstRoPE, a rotary position embedding extension that adds instance identity and the 6-DoF camera-to-anchor transform. They also build HyperScene, a dataset of artist-modeled indoor scenes with instance-level meshes and annotations, including short and long videos with physically simulated motion. The approach is tested on MiniMax-H3 and Wan2.1-I2V-14B and evaluated on PROWBench. Paper URL: https://arxiv.org/abs/2612.14777 #AI #MachineLearning #DeepLearning #VideoGeneration #GenerativeRendering #PositionalEncoding #InstRoPE #3DGraphics\n\nResources:\n- GitHub: https://github.com/GenuX-Tech/ObjectAnchor\n- Hugging Face model: https://huggingface.co/GenuX-Tech/object-anchor",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "Em3LXfWfvjU",
 "title": "Spec2Repo: Testing Coding Agents on Building Repos?",
 "published": "2026-12-11T02:14:32Z",
