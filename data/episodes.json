@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "_uAy1pPieDg",
+"title": "Latent Knowledge: Testing How LFMs Use What They Know",
+"published": "2026-12-11T09:34:23Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Understanding and Harnessing Latent Knowledge in Large Foundation Models' Large foundation models learn knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, and a model can answer a visual question correctly without using the image. The authors define latent knowledge as learned information whose expression or use is limited under specified task and access conditions, and they relate it to parametric knowledge, implicit knowledge, and dark knowledge in distillation. The survey covers behavioral comparisons, probes, and targeted interventions, and asks where gains come from when performance improves, whether a prompt cued prior knowledge, a readout learned part of the task, or a donor model supplied a clue. It also reviews how studies measure accessibility, stability, and reuse, and weighs gains against capability retention and computational cost. Paper URL: https://arxiv.org/abs/2612.17246 #AI #MachineLearning #DeepLearning #LatentKnowledge #FoundationModels #MechanisticInterpretability #KnowledgeTransfer\n\nResources:\n- GitHub: https://github.com/muzishen/Awesome-Latent-Knowledge",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "lEQSg57aQTM",
 "title": "PyRUA-Coder: 57.1% on Unseen RoboTwin 2.0 Robot",
 "published": "2026-12-11T07:32:22Z",
