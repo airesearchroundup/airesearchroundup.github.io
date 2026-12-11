@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "6pz-lDSZzdY",
+"title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+"published": "2026-12-11T11:40:51Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: '3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications' Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. The paper proposes 3D coding, which represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior, and it organizes the field into a unified taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, scenes, animation scripts, and world-state transitions. The authors relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. They catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. The survey also covers applications in engineering, BIM, robotics, autonomous driving, Web 3D, games, and visual media. Paper URL: https://arxiv.org/abs/2612.17181 #AI #MachineLearning #DeepLearning #3DCoding #ProgramSynthesis #CAD #WorldModels #Benchmarks\n\nResources:\n- GitHub: https://github.com/Halley-Lab/Awesome-3D-Coding",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "_gPvS3eKxNQ",
 "title": "Dec. 11, '26: House Bills Would Require ID to Download Open Weights",
 "published": "2026-12-11T10:10:38Z",
