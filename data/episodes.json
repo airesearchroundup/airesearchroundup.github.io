@@ -112,17 +112,33 @@
 "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
 "published": "2026-12-11T11:40:51Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: '3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications' Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. The paper proposes 3D coding, which represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior, and it organizes the field into a unified taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, scenes, animation scripts, and world-state transitions. The authors relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. They catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. The survey also covers applications in engineering, BIM, robotics, autonomous driving, Web 3D, games, and visual media. Paper URL: https://arxiv.org/abs/2612.17181 #AI #MachineLearning #DeepLearning #3DCoding #ProgramSynthesis #CAD #WorldModels #Benchmarks\n\nResources:\n- GitHub: https://github.com/Halley-Lab/Awesome-3D-Coding",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"3D Coding",
+"3D Generation",
+"AI",
+"Benchmarks",
+"CAD",
+"Code World Models",
+"Coding Agents",
+"DeepLearning",
+"MachineLearning",
+"Podcast",
+"Procedural Generation",
+"Program Synthesis",
+"Reinforcement Learning",
+"Research"
+],
+"duration": "PT4M3S",
+"views": 4,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "_gPvS3eKxNQ",
 "title": "Dec. 11, '26: House Bills Would Require ID to Download Open Weights",
 "published": "2026-12-11T10:10:38Z",
-"description": "What the AI research community is buzzing about today (Dec 11, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - House Bills Would Require ID to Download Open Weights\n00:35 - Claude Duet Agent Leaves Research Preview\n00:57 - Anthropic Raises AI R&D Risk Rating\n01:15 - Gemini Transcribe 1 and Transcribe Live 1\n01:32 - Microsoft MAI Code 2.1 Coding Agent Index\n01:58 - Forge-cyber-1 Vulnerability Repair\n02:18 - Nvidia Will Rent, Not Sell, Chips\n02:38 - Qwen-SVG Generates Media as Code\n02:54 - Dexter-1 0.8B Predicts Mouse Actions\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: House Bills Would Require ID to Download Open Weights\n• Discussion Thread: https://x.com/superalesha/status/2130956967006908910\n• Also posted by: @ClementDelangue, @Conner_Brown, @MiaAI_lab, @RyanLeeMiniMax\n\nStory 2: Anthropic's Claude Duet Agent Leaves Research Preview\n• Discussion Thread: https://x.com/claudeai/status/2131090969177334183\n• Also posted by: @ClaudeDevs, @OlivierLegris, @testingcatalog\n\nStory 3: Anthropic Raises AI R&D Risk Rating to 'Uncertain'\n• Discussion Thread: https://x.com/AnthropicAI/status/2131186019987063040\n• Paper / Code: https://www.anthropic.com/news/risk-report-updates\n• Also posted by: @Sam_McCandlish\n\nStory 4: Google Launches Gemini Transcribe 1 and Transcribe Live 1\n• Discussion Thread: https://x.com/sundarpichai/status/2131077945620086944\n• Paper / Code: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\n• Also posted by: @Google, @GoogleAIStudio, @GoogleDeepMind, @OfficialLoganK\n\nStory 5: Microsoft MAI Code 2.1 Scores 53 on Coding Agent Index\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2131058213025894543\n\nStory 6: Forge-cyber-1 Tunes DeepSeek V4.1 Flash for Vulnerability Repair\n• Discussion Thread: https://x.com/lqiao/status/2131174998178177093\n\nStory 7: Huang Tells Congress Nvidia Will Rent, Not Sell, Chips\n• Discussion Thread: https://x.com/wallstengine/status/2131098632363626796\n• Also posted by: @Ananth7e, @FoxNews, @sentdefender\n\nStory 8: Qwen-SVG Generates Images, Video and Audio as Code\n• Discussion Thread: https://x.com/Alibaba_Qwen/status/2130971078004724007\n• Paper / Code: https://qwen.ai/blog?id=qwen-svg&show-html=home\n\nStory 9: Dexter-1 0.8B Open Model Predicts Mouse Actions\n• Discussion Thread: https://x.com/SteelmanLabs/status/2131104407936815426\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Nscale Pauses Anthropic's West Virginia Data Center: https://x.com/wallstengine/status/2130936072830165369\n• GPT-6.3 Astra Launch Slips Again, Harness Blamed: https://x.com/TokenGremlin/status/2131117644472303908\n\n🔎 HOW WE PICKED:\nWe fetched 579 posts from 379 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-11 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"description": "What the AI research community is buzzing about today (Dec 11, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - House Bills Would Require ID to Download Open Weights\n00:35 - Claude Duet Agent Leaves Research Preview\n00:57 - Anthropic Raises AI R&D Risk Rating\n01:15 - Gemini Transcribe 1 and Transcribe Live 1\n01:32 - Microsoft MAI Code 2.1 Coding Agent Index\n01:58 - Forge-cyber-1 Vulnerability Repair\n02:18 - Nvidia Will Rent, Not Sell, Chips\n02:38 - Qwen-SVG Generates Media as Code\n02:54 - Dexter-1 0.8B Predicts Mouse Actions\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: House Bills Would Require ID to Download Open Weights\n• Discussion Thread: https://x.com/superalesha/status/2130956967006908910\n• Also posted by: @ClementDelangue, @Conner_Brown, @MiaAI_lab, @RyanLeeMiniMax\n\nStory 2: Anthropic's Claude Duet Agent Leaves Research Preview\n• Discussion Thread: https://x.com/claudeai/status/2131090969177334183\n• Also posted by: @ClaudeDevs, @OlivierLegris, @testingcatalog\n\nStory 3: Anthropic Raises AI R&D Risk Rating to 'Uncertain'\n• Discussion Thread: https://x.com/AnthropicAI/status/2131186019987063040\n• Paper / Code: https://www.anthropic.com/news/risk-report-updates\n• Also posted by: @Sam_McCandlish\n\nStory 4: Google Launches Gemini Transcribe 1 and Transcribe Live 1\n• Discussion Thread: https://x.com/sundarpichai/status/2131077945620086944\n• Paper / Code: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\n• Also posted by: @Google, @GoogleAIStudio, @GoogleDeepMind, @OfficialLoganK\n\nStory 5: Microsoft MAI Code 2.1 Scores 53 on Coding Agent Index\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2131058213025894543\n\nStory 6: Forge-cyber-1 Tunes DeepSeek V4.1 Flash for Vulnerability Repair\n• Discussion Thread: https://x.com/lqiao/status/2131174998178177093\n\nStory 7: Huang Tells Congress Nvidia Will Rent, Not Sell, Chips\n• Discussion Thread: https://x.com/wallstengine/status/2131098632363626796\n• Also posted by: @Ananth7e, @FoxNews, @sentdefender\n\nStory 8: Qwen-SVG Generates Images, Video and Audio as Code\n• Discussion Thread: https://x.com/Alibaba_Qwen/status/2130971078004724007\n• Paper / Code: https://qwen.ai/blog?id=qwen-svg&show-html=home\n\nStory 9: Dexter-1 0.8B Open Model Predicts Mouse Actions\n• Discussion Thread: https://x.com/SteelmanLabs/status/2131104407936815426\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Nscale Pauses Anthropic's West Virginia Data Center: https://x.com/wallstengine/status/2130936072830165369\n• GPT-6.3 Astra Launch Slips Again, Harness Blamed: https://x.com/TokenGremlin/status/2131117644472303908\n\n🔎 HOW WE PICKED:\nWe fetched 579 posts from 379 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-11 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/_gPvS3eKxNQ/",
 "tags": [
 "AI Research",
 "AI Research Roundup",
@@ -135,14 +151,14 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 2,
+"views": 7,
 "playlists": []
 },
 {
 "id": "_uAy1pPieDg",
 "title": "Latent Knowledge: Testing How LFMs Use What They Know",
 "published": "2026-12-11T09:34:23Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Understanding and Harnessing Latent Knowledge in Large Foundation Models' Large foundation models learn knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, and a model can answer a visual question correctly without using the image. The authors define latent knowledge as learned information whose expression or use is limited under specified task and access conditions, and they relate it to parametric knowledge, implicit knowledge, and dark knowledge in distillation. The survey covers behavioral comparisons, probes, and targeted interventions, and asks where gains come from when performance improves, whether a prompt cued prior knowledge, a readout learned part of the task, or a donor model supplied a clue. It also reviews how studies measure accessibility, stability, and reuse, and weighs gains against capability retention and computational cost. Paper URL: https://arxiv.org/abs/2612.17246 #AI #MachineLearning #DeepLearning #LatentKnowledge #FoundationModels #MechanisticInterpretability #KnowledgeTransfer\n\nResources:\n- GitHub: https://github.com/muzishen/Awesome-Latent-Knowledge",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Understanding and Harnessing Latent Knowledge in Large Foundation Models' Large foundation models learn knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, and a model can answer a visual question correctly without using the image. The authors define latent knowledge as learned information whose expression or use is limited under specified task and access conditions, and they relate it to parametric knowledge, implicit knowledge, and dark knowledge in distillation. The survey covers behavioral comparisons, probes, and targeted interventions, and asks where gains come from when performance improves, whether a prompt cued prior knowledge, a readout learned part of the task, or a donor model supplied a clue. It also reviews how studies measure accessibility, stability, and reuse, and weighs gains against capability retention and computational cost. Paper URL: https://arxiv.org/abs/2612.17246 #AI #MachineLearning #DeepLearning #LatentKnowledge #FoundationModels #MechanisticInterpretability #KnowledgeTransfer\n\nResources:\n- GitHub: https://github.com/muzishen/Awesome-Latent-Knowledge\n\nEpisode page: https://airesearchroundup.github.io/episodes/_uAy1pPieDg/",
 "tags": [
 "AI",
 "AIResearchRoundup",
@@ -161,7 +177,7 @@
 "Research"
 ],
 "duration": "PT3M4S",
-"views": 3,
+"views": 11,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -188,7 +204,7 @@
 "Zero-Shot Generalization"
 ],
 "duration": "PT3M35S",
-"views": 8,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -215,7 +231,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M29S",
-"views": 9,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -269,7 +285,7 @@
 "WeChat"
 ],
 "duration": "PT3M36S",
-"views": 16,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -295,7 +311,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 22,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -369,7 +385,7 @@
 "rPPG"
 ],
 "duration": "PT3M33S",
-"views": 47,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -421,7 +437,7 @@
 "Robotics"
 ],
 "duration": "PT3M9S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -448,7 +464,7 @@
 "Uncertainty calibration"
 ],
 "duration": "PT3M11S",
-"views": 31,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -475,7 +491,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M",
-"views": 26,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -502,7 +518,7 @@
 "Verification"
 ],
 "duration": "PT3M15S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -556,7 +572,7 @@
 "TrainingStability"
 ],
 "duration": "PT3M39S",
-"views": 14,
+"views": 16,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -573,7 +589,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 195,
+"views": 221,
 "playlists": []
 },
 {
@@ -620,7 +636,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 19,
+"views": 21,
 "playlists": []
 },
 {
@@ -672,7 +688,7 @@
 "VoiceAssistants"
 ],
 "duration": "PT3M29S",
-"views": 47,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -699,7 +715,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 65,
+"views": 71,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -829,7 +845,7 @@
 "SelfEvolvingRobots"
 ],
 "duration": "PT3M18S",
-"views": 37,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -856,7 +872,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 522,
+"views": 532,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -1082,7 +1098,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 125,
+"views": 126,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
