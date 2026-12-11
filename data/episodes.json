@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2349
+"count": 2350
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,17 +112,33 @@
 "title": "WeMM-Embedding-Omni: 35B-A3B Reaches 65.4 on MMEB-v3",
 "published": "2026-12-10T23:36:06Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales' WeMM-Embedding-Omni is a family of omnimodal embedding models from WeChat Vision at Tencent that handle text, images, visual documents, audio, and audio-visual video, including interleaved inputs. The models range from 0.9B to 35B-A3B parameters and are trained in three stages: omnimodal alignment, multi-teacher distillation, and joint training with closed-set decision tasks in a single bi-encoder. The authors report that the 35B-A3B model reaches 65.4 on MMEB-v3 and that the family outperforms baselines by nearly 10 points on the MAEB audio and MVEB audio-visual benchmarks. Joint audio-visual encoding consistently improves over visual-only representations. Model weights and code are released. Paper URL: https://arxiv.org/abs/2612.15097 #AI #MachineLearning #DeepLearning #OmnimodalEmbedding #AudioVisual #Retrieval #MatryoshkaEmbeddings #Distillation\n\nResources:\n- GitHub: https://github.com/Tencent/WeMM-Embedding\n- Hugging Face model: https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B\n- Hugging Face model 2: https://huggingface.co/tencent/WeMM-Embedding-Omni-9B\n- Hugging Face model 3: https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AudioVisual",
+"DeepLearning",
+"Distillation",
+"Embeddings",
+"MachineLearning",
+"MixtureOfExperts",
+"Multimodal",
+"Omnimodal",
+"Podcast",
+"Research",
+"Retrieval",
+"Tencent",
+"WeChat"
+],
+"duration": "PT3M36S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "caPLI78GGoU",
 "title": "MiniMax Code: Does Harness Design Affect Agent Cost?",
 "published": "2026-12-10T22:38:06Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'MiniMax Code: Harness Engineering for Agent Efficiency' The paper challenges the idea that coding-agent harnesses are thin wrappers around a model. The authors ran the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks and report that top scores are close while per-task token cost varies nearly threefold. They define whole-system efficiency as accepted work per unit of scarce resource under a quality gate, covering token efficiency, attention efficiency and leverage efficiency. They present MiniMax Code, an open-source harness released under the MIT license, built to improve across all three layers. Paper URL: https://arxiv.org/pdf/2612.13801 #AI #MachineLearning #DeepLearning #CodingAgents #AgentHarness #TokenEfficiency #LLMAgents #OpenSource",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'MiniMax Code: Harness Engineering for Agent Efficiency' The paper challenges the idea that coding-agent harnesses are thin wrappers around a model. The authors ran the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks and report that top scores are close while per-task token cost varies nearly threefold. They define whole-system efficiency as accepted work per unit of scarce resource under a quality gate, covering token efficiency, attention efficiency and leverage efficiency. They present MiniMax Code, an open-source harness released under the MIT license, built to improve across all three layers. Paper URL: https://arxiv.org/pdf/2612.13801 #AI #MachineLearning #DeepLearning #CodingAgents #AgentHarness #TokenEfficiency #LLMAgents #OpenSource\n\nEpisode page: https://airesearchroundup.github.io/episodes/caPLI78GGoU/",
 "tags": [
 "AI",
 "AgentEfficiency",
@@ -139,7 +155,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 1,
+"views": 9,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -166,7 +182,7 @@
 "Vision Encoder"
 ],
 "duration": "PT3M36S",
-"views": 18,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -188,7 +204,7 @@
 "Tech News"
 ],
 "duration": "PT3M14S",
-"views": 16,
+"views": 18,
 "playlists": []
 },
 {
@@ -213,7 +229,7 @@
 "rPPG"
 ],
 "duration": "PT3M33S",
-"views": 32,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -238,7 +254,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 33,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -265,7 +281,7 @@
 "Robotics"
 ],
 "duration": "PT3M9S",
-"views": 24,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -442,7 +458,7 @@
 "Research"
 ],
 "duration": "PT3M40S",
-"views": 48,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -543,7 +559,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 53,
+"views": 57,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -571,7 +587,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 59,
+"views": 62,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -627,6 +643,7 @@
 "duration": "PT3M8S",
 "views": 44,
 "playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
 },
@@ -647,7 +664,7 @@
 "Tech News"
 ],
 "duration": "PT3M23S",
-"views": 182,
+"views": 183,
 "playlists": []
 },
 {
@@ -672,7 +689,7 @@
 "SelfEvolvingRobots"
 ],
 "duration": "PT3M18S",
-"views": 36,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -699,7 +716,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 430,
+"views": 470,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -1033,7 +1050,7 @@
 "Scaling Laws"
 ],
 "duration": "PT3M54S",
-"views": 118,
+"views": 119,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
