@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 71
+"count": 72
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 887
+"count": 888
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2354
+"count": 2355
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,28 +112,54 @@
 "title": "Dec. 11, '26: House Bills Would Require ID to Download Open Weights",
 "published": "2026-12-11T10:10:38Z",
 "description": "What the AI research community is buzzing about today (Dec 11, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - House Bills Would Require ID to Download Open Weights\n00:35 - Claude Duet Agent Leaves Research Preview\n00:57 - Anthropic Raises AI R&D Risk Rating\n01:15 - Gemini Transcribe 1 and Transcribe Live 1\n01:32 - Microsoft MAI Code 2.1 Coding Agent Index\n01:58 - Forge-cyber-1 Vulnerability Repair\n02:18 - Nvidia Will Rent, Not Sell, Chips\n02:38 - Qwen-SVG Generates Media as Code\n02:54 - Dexter-1 0.8B Predicts Mouse Actions\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: House Bills Would Require ID to Download Open Weights\n• Discussion Thread: https://x.com/superalesha/status/2130956967006908910\n• Also posted by: @ClementDelangue, @Conner_Brown, @MiaAI_lab, @RyanLeeMiniMax\n\nStory 2: Anthropic's Claude Duet Agent Leaves Research Preview\n• Discussion Thread: https://x.com/claudeai/status/2131090969177334183\n• Also posted by: @ClaudeDevs, @OlivierLegris, @testingcatalog\n\nStory 3: Anthropic Raises AI R&D Risk Rating to 'Uncertain'\n• Discussion Thread: https://x.com/AnthropicAI/status/2131186019987063040\n• Paper / Code: https://www.anthropic.com/news/risk-report-updates\n• Also posted by: @Sam_McCandlish\n\nStory 4: Google Launches Gemini Transcribe 1 and Transcribe Live 1\n• Discussion Thread: https://x.com/sundarpichai/status/2131077945620086944\n• Paper / Code: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\n• Also posted by: @Google, @GoogleAIStudio, @GoogleDeepMind, @OfficialLoganK\n\nStory 5: Microsoft MAI Code 2.1 Scores 53 on Coding Agent Index\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2131058213025894543\n\nStory 6: Forge-cyber-1 Tunes DeepSeek V4.1 Flash for Vulnerability Repair\n• Discussion Thread: https://x.com/lqiao/status/2131174998178177093\n\nStory 7: Huang Tells Congress Nvidia Will Rent, Not Sell, Chips\n• Discussion Thread: https://x.com/wallstengine/status/2131098632363626796\n• Also posted by: @Ananth7e, @FoxNews, @sentdefender\n\nStory 8: Qwen-SVG Generates Images, Video and Audio as Code\n• Discussion Thread: https://x.com/Alibaba_Qwen/status/2130971078004724007\n• Paper / Code: https://qwen.ai/blog?id=qwen-svg&show-html=home\n\nStory 9: Dexter-1 0.8B Open Model Predicts Mouse Actions\n• Discussion Thread: https://x.com/SteelmanLabs/status/2131104407936815426\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Nscale Pauses Anthropic's West Virginia Data Center: https://x.com/wallstengine/status/2130936072830165369\n• GPT-6.3 Astra Launch Slips Again, Harness Blamed: https://x.com/TokenGremlin/status/2131117644472303908\n\n🔎 HOW WE PICKED:\nWe fetched 579 posts from 379 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-11 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT3M20S",
+"views": 2,
+"playlists": []
 },
 {
 "id": "_uAy1pPieDg",
 "title": "Latent Knowledge: Testing How LFMs Use What They Know",
 "published": "2026-12-11T09:34:23Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Understanding and Harnessing Latent Knowledge in Large Foundation Models' Large foundation models learn knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, and a model can answer a visual question correctly without using the image. The authors define latent knowledge as learned information whose expression or use is limited under specified task and access conditions, and they relate it to parametric knowledge, implicit knowledge, and dark knowledge in distillation. The survey covers behavioral comparisons, probes, and targeted interventions, and asks where gains come from when performance improves, whether a prompt cued prior knowledge, a readout learned part of the task, or a donor model supplied a clue. It also reviews how studies measure accessibility, stability, and reuse, and weighs gains against capability retention and computational cost. Paper URL: https://arxiv.org/abs/2612.17246 #AI #MachineLearning #DeepLearning #LatentKnowledge #FoundationModels #MechanisticInterpretability #KnowledgeTransfer\n\nResources:\n- GitHub: https://github.com/muzishen/Awesome-Latent-Knowledge",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AIResearchRoundup",
+"DeepLearning",
+"FoundationModels",
+"KnowledgeDistillation",
+"KnowledgeTransfer",
+"LLM",
+"LatentKnowledge",
+"MachineLearning",
+"MechanisticInterpretability",
+"ModelMerging",
+"Multimodal",
+"Podcast",
+"Probing",
+"Research"
+],
+"duration": "PT3M4S",
+"views": 3,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "lEQSg57aQTM",
 "title": "PyRUA-Coder: 57.1% on Unseen RoboTwin 2.0 Robot",
 "published": "2026-12-11T07:32:22Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent' The paper tackles the tension between real-time execution and open-world generalization in robot-use agents. The authors argue that explicit chain-of-thought is tied to text-based action representation, and that executable code already captures spatial relationships, temporal dependencies, and compositional logic. They introduce Residual Contextual Reasoning, which replaces standalone reasoning with line-level semantic annotations, and train an open 27B agent only in simulation using Residual Context Distillation and reinforcement learning. Across five simulation benchmarks it uses 18 to 45 times fewer tokens than an equally sized reasoning agent, reaches about 1 s per turn, and operates zero-shot on an unseen physical dual-arm robot. Paper URL: https://arxiv.org/abs/2612.17172 #AI #MachineLearning #DeepLearning #Robotics #CodeAsAction #RobotAgents #ReinforcementLearning #ZeroShot",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent' The paper tackles the tension between real-time execution and open-world generalization in robot-use agents. The authors argue that explicit chain-of-thought is tied to text-based action representation, and that executable code already captures spatial relationships, temporal dependencies, and compositional logic. They introduce Residual Contextual Reasoning, which replaces standalone reasoning with line-level semantic annotations, and train an open 27B agent only in simulation using Residual Context Distillation and reinforcement learning. Across five simulation benchmarks it uses 18 to 45 times fewer tokens than an equally sized reasoning agent, reaches about 1 s per turn, and operates zero-shot on an unseen physical dual-arm robot. Paper URL: https://arxiv.org/abs/2612.17172 #AI #MachineLearning #DeepLearning #Robotics #CodeAsAction #RobotAgents #ReinforcementLearning #ZeroShot\n\nEpisode page: https://airesearchroundup.github.io/episodes/lEQSg57aQTM/",
 "tags": [
 "AI",
 "Code as Action",
@@ -151,7 +177,7 @@
 "Zero-Shot Generalization"
 ],
 "duration": "PT3M35S",
-"views": 5,
+"views": 8,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -205,7 +231,7 @@
 "VibeCoding"
 ],
 "duration": "PT3M32S",
-"views": 18,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -232,7 +258,7 @@
 "WeChat"
 ],
 "duration": "PT3M36S",
-"views": 17,
+"views": 16,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -258,7 +284,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 21,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -285,7 +311,7 @@
 "Vision Encoder"
 ],
 "duration": "PT3M36S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -357,7 +383,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 40,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -438,7 +464,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M",
-"views": 27,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -465,7 +491,7 @@
 "Verification"
 ],
 "duration": "PT3M15S",
-"views": 22,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -561,7 +587,7 @@
 "Research"
 ],
 "duration": "PT3M40S",
-"views": 52,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -583,7 +609,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 17,
+"views": 19,
 "playlists": []
 },
 {
@@ -608,7 +634,7 @@
 "SupervisedFineTuning"
 ],
 "duration": "PT4M",
-"views": 30,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -690,7 +716,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 62,
+"views": 63,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -717,7 +743,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 56,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -767,7 +793,7 @@
 "Tech News"
 ],
 "duration": "PT3M23S",
-"views": 186,
+"views": 188,
 "playlists": []
 },
 {
@@ -819,7 +845,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 493,
+"views": 522,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -847,7 +873,7 @@
 "SwarmIntelligence"
 ],
 "duration": "PT3M38S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
