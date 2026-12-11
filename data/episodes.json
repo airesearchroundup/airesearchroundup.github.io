@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "Em3LXfWfvjU",
+"title": "Spec2Repo: Testing Coding Agents on Building Repos?",
+"published": "2026-12-11T02:14:32Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications' Spec2Repo is a benchmark that asks coding agents to build complete software repositories from scratch, given only a natural language behavioral specification and an empty workspace. It contains 150 tasks across Python, TypeScript, Rust, Java and Go, with 16,597 hidden tests grouped into 1,962 capabilities that call only the declared public interface. The main metric is functional completion rate, which gives no credit for partial passes, and six frontier models were run under two agent setups for 1,800 runs. The paper finds that failures concentrate in a few missed behaviors, especially integration tests spanning multiple components and code that exists but is wrong. The discussion also covers language differences and signature mismatches in Java and Rust. Paper URL: https://arxiv.org/abs/2612.13254 #AI #MachineLearning #DeepLearning #CodingAgents #Benchmark #SoftwareGeneration #VibeCoding #LLMAgents",
+"views": 2,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "qVyhisATa0w",
 "title": "WeMM-Embedding-Omni: 35B-A3B Reaches 65.4 on MMEB-v3",
 "published": "2026-12-10T23:36:06Z",
