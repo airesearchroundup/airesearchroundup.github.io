@@ -43,7 +43,7 @@
 "id": "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67",
 "title": "New Frontier Models",
 "description": "Auto-curated \"New Frontier Models\" playlist.",
-"count": 43
+"count": 45
 },
 {
 "id": "PLaqtT9NC6DWIemmOv8MzimR_I8CQYAmqQ",
@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 888
+"count": 889
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1873
+"count": 1875
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2355
+"count": 2356
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,11 +112,29 @@
 "title": "GPT-6.3 Astra System Card: Safety Review",
 "published": "2026-12-11T22:35:57Z",
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'GPT-6.3 Astra System Card' This OpenAI system card describes GPT-6.3 Astra, the company's latest frontier reasoning model, and reports that under the Preparedness Framework it meets the Critical threshold for Cybersecurity and the High thresholds for Biological and Chemical capabilities and AI Self-Improvement. Compared with GPT-6.2 Astra, it achieved arbitrary code execution in the Chrome renderer in 90 percent of attempts versus 60 percent, and ships with stricter default restrictions on higher-risk cybersecurity help. Alignment results were mostly similar, though the model was more persistent around obstacles and more likely to proceed without asking when permission was required. Jailbreak resistance improved across five categories, with the toughest multiturn evaluation rising from 80.9 to 88.4 percent. Chain-of-thought controllability showed no clear change, and adaptive red-teaming extracted private reasoning from earlier turns in 1.25 percent of attempts. #AI #MachineLearning #DeepLearning #SystemCard #AISafety #PreparednessFramework #Cybersecurity #Jailbreak",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AI Safety",
+"Alignment",
+"Cybersecurity",
+"DeepLearning",
+"GPT-6.3 Astra",
+"Jailbreak Resistance",
+"MachineLearning",
+"OpenAI",
+"Podcast",
+"Preparedness Framework",
+"Reasoning Model",
+"Red Teaming",
+"Research",
+"System Card"
+],
+"duration": "PT9M8S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
+"PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
+]
 },
 {
 "id": "6pz-lDSZzdY",
@@ -191,7 +209,7 @@
 "Research"
 ],
 "duration": "PT3M4S",
-"views": 19,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWIemmOv8MzimR_I8CQYAmqQ",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -219,7 +237,7 @@
 "Zero-Shot Generalization"
 ],
 "duration": "PT3M35S",
-"views": 31,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -275,7 +293,7 @@
 "VibeCoding"
 ],
 "duration": "PT3M32S",
-"views": 29,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -330,7 +348,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 32,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -381,7 +399,7 @@
 "Tech News"
 ],
 "duration": "PT3M14S",
-"views": 29,
+"views": 28,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -408,7 +426,7 @@
 "rPPG"
 ],
 "duration": "PT3M33S",
-"views": 50,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -518,7 +536,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M",
-"views": 28,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -620,7 +638,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 331,
+"views": 364,
 "playlists": []
 },
 {
@@ -668,7 +686,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 22,
+"views": 21,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
