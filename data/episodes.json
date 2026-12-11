@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1872
+"count": 1873
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -129,7 +129,7 @@
 "Research"
 ],
 "duration": "PT4M3S",
-"views": 14,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -152,7 +152,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 13,
+"views": 16,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -236,7 +236,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M29S",
-"views": 20,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -264,7 +264,7 @@
 "VibeCoding"
 ],
 "duration": "PT3M32S",
-"views": 27,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -319,7 +319,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 29,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -347,7 +347,7 @@
 "Vision Encoder"
 ],
 "duration": "PT3M36S",
-"views": 39,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -423,7 +423,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 41,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -451,7 +451,7 @@
 "Robotics"
 ],
 "duration": "PT3M9S",
-"views": 32,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -479,7 +479,7 @@
 "Uncertainty calibration"
 ],
 "duration": "PT3M11S",
-"views": 33,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii"
@@ -591,7 +591,7 @@
 "TrainingStability"
 ],
 "duration": "PT3M39S",
-"views": 18,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -634,7 +634,7 @@
 "Research"
 ],
 "duration": "PT3M40S",
-"views": 53,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -712,7 +712,7 @@
 "VoiceAssistants"
 ],
 "duration": "PT3M29S",
-"views": 49,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -740,7 +740,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 73,
+"views": 74,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -797,7 +797,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 68,
+"views": 71,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -825,7 +825,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 46,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
@@ -904,7 +904,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 551,
+"views": 554,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -960,7 +960,7 @@
 "WorkplaceAutomation"
 ],
 "duration": "PT3M24S",
-"views": 60,
+"views": 59,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1141,7 +1141,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 137,
+"views": 140,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
