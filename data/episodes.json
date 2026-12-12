@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "VNXZ905F05o",
+"title": "AtlasField-VAE: Under 1% False Joins vs Over 80%",
+"published": "2026-12-12T00:37:12Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'AtlasField: Learning Textured 3D Assets as Continuous Atlases' AI-generated 3D assets often look right but are poorly built for graphics pipelines: 3D-space generators merge nearby surfaces, and their unwrapped UV maps shatter into hundreds of fragments. AtlasField represents geometry, appearance, and chart support as continuous fields over a UV atlas, with a boundary transition map that joins atlas cuts, and metric-guided meshing keeps the native UVs. The authors also propose surface-structure metrics, including false-connection and false-disconnection rates and paired geodesic distortion, because Chamfer distance cannot detect wrongly joined or split surfaces. Their AtlasField-VAE keeps Chamfer distance close to the best 3D-space autoencoders, and an AtlasField-based generator is competitive in rendered appearance while going from image to textured mesh 1.5 to 5 times faster than the baselines. Paper URL: https://arxiv.org/pdf/2612.08203 #AI #MachineLearning #DeepLearning #3DGeneration #UVAtlas #TextureMapping #MeshGeneration #Autoencoder",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "xZ_sfRpUWDg",
 "title": "GPT-6.3 Astra: OpenAI's New Flagship LLM",
 "published": "2026-12-11T23:49:53Z",
