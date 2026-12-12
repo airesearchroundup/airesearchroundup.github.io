@@ -111,7 +111,7 @@
 "id": "Qmf-J0T3KKo",
 "title": "LLM Findings: Tracking Which Results Hold Up?",
 "published": "2026-12-12T04:28:44Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'The Shelf Life of LLM Findings' The authors re-evaluate 50 published findings about large language models across 20 models from eight developers, released between July 2024 and September 2026. They implement paper-specific tests, check reproduction against original results, and measure how much of each reference effect remains across model releases. Of the 50 findings, 22 have expired, 17 have weakened, eight persist, and three have strengthened. All nine reasoning findings have expired or weakened, while persistent and strengthened findings mostly concern preferences and judgment, such as sycophancy, evaluator self-preference, and nonuniform sampling. The authors estimate about 14.7 months from publication to expiration among expired findings, and argue for new ways to dynamically test LLM failure modes. Paper URL: https://arxiv.org/pdf/2612.14811 #AI #MachineLearning #DeepLearning #LLMEvaluation #Reproducibility #Sycophancy #LongitudinalStudy #ModelBenchmarks",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'The Shelf Life of LLM Findings' The authors re-evaluate 50 published findings about large language models across 20 models from eight developers, released between July 2024 and September 2026. They implement paper-specific tests, check reproduction against original results, and measure how much of each reference effect remains across model releases. Of the 50 findings, 22 have expired, 17 have weakened, eight persist, and three have strengthened. All nine reasoning findings have expired or weakened, while persistent and strengthened findings mostly concern preferences and judgment, such as sycophancy, evaluator self-preference, and nonuniform sampling. The authors estimate about 14.7 months from publication to expiration among expired findings, and argue for new ways to dynamically test LLM failure modes. Paper URL: https://arxiv.org/pdf/2612.14811 #AI #MachineLearning #DeepLearning #LLMEvaluation #Reproducibility #Sycophancy #LongitudinalStudy #ModelBenchmarks\n\nEpisode page: https://airesearchroundup.github.io/episodes/Qmf-J0T3KKo/",
 "tags": [
 "AI",
 "AIResearchRoundup",
@@ -129,7 +129,7 @@
 "Sycophancy"
 ],
 "duration": "PT2M52S",
-"views": 4,
+"views": 5,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -210,7 +210,7 @@
 "UV Atlas"
 ],
 "duration": "PT2M55S",
-"views": 15,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -266,7 +266,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M12S",
-"views": 29,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -322,7 +322,7 @@
 "Research"
 ],
 "duration": "PT4M3S",
-"views": 26,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -373,7 +373,7 @@
 "Research"
 ],
 "duration": "PT3M4S",
-"views": 24,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIemmOv8MzimR_I8CQYAmqQ",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -802,7 +802,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 396,
+"views": 399,
 "playlists": []
 },
 {
@@ -933,7 +933,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 78,
+"views": 81,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
