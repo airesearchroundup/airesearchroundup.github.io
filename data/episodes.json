@@ -129,7 +129,7 @@
 "Sycophancy"
 ],
 "duration": "PT2M52S",
-"views": 0,
+"views": 4,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -138,7 +138,7 @@
 "id": "Gpq5wgrMwOg",
 "title": "StruC: Can Contour Latents Recover Editable SVGs?",
 "published": "2026-12-12T03:29:04Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'StruC: Structured SVG Generation via Contour Latent Flow' StruC tackles the problem of recovering editable SVG vector graphics from a flattened raster image, which requires inferring shapes, paint assignments, and drawing order. Instead of generating Bézier command sequences, it learns structure, geometry, and appearance in a shared spatially structured contour representation, extending structured latent learning from TRELLIS. Two VAEs encode the occupancy support and per-cell features, and image-conditioned flow-matching transformers using DINOv3 features generate them before the fragments are assembled and fitted with cubic Béziers. The method is evaluated on SVG-Stack against several learning-based baselines and VTracer, looking at structural, editability, and raster fidelity metrics as well as runtime and memory. The episode also covers ablations on support modeling, RGB matching, and geometric repair, plus applications like layer editing. Paper URL: https://arxiv.org/abs/2612.15910 #AI #MachineLearning #DeepLearning #SVG #VectorGraphics #FlowMatching #ImageVectorization #GenerativeModels",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'StruC: Structured SVG Generation via Contour Latent Flow' StruC tackles the problem of recovering editable SVG vector graphics from a flattened raster image, which requires inferring shapes, paint assignments, and drawing order. Instead of generating Bézier command sequences, it learns structure, geometry, and appearance in a shared spatially structured contour representation, extending structured latent learning from TRELLIS. Two VAEs encode the occupancy support and per-cell features, and image-conditioned flow-matching transformers using DINOv3 features generate them before the fragments are assembled and fitted with cubic Béziers. The method is evaluated on SVG-Stack against several learning-based baselines and VTracer, looking at structural, editability, and raster fidelity metrics as well as runtime and memory. The episode also covers ablations on support modeling, RGB matching, and geometric repair, plus applications like layer editing. Paper URL: https://arxiv.org/abs/2612.15910 #AI #MachineLearning #DeepLearning #SVG #VectorGraphics #FlowMatching #ImageVectorization #GenerativeModels\n\nEpisode page: https://airesearchroundup.github.io/episodes/Gpq5wgrMwOg/",
 "tags": [
 "AI",
 "Bezier Curves",
@@ -156,7 +156,7 @@
 "Vectorization"
 ],
 "duration": "PT2M59S",
-"views": 3,
+"views": 10,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -183,7 +183,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 12,
+"views": 16,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -210,7 +210,7 @@
 "UV Atlas"
 ],
 "duration": "PT2M55S",
-"views": 3,
+"views": 15,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -266,7 +266,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M12S",
-"views": 23,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -322,7 +322,7 @@
 "Research"
 ],
 "duration": "PT4M3S",
-"views": 25,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -401,7 +401,7 @@
 "Zero-Shot Generalization"
 ],
 "duration": "PT3M35S",
-"views": 34,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -429,7 +429,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M29S",
-"views": 24,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -457,7 +457,7 @@
 "VibeCoding"
 ],
 "duration": "PT3M32S",
-"views": 30,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -512,7 +512,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 35,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -540,7 +540,7 @@
 "Vision Encoder"
 ],
 "duration": "PT3M36S",
-"views": 37,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -563,7 +563,7 @@
 "Tech News"
 ],
 "duration": "PT3M14S",
-"views": 32,
+"views": 34,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -644,7 +644,7 @@
 "Robotics"
 ],
 "duration": "PT3M9S",
-"views": 31,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -672,7 +672,7 @@
 "Uncertainty calibration"
 ],
 "duration": "PT3M11S",
-"views": 32,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii"
@@ -728,7 +728,7 @@
 "Verification"
 ],
 "duration": "PT3M15S",
-"views": 30,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -802,7 +802,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 386,
+"views": 396,
 "playlists": []
 },
 {
@@ -933,7 +933,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 77,
+"views": 78,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -962,7 +962,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 63,
+"views": 65,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -990,7 +990,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 74,
+"views": 78,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1018,7 +1018,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 47,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
@@ -1042,7 +1042,7 @@
 "Tech News"
 ],
 "duration": "PT3M23S",
-"views": 190,
+"views": 189,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1069,7 +1069,7 @@
 "SelfEvolvingRobots"
 ],
 "duration": "PT3M18S",
-"views": 39,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1097,7 +1097,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 562,
+"views": 564,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -1125,7 +1125,7 @@
 "SwarmIntelligence"
 ],
 "duration": "PT3M38S",
-"views": 25,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1203,7 +1203,7 @@
 "vLLM"
 ],
 "duration": "PT3M3S",
-"views": 64,
+"views": 68,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1232,7 +1232,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M9S",
-"views": 45,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1334,7 +1334,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 142,
+"views": 151,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
