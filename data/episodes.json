@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "Gpq5wgrMwOg",
+"title": "StruC: Can Contour Latents Recover Editable SVGs?",
+"published": "2026-12-12T03:29:04Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'StruC: Structured SVG Generation via Contour Latent Flow' StruC tackles the problem of recovering editable SVG vector graphics from a flattened raster image, which requires inferring shapes, paint assignments, and drawing order. Instead of generating Bézier command sequences, it learns structure, geometry, and appearance in a shared spatially structured contour representation, extending structured latent learning from TRELLIS. Two VAEs encode the occupancy support and per-cell features, and image-conditioned flow-matching transformers using DINOv3 features generate them before the fragments are assembled and fitted with cubic Béziers. The method is evaluated on SVG-Stack against several learning-based baselines and VTracer, looking at structural, editability, and raster fidelity metrics as well as runtime and memory. The episode also covers ablations on support modeling, RGB matching, and geometric repair, plus applications like layer editing. Paper URL: https://arxiv.org/abs/2612.15910 #AI #MachineLearning #DeepLearning #SVG #VectorGraphics #FlowMatching #ImageVectorization #GenerativeModels",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "uQ9C7HtlmKQ",
 "title": "MiDiVLA: Can Internet Videos Teach Robots Actions?",
 "published": "2026-12-12T01:41:31Z",
