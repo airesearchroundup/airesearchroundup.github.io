@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "7pfJFAMmzyw",
+"title": "EditAnimate: Can Text Edit Copied Character Motion?",
+"published": "2026-12-12T22:37:57Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast' Character image animation usually reproduces the motion of a reference video faithfully, but creators often want to change one attribute, such as movement direction or limb pose, while keeping the rest. The paper presents EditAnimate, which animates a still character image with a reference video while applying edits given by a text instruction. The authors identify a failure they call the reference shortcut, where a model fine-tuned on paired videos copies the reference motion and ignores the instruction. To address it, they add an instruction contrast term to the flow-matching objective so the model focuses on fine-grained motion differences caused by the instruction. Episode discussion covers how the method is trained on rendered videos and how it generalizes to real people, cartoon characters and animals. Paper URL: https://arxiv.org/pdf/2612.15464 #AI #MachineLearning #DeepLearning #CharacterAnimation #VideoGeneration #FlowMatching #InstructionGuidedEditing #MotionTransfer",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "0DmdHZxGi2k",
 "title": "Dec. 12, '26: OpenAI ships GPT-6.3 Astra with 3x usage",
 "published": "2026-12-12T10:09:17Z",
