@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 890
+"count": 891
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2357
+"count": 2358
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,17 +112,33 @@
 "title": "MiDiVLA: Can Internet Videos Teach Robots Actions?",
 "published": "2026-12-12T01:41:31Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos' The paper tackles the reliance of Vision-Language-Action models on expensive, embodiment-specific teleoperated robot data. It argues that existing latent-action methods learned from unlabeled videos tend to entangle action with appearance cues such as background, texture, and viewpoint. MiDiVLA uses a multi-scale VQ-VAE dynamics model with residual quantization, and treats the coarsest scale as an action bottleneck, trained with dynamics reconstruction, degeneration, and temporal composition losses. The resulting first-scale tokens serve as pseudo-labels for autoregressive VLA pretraining, followed by fine-tuning on limited robot data. The episode covers the evaluations on the LARY benchmark and SimplerEnv, along with the real-world robot experiments. Paper URL: https://arxiv.org/abs/2612.16918 #AI #MachineLearning #DeepLearning #Robotics #VisionLanguageAction #LatentActions #RobotManipulation #VQVAE\n\nResources:\n- GitHub: https://github.com/Weiyu0726/MiDiVLA",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"DeepLearning",
+"EmbodiedAI",
+"InternetVideos",
+"LatentActions",
+"MachineLearning",
+"Podcast",
+"Pretraining",
+"Research",
+"RobotManipulation",
+"Robotics",
+"VLA",
+"VQVAE",
+"VisionLanguageAction"
+],
+"duration": "PT3M13S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "VNXZ905F05o",
 "title": "AtlasField-VAE: Under 1% False Joins vs Over 80%",
 "published": "2026-12-12T00:37:12Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'AtlasField: Learning Textured 3D Assets as Continuous Atlases' AI-generated 3D assets often look right but are poorly built for graphics pipelines: 3D-space generators merge nearby surfaces, and their unwrapped UV maps shatter into hundreds of fragments. AtlasField represents geometry, appearance, and chart support as continuous fields over a UV atlas, with a boundary transition map that joins atlas cuts, and metric-guided meshing keeps the native UVs. The authors also propose surface-structure metrics, including false-connection and false-disconnection rates and paired geodesic distortion, because Chamfer distance cannot detect wrongly joined or split surfaces. Their AtlasField-VAE keeps Chamfer distance close to the best 3D-space autoencoders, and an AtlasField-based generator is competitive in rendered appearance while going from image to textured mesh 1.5 to 5 times faster than the baselines. Paper URL: https://arxiv.org/pdf/2612.08203 #AI #MachineLearning #DeepLearning #3DGeneration #UVAtlas #TextureMapping #MeshGeneration #Autoencoder",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'AtlasField: Learning Textured 3D Assets as Continuous Atlases' AI-generated 3D assets often look right but are poorly built for graphics pipelines: 3D-space generators merge nearby surfaces, and their unwrapped UV maps shatter into hundreds of fragments. AtlasField represents geometry, appearance, and chart support as continuous fields over a UV atlas, with a boundary transition map that joins atlas cuts, and metric-guided meshing keeps the native UVs. The authors also propose surface-structure metrics, including false-connection and false-disconnection rates and paired geodesic distortion, because Chamfer distance cannot detect wrongly joined or split surfaces. Their AtlasField-VAE keeps Chamfer distance close to the best 3D-space autoencoders, and an AtlasField-based generator is competitive in rendered appearance while going from image to textured mesh 1.5 to 5 times faster than the baselines. Paper URL: https://arxiv.org/pdf/2612.08203 #AI #MachineLearning #DeepLearning #3DGeneration #UVAtlas #TextureMapping #MeshGeneration #Autoencoder\n\nEpisode page: https://airesearchroundup.github.io/episodes/VNXZ905F05o/",
 "tags": [
 "3D Generation",
 "AI",
@@ -140,7 +156,7 @@
 "UV Atlas"
 ],
 "duration": "PT2M55S",
-"views": 2,
+"views": 3,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -149,7 +165,7 @@
 "id": "xZ_sfRpUWDg",
 "title": "GPT-6.3 Astra: OpenAI's New Flagship LLM",
 "published": "2026-12-11T23:49:53Z",
-"description": "In this AI Research Roundup episode, Alex discusses the publication: 'Introducing GPT-6.3 Astra' This is OpenAI's official announcement of GPT-6.3 Astra, a new flagship language model positioned for demanding work in coding, visual design, and professional tasks. The release compares Astra with Claude Opus 5.5, Claude Fable 5.2, and Gemini 4 Neon across nine frontier benchmarks, and Astra leads on seven. Reported results include 67.3% on Terminal-Bench 4.1 at $4.40 per task, versus 65.8% at $49.98 for Claude Fable 5.2, plus 89.6% on Vals Code Migration. Reviewers also preferred Astra's generated websites over GPT-6.2 Astra's in nearly four out of five comparisons across 855 prompts. Note that this is an announcement page rather than a formal paper, with safety details in a separate system card. #AI #MachineLearning #DeepLearning #GPT63Astra #OpenAI #LLM #CodingBenchmarks #FrontierModels",
+"description": "In this AI Research Roundup episode, Alex discusses the publication: 'Introducing GPT-6.3 Astra' This is OpenAI's official announcement of GPT-6.3 Astra, a new flagship language model positioned for demanding work in coding, visual design, and professional tasks. The release compares Astra with Claude Opus 5.5, Claude Fable 5.2, and Gemini 4 Neon across nine frontier benchmarks, and Astra leads on seven. Reported results include 67.3% on Terminal-Bench 4.1 at $4.40 per task, versus 65.8% at $49.98 for Claude Fable 5.2, plus 89.6% on Vals Code Migration. Reviewers also preferred Astra's generated websites over GPT-6.2 Astra's in nearly four out of five comparisons across 855 prompts. Note that this is an announcement page rather than a formal paper, with safety details in a separate system card. #AI #MachineLearning #DeepLearning #GPT63Astra #OpenAI #LLM #CodingBenchmarks #FrontierModels\n\nEpisode page: https://airesearchroundup.github.io/episodes/xZ_sfRpUWDg/",
 "tags": [
 "AI",
 "Benchmarks",
@@ -168,7 +184,7 @@
 "Terminal-Bench"
 ],
 "duration": "PT9M37S",
-"views": 12,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -178,7 +194,7 @@
 "id": "lvsapoOwTEg",
 "title": "Qwen-SVG: Can Code Unify Vision, Language and Audio?",
 "published": "2026-12-11T23:39:15Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation' The paper starts from a semantic gap: language has explicit meaning at the level of words, while images, video and audio are usually compressed into latent representations that must be aligned with language. The authors propose executable code as a shared representation, so that vision, language and audio generation become a single code generation problem. Their system covers CodeLanguage for typeset or calligraphic text, CodeImage for paths and gradients, CodeVideo for motion, and CodeAudio, a compact representation built on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains and band energies stored in the code. The paper demonstrates nine tasks, mostly through qualitative examples rather than quantitative benchmarks. Paper URL: https://arxiv.org/abs/2612.15631 #AI #MachineLearning #DeepLearning #MultimodalAI #SVG #CodeGeneration #AudioGeneration #Qwen\n\nResources:\n- GitHub: https://github.com/QwenLM/Qwen-SVG",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation' The paper starts from a semantic gap: language has explicit meaning at the level of words, while images, video and audio are usually compressed into latent representations that must be aligned with language. The authors propose executable code as a shared representation, so that vision, language and audio generation become a single code generation problem. Their system covers CodeLanguage for typeset or calligraphic text, CodeImage for paths and gradients, CodeVideo for motion, and CodeAudio, a compact representation built on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains and band energies stored in the code. The paper demonstrates nine tasks, mostly through qualitative examples rather than quantitative benchmarks. Paper URL: https://arxiv.org/abs/2612.15631 #AI #MachineLearning #DeepLearning #MultimodalAI #SVG #CodeGeneration #AudioGeneration #Qwen\n\nResources:\n- GitHub: https://github.com/QwenLM/Qwen-SVG\n\nEpisode page: https://airesearchroundup.github.io/episodes/lvsapoOwTEg/",
 "tags": [
 "AI",
 "AudioGeneration",
@@ -196,7 +212,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M12S",
-"views": 2,
+"views": 9,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -252,7 +268,7 @@
 "Research"
 ],
 "duration": "PT4M3S",
-"views": 23,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -387,7 +403,7 @@
 "VibeCoding"
 ],
 "duration": "PT3M32S",
-"views": 27,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -493,7 +509,7 @@
 "Tech News"
 ],
 "duration": "PT3M14S",
-"views": 28,
+"views": 29,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -546,7 +562,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 40,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -630,7 +646,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M",
-"views": 29,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -686,7 +702,7 @@
 "ReverseEngineering"
 ],
 "duration": "PT3M36S",
-"views": 22,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -714,7 +730,7 @@
 "TrainingStability"
 ],
 "duration": "PT3M39S",
-"views": 20,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -732,7 +748,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 365,
+"views": 386,
 "playlists": []
 },
 {
@@ -863,7 +879,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 75,
+"views": 77,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
