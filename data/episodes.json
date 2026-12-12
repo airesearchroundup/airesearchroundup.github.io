@@ -19,7 +19,7 @@
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "title": "Robotics & World Models",
 "description": "Auto-curated \"Robotics & World Models\" playlist.",
-"count": 430
+"count": 431
 },
 {
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 889
+"count": 890
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1875
+"count": 1876
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2356
+"count": 2357
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,33 +112,83 @@
 "title": "AtlasField-VAE: Under 1% False Joins vs Over 80%",
 "published": "2026-12-12T00:37:12Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'AtlasField: Learning Textured 3D Assets as Continuous Atlases' AI-generated 3D assets often look right but are poorly built for graphics pipelines: 3D-space generators merge nearby surfaces, and their unwrapped UV maps shatter into hundreds of fragments. AtlasField represents geometry, appearance, and chart support as continuous fields over a UV atlas, with a boundary transition map that joins atlas cuts, and metric-guided meshing keeps the native UVs. The authors also propose surface-structure metrics, including false-connection and false-disconnection rates and paired geodesic distortion, because Chamfer distance cannot detect wrongly joined or split surfaces. Their AtlasField-VAE keeps Chamfer distance close to the best 3D-space autoencoders, and an AtlasField-based generator is competitive in rendered appearance while going from image to textured mesh 1.5 to 5 times faster than the baselines. Paper URL: https://arxiv.org/pdf/2612.08203 #AI #MachineLearning #DeepLearning #3DGeneration #UVAtlas #TextureMapping #MeshGeneration #Autoencoder",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"3D Generation",
+"AI",
+"AtlasField",
+"Autoencoder",
+"Chamfer Distance",
+"Computer Graphics",
+"DeepLearning",
+"Geometry Images",
+"Image to 3D",
+"MachineLearning",
+"Podcast",
+"Research",
+"Textured Meshes",
+"UV Atlas"
+],
+"duration": "PT2M55S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "xZ_sfRpUWDg",
 "title": "GPT-6.3 Astra: OpenAI's New Flagship LLM",
 "published": "2026-12-11T23:49:53Z",
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'Introducing GPT-6.3 Astra' This is OpenAI's official announcement of GPT-6.3 Astra, a new flagship language model positioned for demanding work in coding, visual design, and professional tasks. The release compares Astra with Claude Opus 5.5, Claude Fable 5.2, and Gemini 4 Neon across nine frontier benchmarks, and Astra leads on seven. Reported results include 67.3% on Terminal-Bench 4.1 at $4.40 per task, versus 65.8% at $49.98 for Claude Fable 5.2, plus 89.6% on Vals Code Migration. Reviewers also preferred Astra's generated websites over GPT-6.2 Astra's in nearly four out of five comparisons across 855 prompts. Note that this is an announcement page rather than a formal paper, with safety details in a separate system card. #AI #MachineLearning #DeepLearning #GPT63Astra #OpenAI #LLM #CodingBenchmarks #FrontierModels",
-"views": 2,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"Benchmarks",
+"Claude",
+"Coding Models",
+"DeepLearning",
+"Frontier Models",
+"GPT-6.3 Astra",
+"Gemini",
+"LLM",
+"MachineLearning",
+"Model Release",
+"OpenAI",
+"Podcast",
+"Research",
+"Terminal-Bench"
+],
+"duration": "PT9M37S",
+"views": 12,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
+"PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
+]
 },
 {
 "id": "lvsapoOwTEg",
 "title": "Qwen-SVG: Can Code Unify Vision, Language and Audio?",
 "published": "2026-12-11T23:39:15Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation' The paper starts from a semantic gap: language has explicit meaning at the level of words, while images, video and audio are usually compressed into latent representations that must be aligned with language. The authors propose executable code as a shared representation, so that vision, language and audio generation become a single code generation problem. Their system covers CodeLanguage for typeset or calligraphic text, CodeImage for paths and gradients, CodeVideo for motion, and CodeAudio, a compact representation built on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains and band energies stored in the code. The paper demonstrates nine tasks, mostly through qualitative examples rather than quantitative benchmarks. Paper URL: https://arxiv.org/abs/2612.15631 #AI #MachineLearning #DeepLearning #MultimodalAI #SVG #CodeGeneration #AudioGeneration #Qwen\n\nResources:\n- GitHub: https://github.com/QwenLM/Qwen-SVG",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AudioGeneration",
+"CodeGeneration",
+"DeepLearning",
+"GenerativeAI",
+"LargeLanguageModels",
+"MDCT",
+"MachineLearning",
+"MultimodalAI",
+"Podcast",
+"Qwen-SVG",
+"Research",
+"SVG",
+"VideoGeneration"
+],
+"duration": "PT3M12S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "OlA8aqdmSl8",
@@ -191,7 +241,7 @@
 "Research"
 ],
 "duration": "PT4M3S",
-"views": 19,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -214,7 +264,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 16,
+"views": 19,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -242,7 +292,7 @@
 "Research"
 ],
 "duration": "PT3M4S",
-"views": 21,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIemmOv8MzimR_I8CQYAmqQ",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -298,7 +348,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M29S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -326,7 +376,7 @@
 "VibeCoding"
 ],
 "duration": "PT3M32S",
-"views": 26,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -354,7 +404,7 @@
 "WeChat"
 ],
 "duration": "PT3M36S",
-"views": 29,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -459,7 +509,7 @@
 "rPPG"
 ],
 "duration": "PT3M33S",
-"views": 49,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -541,7 +591,7 @@
 "Uncertainty calibration"
 ],
 "duration": "PT3M11S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii"
@@ -671,7 +721,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 364,
+"views": 365,
 "playlists": []
 },
 {
@@ -802,7 +852,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 74,
+"views": 75,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -859,7 +909,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 71,
+"views": 74,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -911,7 +961,7 @@
 "Tech News"
 ],
 "duration": "PT3M23S",
-"views": 188,
+"views": 190,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -966,7 +1016,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 554,
+"views": 558,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -1072,7 +1122,7 @@
 "vLLM"
 ],
 "duration": "PT3M3S",
-"views": 64,
+"views": 65,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1203,7 +1253,7 @@
 "Wan2.1"
 ],
 "duration": "PT3M25S",
-"views": 140,
+"views": 142,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
