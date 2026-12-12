@@ -111,7 +111,7 @@
 "id": "0DmdHZxGi2k",
 "title": "Dec. 12, '26: OpenAI ships GPT-6.3 Astra with 3x usage",
 "published": "2026-12-12T10:09:17Z",
-"description": "What the AI research community is buzzing about today (Dec 12, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:05 - OpenAI ships GPT-6.3 Astra\n00:23 - Dopamine-like neurons in LLMs\n00:41 - Magnitude runs 35B MoE on 16GB\n00:58 - AI weather models miss extremes\n01:19 - Archive open weights before KYC bill\n01:39 - Sacks on open models and power\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI ships GPT-6.3 Astra with 3x usage\n• Discussion Thread: https://x.com/OpenAI/status/2131466959531442389\n• Paper / Code: https://openai.com/index/introducing-gpt-6-3-astra/\n\nStory 2: Stanford finds dopamine-like neurons inside LLMs\n• Discussion Thread: https://x.com/thesupermannx/status/2131618187947216948\n\nStory 3: Magnitude runs a 35B MoE on 16GB RAM\n• Discussion Thread: https://x.com/0xdierich/status/2131416542973698162\n• Paper / Code: https://github.com/magnitudedev/magnitude\n\nStory 4: AI weather models fail on record-breaking extremes\n• Discussion Thread: https://x.com/yohaniddawela/status/2131248295422923049\n• Paper / Code: https://science.org/doi/10.1126/sciadv.aec1433\n\nStory 5: Prep guide: archive open weights before KYC bill\n• Discussion Thread: https://x.com/jumperz/status/2131320811520774229\n• Paper / Code: http://huggingface.co\n\nStory 6: Sacks: open models are the antidote to power concentration\n• Discussion Thread: https://x.com/DavidSacks/status/2131598592653807633\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"description": "What the AI research community is buzzing about today (Dec 12, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:05 - OpenAI ships GPT-6.3 Astra\n00:23 - Dopamine-like neurons in LLMs\n00:41 - Magnitude runs 35B MoE on 16GB\n00:58 - AI weather models miss extremes\n01:19 - Archive open weights before KYC bill\n01:39 - Sacks on open models and power\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI ships GPT-6.3 Astra with 3x usage\n• Discussion Thread: https://x.com/OpenAI/status/2131466959531442389\n• Paper / Code: https://openai.com/index/introducing-gpt-6-3-astra/\n\nStory 2: Stanford finds dopamine-like neurons inside LLMs\n• Discussion Thread: https://x.com/thesupermannx/status/2131618187947216948\n\nStory 3: Magnitude runs a 35B MoE on 16GB RAM\n• Discussion Thread: https://x.com/0xdierich/status/2131416542973698162\n• Paper / Code: https://github.com/magnitudedev/magnitude\n\nStory 4: AI weather models fail on record-breaking extremes\n• Discussion Thread: https://x.com/yohaniddawela/status/2131248295422923049\n• Paper / Code: https://science.org/doi/10.1126/sciadv.aec1433\n\nStory 5: Prep guide: archive open weights before KYC bill\n• Discussion Thread: https://x.com/jumperz/status/2131320811520774229\n• Paper / Code: http://huggingface.co\n\nStory 6: Sacks: open models are the antidote to power concentration\n• Discussion Thread: https://x.com/DavidSacks/status/2131598592653807633\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/0DmdHZxGi2k/",
 "tags": [
 "AI Research",
 "AI Research Roundup",
@@ -124,7 +124,7 @@
 "Tech News"
 ],
 "duration": "PT2M3S",
-"views": 1,
+"views": 7,
 "playlists": []
 },
 {
@@ -149,7 +149,7 @@
 "Sycophancy"
 ],
 "duration": "PT2M52S",
-"views": 7,
+"views": 16,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -176,7 +176,7 @@
 "Vectorization"
 ],
 "duration": "PT2M59S",
-"views": 20,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -203,7 +203,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 26,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -230,7 +230,7 @@
 "UV Atlas"
 ],
 "duration": "PT2M55S",
-"views": 23,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -257,7 +257,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M12S",
-"views": 34,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -335,7 +335,7 @@
 "Research"
 ],
 "duration": "PT3M4S",
-"views": 25,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIemmOv8MzimR_I8CQYAmqQ",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -474,7 +474,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 36,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -764,7 +764,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 399,
+"views": 408,
 "playlists": []
 },
 {
@@ -895,7 +895,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 81,
+"views": 85,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -924,7 +924,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 65,
+"views": 66,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1004,7 +1004,7 @@
 "Tech News"
 ],
 "duration": "PT3M23S",
-"views": 189,
+"views": 190,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1059,7 +1059,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 568,
+"views": 572,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
