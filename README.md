@@ -28,6 +28,8 @@ Starting December 5, 2026 (Oslo time), the local sync adds a paper brief below t
 
 The Dell's `ARR site sync` Windows task calls [sync_local.py](sync_local.py) every two hours. The sync imports public videos and adds transcripts before publishing through [publish.py](publish.py). [collect_transcripts.py](collect_transcripts.py) reads canonical AI Pulse runs under `AIResearchRoundup/twitter_pulse/runs`, matching timed narration to the public video ID through upload receipts. For a missing Pulse transcript, check the receipt and `audio/audio_timing_manifest.json` in the matching run. Keep ambiguous or unverified narration out of the site.
 
+The incremental sync also drops recent episodes whose videos YouTube no longer returns (deleted), covering the window of the uploads page; if more than five are missing at once it removes none and logs a warning.
+
 Compare `sync.log` with `job_health.json` in the local promotion state directory. A `site-sync` status of `skipped` preserves the last real success. When diagnosing an overlap, verify the running task or OS-held lock. The `sync.lock` file can remain after the lock has been released. Verify the resulting deployment and the affected episode page when checking a fix.
 
 The publisher includes this README in the public payload. Keep machine-local paths, personal identifiers and credentials out of allowlisted files. If the payload scan blocks a sync, use its file and reason to remove the flagged entry, then verify the next successful publish and Pages deployment. Keep the payload scan enabled.
