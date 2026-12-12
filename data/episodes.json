@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "uQ9C7HtlmKQ",
+"title": "MiDiVLA: Can Internet Videos Teach Robots Actions?",
+"published": "2026-12-12T01:41:31Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos' The paper tackles the reliance of Vision-Language-Action models on expensive, embodiment-specific teleoperated robot data. It argues that existing latent-action methods learned from unlabeled videos tend to entangle action with appearance cues such as background, texture, and viewpoint. MiDiVLA uses a multi-scale VQ-VAE dynamics model with residual quantization, and treats the coarsest scale as an action bottleneck, trained with dynamics reconstruction, degeneration, and temporal composition losses. The resulting first-scale tokens serve as pseudo-labels for autoregressive VLA pretraining, followed by fine-tuning on limited robot data. The episode covers the evaluations on the LARY benchmark and SimplerEnv, along with the real-world robot experiments. Paper URL: https://arxiv.org/abs/2612.16918 #AI #MachineLearning #DeepLearning #Robotics #VisionLanguageAction #LatentActions #RobotManipulation #VQVAE\n\nResources:\n- GitHub: https://github.com/Weiyu0726/MiDiVLA",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "VNXZ905F05o",
 "title": "AtlasField-VAE: Under 1% False Joins vs Over 80%",
 "published": "2026-12-12T00:37:12Z",
