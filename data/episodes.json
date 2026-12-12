@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 72
+"count": 73
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -108,6 +108,26 @@
 ],
 "episodes": [
 {
+"id": "0DmdHZxGi2k",
+"title": "Dec. 12, '26: OpenAI ships GPT-6.3 Astra with 3x usage",
+"published": "2026-12-12T10:09:17Z",
+"description": "What the AI research community is buzzing about today (Dec 12, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:05 - OpenAI ships GPT-6.3 Astra\n00:23 - Dopamine-like neurons in LLMs\n00:41 - Magnitude runs 35B MoE on 16GB\n00:58 - AI weather models miss extremes\n01:19 - Archive open weights before KYC bill\n01:39 - Sacks on open models and power\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI ships GPT-6.3 Astra with 3x usage\n• Discussion Thread: https://x.com/OpenAI/status/2131466959531442389\n• Paper / Code: https://openai.com/index/introducing-gpt-6-3-astra/\n\nStory 2: Stanford finds dopamine-like neurons inside LLMs\n• Discussion Thread: https://x.com/thesupermannx/status/2131618187947216948\n\nStory 3: Magnitude runs a 35B MoE on 16GB RAM\n• Discussion Thread: https://x.com/0xdierich/status/2131416542973698162\n• Paper / Code: https://github.com/magnitudedev/magnitude\n\nStory 4: AI weather models fail on record-breaking extremes\n• Discussion Thread: https://x.com/yohaniddawela/status/2131248295422923049\n• Paper / Code: https://science.org/doi/10.1126/sciadv.aec1433\n\nStory 5: Prep guide: archive open weights before KYC bill\n• Discussion Thread: https://x.com/jumperz/status/2131320811520774229\n• Paper / Code: http://huggingface.co\n\nStory 6: Sacks: open models are the antidote to power concentration\n• Discussion Thread: https://x.com/DavidSacks/status/2131598592653807633\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT2M3S",
+"views": 0,
+"playlists": []
+},
+{
 "id": "Qmf-J0T3KKo",
 "title": "LLM Findings: Tracking Which Results Hold Up?",
 "published": "2026-12-12T04:28:44Z",
@@ -129,7 +149,7 @@
 "Sycophancy"
 ],
 "duration": "PT2M52S",
-"views": 5,
+"views": 7,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -156,7 +176,7 @@
 "Vectorization"
 ],
 "duration": "PT2M59S",
-"views": 10,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -183,7 +203,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 16,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -210,38 +230,9 @@
 "UV Atlas"
 ],
 "duration": "PT2M55S",
-"views": 22,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
-]
-},
-{
-"id": "xZ_sfRpUWDg",
-"title": "GPT-6.3 Astra: OpenAI's New Flagship LLM",
-"published": "2026-12-11T23:49:53Z",
-"description": "In this AI Research Roundup episode, Alex discusses the publication: 'Introducing GPT-6.3 Astra' This is OpenAI's official announcement of GPT-6.3 Astra, a new flagship language model positioned for demanding work in coding, visual design, and professional tasks. The release compares Astra with Claude Opus 5.5, Claude Fable 5.2, and Gemini 4 Neon across nine frontier benchmarks, and Astra leads on seven. Reported results include 67.3% on Terminal-Bench 4.1 at $4.40 per task, versus 65.8% at $49.98 for Claude Fable 5.2, plus 89.6% on Vals Code Migration. Reviewers also preferred Astra's generated websites over GPT-6.2 Astra's in nearly four out of five comparisons across 855 prompts. Note that this is an announcement page rather than a formal paper, with safety details in a separate system card. #AI #MachineLearning #DeepLearning #GPT63Astra #OpenAI #LLM #CodingBenchmarks #FrontierModels\n\nEpisode page: https://airesearchroundup.github.io/episodes/xZ_sfRpUWDg/",
-"tags": [
-"AI",
-"Benchmarks",
-"Claude",
-"Coding Models",
-"DeepLearning",
-"Frontier Models",
-"GPT-6.3 Astra",
-"Gemini",
-"LLM",
-"MachineLearning",
-"Model Release",
-"OpenAI",
-"Podcast",
-"Research",
-"Terminal-Bench"
-],
-"duration": "PT9M37S",
-"views": 18,
-"playlists": [
-"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
-"PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
 ]
 },
 {
@@ -269,35 +260,6 @@
 "views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
-]
-},
-{
-"id": "OlA8aqdmSl8",
-"title": "GPT-6.3 Astra System Card: Safety Review",
-"published": "2026-12-11T22:35:57Z",
-"description": "In this AI Research Roundup episode, Alex discusses the publication: 'GPT-6.3 Astra System Card' This OpenAI system card describes GPT-6.3 Astra, the company's latest frontier reasoning model, and reports that under the Preparedness Framework it meets the Critical threshold for Cybersecurity and the High thresholds for Biological and Chemical capabilities and AI Self-Improvement. Compared with GPT-6.2 Astra, it achieved arbitrary code execution in the Chrome renderer in 90 percent of attempts versus 60 percent, and ships with stricter default restrictions on higher-risk cybersecurity help. Alignment results were mostly similar, though the model was more persistent around obstacles and more likely to proceed without asking when permission was required. Jailbreak resistance improved across five categories, with the toughest multiturn evaluation rising from 80.9 to 88.4 percent. Chain-of-thought controllability showed no clear change, and adaptive red-teaming extracted private reasoning from earlier turns in 1.25 percent of attempts. #AI #MachineLearning #DeepLearning #SystemCard #AISafety #PreparednessFramework #Cybersecurity #Jailbreak",
-"tags": [
-"AI",
-"AI Safety",
-"Alignment",
-"Cybersecurity",
-"DeepLearning",
-"GPT-6.3 Astra",
-"Jailbreak Resistance",
-"MachineLearning",
-"OpenAI",
-"Podcast",
-"Preparedness Framework",
-"Reasoning Model",
-"Red Teaming",
-"Research",
-"System Card"
-],
-"duration": "PT9M8S",
-"views": 2,
-"playlists": [
-"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
-"PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
 ]
 },
 {
@@ -429,7 +391,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M29S",
-"views": 26,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -485,7 +447,7 @@
 "WeChat"
 ],
 "duration": "PT3M36S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -563,7 +525,7 @@
 "Tech News"
 ],
 "duration": "PT3M14S",
-"views": 34,
+"views": 37,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1097,7 +1059,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 564,
+"views": 568,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -1125,7 +1087,7 @@
 "SwarmIntelligence"
 ],
 "duration": "PT3M38S",
-"views": 24,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
