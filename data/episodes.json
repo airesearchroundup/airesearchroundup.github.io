@@ -61,7 +61,7 @@
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL",
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
-"count": 699
+"count": 700
 },
 {
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1878
+"count": 1879
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -112,11 +112,28 @@
 "title": "MoE Expert Reduction: Does It Hurt Low-Resource Languages?",
 "published": "2026-12-13T08:43:20Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs' This paper presents the first systematic multilingual study of test-time top-k expert reduction in Mixture-of-Experts language models, covering three MoE models, 100 languages, and 5 downstream tasks. Performance degrades gracefully down to 75% of retained experts but collapses sharply at low k, and low-resource languages degrade much faster than high-resource ones. The authors trace this gap to a renormalization-induced norm overshoot in the MoE block, which inflates the MoE contribution to the residual stream and hurts low-resource languages because of their smaller residual norms. They propose two training-free, latency-free fixes: a grid-searched global scalar (global alpha) and a parameter-free per-token correction (token alpha), which improve retention and reduce the multilingual gap. Paper URL: https://arxiv.org/pdf/2612.13386 #AI #MachineLearning #DeepLearning #MixtureOfExperts #MultilingualNLP #TopKReduction #LLMInference #LowResourceLanguages",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"DeepLearning",
+"Expert Reduction",
+"Gemma",
+"LLM Inference",
+"Low-Resource Languages",
+"MachineLearning",
+"Mixture of Experts",
+"MoE",
+"Model Efficiency",
+"Multilingual NLP",
+"Podcast",
+"Qwen3",
+"Research",
+"Top-k Routing"
+],
+"duration": "PT3M50S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "7pfJFAMmzyw",
@@ -141,7 +158,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M21S",
-"views": 3,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -163,7 +180,7 @@
 "Tech News"
 ],
 "duration": "PT2M3S",
-"views": 16,
+"views": 23,
 "playlists": []
 },
 {
@@ -188,7 +205,7 @@
 "Sycophancy"
 ],
 "duration": "PT2M52S",
-"views": 29,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -215,7 +232,7 @@
 "Vectorization"
 ],
 "duration": "PT2M59S",
-"views": 34,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -269,7 +286,7 @@
 "UV Atlas"
 ],
 "duration": "PT2M55S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -296,7 +313,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M12S",
-"views": 66,
+"views": 71,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -323,7 +340,7 @@
 "Research"
 ],
 "duration": "PT4M3S",
-"views": 36,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -346,7 +363,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 23,
+"views": 25,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -402,7 +419,7 @@
 "Zero-Shot Generalization"
 ],
 "duration": "PT3M35S",
-"views": 39,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -430,7 +447,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M29S",
-"views": 30,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -458,7 +475,7 @@
 "VibeCoding"
 ],
 "duration": "PT3M32S",
-"views": 42,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -486,7 +503,7 @@
 "WeChat"
 ],
 "duration": "PT3M36S",
-"views": 34,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -513,7 +530,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 41,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -645,7 +662,7 @@
 "Robotics"
 ],
 "duration": "PT3M9S",
-"views": 43,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -729,7 +746,7 @@
 "Verification"
 ],
 "duration": "PT3M15S",
-"views": 43,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -757,7 +774,7 @@
 "ReverseEngineering"
 ],
 "duration": "PT3M36S",
-"views": 24,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -803,7 +820,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 446,
+"views": 480,
 "playlists": []
 },
 {
@@ -1098,7 +1115,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 579,
+"views": 597,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -1154,7 +1171,7 @@
 "WorkplaceAutomation"
 ],
 "duration": "PT3M24S",
-"views": 59,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1177,7 +1194,7 @@
 "Tech News"
 ],
 "duration": "PT2M2S",
-"views": 86,
+"views": 87,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1233,7 +1250,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M9S",
-"views": 47,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
