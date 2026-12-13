@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "IigpKAvnQyc",
+"title": "MoE Expert Reduction: Does It Hurt Low-Resource Languages?",
+"published": "2026-12-13T08:43:20Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs' This paper presents the first systematic multilingual study of test-time top-k expert reduction in Mixture-of-Experts language models, covering three MoE models, 100 languages, and 5 downstream tasks. Performance degrades gracefully down to 75% of retained experts but collapses sharply at low k, and low-resource languages degrade much faster than high-resource ones. The authors trace this gap to a renormalization-induced norm overshoot in the MoE block, which inflates the MoE contribution to the residual stream and hurts low-resource languages because of their smaller residual norms. They propose two training-free, latency-free fixes: a grid-searched global scalar (global alpha) and a parameter-free per-token correction (token alpha), which improve retention and reduce the multilingual gap. Paper URL: https://arxiv.org/pdf/2612.13386 #AI #MachineLearning #DeepLearning #MixtureOfExperts #MultilingualNLP #TopKReduction #LLMInference #LowResourceLanguages",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "7pfJFAMmzyw",
 "title": "EditAnimate: Can Text Edit Copied Character Motion?",
 "published": "2026-12-12T22:37:57Z",
