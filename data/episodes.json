@@ -111,7 +111,7 @@
 "id": "z0gMbPFwgME",
 "title": "Dec. 13, '26: GPT-6.3 Astra Takes #1 in Code Arena WebDev",
 "published": "2026-12-13T10:10:12Z",
-"description": "What the AI research community is buzzing about today (Dec 13, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - GPT-6.3 Astra Takes #1 in Code Arena WebDev\n00:33 - Perplexity Adds GPT-6.3 Astra, Cuts Cost Per Task\n00:59 - Newer Gemini 4 Krypton Checkpoint Reportedly Strong\n01:14 - Artificial Analysis Ranks Astra #2 at 4x Lower Cost\n01:36 - OpenAI Makes Astra's 3x Usage Limits Permanent\n01:55 - WSJ: OpenAI Missed Q4 Enterprise Revenue Target by 42%\n02:16 - OpenAI Posts Claimed Proof of Schanuel's Conjecture\n02:29 - HeyGen Open-Sources Tool Behind Astra Launch Video\n02:44 - Direct3D V3 3D Generator Released Under MIT License\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: GPT-6.3 Astra Takes #1 in Code Arena WebDev\n• Discussion Thread: https://x.com/arena/status/2131844160198148415\n\nStory 2: Perplexity Adds GPT-6.3 Astra, Cuts Cost Per Task\n• Discussion Thread: https://x.com/perplexity_ai/status/2131846009944994275\n\nStory 3: Newer Gemini 4 Krypton Checkpoint Reportedly Strong\n• Discussion Thread: https://x.com/lyraxana/status/2131785264351842581\n\nStory 4: Artificial Analysis Ranks Astra #2 at 4x Lower Cost\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2131467789378683090\n\nStory 5: OpenAI Makes Astra's 3x Usage Limits Permanent\n• Discussion Thread: https://x.com/testingcatalog/status/2132025044423549284\n\nStory 6: WSJ: OpenAI Missed Q4 Enterprise Revenue Target by 42%\n• Discussion Thread: https://x.com/jukan05/status/2131533716837249419\n• Paper / Code: https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?mod=mhp\n• Also posted by: @Geiger_Capital, @Polymarket\n\nStory 7: OpenAI Posts Claimed Proof of Schanuel's Conjecture\n• Discussion Thread: https://x.com/thomasfbloom/status/2131812318883237897\n• Paper / Code: https://github.com/openai/math/blob/main/preprints%2FSchanuels-conjecture-December-11-2026%2Fpaper.pdf\n\nStory 8: HeyGen Open-Sources Tool Behind Astra Launch Video\n• Discussion Thread: https://x.com/slash1sol/status/2131819796492939503\n• Paper / Code: https://github.com/heygen-com/hyperframes\n\nStory 9: Direct3D V3 3D Generator Released Under MIT License\n• Discussion Thread: https://x.com/27_bishal/status/2131955826621657408\n• Paper / Code: https://huggingface.co/Comfy-Org/Direct3D-v3\n\n🔎 HOW WE PICKED:\nWe fetched 509 posts from 354 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-13 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"description": "What the AI research community is buzzing about today (Dec 13, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - GPT-6.3 Astra Takes #1 in Code Arena WebDev\n00:33 - Perplexity Adds GPT-6.3 Astra, Cuts Cost Per Task\n00:59 - Newer Gemini 4 Krypton Checkpoint Reportedly Strong\n01:14 - Artificial Analysis Ranks Astra #2 at 4x Lower Cost\n01:36 - OpenAI Makes Astra's 3x Usage Limits Permanent\n01:55 - WSJ: OpenAI Missed Q4 Enterprise Revenue Target by 42%\n02:16 - OpenAI Posts Claimed Proof of Schanuel's Conjecture\n02:29 - HeyGen Open-Sources Tool Behind Astra Launch Video\n02:44 - Direct3D V3 3D Generator Released Under MIT License\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: GPT-6.3 Astra Takes #1 in Code Arena WebDev\n• Discussion Thread: https://x.com/arena/status/2131844160198148415\n\nStory 2: Perplexity Adds GPT-6.3 Astra, Cuts Cost Per Task\n• Discussion Thread: https://x.com/perplexity_ai/status/2131846009944994275\n\nStory 3: Newer Gemini 4 Krypton Checkpoint Reportedly Strong\n• Discussion Thread: https://x.com/lyraxana/status/2131785264351842581\n\nStory 4: Artificial Analysis Ranks Astra #2 at 4x Lower Cost\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2131467789378683090\n\nStory 5: OpenAI Makes Astra's 3x Usage Limits Permanent\n• Discussion Thread: https://x.com/testingcatalog/status/2132025044423549284\n\nStory 6: WSJ: OpenAI Missed Q4 Enterprise Revenue Target by 42%\n• Discussion Thread: https://x.com/jukan05/status/2131533716837249419\n• Paper / Code: https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?mod=mhp\n• Also posted by: @Geiger_Capital, @Polymarket\n\nStory 7: OpenAI Posts Claimed Proof of Schanuel's Conjecture\n• Discussion Thread: https://x.com/thomasfbloom/status/2131812318883237897\n• Paper / Code: https://github.com/openai/math/blob/main/preprints%2FSchanuels-conjecture-December-11-2026%2Fpaper.pdf\n\nStory 8: HeyGen Open-Sources Tool Behind Astra Launch Video\n• Discussion Thread: https://x.com/slash1sol/status/2131819796492939503\n• Paper / Code: https://github.com/heygen-com/hyperframes\n\nStory 9: Direct3D V3 3D Generator Released Under MIT License\n• Discussion Thread: https://x.com/27_bishal/status/2131955826621657408\n• Paper / Code: https://huggingface.co/Comfy-Org/Direct3D-v3\n\n🔎 HOW WE PICKED:\nWe fetched 509 posts from 354 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-13 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/z0gMbPFwgME/",
 "tags": [
 "AI Research",
 "AI Research Roundup",
@@ -124,7 +124,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 0,
+"views": 4,
 "playlists": []
 },
 {
@@ -200,7 +200,7 @@
 "Tech News"
 ],
 "duration": "PT2M3S",
-"views": 23,
+"views": 28,
 "playlists": []
 },
 {
@@ -225,7 +225,7 @@
 "Sycophancy"
 ],
 "duration": "PT2M52S",
-"views": 35,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -279,7 +279,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 46,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -333,7 +333,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M12S",
-"views": 71,
+"views": 72,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -467,7 +467,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M29S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -495,7 +495,7 @@
 "VibeCoding"
 ],
 "duration": "PT3M32S",
-"views": 44,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -578,7 +578,7 @@
 "Vision Encoder"
 ],
 "duration": "PT3M36S",
-"views": 39,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -628,7 +628,7 @@
 "rPPG"
 ],
 "duration": "PT3M33S",
-"views": 56,
+"views": 57,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -682,7 +682,7 @@
 "Robotics"
 ],
 "duration": "PT3M9S",
-"views": 47,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -766,7 +766,7 @@
 "Verification"
 ],
 "duration": "PT3M15S",
-"views": 48,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -822,7 +822,7 @@
 "TrainingStability"
 ],
 "duration": "PT3M39S",
-"views": 26,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -840,7 +840,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 481,
+"views": 483,
 "playlists": []
 },
 {
@@ -888,7 +888,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 20,
+"views": 21,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1135,7 +1135,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 597,
+"views": 601,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
