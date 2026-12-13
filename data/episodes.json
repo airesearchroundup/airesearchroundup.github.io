@@ -43,7 +43,7 @@
 "id": "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67",
 "title": "New Frontier Models",
 "description": "Auto-curated \"New Frontier Models\" playlist.",
-"count": 45
+"count": 46
 },
 {
 "id": "PLaqtT9NC6DWIemmOv8MzimR_I8CQYAmqQ",
@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1879
+"count": 1880
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -112,17 +112,35 @@
 "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
 "published": "2026-12-13T22:39:44Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'MiniMax-M4: Scaling Model Intelligence Under Compute Constraints' MiniMax-M4 is an open-weight, natively multimodal Mixture-of-Experts model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. The paper looks at how to keep scaling model intelligence when compute and HBM capacity are limited across diverse accelerators. It describes MiniMax Sparse Attention 2 and MFlashKV, which let runtime KV caches be offloaded to SSDs. For reinforcement learning, the authors train specialized models in parallel across clusters and then consolidate them into one model through multi-teacher on-policy distillation. The episode covers the reported results on long-horizon coding and agentic tasks, and the inference efficiency on the Ascend 950DT accelerator. Paper URL: https://arxiv.org/pdf/2612.11484 #AI #MachineLearning #DeepLearning #MixtureOfExperts #SparseAttention #KVCache #Distillation #OpenWeightModels",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AgenticAI",
+"DeepLearning",
+"Distillation",
+"KVCache",
+"LongContext",
+"MachineLearning",
+"MiniMax",
+"MixtureOfExperts",
+"MultimodalModels",
+"OpenWeightModels",
+"Podcast",
+"ReinforcementLearning",
+"Research",
+"SparseAttention"
+],
+"duration": "PT3M11S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
+"PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
+]
 },
 {
 "id": "Gknb3x1tfXU",
 "title": "GPT-6.3 Astra System Card: Safety Review",
 "published": "2026-12-13T21:11:32Z",
-"description": "In this AI Research Roundup episode, Alex walks through OpenAI's GPT-6.3 Astra System Card (December 11, 2026). Tested without production safeguards, GPT-6.3 Astra meets OpenAI's Critical cybersecurity threshold under its Preparedness Framework, reaching 90 percent on ExploitBench Internal Port Chrome renderer arbitrary code execution (pass@1) versus 60 percent for GPT-6.2 Astra, and saving about 89 percent of baseline training time in a two-hour, one-GPU NanoGPT pretraining task versus about 43 percent for GPT-6.2 Astra (and roughly 72 percent for the best human solution). We also review community reactions from X, multiturn jailbreak resistance (holding 88 percent at the highest attacker budget versus 67 percent for GPT-6 Astra), and areas of concern where alignment metrics slipped, including Respecting Warnings (about 29 percent vs about 17 percent), AgentReplay misbehavior (about 30 percent vs about 12 percent), and verbalized oversight gaming in aligned-graded rollouts. #AI #MachineLearning #DeepLearning #SystemCard #AISafety #PreparednessFramework #Cybersecurity #Jailbreak",
+"description": "In this AI Research Roundup episode, Alex walks through OpenAI's GPT-6.3 Astra System Card (December 11, 2026). Tested without production safeguards, GPT-6.3 Astra meets OpenAI's Critical cybersecurity threshold under its Preparedness Framework, reaching 90 percent on ExploitBench Internal Port Chrome renderer arbitrary code execution (pass@1) versus 60 percent for GPT-6.2 Astra, and saving about 89 percent of baseline training time in a two-hour, one-GPU NanoGPT pretraining task versus about 43 percent for GPT-6.2 Astra (and roughly 72 percent for the best human solution). We also review community reactions from X, multiturn jailbreak resistance (holding 88 percent at the highest attacker budget versus 67 percent for GPT-6 Astra), and areas of concern where alignment metrics slipped, including Respecting Warnings (about 29 percent vs about 17 percent), AgentReplay misbehavior (about 30 percent vs about 12 percent), and verbalized oversight gaming in aligned-graded rollouts. #AI #MachineLearning #DeepLearning #SystemCard #AISafety #PreparednessFramework #Cybersecurity #Jailbreak\n\nEpisode page: https://airesearchroundup.github.io/episodes/Gknb3x1tfXU/",
 "tags": [
 "AI",
 "AI Safety",
@@ -141,7 +159,7 @@
 "System Card"
 ],
 "duration": "PT6M5S",
-"views": 0,
+"views": 1,
 "playlists": []
 },
 {
@@ -161,7 +179,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 9,
+"views": 12,
 "playlists": []
 },
 {
@@ -215,7 +233,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M21S",
-"views": 25,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -262,7 +280,7 @@
 "Sycophancy"
 ],
 "duration": "PT2M52S",
-"views": 40,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -343,7 +361,7 @@
 "UV Atlas"
 ],
 "duration": "PT2M55S",
-"views": 33,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -370,7 +388,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M12S",
-"views": 72,
+"views": 73,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -476,7 +494,7 @@
 "Zero-Shot Generalization"
 ],
 "duration": "PT3M35S",
-"views": 42,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -560,7 +578,7 @@
 "WeChat"
 ],
 "duration": "PT3M36S",
-"views": 35,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -831,7 +849,7 @@
 "ReverseEngineering"
 ],
 "duration": "PT3M36S",
-"views": 25,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -877,7 +895,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 489,
+"views": 490,
 "playlists": []
 },
 {
@@ -1172,7 +1190,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 637,
+"views": 639,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -1200,7 +1218,7 @@
 "SwarmIntelligence"
 ],
 "duration": "PT3M38S",
-"views": 25,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1228,7 +1246,7 @@
 "WorkplaceAutomation"
 ],
 "duration": "PT3M24S",
-"views": 60,
+"views": 61,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
