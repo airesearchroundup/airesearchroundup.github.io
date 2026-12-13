@@ -482,9 +482,29 @@ class Site:
         privacy = f"""<h1>Privacy policy</h1><p>Last updated {dt.date.today().isoformat()}.</p>
 <p>This website is a static site. It sets no cookies, runs no analytics and has no user accounts. Episode pages embed the video from YouTube in privacy-enhanced mode (youtube-nocookie.com); when the player loads, YouTube's privacy policy applies to it.</p>
 <p>The site is hosted on GitHub Pages, which may log IP addresses for security purposes (see GitHub's privacy statement).</p>
-<p>{E(name)}'s social media accounts are updated by our own automation, which only publishes posts about our episodes to our own pages. It does not collect, store or process personal data of other users.</p>
+<p>Our social promotion tool publishes posts about episodes to our own pages. Separate tools help manage the channel and its comments.</p>
 <p>Contact: through the comments on our <a href="{self.channel_url}">YouTube channel</a>.</p>"""
         self.write("/privacy/", self.page("/privacy/", "Privacy policy", f"Privacy policy for the {name} website and social accounts.", privacy))
+        # Public consent information for the owner's desktop tools, outside the episode index.
+        tools = """<h1>Calendar and Video Tools</h1>
+<p>These desktop tools help the channel owner manage a calendar, publish videos and respond to comments. Only the owner signs in. Viewers can watch videos and leave comments on YouTube without granting this app access to their Google account.</p>
+<p>Google authorization connects each tool to the account the owner selects. The comment assistant reads public discussions, uses AI to draft and check replies, and can post a reply on the channel’s behalf. It sets uncertain cases aside for the owner.</p>
+<p><a href="/channel-tools/privacy/">How the tools use data</a></p>
+<h2 id="terms">Terms of use</h2>
+<p>These tools are for the owner’s own accounts and channels. Use requires acceptance of the <a href="/channel-tools/privacy/">privacy policy</a>. YouTube features use YouTube API Services. By using those features you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>"""
+        notice = f"""<h1>Calendar and Video Tools privacy policy</h1>
+<p>Updated 13 December 2026. This notice covers the owner’s <a href="/channel-tools/">desktop tools</a>. The <a href="/privacy/">website privacy policy</a> covers this site.</p>
+<h2>What the tools access</h2>
+<p>The owner authorizes Google access separately for each use. Calendar tools can read or update events as authorized. Video tools use YouTube API Services to check channel identity, manage uploads, retrieve video details, review analytics and read or reply to comments. The comment assistant uses public comment text, display names, channel and comment identifiers, timestamps, replies and video context.</p>
+<h2>Processing and storage</h2>
+<p>The desktop tools store authorization credentials locally. Local records include publishing history, logs, review items, comment identifiers and decisions used to avoid repeat replies. Records may contain comment text. Older records can persist until reviewed and removed. Public replies remain on YouTube until removed.</p>
+<p>AI services from Anthropic and Google may receive comment text and relevant public video context to draft, fact-check and review responses. These services may use web search. Replies approved by the automated checks can appear publicly. The assistant does not need a viewer’s Google login. The operator does not sell this data or use it for targeted advertising.</p>
+<h2>Control and contact</h2>
+<p>The owner can <a href="https://myaccount.google.com/permissions">revoke access in Google Account settings</a> and remove stored authorizations and records. Viewers can edit or delete their own comments on YouTube. To request correction or removal of a local record, contact the owner through the <a href="{self.channel_url}">channel</a> with a link to the public thread. Please keep private details out of public comments.</p>
+<p>See the <a href="https://www.google.com/policies/privacy">Google Privacy Policy</a> and the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>"""
+        for path, title, body in (("/channel-tools/", "Calendar and Video Tools", tools),
+                                  ("/channel-tools/privacy/", "Calendar and Video Tools privacy policy", notice)):
+            self.write(path, self.page(path, title, title, body, index=False))
         # 404, robots, sitemap, feed
         self.write("/404.html", self.page("/404.html", "Page not found", "Page not found.",
                                           f'<h1>Page not found</h1><p><a href="{self.url("/")}">Go to the latest episodes</a>.</p>', index=False))
