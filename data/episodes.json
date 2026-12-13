@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "a6IlYQlIVDw",
+"title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+"published": "2026-12-13T22:39:44Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'MiniMax-M4: Scaling Model Intelligence Under Compute Constraints' MiniMax-M4 is an open-weight, natively multimodal Mixture-of-Experts model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. The paper looks at how to keep scaling model intelligence when compute and HBM capacity are limited across diverse accelerators. It describes MiniMax Sparse Attention 2 and MFlashKV, which let runtime KV caches be offloaded to SSDs. For reinforcement learning, the authors train specialized models in parallel across clusters and then consolidate them into one model through multi-teacher on-policy distillation. The episode covers the reported results on long-horizon coding and agentic tasks, and the inference efficiency on the Ascend 950DT accelerator. Paper URL: https://arxiv.org/pdf/2612.11484 #AI #MachineLearning #DeepLearning #MixtureOfExperts #SparseAttention #KVCache #Distillation #OpenWeightModels",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "Gknb3x1tfXU",
 "title": "GPT-6.3 Astra System Card: Safety Review",
 "published": "2026-12-13T21:11:32Z",
