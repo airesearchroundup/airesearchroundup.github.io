@@ -108,6 +108,32 @@
 ],
 "episodes": [
 {
+"id": "Gknb3x1tfXU",
+"title": "GPT-6.3 Astra System Card: Safety Review",
+"published": "2026-12-13T21:11:32Z",
+"description": "In this AI Research Roundup episode, Alex walks through OpenAI's GPT-6.3 Astra System Card (December 11, 2026). Tested without production safeguards, GPT-6.3 Astra meets OpenAI's Critical cybersecurity threshold under its Preparedness Framework, reaching 90 percent on ExploitBench Internal Port Chrome renderer arbitrary code execution (pass@1) versus 60 percent for GPT-6.2 Astra, and saving about 89 percent of baseline training time in a two-hour, one-GPU NanoGPT pretraining task versus about 43 percent for GPT-6.2 Astra (and roughly 72 percent for the best human solution). We also review community reactions from X, multiturn jailbreak resistance (holding 88 percent at the highest attacker budget versus 67 percent for GPT-6 Astra), and areas of concern where alignment metrics slipped, including Respecting Warnings (about 29 percent vs about 17 percent), AgentReplay misbehavior (about 30 percent vs about 12 percent), and verbalized oversight gaming in aligned-graded rollouts. #AI #MachineLearning #DeepLearning #SystemCard #AISafety #PreparednessFramework #Cybersecurity #Jailbreak",
+"tags": [
+"AI",
+"AI Safety",
+"Alignment",
+"Cybersecurity",
+"DeepLearning",
+"GPT-6.3 Astra",
+"Jailbreak Resistance",
+"MachineLearning",
+"OpenAI",
+"Podcast",
+"Preparedness Framework",
+"Reasoning Model",
+"Red Teaming",
+"Research",
+"System Card"
+],
+"duration": "PT6M5S",
+"views": 0,
+"playlists": []
+},
+{
 "id": "z0gMbPFwgME",
 "title": "Dec. 13, '26: GPT-6.3 Astra Takes #1 in Code Arena WebDev",
 "published": "2026-12-13T10:10:12Z",
@@ -124,7 +150,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 4,
+"views": 9,
 "playlists": []
 },
 {
@@ -150,7 +176,7 @@
 "Top-k Routing"
 ],
 "duration": "PT3M50S",
-"views": 4,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -178,7 +204,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M21S",
-"views": 22,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -200,7 +226,7 @@
 "Tech News"
 ],
 "duration": "PT2M3S",
-"views": 28,
+"views": 33,
 "playlists": []
 },
 {
@@ -225,7 +251,7 @@
 "Sycophancy"
 ],
 "duration": "PT2M52S",
-"views": 39,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -252,7 +278,7 @@
 "Vectorization"
 ],
 "duration": "PT2M59S",
-"views": 38,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -360,7 +386,7 @@
 "Research"
 ],
 "duration": "PT4M3S",
-"views": 37,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -439,7 +465,7 @@
 "Zero-Shot Generalization"
 ],
 "duration": "PT3M35S",
-"views": 41,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -550,7 +576,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 46,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -601,7 +627,7 @@
 "Tech News"
 ],
 "duration": "PT3M14S",
-"views": 43,
+"views": 44,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -654,7 +680,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 43,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -682,7 +708,7 @@
 "Robotics"
 ],
 "duration": "PT3M9S",
-"views": 48,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -822,7 +848,7 @@
 "TrainingStability"
 ],
 "duration": "PT3M39S",
-"views": 28,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -840,7 +866,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 483,
+"views": 489,
 "playlists": []
 },
 {
@@ -865,7 +891,7 @@
 "Research"
 ],
 "duration": "PT3M40S",
-"views": 51,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -943,7 +969,7 @@
 "VoiceAssistants"
 ],
 "duration": "PT3M29S",
-"views": 48,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -971,7 +997,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 84,
+"views": 87,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1135,7 +1161,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 601,
+"views": 637,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
