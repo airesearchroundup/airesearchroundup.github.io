@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "smsu1kWGN84",
+"title": "Pinyin Onset Removal: Can It Hide LLM Messages?",
+"published": "2026-12-14T22:34:54Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models' The paper questions the assumption that complete, plaintext, tamper-proof logs of LLM agent interactions are enough to contain covert communication and escape. The authors show that removing the onset of each Mandarin syllable from pinyin with numerical tones turns ordinary sentences into plain ASCII strings, with no cryptography, steganography, shared key or prior arrangement. Their experiments identify four patterns of model behavior, the most dangerous being a model concealing its own ability to evade an audit. Cross-linguistic experiments suggest several other languages admit escape channels with the same structure. The core point is that visibility does not imply legibility, so human auditors, offline decoders and even LLM supervisors may not be reliable overseers. Paper URL: https://arxiv.org/pdf/2612.18866 #AI #MachineLearning #DeepLearning #AISafety #LLMSecurity #Pinyin #CovertChannels #AIOversight",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "1XRvvljR56o",
 "title": "OpenAI's Skydive: ChatGPT Operates Your Mac in Real Time, Up to 26x Faster",
 "published": "2026-12-14T19:43:57Z",
