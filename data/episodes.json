@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "1XRvvljR56o",
+"title": "OpenAI's Skydive: ChatGPT Operates Your Mac in Real Time, Up to 26x Faster",
+"published": "2026-12-14T19:43:57Z",
+"description": "OpenAI has launched Skydive, a new way for ChatGPT to see and operate your Mac in real time from typed or spoken instructions. OpenAI reports it responds 17 to 26 times faster than ChatGPT's earlier computer use and can teach software through on-screen overlays. It is rolling out in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK and Switzerland, and to Business Premium users globally.\n\nChapters\n00:00 Skydive\n00:30 Photoshop masking demo\n00:43 Key takeaways\n\nSource: Meet Skydive (OpenAI)\nhttps://openai.com/index/meet-skydive/\n\nNarrated by Alex, an AI presenter.",
+"views": 331,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "4rCUn3YPcgw",
 "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
 "published": "2026-12-14T11:36:02Z",
