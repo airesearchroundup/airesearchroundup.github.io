@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "7UXen06yNQo",
+"title": "Dec. 14, '26: New Gemini 4 Carbon Checkpoint Appears in Arena",
+"published": "2026-12-14T10:07:22Z",
+"description": "What the AI research community is buzzing about today (Dec 14, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Gemini 4 Carbon Checkpoint\n00:24 - Anthropic Safety Contradiction\n00:43 - HappyWan Tops Video Leaderboards\n01:03 - GPT-6.3 Astra on RWE-Bench\n01:26 - Gemini 4 Neon Holds LiveBench\n01:44 - OpenAI Math Repo Update\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: New Gemini 4 Carbon Checkpoint Appears in Arena\n• Discussion Thread: https://x.com/LuminaBench/status/2132275203418009879\n• Also posted by: @pankajkumar_dev\n\nStory 2: Dario Says No Dangerous Models; Model 7 Report Follows\n• Discussion Thread: https://x.com/dummerspast39/status/2132272263034499483\n• Also posted by: @AFpost, @SilkLifeMedSpa, @jaynitx, @superalesha\n\nStory 3: Alibaba's HappyWan Takes #1 on All Video Leaderboards\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2132296942969614590\n\nStory 4: GPT-6.3 Astra Leads RWE-Bench at 76%\n• Discussion Thread: https://x.com/XploreAi/status/2132170822051639708\n• Paper / Code: https://xplore.ai/rwe-bench\n\nStory 5: Gemini 4 Neon Holds LiveBench #1 Over Astra\n• Discussion Thread: https://x.com/AI_Screening/status/2132082225932112170\n• Also posted by: @Its_lakshya_ai, @OfficialLoganK\n\nStory 6: OpenAI Math Repo Claims Riemann, abc Results\n• Discussion Thread: https://x.com/sama/status/2131815797458923800\n• Paper / Code: https://github.com/openai/math\n• Also posted by: @Eric_Naslund, @MehmetMars7, @k1rallik, @rishabhkio\n\n🔎 HOW WE PICKED:\nWe fetched 433 posts from 319 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-14 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "3lsdxx54nNI",
 "title": "LingSante-3.1-flash: Can One Model Unify Medical Skills?",
 "published": "2026-12-14T09:40:19Z",
