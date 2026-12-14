@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "4rCUn3YPcgw",
+"title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+"published": "2026-12-14T11:36:02Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'From My Robot to Yours: Turning Local Experience into Transferable Robot Skills' The paper introduces OpenSauce, a framework and sharing platform that lets a coding agent distill robot development experience into explicit, human-readable task skills. These skills are kept separate from platform-bound environment MCPs, so another agent can adapt them to a different robot, camera, or scene without new demonstrations or retraining. Across eight simulation platforms and two real robot embodiments, skills cut adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raised mean test success in sim-to-sim, sim-to-real, and real-to-real transfer. The authors also compare against a vision-language-action model and a world action model, and examine how distillation choices such as when to stop and example order affect cost and transfer. Paper URL: https://arxiv.org/abs/2612.17072 #AI #MachineLearning #DeepLearning #Robotics #CodingAgents #SkillTransfer #VLA #OpenSauce",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "7UXen06yNQo",
 "title": "Dec. 14, '26: New Gemini 4 Carbon Checkpoint Appears in Arena",
 "published": "2026-12-14T10:07:22Z",
