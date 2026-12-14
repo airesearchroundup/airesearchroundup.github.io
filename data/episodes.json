@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "AlzPKDZwP44",
+"title": "Lento 1.0: Can Minimal Interfaces Speed Robot Agents?",
+"published": "2026-12-14T07:37:53Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces' The paper studies the Agent-Robot Interface between a vision-language model and robot hardware, analyzing it through a bias-variance decomposition. It proposes a Minimal-Complete interface of five primitives (ground, move_pose, move_delta, set_gripper, finish) covering semantic-spatial grounding, 3D relative motion, and closed-loop self-correction. On this interface, the authors train Lento 1.0, an open-weight agent built on Qwen3.8-27B using only simulation trajectories and supervised fine-tuning. They evaluate it on eight simulation benchmarks, general multimodal benchmarks, and a physical Franka arm, comparing success rate and per-action latency against a large proprietary model. The episode also covers the RUAInfer runtime, which uses cache reuse and cloud-edge overlap to support real-time control. Paper URL: https://arxiv.org/abs/2612.18627 #AI #MachineLearning #DeepLearning #Robotics #VisionLanguageModels #RobotManipulation #AgentRobotInterface #OpenWeightModels\n\nResources:\n- GitHub: https://github.com/RLinf/RPent\n- Hugging Face model: https://huggingface.co/RLinf/Lento-1.0",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "3rXtFIjkbrI",
 "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
 "published": "2026-12-14T02:33:49Z",
