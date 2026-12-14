@@ -13,7 +13,7 @@
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
 "title": "Healthcare, Bio & Medical",
 "description": "Auto-curated \"Healthcare, Bio & Medical\" playlist.",
-"count": 60
+"count": 61
 },
 {
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2359
+"count": 2360
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,11 +112,27 @@
 "title": "Lento 1.0: Can Minimal Interfaces Speed Robot Agents?",
 "published": "2026-12-14T07:37:53Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces' The paper studies the Agent-Robot Interface between a vision-language model and robot hardware, analyzing it through a bias-variance decomposition. It proposes a Minimal-Complete interface of five primitives (ground, move_pose, move_delta, set_gripper, finish) covering semantic-spatial grounding, 3D relative motion, and closed-loop self-correction. On this interface, the authors train Lento 1.0, an open-weight agent built on Qwen3.8-27B using only simulation trajectories and supervised fine-tuning. They evaluate it on eight simulation benchmarks, general multimodal benchmarks, and a physical Franka arm, comparing success rate and per-action latency against a large proprietary model. The episode also covers the RUAInfer runtime, which uses cache reuse and cloud-edge overlap to support real-time control. Paper URL: https://arxiv.org/abs/2612.18627 #AI #MachineLearning #DeepLearning #Robotics #VisionLanguageModels #RobotManipulation #AgentRobotInterface #OpenWeightModels\n\nResources:\n- GitHub: https://github.com/RLinf/RPent\n- Hugging Face model: https://huggingface.co/RLinf/Lento-1.0",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AgentRobotInterface",
+"DeepLearning",
+"EmbodiedAI",
+"Franka",
+"Lento",
+"LoRA",
+"MachineLearning",
+"Podcast",
+"Research",
+"RobotManipulation",
+"Robotics",
+"Simulation",
+"VisionLanguageModels"
+],
+"duration": "PT3M18S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "3rXtFIjkbrI",
@@ -140,7 +156,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 23,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -168,7 +184,7 @@
 "SparseAttention"
 ],
 "duration": "PT3M11S",
-"views": 33,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -372,7 +388,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 48,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -476,7 +492,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 28,
+"views": 29,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -616,7 +632,7 @@
 "WeChat"
 ],
 "duration": "PT3M36S",
-"views": 35,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -643,7 +659,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 50,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -721,7 +737,7 @@
 "rPPG"
 ],
 "duration": "PT3M33S",
-"views": 57,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -747,7 +763,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 44,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -933,7 +949,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 496,
+"views": 497,
 "playlists": []
 },
 {
