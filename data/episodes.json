@@ -112,17 +112,33 @@
 "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
 "published": "2026-12-14T11:36:02Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'From My Robot to Yours: Turning Local Experience into Transferable Robot Skills' The paper introduces OpenSauce, a framework and sharing platform that lets a coding agent distill robot development experience into explicit, human-readable task skills. These skills are kept separate from platform-bound environment MCPs, so another agent can adapt them to a different robot, camera, or scene without new demonstrations or retraining. Across eight simulation platforms and two real robot embodiments, skills cut adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raised mean test success in sim-to-sim, sim-to-real, and real-to-real transfer. The authors also compare against a vision-language-action model and a world action model, and examine how distillation choices such as when to stop and example order affect cost and transfer. Paper URL: https://arxiv.org/abs/2612.17072 #AI #MachineLearning #DeepLearning #Robotics #CodingAgents #SkillTransfer #VLA #OpenSauce",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"CodingAgents",
+"DeepLearning",
+"MCP",
+"MachineLearning",
+"OpenSauce",
+"Podcast",
+"Research",
+"RobotLearning",
+"Robotics",
+"SimToReal",
+"SkillTransfer",
+"VisionLanguageAction",
+"WorldActionModels"
+],
+"duration": "PT3M39S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "7UXen06yNQo",
 "title": "Dec. 14, '26: New Gemini 4 Carbon Checkpoint Appears in Arena",
 "published": "2026-12-14T10:07:22Z",
-"description": "What the AI research community is buzzing about today (Dec 14, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Gemini 4 Carbon Checkpoint\n00:24 - Anthropic Safety Contradiction\n00:43 - HappyWan Tops Video Leaderboards\n01:03 - GPT-6.3 Astra on RWE-Bench\n01:26 - Gemini 4 Neon Holds LiveBench\n01:44 - OpenAI Math Repo Update\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: New Gemini 4 Carbon Checkpoint Appears in Arena\n• Discussion Thread: https://x.com/LuminaBench/status/2132275203418009879\n• Also posted by: @pankajkumar_dev\n\nStory 2: Dario Says No Dangerous Models; Model 7 Report Follows\n• Discussion Thread: https://x.com/dummerspast39/status/2132272263034499483\n• Also posted by: @AFpost, @SilkLifeMedSpa, @jaynitx, @superalesha\n\nStory 3: Alibaba's HappyWan Takes #1 on All Video Leaderboards\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2132296942969614590\n\nStory 4: GPT-6.3 Astra Leads RWE-Bench at 76%\n• Discussion Thread: https://x.com/XploreAi/status/2132170822051639708\n• Paper / Code: https://xplore.ai/rwe-bench\n\nStory 5: Gemini 4 Neon Holds LiveBench #1 Over Astra\n• Discussion Thread: https://x.com/AI_Screening/status/2132082225932112170\n• Also posted by: @Its_lakshya_ai, @OfficialLoganK\n\nStory 6: OpenAI Math Repo Claims Riemann, abc Results\n• Discussion Thread: https://x.com/sama/status/2131815797458923800\n• Paper / Code: https://github.com/openai/math\n• Also posted by: @Eric_Naslund, @MehmetMars7, @k1rallik, @rishabhkio\n\n🔎 HOW WE PICKED:\nWe fetched 433 posts from 319 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-14 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"description": "What the AI research community is buzzing about today (Dec 14, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Gemini 4 Carbon Checkpoint\n00:24 - Anthropic Safety Contradiction\n00:43 - HappyWan Tops Video Leaderboards\n01:03 - GPT-6.3 Astra on RWE-Bench\n01:26 - Gemini 4 Neon Holds LiveBench\n01:44 - OpenAI Math Repo Update\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: New Gemini 4 Carbon Checkpoint Appears in Arena\n• Discussion Thread: https://x.com/LuminaBench/status/2132275203418009879\n• Also posted by: @pankajkumar_dev\n\nStory 2: Dario Says No Dangerous Models; Model 7 Report Follows\n• Discussion Thread: https://x.com/dummerspast39/status/2132272263034499483\n• Also posted by: @AFpost, @SilkLifeMedSpa, @jaynitx, @superalesha\n\nStory 3: Alibaba's HappyWan Takes #1 on All Video Leaderboards\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2132296942969614590\n\nStory 4: GPT-6.3 Astra Leads RWE-Bench at 76%\n• Discussion Thread: https://x.com/XploreAi/status/2132170822051639708\n• Paper / Code: https://xplore.ai/rwe-bench\n\nStory 5: Gemini 4 Neon Holds LiveBench #1 Over Astra\n• Discussion Thread: https://x.com/AI_Screening/status/2132082225932112170\n• Also posted by: @Its_lakshya_ai, @OfficialLoganK\n\nStory 6: OpenAI Math Repo Claims Riemann, abc Results\n• Discussion Thread: https://x.com/sama/status/2131815797458923800\n• Paper / Code: https://github.com/openai/math\n• Also posted by: @Eric_Naslund, @MehmetMars7, @k1rallik, @rishabhkio\n\n🔎 HOW WE PICKED:\nWe fetched 433 posts from 319 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-14 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/7UXen06yNQo/",
 "tags": [
 "AI Research",
 "AI Research Roundup",
@@ -135,14 +151,14 @@
 "Tech News"
 ],
 "duration": "PT2M13S",
-"views": 1,
+"views": 3,
 "playlists": []
 },
 {
 "id": "3lsdxx54nNI",
 "title": "LingSante-3.1-flash: Can One Model Unify Medical Skills?",
 "published": "2026-12-14T09:40:19Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence' The paper presents an open-weight mixture-of-experts model with 560B total parameters and 25B activated per token, built to strengthen medical reasoning and professional judgment while keeping general capabilities. It targets the problem that reasoning, search and execution are usually learned separately, even though healthcare workflows need them combined. Training runs through pretraining on a curated medical corpus, midtraining on diagnostic reasoning paths and agentic trajectories, supervised fine-tuning, and domain-specialized reinforcement learning with verifiable tasks. The specialist teachers are merged into one student through multi-teacher on-policy distillation, including an exploratory variant that avoids suppressing valid student solutions. The episode also covers the benchmark comparisons and ablations on guidance, output length control and agent tasks. Paper URL: https://arxiv.org/abs/2612.16318 #AI #MachineLearning #DeepLearning #MedicalAI #MixtureOfExperts #ReinforcementLearning #Distillation #ClinicalAgents\n\nResources:\n- Hugging Face model: https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence' The paper presents an open-weight mixture-of-experts model with 560B total parameters and 25B activated per token, built to strengthen medical reasoning and professional judgment while keeping general capabilities. It targets the problem that reasoning, search and execution are usually learned separately, even though healthcare workflows need them combined. Training runs through pretraining on a curated medical corpus, midtraining on diagnostic reasoning paths and agentic trajectories, supervised fine-tuning, and domain-specialized reinforcement learning with verifiable tasks. The specialist teachers are merged into one student through multi-teacher on-policy distillation, including an exploratory variant that avoids suppressing valid student solutions. The episode also covers the benchmark comparisons and ablations on guidance, output length control and agent tasks. Paper URL: https://arxiv.org/abs/2612.16318 #AI #MachineLearning #DeepLearning #MedicalAI #MixtureOfExperts #ReinforcementLearning #Distillation #ClinicalAgents\n\nResources:\n- Hugging Face model: https://huggingface.co/inclusionAI/LingSante-3.1-flash\n\nEpisode page: https://airesearchroundup.github.io/episodes/3lsdxx54nNI/",
 "tags": [
 "AI",
 "AIAgents",
@@ -161,7 +177,7 @@
 "Research"
 ],
 "duration": "PT3M49S",
-"views": 2,
+"views": 10,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -188,7 +204,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M18S",
-"views": 6,
+"views": 9,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -243,7 +259,7 @@
 "SparseAttention"
 ],
 "duration": "PT3M11S",
-"views": 36,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -318,7 +334,7 @@
 "Top-k Routing"
 ],
 "duration": "PT3M50S",
-"views": 40,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -393,7 +409,7 @@
 "Sycophancy"
 ],
 "duration": "PT2M52S",
-"views": 39,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -447,7 +463,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 49,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -528,7 +544,7 @@
 "Research"
 ],
 "duration": "PT4M3S",
-"views": 41,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -691,7 +707,7 @@
 "WeChat"
 ],
 "duration": "PT3M36S",
-"views": 36,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -796,7 +812,7 @@
 "rPPG"
 ],
 "duration": "PT3M33S",
-"views": 59,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -962,7 +978,7 @@
 "ReverseEngineering"
 ],
 "duration": "PT3M36S",
-"views": 26,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1008,7 +1024,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 497,
+"views": 498,
 "playlists": []
 },
 {
@@ -1224,7 +1240,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 48,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
