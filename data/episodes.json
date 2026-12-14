@@ -111,7 +111,7 @@
 "id": "a6IlYQlIVDw",
 "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
 "published": "2026-12-13T22:39:44Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'MiniMax-M4: Scaling Model Intelligence Under Compute Constraints' MiniMax-M4 is an open-weight, natively multimodal Mixture-of-Experts model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. The paper looks at how to keep scaling model intelligence when compute and HBM capacity are limited across diverse accelerators. It describes MiniMax Sparse Attention 2 and MFlashKV, which let runtime KV caches be offloaded to SSDs. For reinforcement learning, the authors train specialized models in parallel across clusters and then consolidate them into one model through multi-teacher on-policy distillation. The episode covers the reported results on long-horizon coding and agentic tasks, and the inference efficiency on the Ascend 950DT accelerator. Paper URL: https://arxiv.org/pdf/2612.11484 #AI #MachineLearning #DeepLearning #MixtureOfExperts #SparseAttention #KVCache #Distillation #OpenWeightModels",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'MiniMax-M4: Scaling Model Intelligence Under Compute Constraints' MiniMax-M4 is an open-weight, natively multimodal Mixture-of-Experts model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. The paper looks at how to keep scaling model intelligence when compute and HBM capacity are limited across diverse accelerators. It describes MiniMax Sparse Attention 2 and MFlashKV, which let runtime KV caches be offloaded to SSDs. For reinforcement learning, the authors train specialized models in parallel across clusters and then consolidate them into one model through multi-teacher on-policy distillation. The episode covers the reported results on long-horizon coding and agentic tasks, and the inference efficiency on the Ascend 950DT accelerator. Paper URL: https://arxiv.org/pdf/2612.11484 #AI #MachineLearning #DeepLearning #MixtureOfExperts #SparseAttention #KVCache #Distillation #OpenWeightModels\n\nEpisode page: https://airesearchroundup.github.io/episodes/a6IlYQlIVDw/",
 "tags": [
 "AI",
 "AgenticAI",
@@ -130,7 +130,7 @@
 "SparseAttention"
 ],
 "duration": "PT3M11S",
-"views": 2,
+"views": 4,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -159,7 +159,7 @@
 "System Card"
 ],
 "duration": "PT6M5S",
-"views": 1,
+"views": 4,
 "playlists": []
 },
 {
@@ -205,7 +205,7 @@
 "Top-k Routing"
 ],
 "duration": "PT3M50S",
-"views": 32,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -233,7 +233,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M21S",
-"views": 20,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -255,7 +255,7 @@
 "Tech News"
 ],
 "duration": "PT2M3S",
-"views": 33,
+"views": 34,
 "playlists": []
 },
 {
@@ -307,7 +307,7 @@
 "Vectorization"
 ],
 "duration": "PT2M59S",
-"views": 37,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -388,7 +388,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M12S",
-"views": 73,
+"views": 74,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -550,7 +550,7 @@
 "VibeCoding"
 ],
 "duration": "PT3M32S",
-"views": 45,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1190,7 +1190,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 639,
+"views": 641,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
