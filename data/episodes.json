@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "VxPqqbaN8mI",
+"title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+"published": "2026-12-14T23:35:34Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners' The paper asks whether a policy learned from demonstrations can keep pace with a partner, such as another robot or a person, whose timing differs from the demonstrations. The authors introduce CollaParte, a bimanual benchmark where the learned policy controls the left arm while the right arm replays its motion with pauses or speed changes. Success rates of current policies drop sharply, and the authors trace this to action leakage in action chunking, where the policy learns to guess when to move on instead of waiting. They propose Fermata, three remedies that replace the leaked departure with a held waiting pose, mask it from the loss, or hold the arm with a learned wait detector. Each remedy more than doubles the success rate of pi0.5 under long pauses, and a physical robot test also shows gains. Paper URL: https://arxiv.org/abs/2612.17541 #AI #MachineLearning #DeepLearning #Robotics #ImitationLearning #ActionChunking #HumanRobotCollaboration #BimanualManipulation\n\nResources:\n- GitHub: https://github.com/worv-ai/collaparte",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "smsu1kWGN84",
 "title": "Pinyin Onset Removal: Can It Hide LLM Messages?",
 "published": "2026-12-14T22:34:54Z",
