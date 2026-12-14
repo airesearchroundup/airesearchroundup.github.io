@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "3rXtFIjkbrI",
+"title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+"published": "2026-12-14T02:33:49Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models' The paper evaluates Semantic Gravity Fields (SGF), a training-free replacement for the KV cache of an unmodified model. SGF keeps a fixed-size field representing the whole history, plus an orbital memory on disk that stores exact details and recalls them when a later turn needs them. On Gemma 4 E2B, the resident state is about 19 MB from 4K to 4M tokens, and on the 13 RULER tasks SGF scores 87.1 against 72.5 for full KV at 128K, then 82.4 at 4M. Two 20,000-turn conversations ran with flat memory, speed and hand-checked failure rate, and in a four-year, 2M-token conversation E2B answered 71% of questions correctly. Paper URL: https://arxiv.org/pdf/2612.17084 #AI #MachineLearning #DeepLearning #LongContext #KVCache #Transformers #RULER #LLMMemory",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "a6IlYQlIVDw",
 "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
 "published": "2026-12-13T22:39:44Z",
