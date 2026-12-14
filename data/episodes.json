@@ -112,11 +112,15 @@
 "title": "OpenAI's Skydive: ChatGPT Operates Your Mac in Real Time, Up to 26x Faster",
 "published": "2026-12-14T19:43:57Z",
 "description": "OpenAI has launched Skydive, a new way for ChatGPT to see and operate your Mac in real time from typed or spoken instructions. OpenAI reports it responds 17 to 26 times faster than ChatGPT's earlier computer use and can teach software through on-screen overlays. It is rolling out in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK and Switzerland, and to Business Premium users globally.\n\nChapters\n00:00 Skydive\n00:30 Photoshop masking demo\n00:43 Key takeaways\n\nSource: Meet Skydive (OpenAI)\nhttps://openai.com/index/meet-skydive/\n\nNarrated by Alex, an AI presenter.",
+"tags": [
+"AI Research Roundup",
+"AI research",
+"OpenAI",
+"Skydive"
+],
+"duration": "PT54S",
 "views": 331,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": []
 },
 {
 "id": "4rCUn3YPcgw",
@@ -140,7 +144,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M39S",
-"views": 5,
+"views": 13,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -162,7 +166,7 @@
 "Tech News"
 ],
 "duration": "PT2M13S",
-"views": 4,
+"views": 6,
 "playlists": []
 },
 {
@@ -188,7 +192,7 @@
 "Research"
 ],
 "duration": "PT3M49S",
-"views": 10,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -215,7 +219,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M18S",
-"views": 9,
+"views": 15,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -242,7 +246,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 38,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -270,7 +274,7 @@
 "SparseAttention"
 ],
 "duration": "PT3M11S",
-"views": 37,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -345,7 +349,7 @@
 "Top-k Routing"
 ],
 "duration": "PT3M50S",
-"views": 43,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -373,7 +377,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M21S",
-"views": 23,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -395,7 +399,7 @@
 "Tech News"
 ],
 "duration": "PT2M3S",
-"views": 41,
+"views": 42,
 "playlists": []
 },
 {
@@ -447,7 +451,7 @@
 "Vectorization"
 ],
 "duration": "PT2M59S",
-"views": 38,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -501,7 +505,7 @@
 "UV Atlas"
 ],
 "duration": "PT2M55S",
-"views": 40,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -555,7 +559,7 @@
 "Research"
 ],
 "duration": "PT4M3S",
-"views": 42,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -578,7 +582,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 29,
+"views": 30,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -606,7 +610,7 @@
 "Research"
 ],
 "duration": "PT3M4S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIemmOv8MzimR_I8CQYAmqQ",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -634,7 +638,7 @@
 "Zero-Shot Generalization"
 ],
 "duration": "PT3M35S",
-"views": 47,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -690,7 +694,7 @@
 "VibeCoding"
 ],
 "duration": "PT3M32S",
-"views": 46,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -718,7 +722,7 @@
 "WeChat"
 ],
 "duration": "PT3M36S",
-"views": 36,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -773,7 +777,7 @@
 "Vision Encoder"
 ],
 "duration": "PT3M36S",
-"views": 40,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -877,7 +881,7 @@
 "Robotics"
 ],
 "duration": "PT3M9S",
-"views": 49,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -933,7 +937,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M",
-"views": 32,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -989,7 +993,7 @@
 "ReverseEngineering"
 ],
 "duration": "PT3M36S",
-"views": 28,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1017,7 +1021,7 @@
 "TrainingStability"
 ],
 "duration": "PT3M39S",
-"views": 29,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1035,7 +1039,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 497,
+"views": 502,
 "playlists": []
 },
 {
@@ -1138,7 +1142,7 @@
 "VoiceAssistants"
 ],
 "duration": "PT3M29S",
-"views": 50,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1166,7 +1170,7 @@
 "Vision-Language Models"
 ],
 "duration": "PT3M55S",
-"views": 87,
+"views": 90,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1223,7 +1227,7 @@
 "Transformers"
 ],
 "duration": "PT3M10S",
-"views": 84,
+"views": 85,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
