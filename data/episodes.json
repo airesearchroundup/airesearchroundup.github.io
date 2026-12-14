@@ -111,7 +111,7 @@
 "id": "4rCUn3YPcgw",
 "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
 "published": "2026-12-14T11:36:02Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'From My Robot to Yours: Turning Local Experience into Transferable Robot Skills' The paper introduces OpenSauce, a framework and sharing platform that lets a coding agent distill robot development experience into explicit, human-readable task skills. These skills are kept separate from platform-bound environment MCPs, so another agent can adapt them to a different robot, camera, or scene without new demonstrations or retraining. Across eight simulation platforms and two real robot embodiments, skills cut adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raised mean test success in sim-to-sim, sim-to-real, and real-to-real transfer. The authors also compare against a vision-language-action model and a world action model, and examine how distillation choices such as when to stop and example order affect cost and transfer. Paper URL: https://arxiv.org/abs/2612.17072 #AI #MachineLearning #DeepLearning #Robotics #CodingAgents #SkillTransfer #VLA #OpenSauce",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'From My Robot to Yours: Turning Local Experience into Transferable Robot Skills' The paper introduces OpenSauce, a framework and sharing platform that lets a coding agent distill robot development experience into explicit, human-readable task skills. These skills are kept separate from platform-bound environment MCPs, so another agent can adapt them to a different robot, camera, or scene without new demonstrations or retraining. Across eight simulation platforms and two real robot embodiments, skills cut adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raised mean test success in sim-to-sim, sim-to-real, and real-to-real transfer. The authors also compare against a vision-language-action model and a world action model, and examine how distillation choices such as when to stop and example order affect cost and transfer. Paper URL: https://arxiv.org/abs/2612.17072 #AI #MachineLearning #DeepLearning #Robotics #CodingAgents #SkillTransfer #VLA #OpenSauce\n\nEpisode page: https://airesearchroundup.github.io/episodes/4rCUn3YPcgw/",
 "tags": [
 "AI",
 "CodingAgents",
@@ -129,7 +129,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M39S",
-"views": 1,
+"views": 5,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -151,7 +151,7 @@
 "Tech News"
 ],
 "duration": "PT2M13S",
-"views": 3,
+"views": 4,
 "playlists": []
 },
 {
@@ -231,7 +231,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 31,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -259,7 +259,7 @@
 "SparseAttention"
 ],
 "duration": "PT3M11S",
-"views": 39,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -308,7 +308,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 16,
+"views": 20,
 "playlists": []
 },
 {
@@ -384,7 +384,7 @@
 "Tech News"
 ],
 "duration": "PT2M3S",
-"views": 36,
+"views": 41,
 "playlists": []
 },
 {
@@ -517,7 +517,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M12S",
-"views": 75,
+"views": 77,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -707,7 +707,7 @@
 "WeChat"
 ],
 "duration": "PT3M36S",
-"views": 38,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1024,7 +1024,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 498,
+"views": 497,
 "playlists": []
 },
 {
@@ -1184,7 +1184,7 @@
 "Research"
 ],
 "duration": "PT3M41S",
-"views": 67,
+"views": 68,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
