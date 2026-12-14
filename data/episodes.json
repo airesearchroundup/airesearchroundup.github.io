@@ -61,7 +61,7 @@
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL",
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
-"count": 700
+"count": 701
 },
 {
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1880
+"count": 1881
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -112,11 +112,27 @@
 "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
 "published": "2026-12-14T02:33:49Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models' The paper evaluates Semantic Gravity Fields (SGF), a training-free replacement for the KV cache of an unmodified model. SGF keeps a fixed-size field representing the whole history, plus an orbital memory on disk that stores exact details and recalls them when a later turn needs them. On Gemma 4 E2B, the resident state is about 19 MB from 4K to 4M tokens, and on the 13 RULER tasks SGF scores 87.1 against 72.5 for full KV at 128K, then 82.4 at 4M. Two 20,000-turn conversations ran with flat memory, speed and hand-checked failure rate, and in a four-year, 2M-token conversation E2B answered 71% of questions correctly. Paper URL: https://arxiv.org/pdf/2612.17084 #AI #MachineLearning #DeepLearning #LongContext #KVCache #Transformers #RULER #LLMMemory",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"DeepLearning",
+"Gemma",
+"KVCache",
+"LLMMemory",
+"LanguageModels",
+"LongContext",
+"MachineLearning",
+"Podcast",
+"RULER",
+"Research",
+"Retrieval",
+"TrainingFree",
+"Transformers"
+],
+"duration": "PT3M8S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "a6IlYQlIVDw",
@@ -190,7 +206,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 12,
+"views": 13,
 "playlists": []
 },
 {
@@ -216,7 +232,7 @@
 "Top-k Routing"
 ],
 "duration": "PT3M50S",
-"views": 34,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -291,7 +307,7 @@
 "Sycophancy"
 ],
 "duration": "PT2M52S",
-"views": 38,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -449,7 +465,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 25,
+"views": 28,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -720,7 +736,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 44,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -906,7 +922,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 490,
+"views": 491,
 "playlists": []
 },
 {
@@ -1201,7 +1217,7 @@
 "Vidu S3"
 ],
 "duration": "PT3M50S",
-"views": 641,
+"views": 651,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -1229,7 +1245,7 @@
 "SwarmIntelligence"
 ],
 "duration": "PT3M38S",
-"views": 26,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
