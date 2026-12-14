@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "3lsdxx54nNI",
+"title": "LingSante-3.1-flash: Can One Model Unify Medical Skills?",
+"published": "2026-12-14T09:40:19Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence' The paper presents an open-weight mixture-of-experts model with 560B total parameters and 25B activated per token, built to strengthen medical reasoning and professional judgment while keeping general capabilities. It targets the problem that reasoning, search and execution are usually learned separately, even though healthcare workflows need them combined. Training runs through pretraining on a curated medical corpus, midtraining on diagnostic reasoning paths and agentic trajectories, supervised fine-tuning, and domain-specialized reinforcement learning with verifiable tasks. The specialist teachers are merged into one student through multi-teacher on-policy distillation, including an exploratory variant that avoids suppressing valid student solutions. The episode also covers the benchmark comparisons and ablations on guidance, output length control and agent tasks. Paper URL: https://arxiv.org/abs/2612.16318 #AI #MachineLearning #DeepLearning #MedicalAI #MixtureOfExperts #ReinforcementLearning #Distillation #ClinicalAgents\n\nResources:\n- Hugging Face model: https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "AlzPKDZwP44",
 "title": "Lento 1.0: Can Minimal Interfaces Speed Robot Agents?",
 "published": "2026-12-14T07:37:53Z",
