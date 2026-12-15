@@ -19,7 +19,7 @@
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "title": "Robotics & World Models",
 "description": "Auto-curated \"Robotics & World Models\" playlist.",
-"count": 435
+"count": 436
 },
 {
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2363
+"count": 2364
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,17 +112,34 @@
 "title": "Echo-RoboWorld: Can Video Models Supply Robot Data?",
 "published": "2026-12-15T01:38:08Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Action-Conditioned Video World Model as a Generalist Robotic Data Platform' The paper introduces Echo-RoboWorld, a platform that adapts an action-conditioned video world model to robot head-camera views, projecting end-effector targets into each view to guide both arms. Each audited H-pack pairs the generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes it achieves higher aesthetic quality and lower FID and FVD than open baselines, and on ERWBench it scores 75.32 Overall versus 58.79 for DreamDojo. Expanding the Mixture-H pool from 10k to 982k windows steadily reduces held-out action loss, and in a RoboTwin pilot replacing 20% of simulator head views raises clean Elo by 52 while larger quotas hurt clean performance. Paper URL: https://arxiv.org/abs/2612.18985 #AI #MachineLearning #DeepLearning #WorldModels #Robotics #VideoGeneration #SyntheticData #EmbodiedAI\n\nResources:\n- GitHub: https://github.com/WayneJin0918/Echo-RoboWorld",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"Bimanual Manipulation",
+"DeepLearning",
+"Diffusion Transformer",
+"Echo-RoboWorld",
+"Embodied AI",
+"MachineLearning",
+"Podcast",
+"Research",
+"Robot Learning",
+"Robotics",
+"Simulation",
+"Synthetic Data",
+"Video Generation",
+"World Models"
+],
+"duration": "PT3M48S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "VxPqqbaN8mI",
 "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
 "published": "2026-12-14T23:35:34Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners' The paper asks whether a policy learned from demonstrations can keep pace with a partner, such as another robot or a person, whose timing differs from the demonstrations. The authors introduce CollaParte, a bimanual benchmark where the learned policy controls the left arm while the right arm replays its motion with pauses or speed changes. Success rates of current policies drop sharply, and the authors trace this to action leakage in action chunking, where the policy learns to guess when to move on instead of waiting. They propose Fermata, three remedies that replace the leaked departure with a held waiting pose, mask it from the loss, or hold the arm with a learned wait detector. Each remedy more than doubles the success rate of pi0.5 under long pauses, and a physical robot test also shows gains. Paper URL: https://arxiv.org/abs/2612.17541 #AI #MachineLearning #DeepLearning #Robotics #ImitationLearning #ActionChunking #HumanRobotCollaboration #BimanualManipulation\n\nResources:\n- GitHub: https://github.com/worv-ai/collaparte",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners' The paper asks whether a policy learned from demonstrations can keep pace with a partner, such as another robot or a person, whose timing differs from the demonstrations. The authors introduce CollaParte, a bimanual benchmark where the learned policy controls the left arm while the right arm replays its motion with pauses or speed changes. Success rates of current policies drop sharply, and the authors trace this to action leakage in action chunking, where the policy learns to guess when to move on instead of waiting. They propose Fermata, three remedies that replace the leaked departure with a held waiting pose, mask it from the loss, or hold the arm with a learned wait detector. Each remedy more than doubles the success rate of pi0.5 under long pauses, and a physical robot test also shows gains. Paper URL: https://arxiv.org/abs/2612.17541 #AI #MachineLearning #DeepLearning #Robotics #ImitationLearning #ActionChunking #HumanRobotCollaboration #BimanualManipulation\n\nResources:\n- GitHub: https://github.com/worv-ai/collaparte\n\nEpisode page: https://airesearchroundup.github.io/episodes/VxPqqbaN8mI/",
 "tags": [
 "AI",
 "ActionChunking",
@@ -140,7 +157,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 0,
+"views": 1,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -184,7 +201,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 2454,
+"views": 2777,
 "playlists": []
 },
 {
@@ -231,7 +248,7 @@
 "Tech News"
 ],
 "duration": "PT2M13S",
-"views": 8,
+"views": 7,
 "playlists": []
 },
 {
@@ -257,7 +274,7 @@
 "Research"
 ],
 "duration": "PT3M49S",
-"views": 21,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -311,7 +328,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 53,
+"views": 61,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -516,7 +533,7 @@
 "Vectorization"
 ],
 "duration": "PT2M59S",
-"views": 40,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -570,7 +587,7 @@
 "UV Atlas"
 ],
 "duration": "PT2M55S",
-"views": 39,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -759,7 +776,7 @@
 "VibeCoding"
 ],
 "duration": "PT3M32S",
-"views": 47,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -787,7 +804,7 @@
 "WeChat"
 ],
 "duration": "PT3M36S",
-"views": 38,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -918,7 +935,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 44,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1002,7 +1019,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M",
-"views": 33,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1104,7 +1121,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 502,
+"views": 504,
 "playlists": []
 },
 {
@@ -1207,7 +1224,7 @@
 "VoiceAssistants"
 ],
 "duration": "PT3M29S",
-"views": 51,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
