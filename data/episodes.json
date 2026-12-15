@@ -112,17 +112,34 @@
 "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
 "published": "2026-12-15T11:35:47Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models' World action models learn robotic manipulation by jointly predicting visuals and generating actions, but reconstructing appearance does not directly constrain the 3D positions of the gripper, object, and target. AuxGeoWAM adds a training-only geometry diffusion transformer that denoises current and future XYZ point maps built from ground-truth depth, with fixed asymmetric attention so geometry gradients shape the backbone without a forward dependency. The branch is removed at inference, so no depth is needed at deployment. The authors report 99.25% success on LIBERO, 93.17% on RoboTwin 2.0, and 75.0% across four real-world pick-and-place tasks, 22.5 points above the strongest evaluated baseline. Paper URL: https://arxiv.org/abs/2612.21728 #AI #MachineLearning #DeepLearning #WorldActionModels #RoboticManipulation #DiffusionTransformer #PointMaps #LIBERO",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"DeepLearning",
+"DiffusionTransformer",
+"FlowMatching",
+"Geometry Supervision",
+"Imitation Learning",
+"LIBERO",
+"MachineLearning",
+"Podcast",
+"PointMaps",
+"Research",
+"RoboTwin",
+"RoboticManipulation",
+"Robotics",
+"WorldActionModels"
+],
+"duration": "PT3M15S",
+"views": 4,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "GMHoMUaMXS0",
 "title": "Dec. 15, '26: OpenAI Launches Skydive Voice Computer Control for Mac",
 "published": "2026-12-15T10:08:47Z",
-"description": "What the AI research community is buzzing about today (Dec 15, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - OpenAI Skydive\n00:27 - DeepSeek V4.1-Flash-1214\n00:48 - DeepSeek Ascend Benchmarks\n01:08 - Agent-First Gemini App\n01:26 - Lyria 4 and Gemini Decision 2\n01:43 - Kling 4.5 on Higgsfield\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI Launches Skydive Voice Computer Control for Mac\n• Discussion Thread: https://x.com/OpenAI/status/2132557293476823050\n• Paper / Code: https://openai.com/index/meet-skydive/\n• Also posted by: @ChatGPT, @OpenAIDevs, @alexmichael, @avstorm\n\nStory 2: DeepSeek V4.1-Flash-1214 Ships Open Weights, Tops Open Models\n• Discussion Thread: https://x.com/deepseek_ai/status/2132452693746864478\n• Paper / Code: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\n• Also posted by: @0xSero, @MiaAI_lab, @PawelHuryn, @Yuchenj_UW\n\nStory 3: DeepSeek Targets Self-Improvement With Ascend Kernel Benchmarks\n• Discussion Thread: https://x.com/GavinSBaker/status/2132478868946558988\n• Also posted by: @choblin29, @jenzhuscott, @zhao_dashuai\n\nStory 4: Google Rolls Out Agent-First Gemini App\n• Discussion Thread: https://x.com/GeminiApp/status/2132521556450701476\n• Paper / Code: https://gemini.google\n• Also posted by: @OfficialLoganK, @demishassabis, @sundarpichai, @testingcatalog\n\nStory 5: Google Lyria 4 and Gemini Decision 2 Spotted in Quotas\n• Discussion Thread: https://x.com/testingcatalog/status/2132723129315168457\n• Also posted by: @AI_Screening\n\nStory 6: Kling 4.5 Preview Debuts on Higgsfield at Low Price\n• Discussion Thread: https://x.com/LuminaBench/status/2132611072821805550\n• Also posted by: @adilinthewild, @axultan, @lyraxana\n\n🔎 HOW WE PICKED:\nWe fetched 526 posts from 360 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-15 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"description": "What the AI research community is buzzing about today (Dec 15, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - OpenAI Skydive\n00:27 - DeepSeek V4.1-Flash-1214\n00:48 - DeepSeek Ascend Benchmarks\n01:08 - Agent-First Gemini App\n01:26 - Lyria 4 and Gemini Decision 2\n01:43 - Kling 4.5 on Higgsfield\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI Launches Skydive Voice Computer Control for Mac\n• Discussion Thread: https://x.com/OpenAI/status/2132557293476823050\n• Paper / Code: https://openai.com/index/meet-skydive/\n• Also posted by: @ChatGPT, @OpenAIDevs, @alexmichael, @avstorm\n\nStory 2: DeepSeek V4.1-Flash-1214 Ships Open Weights, Tops Open Models\n• Discussion Thread: https://x.com/deepseek_ai/status/2132452693746864478\n• Paper / Code: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\n• Also posted by: @0xSero, @MiaAI_lab, @PawelHuryn, @Yuchenj_UW\n\nStory 3: DeepSeek Targets Self-Improvement With Ascend Kernel Benchmarks\n• Discussion Thread: https://x.com/GavinSBaker/status/2132478868946558988\n• Also posted by: @choblin29, @jenzhuscott, @zhao_dashuai\n\nStory 4: Google Rolls Out Agent-First Gemini App\n• Discussion Thread: https://x.com/GeminiApp/status/2132521556450701476\n• Paper / Code: https://gemini.google\n• Also posted by: @OfficialLoganK, @demishassabis, @sundarpichai, @testingcatalog\n\nStory 5: Google Lyria 4 and Gemini Decision 2 Spotted in Quotas\n• Discussion Thread: https://x.com/testingcatalog/status/2132723129315168457\n• Also posted by: @AI_Screening\n\nStory 6: Kling 4.5 Preview Debuts on Higgsfield at Low Price\n• Discussion Thread: https://x.com/LuminaBench/status/2132611072821805550\n• Also posted by: @adilinthewild, @axultan, @lyraxana\n\n🔎 HOW WE PICKED:\nWe fetched 526 posts from 360 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-15 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/GMHoMUaMXS0/",
 "tags": [
 "AI Research",
 "AI Research Roundup",
@@ -135,14 +152,14 @@
 "Tech News"
 ],
 "duration": "PT2M11S",
-"views": 0,
+"views": 4,
 "playlists": []
 },
 {
 "id": "H3BwTazstds",
 "title": "ArcheOne-3D: Can an MLLM Ground 3D Objects Natively?",
 "published": "2026-12-15T09:36:15Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ArcheOne-3D: Grounding Any 3D Object in the Wild' ArcheOne-3D is a 3D-native multimodal large language model that takes an image and a natural-language instruction and directly outputs structured 3D bounding boxes, and it can also use depth input to improve spatial perception. The authors build a dataset of 858K images with depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, covering conventional label and 2D prompt tasks plus four instruction-based grounding tasks. Experiments across seven instruction types and four grounding benchmarks show it outperforming specialist monocular 3D grounding models and spatial understanding models. VLA models built on ArcheOne-3D also improve the success rate on RoboTwin2.0 by 4.2%. Paper URL: https://arxiv.org/abs/2612.19038 #AI #MachineLearning #DeepLearning #3DGrounding #MultimodalLLM #MonocularDetection #SpatialIntelligence #Robotics\n\nResources:\n- GitHub: https://github.com/ArcheOne-AI/ArcheOne-3D\n- Hugging Face model: https://huggingface.co/ArcheOne-AI/ArcheOne-3D",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ArcheOne-3D: Grounding Any 3D Object in the Wild' ArcheOne-3D is a 3D-native multimodal large language model that takes an image and a natural-language instruction and directly outputs structured 3D bounding boxes, and it can also use depth input to improve spatial perception. The authors build a dataset of 858K images with depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, covering conventional label and 2D prompt tasks plus four instruction-based grounding tasks. Experiments across seven instruction types and four grounding benchmarks show it outperforming specialist monocular 3D grounding models and spatial understanding models. VLA models built on ArcheOne-3D also improve the success rate on RoboTwin2.0 by 4.2%. Paper URL: https://arxiv.org/abs/2612.19038 #AI #MachineLearning #DeepLearning #3DGrounding #MultimodalLLM #MonocularDetection #SpatialIntelligence #Robotics\n\nResources:\n- GitHub: https://github.com/ArcheOne-AI/ArcheOne-3D\n- Hugging Face model: https://huggingface.co/ArcheOne-AI/ArcheOne-3D\n\nEpisode page: https://airesearchroundup.github.io/episodes/H3BwTazstds/",
 "tags": [
 "3D Bounding Boxes",
 "3D Grounding",
@@ -160,7 +177,7 @@
 "Vision Language Models"
 ],
 "duration": "PT3M20S",
-"views": 4,
+"views": 6,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -187,7 +204,7 @@
 "Research"
 ],
 "duration": "PT3M6S",
-"views": 8,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -267,7 +284,7 @@
 "Superquadrics"
 ],
 "duration": "PT3M28S",
-"views": 17,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -322,7 +339,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 12,
+"views": 13,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -349,7 +366,7 @@
 "Steganography"
 ],
 "duration": "PT3M",
-"views": 29,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -366,7 +383,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3390,
+"views": 3472,
 "playlists": []
 },
 {
@@ -391,7 +408,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M39S",
-"views": 22,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -493,7 +510,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 65,
+"views": 66,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -596,7 +613,7 @@
 "Top-k Routing"
 ],
 "duration": "PT3M50S",
-"views": 47,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -698,7 +715,7 @@
 "Vectorization"
 ],
 "duration": "PT2M59S",
-"views": 46,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -913,7 +930,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M29S",
-"views": 32,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
