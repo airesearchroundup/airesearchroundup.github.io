@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "YgSlh51DEkc",
+"title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+"published": "2026-12-15T03:32:58Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'SuperArt: Articulated Object Decomposition with Consistent Superquadrics' SuperArt is a feed-forward framework that jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds. It alternates attention within and across states to predict shared geometry, and it groups superquadrics that move together. Each group gets a shared screw axis and state-specific joint parameters. On PartNet-Mobility, it reaches competitive L1 Chamfer errors with less variation across states than per-state decomposition methods, and it gives more accurate articulation estimates than baselines without primitive representations. The authors also demonstrate applications to robotic manipulation and rearticulable object generation. Paper URL: https://arxiv.org/abs/2612.10413 #AI #MachineLearning #DeepLearning #Superquadrics #ArticulatedObjects #3DReconstruction #PointClouds #Robotics",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "ATZY43bjkP4",
 "title": "Echo-RoboWorld: Can Video Models Supply Robot Data?",
 "published": "2026-12-15T01:38:08Z",
