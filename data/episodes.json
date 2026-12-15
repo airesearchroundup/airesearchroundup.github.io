@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "GMHoMUaMXS0",
+"title": "Dec. 15, '26: OpenAI Launches Skydive Voice Computer Control for Mac",
+"published": "2026-12-15T10:08:47Z",
+"description": "What the AI research community is buzzing about today (Dec 15, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - OpenAI Skydive\n00:27 - DeepSeek V4.1-Flash-1214\n00:48 - DeepSeek Ascend Benchmarks\n01:08 - Agent-First Gemini App\n01:26 - Lyria 4 and Gemini Decision 2\n01:43 - Kling 4.5 on Higgsfield\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI Launches Skydive Voice Computer Control for Mac\n• Discussion Thread: https://x.com/OpenAI/status/2132557293476823050\n• Paper / Code: https://openai.com/index/meet-skydive/\n• Also posted by: @ChatGPT, @OpenAIDevs, @alexmichael, @avstorm\n\nStory 2: DeepSeek V4.1-Flash-1214 Ships Open Weights, Tops Open Models\n• Discussion Thread: https://x.com/deepseek_ai/status/2132452693746864478\n• Paper / Code: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\n• Also posted by: @0xSero, @MiaAI_lab, @PawelHuryn, @Yuchenj_UW\n\nStory 3: DeepSeek Targets Self-Improvement With Ascend Kernel Benchmarks\n• Discussion Thread: https://x.com/GavinSBaker/status/2132478868946558988\n• Also posted by: @choblin29, @jenzhuscott, @zhao_dashuai\n\nStory 4: Google Rolls Out Agent-First Gemini App\n• Discussion Thread: https://x.com/GeminiApp/status/2132521556450701476\n• Paper / Code: https://gemini.google\n• Also posted by: @OfficialLoganK, @demishassabis, @sundarpichai, @testingcatalog\n\nStory 5: Google Lyria 4 and Gemini Decision 2 Spotted in Quotas\n• Discussion Thread: https://x.com/testingcatalog/status/2132723129315168457\n• Also posted by: @AI_Screening\n\nStory 6: Kling 4.5 Preview Debuts on Higgsfield at Low Price\n• Discussion Thread: https://x.com/LuminaBench/status/2132611072821805550\n• Also posted by: @adilinthewild, @axultan, @lyraxana\n\n🔎 HOW WE PICKED:\nWe fetched 526 posts from 360 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-15 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "H3BwTazstds",
 "title": "ArcheOne-3D: Can an MLLM Ground 3D Objects Natively?",
 "published": "2026-12-15T09:36:15Z",
