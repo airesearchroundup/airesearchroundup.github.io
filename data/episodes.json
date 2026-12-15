@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "cfxFQsihVfU",
+"title": "NexTron: Next-Generation Training Engine for Frontier Models",
+"published": "2026-12-15T07:30:29Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'NexTron: Next-Generation Training Engine for Frontier Models' The paper presents NexTron, a GPU-agnostic training engine from Physion Labs that targets the GPU memory wall. Instead of keeping persistent model states such as BF16 weights, FP32 master weights and Adam moments in GPU memory, it keeps them in host RAM and uses high-bandwidth memory only for the working set of computation. The runtime overlaps state streaming, gradient synchronization and CPU optimizer updates with GPU execution, which frees memory for larger batches, longer contexts and less recomputation. The authors evaluate dense and Mixture-of-Experts models on NVIDIA and AMD GPUs and compare against Megatron, DeepSpeed ZeRO-3, FSDP and reinforcement learning frameworks such as veRL. They conclude that the memory wall is a placement problem rather than a precision problem. Paper URL: https://arxiv.org/abs/2612.20313 #AI #MachineLearning #DeepLearning #LLMTraining #MixtureOfExperts #GPUMemory #DistributedTraining",
+"views": 3,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "zfTjKrd2A8I",
 "title": "OpenPhysics-Bench: Measuring AI Research on Open Physics",
 "published": "2026-12-15T05:34:32Z",
