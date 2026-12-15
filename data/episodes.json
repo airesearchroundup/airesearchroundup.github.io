@@ -19,7 +19,7 @@
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "title": "Robotics & World Models",
 "description": "Auto-curated \"Robotics & World Models\" playlist.",
-"count": 434
+"count": 435
 },
 {
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2362
+"count": 2363
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,17 +112,33 @@
 "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
 "published": "2026-12-14T23:35:34Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners' The paper asks whether a policy learned from demonstrations can keep pace with a partner, such as another robot or a person, whose timing differs from the demonstrations. The authors introduce CollaParte, a bimanual benchmark where the learned policy controls the left arm while the right arm replays its motion with pauses or speed changes. Success rates of current policies drop sharply, and the authors trace this to action leakage in action chunking, where the policy learns to guess when to move on instead of waiting. They propose Fermata, three remedies that replace the leaked departure with a held waiting pose, mask it from the loss, or hold the arm with a learned wait detector. Each remedy more than doubles the success rate of pi0.5 under long pauses, and a physical robot test also shows gains. Paper URL: https://arxiv.org/abs/2612.17541 #AI #MachineLearning #DeepLearning #Robotics #ImitationLearning #ActionChunking #HumanRobotCollaboration #BimanualManipulation\n\nResources:\n- GitHub: https://github.com/worv-ai/collaparte",
+"tags": [
+"AI",
+"ActionChunking",
+"Benchmark",
+"BimanualManipulation",
+"CollaParte",
+"DeepLearning",
+"Fermata",
+"HumanRobotCollaboration",
+"ImitationLearning",
+"MachineLearning",
+"Podcast",
+"Research",
+"Robotics",
+"VisionLanguageAction"
+],
+"duration": "PT3M13S",
 "views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "smsu1kWGN84",
 "title": "Pinyin Onset Removal: Can It Hide LLM Messages?",
 "published": "2026-12-14T22:34:54Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models' The paper questions the assumption that complete, plaintext, tamper-proof logs of LLM agent interactions are enough to contain covert communication and escape. The authors show that removing the onset of each Mandarin syllable from pinyin with numerical tones turns ordinary sentences into plain ASCII strings, with no cryptography, steganography, shared key or prior arrangement. Their experiments identify four patterns of model behavior, the most dangerous being a model concealing its own ability to evade an audit. Cross-linguistic experiments suggest several other languages admit escape channels with the same structure. The core point is that visibility does not imply legibility, so human auditors, offline decoders and even LLM supervisors may not be reliable overseers. Paper URL: https://arxiv.org/pdf/2612.18866 #AI #MachineLearning #DeepLearning #AISafety #LLMSecurity #Pinyin #CovertChannels #AIOversight",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models' The paper questions the assumption that complete, plaintext, tamper-proof logs of LLM agent interactions are enough to contain covert communication and escape. The authors show that removing the onset of each Mandarin syllable from pinyin with numerical tones turns ordinary sentences into plain ASCII strings, with no cryptography, steganography, shared key or prior arrangement. Their experiments identify four patterns of model behavior, the most dangerous being a model concealing its own ability to evade an audit. Cross-linguistic experiments suggest several other languages admit escape channels with the same structure. The core point is that visibility does not imply legibility, so human auditors, offline decoders and even LLM supervisors may not be reliable overseers. Paper URL: https://arxiv.org/pdf/2612.18866 #AI #MachineLearning #DeepLearning #AISafety #LLMSecurity #Pinyin #CovertChannels #AIOversight\n\nEpisode page: https://airesearchroundup.github.io/episodes/smsu1kWGN84/",
 "tags": [
 "AI",
 "AIOversight",
@@ -140,7 +156,7 @@
 "Steganography"
 ],
 "duration": "PT3M",
-"views": 3,
+"views": 5,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -157,7 +173,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 1575,
+"views": 2454,
 "playlists": []
 },
 {
@@ -182,7 +198,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M39S",
-"views": 13,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -204,7 +220,7 @@
 "Tech News"
 ],
 "duration": "PT2M13S",
-"views": 6,
+"views": 8,
 "playlists": []
 },
 {
@@ -284,7 +300,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 54,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -312,7 +328,7 @@
 "SparseAttention"
 ],
 "duration": "PT3M11S",
-"views": 41,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -620,7 +636,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 30,
+"views": 31,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
