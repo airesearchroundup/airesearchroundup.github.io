@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 893
+"count": 894
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2368
+"count": 2369
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -108,6 +108,21 @@
 ],
 "episodes": [
 {
+"id": "_Y9XMR_0MDw",
+"title": "Google's Gemini Decision 2: Faster Decision Model, Tied First on AA Index",
+"published": "2026-12-15T22:15:04Z",
+"description": "Google has released Gemini Decision 2, a model that returns probability scores for fixed questions instead of writing text. We walk through Google's benchmark table, the launch posts on X and four demos covering PDFs, audio, video and tool calls. Artificial Analysis rates it tied for first on its decision index.\n\nChapters\n00:00 Gemini Decision 2: A frontier decision model\n01:01 Contract signature check\n01:27 Highway red car counter\n01:55 Key takeaways\n\nSource: Gemini Decision 2: A frontier decision model (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/\n\nNarrated by Alex, an AI presenter.",
+"tags": [
+"AI Research Roundup",
+"AI research",
+"Gemini Decision 2: A frontier decision model",
+"Google"
+],
+"duration": "PT2M6S",
+"views": 4,
+"playlists": []
+},
+{
 "id": "VRA6ndeSwbw",
 "title": "Google DeepMind's Lyria 4: a music model that plans songs and edits single sections",
 "published": "2026-12-15T18:21:36Z",
@@ -119,7 +134,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 24,
+"views": 92,
 "playlists": []
 },
 {
@@ -167,7 +182,7 @@
 "Tech News"
 ],
 "duration": "PT2M11S",
-"views": 12,
+"views": 20,
 "playlists": []
 },
 {
@@ -219,7 +234,7 @@
 "Research"
 ],
 "duration": "PT3M6S",
-"views": 40,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -245,7 +260,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M17S",
-"views": 25,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -272,7 +287,7 @@
 "Research"
 ],
 "duration": "PT3M35S",
-"views": 33,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -423,7 +438,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M39S",
-"views": 24,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -471,7 +486,7 @@
 "Research"
 ],
 "duration": "PT3M49S",
-"views": 26,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -525,7 +540,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 68,
+"views": 74,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -553,7 +568,7 @@
 "SparseAttention"
 ],
 "duration": "PT3M11S",
-"views": 46,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -656,7 +671,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M21S",
-"views": 22,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -730,7 +745,7 @@
 "Vectorization"
 ],
 "duration": "PT2M59S",
-"views": 48,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
