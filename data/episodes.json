@@ -31,7 +31,7 @@
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use",
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
-"count": 532
+"count": 533
 },
 {
 "id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
@@ -55,7 +55,7 @@
 "id": "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "title": "Science & Math",
 "description": "Auto-curated \"Science & Math\" playlist.",
-"count": 196
+"count": 197
 },
 {
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1882
+"count": 1883
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2364
+"count": 2365
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -108,21 +108,64 @@
 ],
 "episodes": [
 {
+"id": "DcyRvwjZgwM",
+"title": "Mini-Frontier-Lab: Can Agents Do Frontier AI R&D?",
+"published": "2026-12-15T04:37:40Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?' Mini-Frontier-Lab (MFL) is a benchmark from Meta FAIR and collaborators that tests whether AI agents can automate the development loop of frontier language models, a capability central to recursive self-improvement. It contains 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. A chain-of-environments setup has an agent carry its deliverable from one task into the next, including a full-loop setting covering pre-training, mid-training, SFT, RL and RLHF. Each task has a frontier bar set by human experts, and across 8 frontier models the best reached the bar at a pass@1 rate of 3.4%, suggesting a meaningful gap between current AI capabilities and full recursive self-improvement. Paper URL: https://arxiv.org/pdf/2612.17333 #AI #MachineLearning #DeepLearning #RecursiveSelfImprovement #AIAgents #LLMTraining #Benchmark #AutomatedResearch",
+"tags": [
+"AI",
+"AIAgents",
+"AutomatedAIResearch",
+"Benchmark",
+"DeepLearning",
+"LLMTraining",
+"MachineLearning",
+"MetaFAIR",
+"Podcast",
+"Pretraining",
+"RLHF",
+"RecursiveSelfImprovement",
+"ReinforcementLearning",
+"Research"
+],
+"duration": "PT3M35S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
+{
 "id": "YgSlh51DEkc",
 "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
 "published": "2026-12-15T03:32:58Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'SuperArt: Articulated Object Decomposition with Consistent Superquadrics' SuperArt is a feed-forward framework that jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds. It alternates attention within and across states to predict shared geometry, and it groups superquadrics that move together. Each group gets a shared screw axis and state-specific joint parameters. On PartNet-Mobility, it reaches competitive L1 Chamfer errors with less variation across states than per-state decomposition methods, and it gives more accurate articulation estimates than baselines without primitive representations. The authors also demonstrate applications to robotic manipulation and rearticulable object generation. Paper URL: https://arxiv.org/abs/2612.10413 #AI #MachineLearning #DeepLearning #Superquadrics #ArticulatedObjects #3DReconstruction #PointClouds #Robotics",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"3DReconstruction",
+"AI",
+"ArticulatedObjects",
+"ComputerVision",
+"DeepLearning",
+"MachineLearning",
+"PartNetMobility",
+"Podcast",
+"PointClouds",
+"Research",
+"RoboticManipulation",
+"ScrewTheory",
+"ShapeDecomposition",
+"Superquadrics"
+],
+"duration": "PT3M28S",
+"views": 4,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "ATZY43bjkP4",
 "title": "Echo-RoboWorld: Can Video Models Supply Robot Data?",
 "published": "2026-12-15T01:38:08Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Action-Conditioned Video World Model as a Generalist Robotic Data Platform' The paper introduces Echo-RoboWorld, a platform that adapts an action-conditioned video world model to robot head-camera views, projecting end-effector targets into each view to guide both arms. Each audited H-pack pairs the generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes it achieves higher aesthetic quality and lower FID and FVD than open baselines, and on ERWBench it scores 75.32 Overall versus 58.79 for DreamDojo. Expanding the Mixture-H pool from 10k to 982k windows steadily reduces held-out action loss, and in a RoboTwin pilot replacing 20% of simulator head views raises clean Elo by 52 while larger quotas hurt clean performance. Paper URL: https://arxiv.org/abs/2612.18985 #AI #MachineLearning #DeepLearning #WorldModels #Robotics #VideoGeneration #SyntheticData #EmbodiedAI\n\nResources:\n- GitHub: https://github.com/WayneJin0918/Echo-RoboWorld",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Action-Conditioned Video World Model as a Generalist Robotic Data Platform' The paper introduces Echo-RoboWorld, a platform that adapts an action-conditioned video world model to robot head-camera views, projecting end-effector targets into each view to guide both arms. Each audited H-pack pairs the generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes it achieves higher aesthetic quality and lower FID and FVD than open baselines, and on ERWBench it scores 75.32 Overall versus 58.79 for DreamDojo. Expanding the Mixture-H pool from 10k to 982k windows steadily reduces held-out action loss, and in a RoboTwin pilot replacing 20% of simulator head views raises clean Elo by 52 while larger quotas hurt clean performance. Paper URL: https://arxiv.org/abs/2612.18985 #AI #MachineLearning #DeepLearning #WorldModels #Robotics #VideoGeneration #SyntheticData #EmbodiedAI\n\nResources:\n- GitHub: https://github.com/WayneJin0918/Echo-RoboWorld\n\nEpisode page: https://airesearchroundup.github.io/episodes/ATZY43bjkP4/",
 "tags": [
 "AI",
 "Bimanual Manipulation",
@@ -141,7 +184,7 @@
 "World Models"
 ],
 "duration": "PT3M48S",
-"views": 2,
+"views": 6,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -168,7 +211,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 1,
+"views": 6,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -195,7 +238,7 @@
 "Steganography"
 ],
 "duration": "PT3M",
-"views": 5,
+"views": 16,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -212,7 +255,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 2777,
+"views": 2966,
 "playlists": []
 },
 {
@@ -259,7 +302,7 @@
 "Tech News"
 ],
 "duration": "PT2M13S",
-"views": 7,
+"views": 8,
 "playlists": []
 },
 {
@@ -285,7 +328,7 @@
 "Research"
 ],
 "duration": "PT3M49S",
-"views": 22,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -544,7 +587,7 @@
 "Vectorization"
 ],
 "duration": "PT2M59S",
-"views": 42,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
