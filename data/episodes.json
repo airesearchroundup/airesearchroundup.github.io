@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 75
+"count": 76
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -19,7 +19,7 @@
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "title": "Robotics & World Models",
 "description": "Auto-curated \"Robotics & World Models\" playlist.",
-"count": 436
+"count": 437
 },
 {
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2367
+"count": 2368
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,28 +112,53 @@
 "title": "Dec. 15, '26: OpenAI Launches Skydive Voice Computer Control for Mac",
 "published": "2026-12-15T10:08:47Z",
 "description": "What the AI research community is buzzing about today (Dec 15, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - OpenAI Skydive\n00:27 - DeepSeek V4.1-Flash-1214\n00:48 - DeepSeek Ascend Benchmarks\n01:08 - Agent-First Gemini App\n01:26 - Lyria 4 and Gemini Decision 2\n01:43 - Kling 4.5 on Higgsfield\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI Launches Skydive Voice Computer Control for Mac\n• Discussion Thread: https://x.com/OpenAI/status/2132557293476823050\n• Paper / Code: https://openai.com/index/meet-skydive/\n• Also posted by: @ChatGPT, @OpenAIDevs, @alexmichael, @avstorm\n\nStory 2: DeepSeek V4.1-Flash-1214 Ships Open Weights, Tops Open Models\n• Discussion Thread: https://x.com/deepseek_ai/status/2132452693746864478\n• Paper / Code: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\n• Also posted by: @0xSero, @MiaAI_lab, @PawelHuryn, @Yuchenj_UW\n\nStory 3: DeepSeek Targets Self-Improvement With Ascend Kernel Benchmarks\n• Discussion Thread: https://x.com/GavinSBaker/status/2132478868946558988\n• Also posted by: @choblin29, @jenzhuscott, @zhao_dashuai\n\nStory 4: Google Rolls Out Agent-First Gemini App\n• Discussion Thread: https://x.com/GeminiApp/status/2132521556450701476\n• Paper / Code: https://gemini.google\n• Also posted by: @OfficialLoganK, @demishassabis, @sundarpichai, @testingcatalog\n\nStory 5: Google Lyria 4 and Gemini Decision 2 Spotted in Quotas\n• Discussion Thread: https://x.com/testingcatalog/status/2132723129315168457\n• Also posted by: @AI_Screening\n\nStory 6: Kling 4.5 Preview Debuts on Higgsfield at Low Price\n• Discussion Thread: https://x.com/LuminaBench/status/2132611072821805550\n• Also posted by: @adilinthewild, @axultan, @lyraxana\n\n🔎 HOW WE PICKED:\nWe fetched 526 posts from 360 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-15 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT2M11S",
 "views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": []
 },
 {
 "id": "H3BwTazstds",
 "title": "ArcheOne-3D: Can an MLLM Ground 3D Objects Natively?",
 "published": "2026-12-15T09:36:15Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ArcheOne-3D: Grounding Any 3D Object in the Wild' ArcheOne-3D is a 3D-native multimodal large language model that takes an image and a natural-language instruction and directly outputs structured 3D bounding boxes, and it can also use depth input to improve spatial perception. The authors build a dataset of 858K images with depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, covering conventional label and 2D prompt tasks plus four instruction-based grounding tasks. Experiments across seven instruction types and four grounding benchmarks show it outperforming specialist monocular 3D grounding models and spatial understanding models. VLA models built on ArcheOne-3D also improve the success rate on RoboTwin2.0 by 4.2%. Paper URL: https://arxiv.org/abs/2612.19038 #AI #MachineLearning #DeepLearning #3DGrounding #MultimodalLLM #MonocularDetection #SpatialIntelligence #Robotics\n\nResources:\n- GitHub: https://github.com/ArcheOne-AI/ArcheOne-3D\n- Hugging Face model: https://huggingface.co/ArcheOne-AI/ArcheOne-3D",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"3D Bounding Boxes",
+"3D Grounding",
+"AI",
+"DeepLearning",
+"Depth Estimation",
+"MachineLearning",
+"Monocular 3D Detection",
+"Multimodal LLM",
+"Podcast",
+"Research",
+"Robotics",
+"Spatial Intelligence",
+"VLA Models",
+"Vision Language Models"
+],
+"duration": "PT3M20S",
+"views": 4,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "cfxFQsihVfU",
 "title": "NexTron: Next-Generation Training Engine for Frontier Models",
 "published": "2026-12-15T07:30:29Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'NexTron: Next-Generation Training Engine for Frontier Models' The paper presents NexTron, a GPU-agnostic training engine from Physion Labs that targets the GPU memory wall. Instead of keeping persistent model states such as BF16 weights, FP32 master weights and Adam moments in GPU memory, it keeps them in host RAM and uses high-bandwidth memory only for the working set of computation. The runtime overlaps state streaming, gradient synchronization and CPU optimizer updates with GPU execution, which frees memory for larger batches, longer contexts and less recomputation. The authors evaluate dense and Mixture-of-Experts models on NVIDIA and AMD GPUs and compare against Megatron, DeepSpeed ZeRO-3, FSDP and reinforcement learning frameworks such as veRL. They conclude that the memory wall is a placement problem rather than a precision problem. Paper URL: https://arxiv.org/abs/2612.20313 #AI #MachineLearning #DeepLearning #LLMTraining #MixtureOfExperts #GPUMemory #DistributedTraining",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'NexTron: Next-Generation Training Engine for Frontier Models' The paper presents NexTron, a GPU-agnostic training engine from Physion Labs that targets the GPU memory wall. Instead of keeping persistent model states such as BF16 weights, FP32 master weights and Adam moments in GPU memory, it keeps them in host RAM and uses high-bandwidth memory only for the working set of computation. The runtime overlaps state streaming, gradient synchronization and CPU optimizer updates with GPU execution, which frees memory for larger batches, longer contexts and less recomputation. The authors evaluate dense and Mixture-of-Experts models on NVIDIA and AMD GPUs and compare against Megatron, DeepSpeed ZeRO-3, FSDP and reinforcement learning frameworks such as veRL. They conclude that the memory wall is a placement problem rather than a precision problem. Paper URL: https://arxiv.org/abs/2612.20313 #AI #MachineLearning #DeepLearning #LLMTraining #MixtureOfExperts #GPUMemory #DistributedTraining\n\nEpisode page: https://airesearchroundup.github.io/episodes/cfxFQsihVfU/",
 "tags": [
 "AI",
 "DeepLearning",
@@ -151,7 +176,7 @@
 "Research"
 ],
 "duration": "PT3M6S",
-"views": 4,
+"views": 8,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -160,7 +185,7 @@
 "id": "zfTjKrd2A8I",
 "title": "OpenPhysics-Bench: Measuring AI Research on Open Physics",
 "published": "2026-12-15T05:34:32Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics' The paper introduces a benchmark of 50 research tasks across seven physics subdomains, including 41 open research problems, where each task has a research reference and a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. The authors evaluate 20 model-harness configurations across 1,200 autonomous runs with a six-hour budget per task, and agents advance beyond established references on 30 of the 41 open problems. Agents do better at rigorous proofs and certified computations than at new constructions or optimization, and the experiments yield 35 new scientific results confirmed by independent verification and literature comparison. Paper URL: https://arxiv.org/abs/2612.18501 #AI #MachineLearning #DeepLearning #AIAgents #Physics #Benchmark #AutonomousResearch #FormalVerification\n\nResources:\n- GitHub: https://github.com/OpenRSI-Foundation/openphysics-bench",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics' The paper introduces a benchmark of 50 research tasks across seven physics subdomains, including 41 open research problems, where each task has a research reference and a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. The authors evaluate 20 model-harness configurations across 1,200 autonomous runs with a six-hour budget per task, and agents advance beyond established references on 30 of the 41 open problems. Agents do better at rigorous proofs and certified computations than at new constructions or optimization, and the experiments yield 35 new scientific results confirmed by independent verification and literature comparison. Paper URL: https://arxiv.org/abs/2612.18501 #AI #MachineLearning #DeepLearning #AIAgents #Physics #Benchmark #AutonomousResearch #FormalVerification\n\nResources:\n- GitHub: https://github.com/OpenRSI-Foundation/openphysics-bench\n\nEpisode page: https://airesearchroundup.github.io/episodes/zfTjKrd2A8I/",
 "tags": [
 "AI",
 "AIAgents",
@@ -177,7 +202,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M17S",
-"views": 1,
+"views": 11,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -204,7 +229,7 @@
 "Research"
 ],
 "duration": "PT3M35S",
-"views": 12,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -231,7 +256,7 @@
 "Superquadrics"
 ],
 "duration": "PT3M28S",
-"views": 15,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -259,7 +284,7 @@
 "World Models"
 ],
 "duration": "PT3M48S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -286,7 +311,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 11,
+"views": 12,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -313,7 +338,7 @@
 "Steganography"
 ],
 "duration": "PT3M",
-"views": 27,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -330,7 +355,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3252,
+"views": 3390,
 "playlists": []
 },
 {
@@ -377,7 +402,7 @@
 "Tech News"
 ],
 "duration": "PT2M13S",
-"views": 10,
+"views": 13,
 "playlists": []
 },
 {
@@ -403,7 +428,7 @@
 "Research"
 ],
 "duration": "PT3M49S",
-"views": 26,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -430,7 +455,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M18S",
-"views": 17,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -514,7 +539,7 @@
 "System Card"
 ],
 "duration": "PT6M5S",
-"views": 15,
+"views": 16,
 "playlists": []
 },
 {
@@ -662,7 +687,7 @@
 "Vectorization"
 ],
 "duration": "PT2M59S",
-"views": 44,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -743,7 +768,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M12S",
-"views": 81,
+"views": 82,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
