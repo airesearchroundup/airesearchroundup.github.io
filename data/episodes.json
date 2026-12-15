@@ -111,7 +111,7 @@
 "id": "VRA6ndeSwbw",
 "title": "Google DeepMind's Lyria 4: a music model that plans songs and edits single sections",
 "published": "2026-12-15T18:21:36Z",
-"description": "Google DeepMind's Lyria 4 drafts a timestamped song plan before it generates audio, so you can change one section, instrument or genre without starting over. It can also start from your own recordings. Google notes that very short tweaks inside dense mixes are still improving.\n\nChapters\n00:00 Lyria 4: Evolving music generation into co-production\n00:30 In-painting demo\n01:05 Key takeaways\n\nSource: Lyria 4: Evolving music generation into co-production (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\n\nNarrated by Alex, an AI presenter.",
+"description": "Google DeepMind's Lyria 4 drafts a timestamped song plan before it generates audio, so you can change one section, instrument or genre without starting over. It can also start from your own recordings. Google notes that very short tweaks inside dense mixes are still improving.\n\nChapters\n00:00 Lyria 4: Evolving music generation into co-production\n00:30 In-painting demo\n01:05 Key takeaways\n\nSource: Lyria 4: Evolving music generation into co-production (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/VRA6ndeSwbw/",
 "tags": [
 "AI Research Roundup",
 "AI research",
@@ -119,7 +119,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 17,
+"views": 24,
 "playlists": []
 },
 {
@@ -145,7 +145,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M15S",
-"views": 16,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -167,7 +167,7 @@
 "Tech News"
 ],
 "duration": "PT2M11S",
-"views": 6,
+"views": 12,
 "playlists": []
 },
 {
@@ -192,7 +192,7 @@
 "Vision Language Models"
 ],
 "duration": "PT3M20S",
-"views": 29,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -219,7 +219,7 @@
 "Research"
 ],
 "duration": "PT3M6S",
-"views": 39,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -245,7 +245,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M17S",
-"views": 22,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -272,7 +272,7 @@
 "Research"
 ],
 "duration": "PT3M35S",
-"views": 27,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -299,7 +299,7 @@
 "Superquadrics"
 ],
 "duration": "PT3M28S",
-"views": 18,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -327,7 +327,7 @@
 "World Models"
 ],
 "duration": "PT3M48S",
-"views": 26,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -398,7 +398,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3603,
+"views": 3628,
 "playlists": []
 },
 {
@@ -498,7 +498,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M18S",
-"views": 18,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -525,7 +525,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 67,
+"views": 68,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -553,7 +553,7 @@
 "SparseAttention"
 ],
 "duration": "PT3M11S",
-"views": 44,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -628,7 +628,7 @@
 "Top-k Routing"
 ],
 "duration": "PT3M50S",
-"views": 48,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -730,7 +730,7 @@
 "Vectorization"
 ],
 "duration": "PT2M59S",
-"views": 47,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -811,7 +811,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M12S",
-"views": 82,
+"views": 83,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -861,7 +861,7 @@
 "Tech News"
 ],
 "duration": "PT3M20S",
-"views": 31,
+"views": 33,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
