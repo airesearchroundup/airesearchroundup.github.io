@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "dvFQcVr_zlo",
+"title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+"published": "2026-12-15T11:35:47Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models' World action models learn robotic manipulation by jointly predicting visuals and generating actions, but reconstructing appearance does not directly constrain the 3D positions of the gripper, object, and target. AuxGeoWAM adds a training-only geometry diffusion transformer that denoises current and future XYZ point maps built from ground-truth depth, with fixed asymmetric attention so geometry gradients shape the backbone without a forward dependency. The branch is removed at inference, so no depth is needed at deployment. The authors report 99.25% success on LIBERO, 93.17% on RoboTwin 2.0, and 75.0% across four real-world pick-and-place tasks, 22.5 points above the strongest evaluated baseline. Paper URL: https://arxiv.org/abs/2612.21728 #AI #MachineLearning #DeepLearning #WorldActionModels #RoboticManipulation #DiffusionTransformer #PointMaps #LIBERO",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "GMHoMUaMXS0",
 "title": "Dec. 15, '26: OpenAI Launches Skydive Voice Computer Control for Mac",
 "published": "2026-12-15T10:08:47Z",
