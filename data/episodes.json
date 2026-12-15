@@ -61,7 +61,7 @@
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL",
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
-"count": 701
+"count": 702
 },
 {
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2365
+"count": 2366
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -108,6 +108,32 @@
 ],
 "episodes": [
 {
+"id": "zfTjKrd2A8I",
+"title": "OpenPhysics-Bench: Measuring AI Research on Open Physics",
+"published": "2026-12-15T05:34:32Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics' The paper introduces a benchmark of 50 research tasks across seven physics subdomains, including 41 open research problems, where each task has a research reference and a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. The authors evaluate 20 model-harness configurations across 1,200 autonomous runs with a six-hour budget per task, and agents advance beyond established references on 30 of the 41 open problems. Agents do better at rigorous proofs and certified computations than at new constructions or optimization, and the experiments yield 35 new scientific results confirmed by independent verification and literature comparison. Paper URL: https://arxiv.org/abs/2612.18501 #AI #MachineLearning #DeepLearning #AIAgents #Physics #Benchmark #AutonomousResearch #FormalVerification\n\nResources:\n- GitHub: https://github.com/OpenRSI-Foundation/openphysics-bench",
+"tags": [
+"AI",
+"AIAgents",
+"AutonomousResearch",
+"Benchmark",
+"DeepLearning",
+"FormalVerification",
+"LLM",
+"MachineLearning",
+"OpenPhysics-Bench",
+"Physics",
+"Podcast",
+"Research",
+"ScientificDiscovery"
+],
+"duration": "PT3M17S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
+},
+{
 "id": "DcyRvwjZgwM",
 "title": "Mini-Frontier-Lab: Can Agents Do Frontier AI R&D?",
 "published": "2026-12-15T04:37:40Z",
@@ -129,7 +155,7 @@
 "Research"
 ],
 "duration": "PT3M35S",
-"views": 1,
+"views": 11,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -138,7 +164,7 @@
 "id": "YgSlh51DEkc",
 "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
 "published": "2026-12-15T03:32:58Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'SuperArt: Articulated Object Decomposition with Consistent Superquadrics' SuperArt is a feed-forward framework that jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds. It alternates attention within and across states to predict shared geometry, and it groups superquadrics that move together. Each group gets a shared screw axis and state-specific joint parameters. On PartNet-Mobility, it reaches competitive L1 Chamfer errors with less variation across states than per-state decomposition methods, and it gives more accurate articulation estimates than baselines without primitive representations. The authors also demonstrate applications to robotic manipulation and rearticulable object generation. Paper URL: https://arxiv.org/abs/2612.10413 #AI #MachineLearning #DeepLearning #Superquadrics #ArticulatedObjects #3DReconstruction #PointClouds #Robotics",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'SuperArt: Articulated Object Decomposition with Consistent Superquadrics' SuperArt is a feed-forward framework that jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds. It alternates attention within and across states to predict shared geometry, and it groups superquadrics that move together. Each group gets a shared screw axis and state-specific joint parameters. On PartNet-Mobility, it reaches competitive L1 Chamfer errors with less variation across states than per-state decomposition methods, and it gives more accurate articulation estimates than baselines without primitive representations. The authors also demonstrate applications to robotic manipulation and rearticulable object generation. Paper URL: https://arxiv.org/abs/2612.10413 #AI #MachineLearning #DeepLearning #Superquadrics #ArticulatedObjects #3DReconstruction #PointClouds #Robotics\n\nEpisode page: https://airesearchroundup.github.io/episodes/YgSlh51DEkc/",
 "tags": [
 "3DReconstruction",
 "AI",
@@ -156,7 +182,7 @@
 "Superquadrics"
 ],
 "duration": "PT3M28S",
-"views": 4,
+"views": 6,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -184,7 +210,7 @@
 "World Models"
 ],
 "duration": "PT3M48S",
-"views": 6,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -211,7 +237,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 6,
+"views": 11,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -238,7 +264,7 @@
 "Steganography"
 ],
 "duration": "PT3M",
-"views": 16,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -255,7 +281,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 2966,
+"views": 3127,
 "playlists": []
 },
 {
@@ -280,7 +306,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M39S",
-"views": 18,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -302,7 +328,7 @@
 "Tech News"
 ],
 "duration": "PT2M13S",
-"views": 8,
+"views": 10,
 "playlists": []
 },
 {
@@ -355,7 +381,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M18S",
-"views": 16,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -382,7 +408,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 61,
+"views": 65,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -439,7 +465,7 @@
 "System Card"
 ],
 "duration": "PT6M5S",
-"views": 13,
+"views": 14,
 "playlists": []
 },
 {
@@ -485,7 +511,7 @@
 "Top-k Routing"
 ],
 "duration": "PT3M50S",
-"views": 43,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -885,7 +911,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 56,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -989,7 +1015,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 46,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1175,7 +1201,7 @@
 "OpenAI"
 ],
 "duration": "PT2M12S",
-"views": 504,
+"views": 507,
 "playlists": []
 },
 {
