@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "H3BwTazstds",
+"title": "ArcheOne-3D: Can an MLLM Ground 3D Objects Natively?",
+"published": "2026-12-15T09:36:15Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ArcheOne-3D: Grounding Any 3D Object in the Wild' ArcheOne-3D is a 3D-native multimodal large language model that takes an image and a natural-language instruction and directly outputs structured 3D bounding boxes, and it can also use depth input to improve spatial perception. The authors build a dataset of 858K images with depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, covering conventional label and 2D prompt tasks plus four instruction-based grounding tasks. Experiments across seven instruction types and four grounding benchmarks show it outperforming specialist monocular 3D grounding models and spatial understanding models. VLA models built on ArcheOne-3D also improve the success rate on RoboTwin2.0 by 4.2%. Paper URL: https://arxiv.org/abs/2612.19038 #AI #MachineLearning #DeepLearning #3DGrounding #MultimodalLLM #MonocularDetection #SpatialIntelligence #Robotics\n\nResources:\n- GitHub: https://github.com/ArcheOne-AI/ArcheOne-3D\n- Hugging Face model: https://huggingface.co/ArcheOne-AI/ArcheOne-3D",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "cfxFQsihVfU",
 "title": "NexTron: Next-Generation Training Engine for Frontier Models",
 "published": "2026-12-15T07:30:29Z",
