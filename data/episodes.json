@@ -108,6 +108,21 @@
 ],
 "episodes": [
 {
+"id": "VRA6ndeSwbw",
+"title": "Google DeepMind's Lyria 4: a music model that plans songs and edits single sections",
+"published": "2026-12-15T18:21:36Z",
+"description": "Google DeepMind's Lyria 4 drafts a timestamped song plan before it generates audio, so you can change one section, instrument or genre without starting over. It can also start from your own recordings. Google notes that very short tweaks inside dense mixes are still improving.\n\nChapters\n00:00 Lyria 4: Evolving music generation into co-production\n00:30 In-painting demo\n01:05 Key takeaways\n\nSource: Lyria 4: Evolving music generation into co-production (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\n\nNarrated by Alex, an AI presenter.",
+"tags": [
+"AI Research Roundup",
+"AI research",
+"Google",
+"Lyria 4: Evolving music generation into co-production"
+],
+"duration": "PT1M16S",
+"views": 17,
+"playlists": []
+},
+{
 "id": "dvFQcVr_zlo",
 "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
 "published": "2026-12-15T11:35:47Z",
@@ -130,7 +145,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M15S",
-"views": 7,
+"views": 16,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -152,7 +167,7 @@
 "Tech News"
 ],
 "duration": "PT2M11S",
-"views": 4,
+"views": 6,
 "playlists": []
 },
 {
@@ -177,7 +192,7 @@
 "Vision Language Models"
 ],
 "duration": "PT3M20S",
-"views": 18,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -204,7 +219,7 @@
 "Research"
 ],
 "duration": "PT3M6S",
-"views": 21,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -230,7 +245,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M17S",
-"views": 15,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -257,7 +272,7 @@
 "Research"
 ],
 "duration": "PT3M35S",
-"views": 21,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -339,7 +354,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 14,
+"views": 13,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -366,7 +381,7 @@
 "Steganography"
 ],
 "duration": "PT3M",
-"views": 30,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -383,7 +398,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3490,
+"views": 3603,
 "playlists": []
 },
 {
@@ -408,7 +423,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M39S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -430,7 +445,7 @@
 "Tech News"
 ],
 "duration": "PT2M13S",
-"views": 13,
+"views": 12,
 "playlists": []
 },
 {
@@ -456,7 +471,7 @@
 "Research"
 ],
 "duration": "PT3M49S",
-"views": 27,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -483,7 +498,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M18S",
-"views": 20,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -510,7 +525,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 66,
+"views": 67,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -538,7 +553,7 @@
 "SparseAttention"
 ],
 "duration": "PT3M11S",
-"views": 43,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -688,7 +703,7 @@
 "Sycophancy"
 ],
 "duration": "PT2M52S",
-"views": 41,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -769,7 +784,7 @@
 "UV Atlas"
 ],
 "duration": "PT2M55S",
-"views": 43,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -823,7 +838,7 @@
 "Research"
 ],
 "duration": "PT4M3S",
-"views": 43,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1013,7 +1028,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 58,
+"views": 57,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1091,7 +1106,7 @@
 "rPPG"
 ],
 "duration": "PT3M33S",
-"views": 60,
+"views": 62,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1117,7 +1132,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 47,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
@@ -1229,7 +1244,7 @@
 "Verification"
 ],
 "duration": "PT3M15S",
-"views": 49,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
