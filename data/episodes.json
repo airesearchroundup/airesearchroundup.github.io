@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "ATZY43bjkP4",
+"title": "Echo-RoboWorld: Can Video Models Supply Robot Data?",
+"published": "2026-12-15T01:38:08Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Action-Conditioned Video World Model as a Generalist Robotic Data Platform' The paper introduces Echo-RoboWorld, a platform that adapts an action-conditioned video world model to robot head-camera views, projecting end-effector targets into each view to guide both arms. Each audited H-pack pairs the generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes it achieves higher aesthetic quality and lower FID and FVD than open baselines, and on ERWBench it scores 75.32 Overall versus 58.79 for DreamDojo. Expanding the Mixture-H pool from 10k to 982k windows steadily reduces held-out action loss, and in a RoboTwin pilot replacing 20% of simulator head views raises clean Elo by 52 while larger quotas hurt clean performance. Paper URL: https://arxiv.org/abs/2612.18985 #AI #MachineLearning #DeepLearning #WorldModels #Robotics #VideoGeneration #SyntheticData #EmbodiedAI\n\nResources:\n- GitHub: https://github.com/WayneJin0918/Echo-RoboWorld",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "VxPqqbaN8mI",
 "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
 "published": "2026-12-14T23:35:34Z",
