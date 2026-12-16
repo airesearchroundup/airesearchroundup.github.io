@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 76
+"count": 77
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 896
+"count": 897
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1884
+"count": 1885
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2372
+"count": 2373
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,39 +112,81 @@
 "title": "Weak Nonces: Measuring Private Key Leaks in Signatures",
 "published": "2026-12-16T10:33:54Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Harvesting Private Keys at Internet Scale: A Ten Billion Signature Study of Weak Nonces in Digital Signatures' This paper studies how weak or reused nonces, the per-signature secrets in elliptic curve signatures, can expose private keys even when standards specify deterministic generation. The authors analyze over 10 billion ECDSA, Schnorr and EdDSA signatures from seven sources, including Bitcoin, Ethereum, TLS, SSH, DNSSEC, Solana and Cardano. Their pipeline combines single-signature checks, detection of nonce reuse across keys, and lattice attacks on the Hidden Number Problem to find biased nonces. The study reports recovered private keys, including from Bitcoin Taproot, and argues that silent nonce-generation failures persist in real deployments. Paper URL: https://arxiv.org/pdf/2612.18307 #AI #MachineLearning #DeepLearning #Cryptography #ECDSA #Bitcoin #DigitalSignatures #Security",
+"tags": [
+"AI",
+"Bitcoin",
+"Cryptography",
+"DeepLearning",
+"Digital Signatures",
+"ECDSA",
+"EdDSA",
+"Lattice Attacks",
+"MachineLearning",
+"Nonce Reuse",
+"Podcast",
+"Research",
+"Schnorr",
+"Security",
+"Taproot"
+],
+"duration": "PT3M6S",
 "views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "5ZqpAEm8L4o",
 "title": "Dec. 16, '26: Google Launches Gemini Decision 2 at $0.10 Per Million Tokens",
 "published": "2026-12-16T10:12:12Z",
 "description": "What the AI research community is buzzing about today (Dec 16, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Gemini Decision 2\n00:36 - Lyria 4 Music Model\n00:59 - Hash Tables Need Randomness\n01:17 - Google Agent Access Rules\n01:34 - OpenAI Jalapeño Chip\n01:59 - DeepSeek V4.1 Flash 1214\n02:24 - Sandflow Dust\n02:38 - METR Monitor Study\n02:53 - AI Agent College Graduate\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Gemini Decision 2 at $0.10 Per Million Tokens\n• Discussion Thread: https://x.com/OfficialLoganK/status/2132955991616741488\n• Also posted by: @GoogleAIStudio, @joshwoodward\n\nStory 2: Google Releases Lyria 4 Music Model With Stem Editing\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2132899664890343450\n• Paper / Code: http://ai.studio/lyria4\n• Also posted by: @GoogleDeepMind, @OfficialLoganK, @joshwoodward\n\nStory 3: Google Proves Hash Tables Need Randomness\n• Discussion Thread: https://x.com/GoogleResearch/status/2132923152879759738\n• Paper / Code: https://goo.gle/3VUWM6O\n\nStory 4: Google to Force Third-Party Agents Onto MCP, Charge Fees\n• Discussion Thread: https://x.com/mark_k/status/2132880201855988126\n• Also posted by: @Chaos2Cured, @ethanwalkerman\n\nStory 5: SemiAnalysis: OpenAI Jalapeño Chip Beats Vera Rubin Efficiency\n• Discussion Thread: https://x.com/SemiAnalysis_/status/2132922319513239687\n\nStory 6: Independent Tests Rank DeepSeek V4.1 Flash 1214 Top Open Tier\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2133008110524805444\n• Also posted by: @OpenRouter, @arena\n\nStory 7: Sandflow Opens Dust, Tiny Models That Write 3D as Code\n• Discussion Thread: https://x.com/Sandflow_ai/status/2132808165926285680\n• Paper / Code: https://arxiv.org/abs/2612.20963\n• Also posted by: @ThiboNeveu\n\nStory 8: METR: AI Monitors Keep Pace With Agent Concealment\n• Discussion Thread: https://x.com/METR_Evals/status/2132923286137020797\n\nStory 9: AI Agent Graduates College With Associates Degree\n• Discussion Thread: https://x.com/rtwlz/status/2132547237784019066\n• Paper / Code: https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html\n• Also posted by: @Polymarket, @kanavtwt\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Anthropic: AI Agent Hours Up 500x Since Late 2025: https://x.com/AnthropicAI/status/2132907661876142081\n• Tester Spots Fable Next Checkpoint, Says It Beats Opus Next: https://x.com/legit_api/status/2132927163540054127\n• Claude Code Adds Voice Conversations in Beta: https://x.com/ClaudeDevs/status/2132951643415367772\n\n🔎 HOW WE PICKED:\nWe fetched 584 posts from 391 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-16 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT3M17S",
+"views": 2,
+"playlists": []
 },
 {
 "id": "5YYcD7gHrjg",
 "title": "JiT-World: Can Agents Build Explorable Worlds Live?",
 "published": "2026-12-16T09:37:25Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Just-in-Time Worlds: An Agentic World Model That Grows Where You Go' JiT-World aims for explorable worlds that are not authored in advance but grow wherever the user goes, creating new regions before the user arrives, responding to interactions, and evolving outside the current view. Video models give realistic detail but keep no explicit world state, while coding agents can build explicit worlds but cannot model every surface and motion in real time. The authors connect coding agents and a streaming video model through 2D boxes: agents build 3D box layouts and NPC programs, and a world engine runs them and projects the boxes into 2D under the user's camera. The video model generates each clip from these boxes plus past clips retrieved by camera pose, and it can learn this interface because 2D boxes can be tracked in in-the-wild videos without paired 3D annotations or scene reconstruction. Paper URL: https://arxiv.org/abs/2612.22951 #AI #MachineLearning #DeepLearning #WorldModels #VideoGeneration #LLMAgents #InteractiveWorlds\n\nResources:\n- GitHub: https://github.com/TencentARC/JiT-World",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"Bounding Boxes",
+"Coding Agents",
+"Computer Vision",
+"DeepLearning",
+"Interactive Worlds",
+"LLM Agents",
+"MachineLearning",
+"NPC Agents",
+"Podcast",
+"Research",
+"Streaming Video Model",
+"Video Generation",
+"World Models"
+],
+"duration": "PT3M36S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "WW14ixpUi_U",
 "title": "360° Panoramas: Can Latent Prediction Adapt ViTs?",
 "published": "2026-12-16T07:36:42Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: '360°-JEPA: Latent Prediction Is All You Need' This paper introduces 360°-JEPA, a method for adapting unmodified pretrained plain Vision Transformers to 360° panoramas using only unlabeled images and latent prediction. The authors note that planar encoders degrade when panoramas are rotated, because content shifts across the equirectangular seam under yaw and stretches near the poles under tilt. A student ViT encodes a masked, rotated panorama, and a lightweight predictor estimates dense features from an EMA momentum teacher, aligned along corresponding physical rays. Two target forms are studied, one regressing teacher features and one matching distributions over learned prototypes. The teacher and predictor are discarded at deployment, so inference cost is unchanged, and the study evaluates segmentation, depth and surface normals across many backbones and rotations. Paper URL: https://arxiv.org/abs/2612.22573 #AI #MachineLearning #DeepLearning #JEPA #360Panoramas #VisionTransformers #SelfSupervisedLearning #ComputerVision",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: '360°-JEPA: Latent Prediction Is All You Need' This paper introduces 360°-JEPA, a method for adapting unmodified pretrained plain Vision Transformers to 360° panoramas using only unlabeled images and latent prediction. The authors note that planar encoders degrade when panoramas are rotated, because content shifts across the equirectangular seam under yaw and stretches near the poles under tilt. A student ViT encodes a masked, rotated panorama, and a lightweight predictor estimates dense features from an EMA momentum teacher, aligned along corresponding physical rays. Two target forms are studied, one regressing teacher features and one matching distributions over learned prototypes. The teacher and predictor are discarded at deployment, so inference cost is unchanged, and the study evaluates segmentation, depth and surface normals across many backbones and rotations. Paper URL: https://arxiv.org/abs/2612.22573 #AI #MachineLearning #DeepLearning #JEPA #360Panoramas #VisionTransformers #SelfSupervisedLearning #ComputerVision\n\nEpisode page: https://airesearchroundup.github.io/episodes/WW14ixpUi_U/",
 "tags": [
 "360 panoramas",
 "AI",
@@ -162,7 +204,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 1,
+"views": 6,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -243,7 +285,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M25S",
-"views": 19,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -260,7 +302,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 122,
+"views": 167,
 "playlists": []
 },
 {
@@ -275,7 +317,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 169,
+"views": 192,
 "playlists": []
 },
 {
@@ -301,7 +343,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M15S",
-"views": 30,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -323,7 +365,7 @@
 "Tech News"
 ],
 "duration": "PT2M11S",
-"views": 31,
+"views": 36,
 "playlists": []
 },
 {
@@ -348,7 +390,7 @@
 "Vision Language Models"
 ],
 "duration": "PT3M20S",
-"views": 52,
+"views": 56,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -401,7 +443,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M17S",
-"views": 37,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -554,7 +596,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3704,
+"views": 3721,
 "playlists": []
 },
 {
@@ -601,7 +643,7 @@
 "Tech News"
 ],
 "duration": "PT2M13S",
-"views": 13,
+"views": 14,
 "playlists": []
 },
 {
@@ -709,7 +751,7 @@
 "SparseAttention"
 ],
 "duration": "PT3M11S",
-"views": 50,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -758,7 +800,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 24,
+"views": 25,
 "playlists": []
 },
 {
