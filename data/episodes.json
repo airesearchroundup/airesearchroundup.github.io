@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 897
+"count": 899
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1885
+"count": 1886
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2373
+"count": 2374
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,11 +112,28 @@
 "title": "SoundingBoxes: Can One Model Ground Sounds in Video?",
 "published": "2026-12-16T22:36:01Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'SoundingBoxes: What, When, and Where Sounds Occur in Videos' The paper unifies sound source localization, diarization, sound event detection, and captioning into one task called dense audio-visual grounding. The authors train a single model, SoundingBoxes, that jointly captions, timestamps, transcribes, and localizes every sound event. To train it, they build an annotation pipeline that cascades specialized and reasoning models to generate labels at scale. On a new benchmark evaluating what, when, and where jointly, the model nearly doubles the accuracy of Gemini 3.1 Pro. It also reaches state of the art on sound source localization and speaker attribution, while staying competitive on timestamping and captioning. Paper URL: https://arxiv.org/pdf/2612.17343 #AI #MachineLearning #DeepLearning #AudioVisual #SoundLocalization #MultimodalAI #VideoUnderstanding #SpeakerAttribution",
+"tags": [
+"AI",
+"AudioCaptioning",
+"AudioVisual",
+"DeepLearning",
+"Diarization",
+"Gemini",
+"Grounding",
+"MachineLearning",
+"MultimodalAI",
+"Podcast",
+"Research",
+"SoundEventDetection",
+"SoundSourceLocalization",
+"SoundingBoxes",
+"VideoUnderstanding"
+],
+"duration": "PT3M21S",
 "views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "4VvKrxxZHOo",
@@ -130,7 +147,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 206,
+"views": 414,
 "playlists": []
 },
 {
@@ -155,7 +172,7 @@
 "Turn-Taking"
 ],
 "duration": "PT3M44S",
-"views": 11,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -183,7 +200,7 @@
 "Taproot"
 ],
 "duration": "PT3M6S",
-"views": 19,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -205,7 +222,7 @@
 "Tech News"
 ],
 "duration": "PT3M17S",
-"views": 27,
+"views": 26,
 "playlists": []
 },
 {
@@ -230,7 +247,7 @@
 "World Models"
 ],
 "duration": "PT3M36S",
-"views": 19,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -284,7 +301,7 @@
 "WorldModels"
 ],
 "duration": "PT3M24S",
-"views": 21,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -311,7 +328,7 @@
 "VerifierFeedback"
 ],
 "duration": "PT3M38S",
-"views": 31,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -338,7 +355,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M25S",
-"views": 27,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -370,7 +387,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 269,
+"views": 278,
 "playlists": []
 },
 {
@@ -418,7 +435,7 @@
 "Tech News"
 ],
 "duration": "PT2M11S",
-"views": 37,
+"views": 39,
 "playlists": []
 },
 {
@@ -523,7 +540,7 @@
 "Research"
 ],
 "duration": "PT3M35S",
-"views": 44,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -649,7 +666,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3770,
+"views": 3773,
 "playlists": []
 },
 {
@@ -749,7 +766,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M18S",
-"views": 29,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -776,7 +793,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 85,
+"views": 86,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -1089,7 +1106,7 @@
 "Research"
 ],
 "duration": "PT4M3S",
-"views": 44,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
