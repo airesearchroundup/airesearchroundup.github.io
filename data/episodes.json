@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "5YYcD7gHrjg",
+"title": "JiT-World: Can Agents Build Explorable Worlds Live?",
+"published": "2026-12-16T09:37:25Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Just-in-Time Worlds: An Agentic World Model That Grows Where You Go' JiT-World aims for explorable worlds that are not authored in advance but grow wherever the user goes, creating new regions before the user arrives, responding to interactions, and evolving outside the current view. Video models give realistic detail but keep no explicit world state, while coding agents can build explicit worlds but cannot model every surface and motion in real time. The authors connect coding agents and a streaming video model through 2D boxes: agents build 3D box layouts and NPC programs, and a world engine runs them and projects the boxes into 2D under the user's camera. The video model generates each clip from these boxes plus past clips retrieved by camera pose, and it can learn this interface because 2D boxes can be tracked in in-the-wild videos without paired 3D annotations or scene reconstruction. Paper URL: https://arxiv.org/abs/2612.22951 #AI #MachineLearning #DeepLearning #WorldModels #VideoGeneration #LLMAgents #InteractiveWorlds\n\nResources:\n- GitHub: https://github.com/TencentARC/JiT-World",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "WW14ixpUi_U",
 "title": "360° Panoramas: Can Latent Prediction Adapt ViTs?",
 "published": "2026-12-16T07:36:42Z",
