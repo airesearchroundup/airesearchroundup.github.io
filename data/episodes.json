@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 895
+"count": 896
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2371
+"count": 2372
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,17 +112,33 @@
 "title": "360° Panoramas: Can Latent Prediction Adapt ViTs?",
 "published": "2026-12-16T07:36:42Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: '360°-JEPA: Latent Prediction Is All You Need' This paper introduces 360°-JEPA, a method for adapting unmodified pretrained plain Vision Transformers to 360° panoramas using only unlabeled images and latent prediction. The authors note that planar encoders degrade when panoramas are rotated, because content shifts across the equirectangular seam under yaw and stretches near the poles under tilt. A student ViT encodes a masked, rotated panorama, and a lightweight predictor estimates dense features from an EMA momentum teacher, aligned along corresponding physical rays. Two target forms are studied, one regressing teacher features and one matching distributions over learned prototypes. The teacher and predictor are discarded at deployment, so inference cost is unchanged, and the study evaluates segmentation, depth and surface normals across many backbones and rotations. Paper URL: https://arxiv.org/abs/2612.22573 #AI #MachineLearning #DeepLearning #JEPA #360Panoramas #VisionTransformers #SelfSupervisedLearning #ComputerVision",
+"tags": [
+"360 panoramas",
+"AI",
+"Computer vision",
+"DINOv3",
+"DeepLearning",
+"Depth estimation",
+"Equirectangular projection",
+"JEPA",
+"Latent prediction",
+"MachineLearning",
+"Podcast",
+"Research",
+"Self-supervised learning",
+"Vision Transformers"
+],
+"duration": "PT3M36S",
 "views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "yjkg9lGvbeQ",
 "title": "Te-LAWM Subgoals: Large Gains on Stitching Tasks",
 "published": "2026-12-16T06:34:44Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models' World models support planning but struggle on long-horizon tasks because prediction errors compound over many steps. The authors propose a Temporally-extended Latent Action World Model (Te-LAWM) that learns a multi-step action abstraction, a multi-step dynamics model, and a prior policy within a single objective. Subgoals are planned by rolling out the prior policy inside the Te-LAWM and are passed to a value-based model-free policy. The approach matches or outperforms baselines on navigation and manipulation tasks, with a large margin on long-horizon tasks that require stitching. Ablations indicate that autoregressive subgoal generation enables stitching of experience across trajectories, and that temporal action abstraction is essential for scaling to long horizons and large action spaces. Paper URL: https://arxiv.org/pdf/2612.20272 #AI #MachineLearning #DeepLearning #ReinforcementLearning #WorldModels #HierarchicalRL #LatentActions #SubgoalPlanning",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models' World models support planning but struggle on long-horizon tasks because prediction errors compound over many steps. The authors propose a Temporally-extended Latent Action World Model (Te-LAWM) that learns a multi-step action abstraction, a multi-step dynamics model, and a prior policy within a single objective. Subgoals are planned by rolling out the prior policy inside the Te-LAWM and are passed to a value-based model-free policy. The approach matches or outperforms baselines on navigation and manipulation tasks, with a large margin on long-horizon tasks that require stitching. Ablations indicate that autoregressive subgoal generation enables stitching of experience across trajectories, and that temporal action abstraction is essential for scaling to long horizons and large action spaces. Paper URL: https://arxiv.org/pdf/2612.20272 #AI #MachineLearning #DeepLearning #ReinforcementLearning #WorldModels #HierarchicalRL #LatentActions #SubgoalPlanning\n\nEpisode page: https://airesearchroundup.github.io/episodes/yjkg9lGvbeQ/",
 "tags": [
 "AI",
 "DeepLearning",
@@ -140,7 +156,7 @@
 "WorldModels"
 ],
 "duration": "PT3M24S",
-"views": 1,
+"views": 2,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -167,7 +183,7 @@
 "VerifierFeedback"
 ],
 "duration": "PT3M38S",
-"views": 7,
+"views": 14,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -211,7 +227,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 108,
+"views": 122,
 "playlists": []
 },
 {
@@ -226,7 +242,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 157,
+"views": 169,
 "playlists": []
 },
 {
@@ -530,7 +546,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M39S",
-"views": 25,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -578,7 +594,7 @@
 "Research"
 ],
 "duration": "PT3M49S",
-"views": 30,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
