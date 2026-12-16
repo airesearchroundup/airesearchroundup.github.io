@@ -108,6 +108,28 @@
 ],
 "episodes": [
 {
+"id": "gbyXTahM8HU",
+"title": "Weak Nonces: Measuring Private Key Leaks in Signatures",
+"published": "2026-12-16T10:33:54Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Harvesting Private Keys at Internet Scale: A Ten Billion Signature Study of Weak Nonces in Digital Signatures' This paper studies how weak or reused nonces, the per-signature secrets in elliptic curve signatures, can expose private keys even when standards specify deterministic generation. The authors analyze over 10 billion ECDSA, Schnorr and EdDSA signatures from seven sources, including Bitcoin, Ethereum, TLS, SSH, DNSSEC, Solana and Cardano. Their pipeline combines single-signature checks, detection of nonce reuse across keys, and lattice attacks on the Hidden Number Problem to find biased nonces. The study reports recovered private keys, including from Bitcoin Taproot, and argues that silent nonce-generation failures persist in real deployments. Paper URL: https://arxiv.org/pdf/2612.18307 #AI #MachineLearning #DeepLearning #Cryptography #ECDSA #Bitcoin #DigitalSignatures #Security",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
+"id": "5ZqpAEm8L4o",
+"title": "Dec. 16, '26: Google Launches Gemini Decision 2 at $0.10 Per Million Tokens",
+"published": "2026-12-16T10:12:12Z",
+"description": "What the AI research community is buzzing about today (Dec 16, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Gemini Decision 2\n00:36 - Lyria 4 Music Model\n00:59 - Hash Tables Need Randomness\n01:17 - Google Agent Access Rules\n01:34 - OpenAI Jalapeño Chip\n01:59 - DeepSeek V4.1 Flash 1214\n02:24 - Sandflow Dust\n02:38 - METR Monitor Study\n02:53 - AI Agent College Graduate\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Gemini Decision 2 at $0.10 Per Million Tokens\n• Discussion Thread: https://x.com/OfficialLoganK/status/2132955991616741488\n• Also posted by: @GoogleAIStudio, @joshwoodward\n\nStory 2: Google Releases Lyria 4 Music Model With Stem Editing\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2132899664890343450\n• Paper / Code: http://ai.studio/lyria4\n• Also posted by: @GoogleDeepMind, @OfficialLoganK, @joshwoodward\n\nStory 3: Google Proves Hash Tables Need Randomness\n• Discussion Thread: https://x.com/GoogleResearch/status/2132923152879759738\n• Paper / Code: https://goo.gle/3VUWM6O\n\nStory 4: Google to Force Third-Party Agents Onto MCP, Charge Fees\n• Discussion Thread: https://x.com/mark_k/status/2132880201855988126\n• Also posted by: @Chaos2Cured, @ethanwalkerman\n\nStory 5: SemiAnalysis: OpenAI Jalapeño Chip Beats Vera Rubin Efficiency\n• Discussion Thread: https://x.com/SemiAnalysis_/status/2132922319513239687\n\nStory 6: Independent Tests Rank DeepSeek V4.1 Flash 1214 Top Open Tier\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2133008110524805444\n• Also posted by: @OpenRouter, @arena\n\nStory 7: Sandflow Opens Dust, Tiny Models That Write 3D as Code\n• Discussion Thread: https://x.com/Sandflow_ai/status/2132808165926285680\n• Paper / Code: https://arxiv.org/abs/2612.20963\n• Also posted by: @ThiboNeveu\n\nStory 8: METR: AI Monitors Keep Pace With Agent Concealment\n• Discussion Thread: https://x.com/METR_Evals/status/2132923286137020797\n\nStory 9: AI Agent Graduates College With Associates Degree\n• Discussion Thread: https://x.com/rtwlz/status/2132547237784019066\n• Paper / Code: https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html\n• Also posted by: @Polymarket, @kanavtwt\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Anthropic: AI Agent Hours Up 500x Since Late 2025: https://x.com/AnthropicAI/status/2132907661876142081\n• Tester Spots Fable Next Checkpoint, Says It Beats Opus Next: https://x.com/legit_api/status/2132927163540054127\n• Claude Code Adds Voice Conversations in Beta: https://x.com/ClaudeDevs/status/2132951643415367772\n\n🔎 HOW WE PICKED:\nWe fetched 584 posts from 391 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-16 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "5YYcD7gHrjg",
 "title": "JiT-World: Can Agents Build Explorable Worlds Live?",
 "published": "2026-12-16T09:37:25Z",
