@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "CAHoKT8hZFI",
+"title": "SoundingBoxes: Can One Model Ground Sounds in Video?",
+"published": "2026-12-16T22:36:01Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'SoundingBoxes: What, When, and Where Sounds Occur in Videos' The paper unifies sound source localization, diarization, sound event detection, and captioning into one task called dense audio-visual grounding. The authors train a single model, SoundingBoxes, that jointly captions, timestamps, transcribes, and localizes every sound event. To train it, they build an annotation pipeline that cascades specialized and reasoning models to generate labels at scale. On a new benchmark evaluating what, when, and where jointly, the model nearly doubles the accuracy of Gemini 3.1 Pro. It also reaches state of the art on sound source localization and speaker attribution, while staying competitive on timestamping and captioning. Paper URL: https://arxiv.org/pdf/2612.17343 #AI #MachineLearning #DeepLearning #AudioVisual #SoundLocalization #MultimodalAI #VideoUnderstanding #SpeakerAttribution",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "4VvKrxxZHOo",
 "title": "Google's Gemini Titanium: A Gated Cyber Defense Model and Its Benchmarks",
 "published": "2026-12-16T18:10:10Z",
