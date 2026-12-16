@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "wXrhvBe_PKg",
+"title": "InnovatorVL-v2: Can Data Curation Improve Science VLMs?",
+"published": "2026-12-16T23:36:29Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry' InnovatorVL-v2 is a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base, trained with a pipeline that combines data selection, failure-guided instruction synthesis, rank-based mixture optimisation, and token-level credit assignment. For reinforcement learning, the authors introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which uses Outcome-Conditioned Visual Credit to redistribute sequence-level advantages across tokens. Across 22 benchmarks, the model averages 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, leading all compared baselines in every category. Relative to Qwen3.5-9B, it improves general and scientific averages by 3.32 and 17.70 points and outperforms it on 21 of 22 benchmarks. Paper URL: https://arxiv.org/abs/2612.21257 #AI #MachineLearning #DeepLearning #MultimodalLLM #ReinforcementLearning #DataCuration #ScientificAI #VisionLanguage\n\nResources:\n- GitHub: https://github.com/turturturturtur/InnovatorVL-v2-eval-harness\n- Hugging Face model: https://huggingface.co/InnovatorLab/InnovatorVL-v2",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "CAHoKT8hZFI",
 "title": "SoundingBoxes: Can One Model Ground Sounds in Video?",
 "published": "2026-12-16T22:36:01Z",
