@@ -112,17 +112,33 @@
 "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
 "published": "2026-12-15T23:34:08Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems' OpenOCRv2 is a general OCR system that returns both text and its location across scenes, documents, and languages, aiming to avoid the hallucination and deployment problems of vision-language models. It uses a data engine that aligns predictions from three heterogeneous annotators, keeps consensus transcriptions, and turns over 12M images into more than 60M recognition crops and 8M detection images. The system pairs a 9M-parameter low-rank contour detector with a 37M-parameter autoregressive recognizer and a 22M-parameter CTC recognizer that share a visual encoder. It is compared with eight dedicated OCR systems and seven VLMs on 35 tasks, and the AR pipeline ranks in the top three on 29 tasks among dedicated systems. Paper URL: https://arxiv.org/abs/2612.19433 #AI #MachineLearning #DeepLearning #OCR #TextDetection #TextRecognition #DataEngine #OpenSource\n\nResources:\n- GitHub: https://github.com/YesianRohn/OpenOCRv2\n- Hugging Face model: https://huggingface.co/Yesianrohn/OpenOCRv2",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"ComputerVision",
+"DataEngine",
+"DeepLearning",
+"EdgeDeployment",
+"MachineLearning",
+"Multilingual OCR",
+"OCR",
+"OpenOCR",
+"Podcast",
+"Research",
+"TextDetection",
+"TextRecognition",
+"VisionLanguageModels"
+],
+"duration": "PT3M25S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "_Y9XMR_0MDw",
 "title": "Google's Gemini Decision 2: Faster Decision Model, Tied First on AA Index",
 "published": "2026-12-15T22:15:04Z",
-"description": "Google has released Gemini Decision 2, a model that returns probability scores for fixed questions instead of writing text. We walk through Google's benchmark table, the launch posts on X and four demos covering PDFs, audio, video and tool calls. Artificial Analysis rates it tied for first on its decision index.\n\nChapters\n00:00 Gemini Decision 2: A frontier decision model\n01:01 Contract signature check\n01:27 Highway red car counter\n01:55 Key takeaways\n\nSource: Gemini Decision 2: A frontier decision model (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/\n\nNarrated by Alex, an AI presenter.",
+"description": "Google has released Gemini Decision 2, a model that returns probability scores for fixed questions instead of writing text. We walk through Google's benchmark table, the launch posts on X and four demos covering PDFs, audio, video and tool calls. Artificial Analysis rates it tied for first on its decision index.\n\nChapters\n00:00 Gemini Decision 2: A frontier decision model\n01:01 Contract signature check\n01:27 Highway red car counter\n01:55 Key takeaways\n\nSource: Gemini Decision 2: A frontier decision model (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/_Y9XMR_0MDw/",
 "tags": [
 "AI Research Roundup",
 "AI research",
@@ -130,7 +146,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 4,
+"views": 17,
 "playlists": []
 },
 {
@@ -171,7 +187,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M15S",
-"views": 19,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -218,7 +234,7 @@
 "Vision Language Models"
 ],
 "duration": "PT3M20S",
-"views": 37,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -353,7 +369,7 @@
 "World Models"
 ],
 "duration": "PT3M48S",
-"views": 28,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -407,7 +423,7 @@
 "Steganography"
 ],
 "duration": "PT3M",
-"views": 29,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -424,7 +440,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3628,
+"views": 3663,
 "playlists": []
 },
 {
