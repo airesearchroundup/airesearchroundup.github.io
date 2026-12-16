@@ -19,7 +19,7 @@
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "title": "Robotics & World Models",
 "description": "Auto-curated \"Robotics & World Models\" playlist.",
-"count": 437
+"count": 438
 },
 {
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 894
+"count": 895
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1883
+"count": 1884
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2370
+"count": 2371
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -108,10 +108,37 @@
 ],
 "episodes": [
 {
+"id": "yjkg9lGvbeQ",
+"title": "Te-LAWM Subgoals: Large Gains on Stitching Tasks",
+"published": "2026-12-16T06:34:44Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models' World models support planning but struggle on long-horizon tasks because prediction errors compound over many steps. The authors propose a Temporally-extended Latent Action World Model (Te-LAWM) that learns a multi-step action abstraction, a multi-step dynamics model, and a prior policy within a single objective. Subgoals are planned by rolling out the prior policy inside the Te-LAWM and are passed to a value-based model-free policy. The approach matches or outperforms baselines on navigation and manipulation tasks, with a large margin on long-horizon tasks that require stitching. Ablations indicate that autoregressive subgoal generation enables stitching of experience across trajectories, and that temporal action abstraction is essential for scaling to long horizons and large action spaces. Paper URL: https://arxiv.org/pdf/2612.20272 #AI #MachineLearning #DeepLearning #ReinforcementLearning #WorldModels #HierarchicalRL #LatentActions #SubgoalPlanning",
+"tags": [
+"AI",
+"DeepLearning",
+"GoalConditionedRL",
+"HierarchicalRL",
+"LatentActions",
+"MachineLearning",
+"ModelBasedRL",
+"OfflineRL",
+"Podcast",
+"ReinforcementLearning",
+"Research",
+"SubgoalPlanning",
+"TemporalAbstraction",
+"WorldModels"
+],
+"duration": "PT3M24S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
+},
+{
 "id": "NoypxTpol4A",
 "title": "FLEx: Can Models Learn From Failed Attempts?",
 "published": "2026-12-16T03:39:19Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Thanks for Failing: Better Test-Time Search from Wrong Attempts' This paper looks at a tension in test-time scaling for large language models: independent sampling gives diverse solutions but ignores past failures, while sequential revision uses failures but can get trapped by them. The authors propose Failure Logit Extrapolation (FLEx), a training-free contrastive decoding method. It keeps a clean context with only the problem and a failure-conditioned context that accumulates failed attempts and verifier feedback, then extrapolates away from the failure-conditioned logits at each decoding step. The method is evaluated on math, instruction following, and coding benchmarks using eight models from 4B to 235B parameters, with cumulative solve@8 as the main metric. The episode covers how FLEx compares with independent sampling, sequential revision, and other contrastive decoding baselines. Paper URL: https://arxiv.org/abs/2612.21487 #AI #MachineLearning #DeepLearning #TestTimeScaling #ContrastiveDecoding #LLMReasoning #FailureLogitExtrapolation\n\nResources:\n- GitHub: https://github.com/facebookresearch/flex",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Thanks for Failing: Better Test-Time Search from Wrong Attempts' This paper looks at a tension in test-time scaling for large language models: independent sampling gives diverse solutions but ignores past failures, while sequential revision uses failures but can get trapped by them. The authors propose Failure Logit Extrapolation (FLEx), a training-free contrastive decoding method. It keeps a clean context with only the problem and a failure-conditioned context that accumulates failed attempts and verifier feedback, then extrapolates away from the failure-conditioned logits at each decoding step. The method is evaluated on math, instruction following, and coding benchmarks using eight models from 4B to 235B parameters, with cumulative solve@8 as the main metric. The episode covers how FLEx compares with independent sampling, sequential revision, and other contrastive decoding baselines. Paper URL: https://arxiv.org/abs/2612.21487 #AI #MachineLearning #DeepLearning #TestTimeScaling #ContrastiveDecoding #LLMReasoning #FailureLogitExtrapolation\n\nResources:\n- GitHub: https://github.com/facebookresearch/flex\n\nEpisode page: https://airesearchroundup.github.io/episodes/NoypxTpol4A/",
 "tags": [
 "AI",
 "ContrastiveDecoding",
@@ -129,7 +156,7 @@
 "VerifierFeedback"
 ],
 "duration": "PT3M38S",
-"views": 4,
+"views": 7,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -156,7 +183,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M25S",
-"views": 6,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -173,7 +200,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 52,
+"views": 108,
 "playlists": []
 },
 {
@@ -188,7 +215,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 139,
+"views": 157,
 "playlists": []
 },
 {
@@ -214,7 +241,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M15S",
-"views": 29,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -236,7 +263,7 @@
 "Tech News"
 ],
 "duration": "PT2M11S",
-"views": 27,
+"views": 31,
 "playlists": []
 },
 {
@@ -261,7 +288,7 @@
 "Vision Language Models"
 ],
 "duration": "PT3M20S",
-"views": 50,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -288,7 +315,7 @@
 "Research"
 ],
 "duration": "PT3M6S",
-"views": 50,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -314,7 +341,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M17S",
-"views": 34,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -341,7 +368,7 @@
 "Research"
 ],
 "duration": "PT3M35S",
-"views": 35,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -368,7 +395,7 @@
 "Superquadrics"
 ],
 "duration": "PT3M28S",
-"views": 21,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -423,7 +450,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 13,
+"views": 14,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -467,7 +494,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3684,
+"views": 3704,
 "playlists": []
 },
 {
@@ -514,7 +541,7 @@
 "Tech News"
 ],
 "duration": "PT2M13S",
-"views": 12,
+"views": 13,
 "playlists": []
 },
 {
@@ -567,7 +594,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M18S",
-"views": 21,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -594,7 +621,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 75,
+"views": 79,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -622,7 +649,7 @@
 "SparseAttention"
 ],
 "duration": "PT3M11S",
-"views": 49,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -671,7 +698,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 23,
+"views": 24,
 "playlists": []
 },
 {
@@ -799,7 +826,7 @@
 "Vectorization"
 ],
 "duration": "PT2M59S",
-"views": 51,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -853,7 +880,7 @@
 "UV Atlas"
 ],
 "duration": "PT2M55S",
-"views": 41,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -880,7 +907,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M12S",
-"views": 83,
+"views": 85,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1097,7 +1124,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 59,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
