@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "-eKIfNY1mrg",
+"title": "AV-DuplexBench: Testing Full-Duplex Audio-Visual Dialogue",
+"published": "2026-12-16T11:38:45Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue' The paper introduces AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction, where an assistant must continuously integrate audio and visual streams to decide when to change its behavior and when to preserve it. The benchmark organizes interactions along assistant state (speaking vs. silent), cue modality (audio vs. visual), and expected behavior (change vs. preserve), forming a 2 x 2 x 2 taxonomy. These eight combinations are instantiated into nine interaction tasks across 845 curated audio-video clips. Task-specific metrics are aggregated through harmonic means into an overall interaction score. Evaluations of existing real-time audio-visual systems reveal substantial gaps, including difficulty grounding decisions in continuous visual streams while speaking and balancing timely behavior change with robust behavior preservation. Paper URL: https://arxiv.org/abs/2612.11004 #AI #MachineLearning #DeepLearning #FullDuplex #AudioVisual #Benchmark #SpokenDialogue #MultimodalAI\n\nResources:\n- GitHub: https://github.com/SeerRay-Lab/AV-DuplexBench",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "gbyXTahM8HU",
 "title": "Weak Nonces: Measuring Private Key Leaks in Signatures",
 "published": "2026-12-16T10:33:54Z",
