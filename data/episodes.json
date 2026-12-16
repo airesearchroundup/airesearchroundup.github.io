@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "WW14ixpUi_U",
+"title": "360° Panoramas: Can Latent Prediction Adapt ViTs?",
+"published": "2026-12-16T07:36:42Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: '360°-JEPA: Latent Prediction Is All You Need' This paper introduces 360°-JEPA, a method for adapting unmodified pretrained plain Vision Transformers to 360° panoramas using only unlabeled images and latent prediction. The authors note that planar encoders degrade when panoramas are rotated, because content shifts across the equirectangular seam under yaw and stretches near the poles under tilt. A student ViT encodes a masked, rotated panorama, and a lightweight predictor estimates dense features from an EMA momentum teacher, aligned along corresponding physical rays. Two target forms are studied, one regressing teacher features and one matching distributions over learned prototypes. The teacher and predictor are discarded at deployment, so inference cost is unchanged, and the study evaluates segmentation, depth and surface normals across many backbones and rotations. Paper URL: https://arxiv.org/abs/2612.22573 #AI #MachineLearning #DeepLearning #JEPA #360Panoramas #VisionTransformers #SelfSupervisedLearning #ComputerVision",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "yjkg9lGvbeQ",
 "title": "Te-LAWM Subgoals: Large Gains on Stitching Tasks",
 "published": "2026-12-16T06:34:44Z",
