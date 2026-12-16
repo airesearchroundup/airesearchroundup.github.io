@@ -49,7 +49,7 @@
 "id": "PLaqtT9NC6DWIemmOv8MzimR_I8CQYAmqQ",
 "title": "LLM Reasoning, Planning & RAG",
 "description": "Auto-curated \"LLM Reasoning, Planning & RAG\" playlist.",
-"count": 374
+"count": 375
 },
 {
 "id": "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2369
+"count": 2370
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -111,7 +111,7 @@
 "id": "rrQSXRDKoiE",
 "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
 "published": "2026-12-15T23:34:08Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems' OpenOCRv2 is a general OCR system that returns both text and its location across scenes, documents, and languages, aiming to avoid the hallucination and deployment problems of vision-language models. It uses a data engine that aligns predictions from three heterogeneous annotators, keeps consensus transcriptions, and turns over 12M images into more than 60M recognition crops and 8M detection images. The system pairs a 9M-parameter low-rank contour detector with a 37M-parameter autoregressive recognizer and a 22M-parameter CTC recognizer that share a visual encoder. It is compared with eight dedicated OCR systems and seven VLMs on 35 tasks, and the AR pipeline ranks in the top three on 29 tasks among dedicated systems. Paper URL: https://arxiv.org/abs/2612.19433 #AI #MachineLearning #DeepLearning #OCR #TextDetection #TextRecognition #DataEngine #OpenSource\n\nResources:\n- GitHub: https://github.com/YesianRohn/OpenOCRv2\n- Hugging Face model: https://huggingface.co/Yesianrohn/OpenOCRv2",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems' OpenOCRv2 is a general OCR system that returns both text and its location across scenes, documents, and languages, aiming to avoid the hallucination and deployment problems of vision-language models. It uses a data engine that aligns predictions from three heterogeneous annotators, keeps consensus transcriptions, and turns over 12M images into more than 60M recognition crops and 8M detection images. The system pairs a 9M-parameter low-rank contour detector with a 37M-parameter autoregressive recognizer and a 22M-parameter CTC recognizer that share a visual encoder. It is compared with eight dedicated OCR systems and seven VLMs on 35 tasks, and the AR pipeline ranks in the top three on 29 tasks among dedicated systems. Paper URL: https://arxiv.org/abs/2612.19433 #AI #MachineLearning #DeepLearning #OCR #TextDetection #TextRecognition #DataEngine #OpenSource\n\nResources:\n- GitHub: https://github.com/YesianRohn/OpenOCRv2\n- Hugging Face model: https://huggingface.co/Yesianrohn/OpenOCRv2\n\nEpisode page: https://airesearchroundup.github.io/episodes/rrQSXRDKoiE/",
 "tags": [
 "AI",
 "ComputerVision",
@@ -129,7 +129,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M25S",
-"views": 2,
+"views": 6,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -146,7 +146,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 17,
+"views": 40,
 "playlists": []
 },
 {
@@ -161,7 +161,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 92,
+"views": 126,
 "playlists": []
 },
 {
@@ -187,7 +187,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M15S",
-"views": 22,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -209,7 +209,7 @@
 "Tech News"
 ],
 "duration": "PT2M11S",
-"views": 20,
+"views": 27,
 "playlists": []
 },
 {
@@ -287,7 +287,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M17S",
-"views": 30,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -341,7 +341,7 @@
 "Superquadrics"
 ],
 "duration": "PT3M28S",
-"views": 20,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -369,7 +369,7 @@
 "World Models"
 ],
 "duration": "PT3M48S",
-"views": 29,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -440,7 +440,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3663,
+"views": 3684,
 "playlists": []
 },
 {
@@ -513,7 +513,7 @@
 "Research"
 ],
 "duration": "PT3M49S",
-"views": 27,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -567,7 +567,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 74,
+"views": 75,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -720,7 +720,7 @@
 "Tech News"
 ],
 "duration": "PT2M3S",
-"views": 42,
+"views": 44,
 "playlists": []
 },
 {
@@ -1070,7 +1070,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 57,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
