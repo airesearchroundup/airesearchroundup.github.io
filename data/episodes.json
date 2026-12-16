@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "NoypxTpol4A",
+"title": "FLEx: Can Models Learn From Failed Attempts?",
+"published": "2026-12-16T03:39:19Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Thanks for Failing: Better Test-Time Search from Wrong Attempts' This paper looks at a tension in test-time scaling for large language models: independent sampling gives diverse solutions but ignores past failures, while sequential revision uses failures but can get trapped by them. The authors propose Failure Logit Extrapolation (FLEx), a training-free contrastive decoding method. It keeps a clean context with only the problem and a failure-conditioned context that accumulates failed attempts and verifier feedback, then extrapolates away from the failure-conditioned logits at each decoding step. The method is evaluated on math, instruction following, and coding benchmarks using eight models from 4B to 235B parameters, with cumulative solve@8 as the main metric. The episode covers how FLEx compares with independent sampling, sequential revision, and other contrastive decoding baselines. Paper URL: https://arxiv.org/abs/2612.21487 #AI #MachineLearning #DeepLearning #TestTimeScaling #ContrastiveDecoding #LLMReasoning #FailureLogitExtrapolation\n\nResources:\n- GitHub: https://github.com/facebookresearch/flex",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "rrQSXRDKoiE",
 "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
 "published": "2026-12-15T23:34:08Z",
