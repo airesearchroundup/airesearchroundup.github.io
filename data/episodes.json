@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "4VvKrxxZHOo",
+"title": "Google's Gemini Titanium: A Gated Cyber Defense Model and Its Benchmarks",
+"published": "2026-12-16T18:10:10Z",
+"description": "Google has introduced Gemini Titanium, a cybersecurity model available only to vetted partners through its new Fairwind Beacon tier. We walk through Google's reported results for exploitation, penetration testing, patching, reverse engineering, AI red teaming and prompt injection resistance. All scores come from Google and its partners, not independent testers.\n\nChapters\n00:00 Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense\n00:42 ExploitBench PLUS\n01:16 WebExploitBench v1.2\n01:52 CWE-Bench v2\n02:29 PostExploitBench\n03:06 AI red teaming benchmarks\n03:39 Key takeaways\n\nSource: Advancing frontier cyber defense with Gemini Titanium (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\n\nNarrated by Alex, an AI presenter.",
+"views": 26,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "-eKIfNY1mrg",
 "title": "AV-DuplexBench: Testing Full-Duplex Audio-Visual Dialogue",
 "published": "2026-12-16T11:38:45Z",
