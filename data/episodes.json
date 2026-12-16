@@ -112,11 +112,27 @@
 "title": "FLEx: Can Models Learn From Failed Attempts?",
 "published": "2026-12-16T03:39:19Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Thanks for Failing: Better Test-Time Search from Wrong Attempts' This paper looks at a tension in test-time scaling for large language models: independent sampling gives diverse solutions but ignores past failures, while sequential revision uses failures but can get trapped by them. The authors propose Failure Logit Extrapolation (FLEx), a training-free contrastive decoding method. It keeps a clean context with only the problem and a failure-conditioned context that accumulates failed attempts and verifier feedback, then extrapolates away from the failure-conditioned logits at each decoding step. The method is evaluated on math, instruction following, and coding benchmarks using eight models from 4B to 235B parameters, with cumulative solve@8 as the main metric. The episode covers how FLEx compares with independent sampling, sequential revision, and other contrastive decoding baselines. Paper URL: https://arxiv.org/abs/2612.21487 #AI #MachineLearning #DeepLearning #TestTimeScaling #ContrastiveDecoding #LLMReasoning #FailureLogitExtrapolation\n\nResources:\n- GitHub: https://github.com/facebookresearch/flex",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"ContrastiveDecoding",
+"DeepLearning",
+"FLEx",
+"IndependentSampling",
+"InferenceTimeCompute",
+"LLMReasoning",
+"MachineLearning",
+"Podcast",
+"Qwen3",
+"Research",
+"SequentialRevision",
+"TestTimeScaling",
+"VerifierFeedback"
+],
+"duration": "PT3M38S",
+"views": 4,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "rrQSXRDKoiE",
@@ -157,7 +173,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 40,
+"views": 52,
 "playlists": []
 },
 {
@@ -172,7 +188,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 126,
+"views": 139,
 "playlists": []
 },
 {
@@ -245,7 +261,7 @@
 "Vision Language Models"
 ],
 "duration": "PT3M20S",
-"views": 46,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -551,7 +567,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M18S",
-"views": 19,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -635,7 +651,7 @@
 "System Card"
 ],
 "duration": "PT6M5S",
-"views": 16,
+"views": 17,
 "playlists": []
 },
 {
@@ -1081,7 +1097,7 @@
 "TokenEfficiency"
 ],
 "duration": "PT3M10S",
-"views": 58,
+"views": 59,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1185,7 +1201,7 @@
 "ToolUse"
 ],
 "duration": "PT3M46S",
-"views": 48,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
