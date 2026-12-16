@@ -111,7 +111,7 @@
 "id": "-eKIfNY1mrg",
 "title": "AV-DuplexBench: Testing Full-Duplex Audio-Visual Dialogue",
 "published": "2026-12-16T11:38:45Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue' The paper introduces AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction, where an assistant must continuously integrate audio and visual streams to decide when to change its behavior and when to preserve it. The benchmark organizes interactions along assistant state (speaking vs. silent), cue modality (audio vs. visual), and expected behavior (change vs. preserve), forming a 2 x 2 x 2 taxonomy. These eight combinations are instantiated into nine interaction tasks across 845 curated audio-video clips. Task-specific metrics are aggregated through harmonic means into an overall interaction score. Evaluations of existing real-time audio-visual systems reveal substantial gaps, including difficulty grounding decisions in continuous visual streams while speaking and balancing timely behavior change with robust behavior preservation. Paper URL: https://arxiv.org/abs/2612.11004 #AI #MachineLearning #DeepLearning #FullDuplex #AudioVisual #Benchmark #SpokenDialogue #MultimodalAI\n\nResources:\n- GitHub: https://github.com/SeerRay-Lab/AV-DuplexBench",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue' The paper introduces AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction, where an assistant must continuously integrate audio and visual streams to decide when to change its behavior and when to preserve it. The benchmark organizes interactions along assistant state (speaking vs. silent), cue modality (audio vs. visual), and expected behavior (change vs. preserve), forming a 2 x 2 x 2 taxonomy. These eight combinations are instantiated into nine interaction tasks across 845 curated audio-video clips. Task-specific metrics are aggregated through harmonic means into an overall interaction score. Evaluations of existing real-time audio-visual systems reveal substantial gaps, including difficulty grounding decisions in continuous visual streams while speaking and balancing timely behavior change with robust behavior preservation. Paper URL: https://arxiv.org/abs/2612.11004 #AI #MachineLearning #DeepLearning #FullDuplex #AudioVisual #Benchmark #SpokenDialogue #MultimodalAI\n\nResources:\n- GitHub: https://github.com/SeerRay-Lab/AV-DuplexBench\n\nEpisode page: https://airesearchroundup.github.io/episodes/-eKIfNY1mrg/",
 "tags": [
 "AI",
 "AV-DuplexBench",
@@ -129,7 +129,7 @@
 "Turn-Taking"
 ],
 "duration": "PT3M44S",
-"views": 1,
+"views": 4,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -179,7 +179,7 @@
 "Tech News"
 ],
 "duration": "PT3M17S",
-"views": 4,
+"views": 13,
 "playlists": []
 },
 {
@@ -231,7 +231,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 6,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -258,7 +258,7 @@
 "WorldModels"
 ],
 "duration": "PT3M24S",
-"views": 12,
+"views": 14,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -285,7 +285,7 @@
 "VerifierFeedback"
 ],
 "duration": "PT3M38S",
-"views": 20,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -329,7 +329,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 175,
+"views": 230,
 "playlists": []
 },
 {
@@ -370,7 +370,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M15S",
-"views": 34,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -417,7 +417,7 @@
 "Vision Language Models"
 ],
 "duration": "PT3M20S",
-"views": 56,
+"views": 57,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -497,7 +497,7 @@
 "Research"
 ],
 "duration": "PT3M35S",
-"views": 38,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -524,7 +524,7 @@
 "Superquadrics"
 ],
 "duration": "PT3M28S",
-"views": 22,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -723,7 +723,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M18S",
-"views": 24,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -750,7 +750,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 79,
+"views": 85,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -903,7 +903,7 @@
 "Tech News"
 ],
 "duration": "PT2M3S",
-"views": 44,
+"views": 45,
 "playlists": []
 },
 {
