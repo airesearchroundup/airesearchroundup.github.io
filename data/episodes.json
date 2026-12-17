@@ -111,7 +111,7 @@
 "id": "XCp5cieUGJk",
 "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
 "published": "2026-12-17T01:41:39Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation' The paper tackles a core problem in recursive self-improvement for LLM post-training: when an autonomous loop keeps selecting checkpoints against a static benchmark, the benchmark saturates and adaptive overfitting, test-item leakage and rubric gaming distort the measured gains. The authors propose a dual-loop framework. Sage Atlas is a blackbox dynamic evaluation component that uses evolving item banks and a capability matrix, and it diagnoses gaps while sharing only aggregate scores with the training side. The second loop is a seven-stage capability self-evolution cycle with experiment-tree memory, data admission gates and rollbacks. Applied to a 35B-parameter MoE model with 3B active parameters, trained over 24 autonomous iterations from Qwen3.5-35B-A3B-Base, the resulting model is evaluated on long-context, instruction-following and coding benchmarks. Paper URL: https://arxiv.org/abs/2612.24800 #AI #MachineLearning #DeepLearning #SelfEvolvingModels #RecursiveSelfImprovement #DynamicEvaluation #LLMPostTraining #MixtureOfExperts\n\nResources:\n- GitHub: https://github.com/InternLM/Sage-Evolve\n- Hugging Face model: https://huggingface.co/internlm/Sage-Evolve-35B",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation' The paper tackles a core problem in recursive self-improvement for LLM post-training: when an autonomous loop keeps selecting checkpoints against a static benchmark, the benchmark saturates and adaptive overfitting, test-item leakage and rubric gaming distort the measured gains. The authors propose a dual-loop framework. Sage Atlas is a blackbox dynamic evaluation component that uses evolving item banks and a capability matrix, and it diagnoses gaps while sharing only aggregate scores with the training side. The second loop is a seven-stage capability self-evolution cycle with experiment-tree memory, data admission gates and rollbacks. Applied to a 35B-parameter MoE model with 3B active parameters, trained over 24 autonomous iterations from Qwen3.5-35B-A3B-Base, the resulting model is evaluated on long-context, instruction-following and coding benchmarks. Paper URL: https://arxiv.org/abs/2612.24800 #AI #MachineLearning #DeepLearning #SelfEvolvingModels #RecursiveSelfImprovement #DynamicEvaluation #LLMPostTraining #MixtureOfExperts\n\nResources:\n- GitHub: https://github.com/InternLM/Sage-Evolve\n- Hugging Face model: https://huggingface.co/internlm/Sage-Evolve-35B\n\nEpisode page: https://airesearchroundup.github.io/episodes/XCp5cieUGJk/",
 "tags": [
 "AI",
 "Benchmark Saturation",
@@ -129,7 +129,7 @@
 "Supervised Fine-Tuning"
 ],
 "duration": "PT3M29S",
-"views": 3,
+"views": 10,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -157,7 +157,7 @@
 "VisionLanguageModel"
 ],
 "duration": "PT3M16S",
-"views": 8,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -185,7 +185,7 @@
 "VideoUnderstanding"
 ],
 "duration": "PT3M21S",
-"views": 1,
+"views": 14,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -202,7 +202,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 735,
+"views": 881,
 "playlists": []
 },
 {
@@ -227,7 +227,7 @@
 "Turn-Taking"
 ],
 "duration": "PT3M44S",
-"views": 25,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -255,7 +255,7 @@
 "Taproot"
 ],
 "duration": "PT3M6S",
-"views": 23,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -277,7 +277,7 @@
 "Tech News"
 ],
 "duration": "PT3M17S",
-"views": 31,
+"views": 34,
 "playlists": []
 },
 {
@@ -302,7 +302,7 @@
 "World Models"
 ],
 "duration": "PT3M36S",
-"views": 22,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -356,7 +356,7 @@
 "WorldModels"
 ],
 "duration": "PT3M24S",
-"views": 23,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -383,7 +383,7 @@
 "VerifierFeedback"
 ],
 "duration": "PT3M38S",
-"views": 34,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -427,7 +427,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 428,
+"views": 450,
 "playlists": []
 },
 {
@@ -442,7 +442,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 283,
+"views": 288,
 "playlists": []
 },
 {
@@ -490,7 +490,7 @@
 "Tech News"
 ],
 "duration": "PT2M11S",
-"views": 40,
+"views": 41,
 "playlists": []
 },
 {
@@ -595,7 +595,7 @@
 "Research"
 ],
 "duration": "PT3M35S",
-"views": 46,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -677,7 +677,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 16,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -721,7 +721,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3787,
+"views": 3791,
 "playlists": []
 },
 {
@@ -768,7 +768,7 @@
 "Tech News"
 ],
 "duration": "PT2M13S",
-"views": 16,
+"views": 17,
 "playlists": []
 },
 {
@@ -821,7 +821,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M18S",
-"views": 34,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -876,7 +876,7 @@
 "SparseAttention"
 ],
 "duration": "PT3M11S",
-"views": 52,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
