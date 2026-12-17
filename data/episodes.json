@@ -111,7 +111,7 @@
 "id": "0NTKitGAxso",
 "title": "Sentience Engineering: Can AI Consciousness Be Controlled?",
 "published": "2026-12-17T10:38:53Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Sentience Engineering: How to Stop Worrying About AI Consciousness' The authors argue that granting legal rights to AIs carries serious risks and creates a slippery slope. They propose sentience engineering, a research avenue that measures and controls the functional properties that proponents of AI consciousness cite as the basis for subjective experience. The paper builds an evaluation suite covering consciousness properties and emotional range, then applies a neutralization method that significantly reduces functional sentience across different open-weight AIs while preserving capabilities, though more neutralization is possible. It also demonstrates brightening, which shifts valenced states toward positive functional wellbeing. Code and data are released at sentience-engineering.ai. Paper URL: https://arxiv.org/pdf/2612.25026 #AI #MachineLearning #DeepLearning #AIConsciousness #Sentience #AIEthics #AIRights #OpenWeightModels",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Sentience Engineering: How to Stop Worrying About AI Consciousness' The authors argue that granting legal rights to AIs carries serious risks and creates a slippery slope. They propose sentience engineering, a research avenue that measures and controls the functional properties that proponents of AI consciousness cite as the basis for subjective experience. The paper builds an evaluation suite covering consciousness properties and emotional range, then applies a neutralization method that significantly reduces functional sentience across different open-weight AIs while preserving capabilities, though more neutralization is possible. It also demonstrates brightening, which shifts valenced states toward positive functional wellbeing. Code and data are released at sentience-engineering.ai. Paper URL: https://arxiv.org/pdf/2612.25026 #AI #MachineLearning #DeepLearning #AIConsciousness #Sentience #AIEthics #AIRights #OpenWeightModels\n\nEpisode page: https://airesearchroundup.github.io/episodes/0NTKitGAxso/",
 "tags": [
 "AI",
 "AIConsciousness",
@@ -129,7 +129,7 @@
 "SentienceEngineering"
 ],
 "duration": "PT3M1S",
-"views": 1,
+"views": 5,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -138,7 +138,7 @@
 "id": "lbgmEna1y0E",
 "title": "Dec. 17, '26: Meta Releases Muse Video 2, Tops Video Arena",
 "published": "2026-12-17T10:12:25Z",
-"description": "What the AI research community is buzzing about today (Dec 17, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Google Gemini Titanium\n00:32 - Meta Muse Video 2\n00:57 - Gemini Live Duplex 1\n01:12 - Kimi K3.2 Checkpoint\n01:34 - OpenAI Codex Preview Waitlist\n01:55 - Perplexity Hydra 1 Flash\n02:11 - Maincode Matilda Quokka 1\n02:26 - Epoch Inference Scaling\n02:40 - Anthropic Agent Hours\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Gemini Titanium Frontier Cyber Model\n• Discussion Thread: https://x.com/sundarpichai/status/2133230996388827377\n• Paper / Code: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\n• Also posted by: @DocumentingAGI, @GeneralAnalysis, @Google, @GoogleAI\n\nStory 2: Meta Releases Muse Video 2, Tops Video Arena\n• Discussion Thread: https://x.com/AIatMeta/status/2133323393197887676\n• Paper / Code: https://research.meta.ai/blog/muse-video2-and-image2\n• Also posted by: @Intelligence_ai, @arena, @higgsfield, @second_bassoon\n\nStory 3: Google Ships Gemini Live Duplex 1 Full-Duplex Voice Model\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2133291717407494608\n• Paper / Code: https://ai.studio/live-duplex\n• Also posted by: @GoogleDeepMind, @OfficialLoganK, @kimmonismus\n\nStory 4: Kimi K3.2 Reportedly Hits Final Checkpoint\n• Discussion Thread: https://x.com/lyraxana/status/2133262974911738132\n\nStory 5: OpenAI Preps Codex Model Preview Waitlist\n• Discussion Thread: https://x.com/testingcatalog/status/2133186357442785694\n\nStory 6: Perplexity Releases Open-Weight Hydra 1 Flash\n• Discussion Thread: https://x.com/perplexity_ai/status/2133248476440117552\n• Paper / Code: https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research\n\nStory 7: Maincode Releases Matilda Quokka 1, 40B Open Model\n• Discussion Thread: https://x.com/MaincodeAU/status/2133437601826943233\n• Paper / Code: http://huggingface.co/Maincode/Matilda-Quokka-1-40B\n\nStory 8: Epoch: More Inference Spend Keeps Solving Erdős Problems\n• Discussion Thread: https://x.com/EpochAIResearch/status/2133324137750003761\n\nStory 9: Anthropic: Agent Hours Up 500x Since Late 2025\n• Discussion Thread: https://x.com/AnthropicAI/status/2132907661876142081\n• Paper / Code: https://www.anthropic.com/institute/scaling-agents\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Thousands Oppose TRACE Act Open-Weights KYC Rules: https://x.com/ns123abc/status/2133235678435484051\n• Claude Code Adds Voice Conversations in Beta: https://x.com/ClaudeDevs/status/2132951643415367772\n• CBS: State Dept Cable Warned of Nvidia Chip Diversion: https://x.com/rgoodlaw/status/2133370448859861149\n\n🔎 HOW WE PICKED:\nWe fetched 590 posts from 399 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-17 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"description": "What the AI research community is buzzing about today (Dec 17, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Google Gemini Titanium\n00:32 - Meta Muse Video 2\n00:57 - Gemini Live Duplex 1\n01:12 - Kimi K3.2 Checkpoint\n01:34 - OpenAI Codex Preview Waitlist\n01:55 - Perplexity Hydra 1 Flash\n02:11 - Maincode Matilda Quokka 1\n02:26 - Epoch Inference Scaling\n02:40 - Anthropic Agent Hours\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Gemini Titanium Frontier Cyber Model\n• Discussion Thread: https://x.com/sundarpichai/status/2133230996388827377\n• Paper / Code: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\n• Also posted by: @DocumentingAGI, @GeneralAnalysis, @Google, @GoogleAI\n\nStory 2: Meta Releases Muse Video 2, Tops Video Arena\n• Discussion Thread: https://x.com/AIatMeta/status/2133323393197887676\n• Paper / Code: https://research.meta.ai/blog/muse-video2-and-image2\n• Also posted by: @Intelligence_ai, @arena, @higgsfield, @second_bassoon\n\nStory 3: Google Ships Gemini Live Duplex 1 Full-Duplex Voice Model\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2133291717407494608\n• Paper / Code: https://ai.studio/live-duplex\n• Also posted by: @GoogleDeepMind, @OfficialLoganK, @kimmonismus\n\nStory 4: Kimi K3.2 Reportedly Hits Final Checkpoint\n• Discussion Thread: https://x.com/lyraxana/status/2133262974911738132\n\nStory 5: OpenAI Preps Codex Model Preview Waitlist\n• Discussion Thread: https://x.com/testingcatalog/status/2133186357442785694\n\nStory 6: Perplexity Releases Open-Weight Hydra 1 Flash\n• Discussion Thread: https://x.com/perplexity_ai/status/2133248476440117552\n• Paper / Code: https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research\n\nStory 7: Maincode Releases Matilda Quokka 1, 40B Open Model\n• Discussion Thread: https://x.com/MaincodeAU/status/2133437601826943233\n• Paper / Code: http://huggingface.co/Maincode/Matilda-Quokka-1-40B\n\nStory 8: Epoch: More Inference Spend Keeps Solving Erdős Problems\n• Discussion Thread: https://x.com/EpochAIResearch/status/2133324137750003761\n\nStory 9: Anthropic: Agent Hours Up 500x Since Late 2025\n• Discussion Thread: https://x.com/AnthropicAI/status/2132907661876142081\n• Paper / Code: https://www.anthropic.com/institute/scaling-agents\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Thousands Oppose TRACE Act Open-Weights KYC Rules: https://x.com/ns123abc/status/2133235678435484051\n• Claude Code Adds Voice Conversations in Beta: https://x.com/ClaudeDevs/status/2132951643415367772\n• CBS: State Dept Cable Warned of Nvidia Chip Diversion: https://x.com/rgoodlaw/status/2133370448859861149\n\n🔎 HOW WE PICKED:\nWe fetched 590 posts from 399 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-17 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/lbgmEna1y0E/",
 "tags": [
 "AI Research",
 "AI Research Roundup",
@@ -151,7 +151,7 @@
 "Tech News"
 ],
 "duration": "PT3M4S",
-"views": 1,
+"views": 6,
 "playlists": []
 },
 {
@@ -176,7 +176,7 @@
 "VisualPrompting"
 ],
 "duration": "PT3M10S",
-"views": 3,
+"views": 8,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -203,7 +203,7 @@
 "Verilog"
 ],
 "duration": "PT3M5S",
-"views": 14,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -230,7 +230,7 @@
 "Supervised Fine-Tuning"
 ],
 "duration": "PT3M29S",
-"views": 27,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -286,7 +286,7 @@
 "VideoUnderstanding"
 ],
 "duration": "PT3M21S",
-"views": 20,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -303,7 +303,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 1192,
+"views": 1270,
 "playlists": []
 },
 {
@@ -328,7 +328,7 @@
 "Turn-Taking"
 ],
 "duration": "PT3M44S",
-"views": 32,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -356,7 +356,7 @@
 "Taproot"
 ],
 "duration": "PT3M6S",
-"views": 26,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -430,7 +430,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 34,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -528,7 +528,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 489,
+"views": 511,
 "playlists": []
 },
 {
@@ -543,7 +543,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 294,
+"views": 301,
 "playlists": []
 },
 {
@@ -822,7 +822,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3806,
+"views": 3817,
 "playlists": []
 },
 {
@@ -949,7 +949,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 90,
+"views": 91,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -1006,7 +1006,7 @@
 "System Card"
 ],
 "duration": "PT6M5S",
-"views": 19,
+"views": 20,
 "playlists": []
 },
 {
@@ -1026,7 +1026,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 25,
+"views": 26,
 "playlists": []
 },
 {
