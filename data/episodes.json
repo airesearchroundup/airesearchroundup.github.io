@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "XCp5cieUGJk",
+"title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+"published": "2026-12-17T01:41:39Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation' The paper tackles a core problem in recursive self-improvement for LLM post-training: when an autonomous loop keeps selecting checkpoints against a static benchmark, the benchmark saturates and adaptive overfitting, test-item leakage and rubric gaming distort the measured gains. The authors propose a dual-loop framework. Sage Atlas is a blackbox dynamic evaluation component that uses evolving item banks and a capability matrix, and it diagnoses gaps while sharing only aggregate scores with the training side. The second loop is a seven-stage capability self-evolution cycle with experiment-tree memory, data admission gates and rollbacks. Applied to a 35B-parameter MoE model with 3B active parameters, trained over 24 autonomous iterations from Qwen3.5-35B-A3B-Base, the resulting model is evaluated on long-context, instruction-following and coding benchmarks. Paper URL: https://arxiv.org/abs/2612.24800 #AI #MachineLearning #DeepLearning #SelfEvolvingModels #RecursiveSelfImprovement #DynamicEvaluation #LLMPostTraining #MixtureOfExperts\n\nResources:\n- GitHub: https://github.com/InternLM/Sage-Evolve\n- Hugging Face model: https://huggingface.co/internlm/Sage-Evolve-35B",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "wXrhvBe_PKg",
 "title": "InnovatorVL-v2: Can Data Curation Improve Science VLMs?",
 "published": "2026-12-16T23:36:29Z",
