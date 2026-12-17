@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "aunVfBqQ3E4",
+"title": "Embodied-SafeWorld: 23 Models Show Widespread Safety Gaps",
+"published": "2026-12-17T23:35:31Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI' The authors argue that existing safety evaluations focus on machine-centric safety, such as robotic motion and physical constraints, while physical compliance does not guarantee real-world harmlessness. They propose human-centric safety, which asks whether robotic behaviors cause real-world harm to humans and other stakeholders. Embodied-SafeWorld uses a hazardous world generation pipeline to build ESW-Vista for behavior generation and ESW-Arena for simulated execution, with 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module explores model-specific vulnerabilities using feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies. Paper URL: https://arxiv.org/abs/2612.21936 #AI #MachineLearning #DeepLearning #EmbodiedAI #RobotSafety #Benchmark #RedTeaming #WorldModels",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "0NTKitGAxso",
 "title": "Sentience Engineering: Can AI Consciousness Be Controlled?",
 "published": "2026-12-17T10:38:53Z",
