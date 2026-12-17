@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 899
+"count": 900
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1887
+"count": 1888
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -112,17 +112,33 @@
 "title": "HALO: Beats Layer Peeling on Amodal Completion",
 "published": "2026-12-17T08:48:53Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'HALO: Holistic Amodal Layered Vectorization for Editable SVGs' Most image vectorization methods trace only visible regions, so moving or deleting an object exposes holes and broken shapes. HALO takes a holistic view and decomposes the image into semantic objects and their parts, then organizes them in a scene-level occlusion graph inferred from depth and semantic cues. Guided by this graph, each object is completed independently by a generative model using in-context visual prompting, conditioned on the scene, its direct occluders, and its visible extent. The completed objects are assembled in a globally consistent drawing order and converted into compact vector paths. The authors report that HALO outperforms state-of-the-art layered vectorization methods in amodal completion accuracy and layer-ordering correctness, with the largest gains on scenes with many overlapping objects. Paper URL: https://arxiv.org/pdf/2612.20683 #AI #MachineLearning #DeepLearning #Vectorization #SVG #AmodalCompletion #OcclusionGraph #GenerativeModels",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AmodalCompletion",
+"ComputerVision",
+"DeepLearning",
+"GenerativeModels",
+"ImageEditing",
+"LayeredVectorization",
+"MachineLearning",
+"OcclusionGraph",
+"Podcast",
+"Research",
+"SVG",
+"Vectorization",
+"VisualPrompting"
+],
+"duration": "PT3M10S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "kyulyi6hLXk",
 "title": "LLMs and RTL: Do They Understand Synthesis?",
 "published": "2026-12-17T06:32:04Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning' This report by Pagliarini and Martins asks whether frontier large language models understand register-transfer level code once it is synthesized, rather than just whether they can write it. Four models of different capability tiers were asked about flip-flop inference, clock gating, toggle rate propagation, and reset style, on ten targeted counterexamples and eight curated cryptographic cores. Each answer was compared with ground truth from Cadence Genus synthesis. The authors argue that a synthesis tool treats RTL as logic, while an LLM tends to treat it as text, following declared widths, names, and familiar conventions. All prompts, counterexamples, designs, and results are open sourced. Paper URL: https://arxiv.org/pdf/2612.17157 #AI #MachineLearning #DeepLearning #RTL #LogicSynthesis #ChipDesign #LLMs",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning' This report by Pagliarini and Martins asks whether frontier large language models understand register-transfer level code once it is synthesized, rather than just whether they can write it. Four models of different capability tiers were asked about flip-flop inference, clock gating, toggle rate propagation, and reset style, on ten targeted counterexamples and eight curated cryptographic cores. Each answer was compared with ground truth from Cadence Genus synthesis. The authors argue that a synthesis tool treats RTL as logic, while an LLM tends to treat it as text, following declared widths, names, and familiar conventions. All prompts, counterexamples, designs, and results are open sourced. Paper URL: https://arxiv.org/pdf/2612.17157 #AI #MachineLearning #DeepLearning #RTL #LogicSynthesis #ChipDesign #LLMs\n\nEpisode page: https://airesearchroundup.github.io/episodes/kyulyi6hLXk/",
 "tags": [
 "AI",
 "ASIC",
@@ -140,7 +156,7 @@
 "Verilog"
 ],
 "duration": "PT3M5S",
-"views": 2,
+"views": 14,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -167,7 +183,7 @@
 "Supervised Fine-Tuning"
 ],
 "duration": "PT3M29S",
-"views": 10,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -223,7 +239,7 @@
 "VideoUnderstanding"
 ],
 "duration": "PT3M21S",
-"views": 17,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -240,7 +256,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 992,
+"views": 1073,
 "playlists": []
 },
 {
@@ -265,7 +281,7 @@
 "Turn-Taking"
 ],
 "duration": "PT3M44S",
-"views": 26,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -293,7 +309,7 @@
 "Taproot"
 ],
 "duration": "PT3M6S",
-"views": 25,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -367,7 +383,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 32,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -421,7 +437,7 @@
 "VerifierFeedback"
 ],
 "duration": "PT3M38S",
-"views": 41,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -480,7 +496,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 292,
+"views": 291,
 "playlists": []
 },
 {
@@ -633,7 +649,7 @@
 "Research"
 ],
 "duration": "PT3M35S",
-"views": 49,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -660,7 +676,7 @@
 "Superquadrics"
 ],
 "duration": "PT3M28S",
-"views": 25,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -859,7 +875,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M18S",
-"views": 35,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -886,7 +902,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 88,
+"views": 90,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -943,7 +959,7 @@
 "System Card"
 ],
 "duration": "PT6M5S",
-"views": 18,
+"views": 19,
 "playlists": []
 },
 {
