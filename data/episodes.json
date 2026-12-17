@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "kyulyi6hLXk",
+"title": "LLMs and RTL: Do They Understand Synthesis?",
+"published": "2026-12-17T06:32:04Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning' This report by Pagliarini and Martins asks whether frontier large language models understand register-transfer level code once it is synthesized, rather than just whether they can write it. Four models of different capability tiers were asked about flip-flop inference, clock gating, toggle rate propagation, and reset style, on ten targeted counterexamples and eight curated cryptographic cores. Each answer was compared with ground truth from Cadence Genus synthesis. The authors argue that a synthesis tool treats RTL as logic, while an LLM tends to treat it as text, following declared widths, names, and familiar conventions. All prompts, counterexamples, designs, and results are open sourced. Paper URL: https://arxiv.org/pdf/2612.17157 #AI #MachineLearning #DeepLearning #RTL #LogicSynthesis #ChipDesign #LLMs",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "XCp5cieUGJk",
 "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
 "published": "2026-12-17T01:41:39Z",
