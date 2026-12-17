@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "BVCzgVgmJ4I",
+"title": "HALO: Beats Layer Peeling on Amodal Completion",
+"published": "2026-12-17T08:48:53Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'HALO: Holistic Amodal Layered Vectorization for Editable SVGs' Most image vectorization methods trace only visible regions, so moving or deleting an object exposes holes and broken shapes. HALO takes a holistic view and decomposes the image into semantic objects and their parts, then organizes them in a scene-level occlusion graph inferred from depth and semantic cues. Guided by this graph, each object is completed independently by a generative model using in-context visual prompting, conditioned on the scene, its direct occluders, and its visible extent. The completed objects are assembled in a globally consistent drawing order and converted into compact vector paths. The authors report that HALO outperforms state-of-the-art layered vectorization methods in amodal completion accuracy and layer-ordering correctness, with the largest gains on scenes with many overlapping objects. Paper URL: https://arxiv.org/pdf/2612.20683 #AI #MachineLearning #DeepLearning #Vectorization #SVG #AmodalCompletion #OcclusionGraph #GenerativeModels",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "kyulyi6hLXk",
 "title": "LLMs and RTL: Do They Understand Synthesis?",
 "published": "2026-12-17T06:32:04Z",
