@@ -112,17 +112,33 @@
 "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
 "published": "2026-12-17T01:41:39Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation' The paper tackles a core problem in recursive self-improvement for LLM post-training: when an autonomous loop keeps selecting checkpoints against a static benchmark, the benchmark saturates and adaptive overfitting, test-item leakage and rubric gaming distort the measured gains. The authors propose a dual-loop framework. Sage Atlas is a blackbox dynamic evaluation component that uses evolving item banks and a capability matrix, and it diagnoses gaps while sharing only aggregate scores with the training side. The second loop is a seven-stage capability self-evolution cycle with experiment-tree memory, data admission gates and rollbacks. Applied to a 35B-parameter MoE model with 3B active parameters, trained over 24 autonomous iterations from Qwen3.5-35B-A3B-Base, the resulting model is evaluated on long-context, instruction-following and coding benchmarks. Paper URL: https://arxiv.org/abs/2612.24800 #AI #MachineLearning #DeepLearning #SelfEvolvingModels #RecursiveSelfImprovement #DynamicEvaluation #LLMPostTraining #MixtureOfExperts\n\nResources:\n- GitHub: https://github.com/InternLM/Sage-Evolve\n- Hugging Face model: https://huggingface.co/internlm/Sage-Evolve-35B",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"Benchmark Saturation",
+"Blackbox Evaluation",
+"DeepLearning",
+"Dynamic Evaluation",
+"LLM Post-Training",
+"MachineLearning",
+"Mixture of Experts",
+"Podcast",
+"Recursive Self-Improvement",
+"Research",
+"Sage Evolve",
+"Self-Evolving AI",
+"Supervised Fine-Tuning"
+],
+"duration": "PT3M29S",
+"views": 3,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "wXrhvBe_PKg",
 "title": "InnovatorVL-v2: Can Data Curation Improve Science VLMs?",
 "published": "2026-12-16T23:36:29Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry' InnovatorVL-v2 is a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base, trained with a pipeline that combines data selection, failure-guided instruction synthesis, rank-based mixture optimisation, and token-level credit assignment. For reinforcement learning, the authors introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which uses Outcome-Conditioned Visual Credit to redistribute sequence-level advantages across tokens. Across 22 benchmarks, the model averages 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, leading all compared baselines in every category. Relative to Qwen3.5-9B, it improves general and scientific averages by 3.32 and 17.70 points and outperforms it on 21 of 22 benchmarks. Paper URL: https://arxiv.org/abs/2612.21257 #AI #MachineLearning #DeepLearning #MultimodalLLM #ReinforcementLearning #DataCuration #ScientificAI #VisionLanguage\n\nResources:\n- GitHub: https://github.com/turturturturtur/InnovatorVL-v2-eval-harness\n- Hugging Face model: https://huggingface.co/InnovatorLab/InnovatorVL-v2",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry' InnovatorVL-v2 is a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base, trained with a pipeline that combines data selection, failure-guided instruction synthesis, rank-based mixture optimisation, and token-level credit assignment. For reinforcement learning, the authors introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which uses Outcome-Conditioned Visual Credit to redistribute sequence-level advantages across tokens. Across 22 benchmarks, the model averages 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, leading all compared baselines in every category. Relative to Qwen3.5-9B, it improves general and scientific averages by 3.32 and 17.70 points and outperforms it on 21 of 22 benchmarks. Paper URL: https://arxiv.org/abs/2612.21257 #AI #MachineLearning #DeepLearning #MultimodalLLM #ReinforcementLearning #DataCuration #ScientificAI #VisionLanguage\n\nResources:\n- GitHub: https://github.com/turturturturtur/InnovatorVL-v2-eval-harness\n- Hugging Face model: https://huggingface.co/InnovatorLab/InnovatorVL-v2\n\nEpisode page: https://airesearchroundup.github.io/episodes/wXrhvBe_PKg/",
 "tags": [
 "AI",
 "AIResearchRoundup",
@@ -141,7 +157,7 @@
 "VisionLanguageModel"
 ],
 "duration": "PT3M16S",
-"views": 2,
+"views": 8,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -186,7 +202,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 593,
+"views": 735,
 "playlists": []
 },
 {
@@ -239,7 +255,7 @@
 "Taproot"
 ],
 "duration": "PT3M6S",
-"views": 21,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -313,7 +329,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 27,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -367,7 +383,7 @@
 "VerifierFeedback"
 ],
 "duration": "PT3M38S",
-"views": 32,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -394,7 +410,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M25S",
-"views": 29,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -526,7 +542,7 @@
 "Research"
 ],
 "duration": "PT3M6S",
-"views": 49,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -552,7 +568,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M17S",
-"views": 39,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -634,7 +650,7 @@
 "World Models"
 ],
 "duration": "PT3M48S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
