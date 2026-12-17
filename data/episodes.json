@@ -25,7 +25,7 @@
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "title": "Safety, Privacy & Alignment",
 "description": "Auto-curated \"Safety, Privacy & Alignment\" playlist.",
-"count": 199
+"count": 200
 },
 {
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2375
+"count": 2376
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -129,7 +129,7 @@
 "SentienceEngineering"
 ],
 "duration": "PT3M1S",
-"views": 5,
+"views": 23,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -151,7 +151,7 @@
 "Tech News"
 ],
 "duration": "PT3M4S",
-"views": 6,
+"views": 67,
 "playlists": []
 },
 {
@@ -176,7 +176,7 @@
 "VisualPrompting"
 ],
 "duration": "PT3M10S",
-"views": 8,
+"views": 21,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -203,7 +203,7 @@
 "Verilog"
 ],
 "duration": "PT3M5S",
-"views": 24,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -230,7 +230,7 @@
 "Supervised Fine-Tuning"
 ],
 "duration": "PT3M29S",
-"views": 30,
+"views": 39,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -258,7 +258,7 @@
 "VisionLanguageModel"
 ],
 "duration": "PT3M16S",
-"views": 31,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -286,7 +286,7 @@
 "VideoUnderstanding"
 ],
 "duration": "PT3M21S",
-"views": 22,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -303,7 +303,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 1270,
+"views": 1638,
 "playlists": []
 },
 {
@@ -328,7 +328,7 @@
 "Turn-Taking"
 ],
 "duration": "PT3M44S",
-"views": 36,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -356,7 +356,7 @@
 "Taproot"
 ],
 "duration": "PT3M6S",
-"views": 28,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -403,7 +403,7 @@
 "World Models"
 ],
 "duration": "PT3M36S",
-"views": 27,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -457,7 +457,7 @@
 "WorldModels"
 ],
 "duration": "PT3M24S",
-"views": 28,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -484,7 +484,7 @@
 "VerifierFeedback"
 ],
 "duration": "PT3M38S",
-"views": 43,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -528,7 +528,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 511,
+"views": 568,
 "playlists": []
 },
 {
@@ -543,7 +543,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 301,
+"views": 309,
 "playlists": []
 },
 {
@@ -569,7 +569,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M15S",
-"views": 45,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -591,7 +591,7 @@
 "Tech News"
 ],
 "duration": "PT2M11S",
-"views": 41,
+"views": 40,
 "playlists": []
 },
 {
@@ -643,7 +643,7 @@
 "Research"
 ],
 "duration": "PT3M6S",
-"views": 56,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -669,7 +669,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M17S",
-"views": 43,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -696,7 +696,7 @@
 "Research"
 ],
 "duration": "PT3M35S",
-"views": 54,
+"views": 56,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -723,7 +723,7 @@
 "Superquadrics"
 ],
 "duration": "PT3M28S",
-"views": 25,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -751,7 +751,7 @@
 "World Models"
 ],
 "duration": "PT3M48S",
-"views": 33,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -822,7 +822,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3817,
+"views": 3868,
 "playlists": []
 },
 {
@@ -895,7 +895,7 @@
 "Research"
 ],
 "duration": "PT3M49S",
-"views": 39,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -922,7 +922,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M18S",
-"views": 36,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -949,7 +949,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 91,
+"views": 92,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -977,7 +977,7 @@
 "SparseAttention"
 ],
 "duration": "PT3M11S",
-"views": 53,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -1006,7 +1006,7 @@
 "System Card"
 ],
 "duration": "PT6M5S",
-"views": 20,
+"views": 27,
 "playlists": []
 },
 {
@@ -1052,7 +1052,7 @@
 "Top-k Routing"
 ],
 "duration": "PT3M50S",
-"views": 51,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
