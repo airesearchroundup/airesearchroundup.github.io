@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1886
+"count": 1887
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -112,11 +112,27 @@
 "title": "LLMs and RTL: Do They Understand Synthesis?",
 "published": "2026-12-17T06:32:04Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning' This report by Pagliarini and Martins asks whether frontier large language models understand register-transfer level code once it is synthesized, rather than just whether they can write it. Four models of different capability tiers were asked about flip-flop inference, clock gating, toggle rate propagation, and reset style, on ten targeted counterexamples and eight curated cryptographic cores. Each answer was compared with ground truth from Cadence Genus synthesis. The authors argue that a synthesis tool treats RTL as logic, while an LLM tends to treat it as text, following declared widths, names, and familiar conventions. All prompts, counterexamples, designs, and results are open sourced. Paper URL: https://arxiv.org/pdf/2612.17157 #AI #MachineLearning #DeepLearning #RTL #LogicSynthesis #ChipDesign #LLMs",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"ASIC",
+"Cadence Genus",
+"ChipDesign",
+"DeepLearning",
+"EDA",
+"HardwareDesign",
+"LLMs",
+"LogicSynthesis",
+"MachineLearning",
+"Podcast",
+"RTL",
+"Research",
+"Verilog"
+],
+"duration": "PT3M5S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "XCp5cieUGJk",
@@ -168,7 +184,7 @@
 "VisionLanguageModel"
 ],
 "duration": "PT3M16S",
-"views": 18,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -196,7 +212,7 @@
 "VideoUnderstanding"
 ],
 "duration": "PT3M21S",
-"views": 14,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -213,7 +229,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 881,
+"views": 992,
 "playlists": []
 },
 {
@@ -238,7 +254,7 @@
 "Turn-Taking"
 ],
 "duration": "PT3M44S",
-"views": 27,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -313,7 +329,7 @@
 "World Models"
 ],
 "duration": "PT3M36S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -340,7 +356,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -367,7 +383,7 @@
 "WorldModels"
 ],
 "duration": "PT3M24S",
-"views": 27,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -394,7 +410,7 @@
 "VerifierFeedback"
 ],
 "duration": "PT3M38S",
-"views": 37,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -421,7 +437,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M25S",
-"views": 33,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -438,7 +454,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 450,
+"views": 476,
 "playlists": []
 },
 {
@@ -453,7 +469,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 288,
+"views": 292,
 "playlists": []
 },
 {
@@ -553,7 +569,7 @@
 "Research"
 ],
 "duration": "PT3M6S",
-"views": 51,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -606,7 +622,7 @@
 "Research"
 ],
 "duration": "PT3M35S",
-"views": 47,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -633,7 +649,7 @@
 "Superquadrics"
 ],
 "duration": "PT3M28S",
-"views": 24,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -661,7 +677,7 @@
 "World Models"
 ],
 "duration": "PT3M48S",
-"views": 32,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -732,7 +748,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3791,
+"views": 3798,
 "playlists": []
 },
 {
@@ -805,7 +821,7 @@
 "Research"
 ],
 "duration": "PT3M49S",
-"views": 35,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -859,7 +875,7 @@
 "Transformers"
 ],
 "duration": "PT3M8S",
-"views": 87,
+"views": 88,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -962,7 +978,7 @@
 "Top-k Routing"
 ],
 "duration": "PT3M50S",
-"views": 50,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -1012,7 +1028,7 @@
 "Tech News"
 ],
 "duration": "PT2M3S",
-"views": 47,
+"views": 48,
 "playlists": []
 },
 {
