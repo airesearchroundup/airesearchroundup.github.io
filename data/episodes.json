@@ -111,7 +111,7 @@
 "id": "okFSAo9Kev0",
 "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and…",
 "published": "2026-12-18T11:41:24Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks' AASIST4 is a speech deepfake detector that pairs a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours of audio from 42 corpora in more than 40 languages. On 15 public benchmarks it reaches a pooled EER of 4.05%, against 16.3% for the best released detector scored on all of them. A study of more than 80 trained models finds that the front-end matters most, that training data rather than architecture explains the gap to released systems, that augmentation is essential, and that KAN layers do not help at scale. Remaining hard cases include unseen generator families, adversarial filtering, unit selection and commercial voices. The authors also introduce the Speech Anti-Spoofing Arena, an open leaderboard, and three new benchmarks: LRLspoof, EchoOfDysarthria and RuASD. Paper URL: https://arxiv.org/abs/2612.23279 #AI #MachineLearning #DeepLearning #SpeechDeepfake #AntiSpoofing #AASIST #SelfSupervisedLearning #AudioSecurity\n\nResources:\n- GitHub: https://github.com/lab260ai/AASIST4\n- Hugging Face model: https://huggingface.co/lab260/spectra_0\n- Hugging Face model 2: https://huggingface.co/lab260/Spectra-AASIST3\n- Hugging Face model 3: https://huggingface.co/lab260/Spectra-AASIST",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks' AASIST4 is a speech deepfake detector that pairs a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours of audio from 42 corpora in more than 40 languages. On 15 public benchmarks it reaches a pooled EER of 4.05%, against 16.3% for the best released detector scored on all of them. A study of more than 80 trained models finds that the front-end matters most, that training data rather than architecture explains the gap to released systems, that augmentation is essential, and that KAN layers do not help at scale. Remaining hard cases include unseen generator families, adversarial filtering, unit selection and commercial voices. The authors also introduce the Speech Anti-Spoofing Arena, an open leaderboard, and three new benchmarks: LRLspoof, EchoOfDysarthria and RuASD. Paper URL: https://arxiv.org/abs/2612.23279 #AI #MachineLearning #DeepLearning #SpeechDeepfake #AntiSpoofing #AASIST #SelfSupervisedLearning #AudioSecurity\n\nResources:\n- GitHub: https://github.com/lab260ai/AASIST4\n- Hugging Face model: https://huggingface.co/lab260/spectra_0\n- Hugging Face model 2: https://huggingface.co/lab260/Spectra-AASIST3\n- Hugging Face model 3: https://huggingface.co/lab260/Spectra-AASIST\n\nEpisode page: https://airesearchroundup.github.io/episodes/okFSAo9Kev0/",
 "tags": [
 "AASIST4",
 "AI",
@@ -129,7 +129,7 @@
 "W2V-BERT 2.0"
 ],
 "duration": "PT3M19S",
-"views": 2,
+"views": 6,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -151,7 +151,7 @@
 "Tech News"
 ],
 "duration": "PT3M13S",
-"views": 9,
+"views": 8,
 "playlists": []
 },
 {
@@ -204,7 +204,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M31S",
-"views": 27,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -231,7 +231,7 @@
 "WorldModels"
 ],
 "duration": "PT3M26S",
-"views": 26,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -280,7 +280,7 @@
 "Tech News"
 ],
 "duration": "PT3M4S",
-"views": 127,
+"views": 128,
 "playlists": []
 },
 {
@@ -432,7 +432,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 1976,
+"views": 2093,
 "playlists": []
 },
 {
@@ -507,7 +507,7 @@
 "Tech News"
 ],
 "duration": "PT3M17S",
-"views": 35,
+"views": 36,
 "playlists": []
 },
 {
@@ -559,7 +559,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 40,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -698,7 +698,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M15S",
-"views": 49,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -772,7 +772,7 @@
 "Research"
 ],
 "duration": "PT3M6S",
-"views": 63,
+"views": 64,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -951,7 +951,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3914,
+"views": 3922,
 "playlists": []
 },
 {
@@ -1135,7 +1135,7 @@
 "System Card"
 ],
 "duration": "PT6M5S",
-"views": 33,
+"views": 36,
 "playlists": []
 },
 {
@@ -1231,7 +1231,7 @@
 "Tech News"
 ],
 "duration": "PT2M3S",
-"views": 49,
+"views": 50,
 "playlists": []
 },
 {
