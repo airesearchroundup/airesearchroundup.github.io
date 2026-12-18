@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "RjgIcpSvVV8",
+"title": "PixVerse-Omni: Cuts Serving Compute Cost by About 60%",
+"published": "2026-12-18T01:37:55Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation' The paper introduces PixVerse-Omni, a unified video model that generates 90-second videos at 2K resolution from text, images, and multimodal references without routing tasks to separate specialist models. Its PixVerse Omni-One architecture combines Flow-Adaptive Sparse Attention, which reaches up to 99% video attention sparsity, with Pix-MoE, a mixture of experts that selects experts for each visual token. A co-designed inference stack with sparse kernels, NVFP4 expert execution and overlapped sequence parallelism reduces serving compute cost by approximately 60% relative to the full-precision baseline. The model supports up to 40 shots and accepts up to 30 images, 5 video clips and 5 audio clips as references. The authors report first place in both text-to-video tracks on the Artificial Analysis leaderboards and introduce V-Pitfalls, a benchmark for physical plausibility and causal event progression. Paper URL: https://arxiv.org/abs/2612.25958 #AI #MachineLearning #DeepLearning #VideoGeneration #SparseAttention #MixtureOfExperts #MultimodalAI\n\nResources:\n- GitHub: https://github.com/DAGroup-PKU/PixVerse-Omni",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "aunVfBqQ3E4",
 "title": "Embodied-SafeWorld: 23 Models Show Widespread Safety Gaps",
 "published": "2026-12-17T23:35:31Z",
