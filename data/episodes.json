@@ -112,17 +112,33 @@
 "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and…",
 "published": "2026-12-18T11:41:24Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks' AASIST4 is a speech deepfake detector that pairs a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours of audio from 42 corpora in more than 40 languages. On 15 public benchmarks it reaches a pooled EER of 4.05%, against 16.3% for the best released detector scored on all of them. A study of more than 80 trained models finds that the front-end matters most, that training data rather than architecture explains the gap to released systems, that augmentation is essential, and that KAN layers do not help at scale. Remaining hard cases include unseen generator families, adversarial filtering, unit selection and commercial voices. The authors also introduce the Speech Anti-Spoofing Arena, an open leaderboard, and three new benchmarks: LRLspoof, EchoOfDysarthria and RuASD. Paper URL: https://arxiv.org/abs/2612.23279 #AI #MachineLearning #DeepLearning #SpeechDeepfake #AntiSpoofing #AASIST #SelfSupervisedLearning #AudioSecurity\n\nResources:\n- GitHub: https://github.com/lab260ai/AASIST4\n- Hugging Face model: https://huggingface.co/lab260/spectra_0\n- Hugging Face model 2: https://huggingface.co/lab260/Spectra-AASIST3\n- Hugging Face model 3: https://huggingface.co/lab260/Spectra-AASIST",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AASIST4",
+"AI",
+"Anti-Spoofing",
+"Audio Security",
+"Benchmarks",
+"DeepLearning",
+"Generalization",
+"MachineLearning",
+"Podcast",
+"Research",
+"Self-Supervised Learning",
+"Speech Deepfake Detection",
+"Voice Cloning",
+"W2V-BERT 2.0"
+],
+"duration": "PT3M19S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "Hzj6K2CaWD8",
 "title": "Dec. 18, '26: Mistral Previews Open-Weight Mistral 5 Nano and Flash",
 "published": "2026-12-18T10:12:58Z",
-"description": "What the AI research community is buzzing about today (Dec 18, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Mistral 5 Nano and Flash\n00:31 - Sabi Noema-1.5\n01:00 - DeepSeek V4.1 Flash on One DGX Spark\n01:19 - Meta Muse Realtime Voice API\n01:37 - GPT-6.3 Astra in Copilot\n01:58 - Ex-Safety Staff Sworn Statements\n02:18 - Gemini 4 Helium Pricing Spotted\n02:35 - Gemini 4 and Faster Rubisco\n02:48 - Claude Code Prompt Hints at New Opus\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Mistral Previews Open-Weight Mistral 5 Nano and Flash\n• Discussion Thread: https://x.com/MistralAI/status/2133629913743663493\n• Also posted by: @kimmonismus, @qtnx_\n\nStory 2: Sabi Releases Noema-1.5, 27B Open-Weight Model\n• Discussion Thread: https://x.com/kimmonismus/status/2133486927470874662\n\nStory 3: DeepSeek V4.1 Flash Now Fits One DGX Spark\n• Discussion Thread: https://x.com/MiaAI_lab/status/2133589604024422503\n\nStory 4: Meta Opens Muse Realtime Voice to the API\n• Discussion Thread: https://x.com/alexandr_wang/status/2133624759003001014\n\nStory 5: GPT-6.3 Astra Arrives in Microsoft Copilot\n• Discussion Thread: https://x.com/MSFTCopilot/status/2133702748000464936\n• Paper / Code: https://msft.it/6019xwubL\n\nStory 6: Ex-Safety Staff Give Sworn Statements on Frontier Labs\n• Discussion Thread: https://x.com/wilhelmscreamin/status/2133309244091019528\n• Also posted by: @hilbertspaess, @repligate\n\nStory 7: Gemini 4 Helium Spotted in Cloud SKUs With Pricing\n• Discussion Thread: https://x.com/chetaslua/status/2133838917573267588\n• Also posted by: @AiBattle_, @StatsWire, @testingcatalog\n\nStory 8: Google: Gemini 4 Helped Engineer Faster Rubisco\n• Discussion Thread: https://x.com/IterIntellectus/status/2133473774527791503\n\nStory 9: Claude Code Prompt Hints at Newer Opus Model\n• Discussion Thread: https://x.com/aiwithadb/status/2133604887208599822\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Mathematicians Petition Over Anthropic Researcher's Lean Proofs: https://x.com/dummerspast39/status/2133549222179774621\n• Vals AI: IBM Bob Trails All Models on SWE-bench Multimodal: https://x.com/ValsAI/status/2133764201533563099\n• Viral GPT-6.3 Astra Demos Spread Online: https://x.com/RezAIT00/status/2133550624008458515\n\n🔎 HOW WE PICKED:\nWe fetched 134 posts from 106 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-18 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"description": "What the AI research community is buzzing about today (Dec 18, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Mistral 5 Nano and Flash\n00:31 - Sabi Noema-1.5\n01:00 - DeepSeek V4.1 Flash on One DGX Spark\n01:19 - Meta Muse Realtime Voice API\n01:37 - GPT-6.3 Astra in Copilot\n01:58 - Ex-Safety Staff Sworn Statements\n02:18 - Gemini 4 Helium Pricing Spotted\n02:35 - Gemini 4 and Faster Rubisco\n02:48 - Claude Code Prompt Hints at New Opus\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Mistral Previews Open-Weight Mistral 5 Nano and Flash\n• Discussion Thread: https://x.com/MistralAI/status/2133629913743663493\n• Also posted by: @kimmonismus, @qtnx_\n\nStory 2: Sabi Releases Noema-1.5, 27B Open-Weight Model\n• Discussion Thread: https://x.com/kimmonismus/status/2133486927470874662\n\nStory 3: DeepSeek V4.1 Flash Now Fits One DGX Spark\n• Discussion Thread: https://x.com/MiaAI_lab/status/2133589604024422503\n\nStory 4: Meta Opens Muse Realtime Voice to the API\n• Discussion Thread: https://x.com/alexandr_wang/status/2133624759003001014\n\nStory 5: GPT-6.3 Astra Arrives in Microsoft Copilot\n• Discussion Thread: https://x.com/MSFTCopilot/status/2133702748000464936\n• Paper / Code: https://msft.it/6019xwubL\n\nStory 6: Ex-Safety Staff Give Sworn Statements on Frontier Labs\n• Discussion Thread: https://x.com/wilhelmscreamin/status/2133309244091019528\n• Also posted by: @hilbertspaess, @repligate\n\nStory 7: Gemini 4 Helium Spotted in Cloud SKUs With Pricing\n• Discussion Thread: https://x.com/chetaslua/status/2133838917573267588\n• Also posted by: @AiBattle_, @StatsWire, @testingcatalog\n\nStory 8: Google: Gemini 4 Helped Engineer Faster Rubisco\n• Discussion Thread: https://x.com/IterIntellectus/status/2133473774527791503\n\nStory 9: Claude Code Prompt Hints at Newer Opus Model\n• Discussion Thread: https://x.com/aiwithadb/status/2133604887208599822\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Mathematicians Petition Over Anthropic Researcher's Lean Proofs: https://x.com/dummerspast39/status/2133549222179774621\n• Vals AI: IBM Bob Trails All Models on SWE-bench Multimodal: https://x.com/ValsAI/status/2133764201533563099\n• Viral GPT-6.3 Astra Demos Spread Online: https://x.com/RezAIT00/status/2133550624008458515\n\n🔎 HOW WE PICKED:\nWe fetched 134 posts from 106 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-18 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/Hzj6K2CaWD8/",
 "tags": [
 "AI Research",
 "AI Research Roundup",
@@ -135,14 +151,14 @@
 "Tech News"
 ],
 "duration": "PT3M13S",
-"views": 1,
+"views": 9,
 "playlists": []
 },
 {
 "id": "asHGQWq4z1E",
 "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
 "published": "2026-12-18T09:36:48Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence' WorldAtlas is a unified benchmark that compares video synthesis, camera-conditioned video generation, 3D and 4D scene generation, and interactive world models under one shared next-state protocol. It includes 5,000 core image-conditioned specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos, and it scores generative quality, spatiotemporal consistency, physical plausibility, and controllability, plus long-horizon memory. Across 44 models and variants and 113 leaderboard runs, the authors find a recurring tension between perceptual fidelity and world consistency, with strong visual quality often paired with weak camera control or implausible dynamics. Among 19 models tested at both 30 and 60 seconds, strict action accuracy drops for 18 and rendering recovery for 17, even as motion stays locally smooth. Paper URL: https://arxiv.org/abs/2612.29238 #AI #MachineLearning #DeepLearning #WorldModels #VideoGeneration #Benchmark #3DGeneration #WorldGeneration\n\nResources:\n- GitHub: https://github.com/OpenEnvision/WorldAtlas",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence' WorldAtlas is a unified benchmark that compares video synthesis, camera-conditioned video generation, 3D and 4D scene generation, and interactive world models under one shared next-state protocol. It includes 5,000 core image-conditioned specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos, and it scores generative quality, spatiotemporal consistency, physical plausibility, and controllability, plus long-horizon memory. Across 44 models and variants and 113 leaderboard runs, the authors find a recurring tension between perceptual fidelity and world consistency, with strong visual quality often paired with weak camera control or implausible dynamics. Among 19 models tested at both 30 and 60 seconds, strict action accuracy drops for 18 and rendering recovery for 17, even as motion stays locally smooth. Paper URL: https://arxiv.org/abs/2612.29238 #AI #MachineLearning #DeepLearning #WorldModels #VideoGeneration #Benchmark #3DGeneration #WorldGeneration\n\nResources:\n- GitHub: https://github.com/OpenEnvision/WorldAtlas\n\nEpisode page: https://airesearchroundup.github.io/episodes/asHGQWq4z1E/",
 "tags": [
 "3DGeneration",
 "4DGeneration",
@@ -161,7 +177,7 @@
 "WorldModels"
 ],
 "duration": "PT2M43S",
-"views": 2,
+"views": 13,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -242,7 +258,7 @@
 "SentienceEngineering"
 ],
 "duration": "PT3M1S",
-"views": 35,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -264,7 +280,7 @@
 "Tech News"
 ],
 "duration": "PT3M4S",
-"views": 82,
+"views": 127,
 "playlists": []
 },
 {
@@ -289,7 +305,7 @@
 "VisualPrompting"
 ],
 "duration": "PT3M10S",
-"views": 27,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -416,7 +432,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 2047,
+"views": 1976,
 "playlists": []
 },
 {
@@ -516,7 +532,7 @@
 "World Models"
 ],
 "duration": "PT3M36S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -641,7 +657,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 594,
+"views": 603,
 "playlists": []
 },
 {
@@ -656,7 +672,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 321,
+"views": 322,
 "playlists": []
 },
 {
@@ -935,7 +951,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3906,
+"views": 3914,
 "playlists": []
 },
 {
@@ -1008,7 +1024,7 @@
 "Research"
 ],
 "duration": "PT3M49S",
-"views": 42,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
