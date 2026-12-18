@@ -112,17 +112,34 @@
 "title": "PixVerse-Omni: Cuts Serving Compute Cost by About 60%",
 "published": "2026-12-18T01:37:55Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation' The paper introduces PixVerse-Omni, a unified video model that generates 90-second videos at 2K resolution from text, images, and multimodal references without routing tasks to separate specialist models. Its PixVerse Omni-One architecture combines Flow-Adaptive Sparse Attention, which reaches up to 99% video attention sparsity, with Pix-MoE, a mixture of experts that selects experts for each visual token. A co-designed inference stack with sparse kernels, NVFP4 expert execution and overlapped sequence parallelism reduces serving compute cost by approximately 60% relative to the full-precision baseline. The model supports up to 40 shots and accepts up to 30 images, 5 video clips and 5 audio clips as references. The authors report first place in both text-to-video tracks on the Artificial Analysis leaderboards and introduce V-Pitfalls, a benchmark for physical plausibility and causal event progression. Paper URL: https://arxiv.org/abs/2612.25958 #AI #MachineLearning #DeepLearning #VideoGeneration #SparseAttention #MixtureOfExperts #MultimodalAI\n\nResources:\n- GitHub: https://github.com/DAGroup-PKU/PixVerse-Omni",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"Benchmark",
+"DeepLearning",
+"DiffusionModels",
+"MachineLearning",
+"MixtureOfExperts",
+"MultimodalAI",
+"OmniModal",
+"PixVerse",
+"Podcast",
+"Research",
+"SparseAttention",
+"TextToVideo",
+"VideoGeneration"
+],
+"duration": "PT3M31S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
+]
 },
 {
 "id": "aunVfBqQ3E4",
 "title": "Embodied-SafeWorld: 23 Models Show Widespread Safety Gaps",
 "published": "2026-12-17T23:35:31Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI' The authors argue that existing safety evaluations focus on machine-centric safety, such as robotic motion and physical constraints, while physical compliance does not guarantee real-world harmlessness. They propose human-centric safety, which asks whether robotic behaviors cause real-world harm to humans and other stakeholders. Embodied-SafeWorld uses a hazardous world generation pipeline to build ESW-Vista for behavior generation and ESW-Arena for simulated execution, with 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module explores model-specific vulnerabilities using feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies. Paper URL: https://arxiv.org/abs/2612.21936 #AI #MachineLearning #DeepLearning #EmbodiedAI #RobotSafety #Benchmark #RedTeaming #WorldModels",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI' The authors argue that existing safety evaluations focus on machine-centric safety, such as robotic motion and physical constraints, while physical compliance does not guarantee real-world harmlessness. They propose human-centric safety, which asks whether robotic behaviors cause real-world harm to humans and other stakeholders. Embodied-SafeWorld uses a hazardous world generation pipeline to build ESW-Vista for behavior generation and ESW-Arena for simulated execution, with 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module explores model-specific vulnerabilities using feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies. Paper URL: https://arxiv.org/abs/2612.21936 #AI #MachineLearning #DeepLearning #EmbodiedAI #RobotSafety #Benchmark #RedTeaming #WorldModels\n\nEpisode page: https://airesearchroundup.github.io/episodes/aunVfBqQ3E4/",
 "tags": [
 "AI",
 "AISafety",
@@ -139,7 +156,7 @@
 "WorldModels"
 ],
 "duration": "PT3M26S",
-"views": 2,
+"views": 5,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -166,7 +183,7 @@
 "SentienceEngineering"
 ],
 "duration": "PT3M1S",
-"views": 23,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -295,7 +312,7 @@
 "VisionLanguageModel"
 ],
 "duration": "PT3M16S",
-"views": 44,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -340,7 +357,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 1757,
+"views": 1768,
 "playlists": []
 },
 {
@@ -521,7 +538,7 @@
 "VerifierFeedback"
 ],
 "duration": "PT3M38S",
-"views": 42,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -580,7 +597,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 309,
+"views": 316,
 "playlists": []
 },
 {
@@ -788,7 +805,7 @@
 "World Models"
 ],
 "duration": "PT3M48S",
-"views": 35,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1043,7 +1060,7 @@
 "System Card"
 ],
 "duration": "PT6M5S",
-"views": 27,
+"views": 29,
 "playlists": []
 },
 {
@@ -1139,7 +1156,7 @@
 "Tech News"
 ],
 "duration": "PT2M3S",
-"views": 48,
+"views": 49,
 "playlists": []
 },
 {
