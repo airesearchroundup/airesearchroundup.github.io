@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 78
+"count": 79
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 901
+"count": 902
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2378
+"count": 2379
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,22 +112,48 @@
 "title": "Dec. 18, '26: Mistral Previews Open-Weight Mistral 5 Nano and Flash",
 "published": "2026-12-18T10:12:58Z",
 "description": "What the AI research community is buzzing about today (Dec 18, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Mistral 5 Nano and Flash\n00:31 - Sabi Noema-1.5\n01:00 - DeepSeek V4.1 Flash on One DGX Spark\n01:19 - Meta Muse Realtime Voice API\n01:37 - GPT-6.3 Astra in Copilot\n01:58 - Ex-Safety Staff Sworn Statements\n02:18 - Gemini 4 Helium Pricing Spotted\n02:35 - Gemini 4 and Faster Rubisco\n02:48 - Claude Code Prompt Hints at New Opus\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Mistral Previews Open-Weight Mistral 5 Nano and Flash\n• Discussion Thread: https://x.com/MistralAI/status/2133629913743663493\n• Also posted by: @kimmonismus, @qtnx_\n\nStory 2: Sabi Releases Noema-1.5, 27B Open-Weight Model\n• Discussion Thread: https://x.com/kimmonismus/status/2133486927470874662\n\nStory 3: DeepSeek V4.1 Flash Now Fits One DGX Spark\n• Discussion Thread: https://x.com/MiaAI_lab/status/2133589604024422503\n\nStory 4: Meta Opens Muse Realtime Voice to the API\n• Discussion Thread: https://x.com/alexandr_wang/status/2133624759003001014\n\nStory 5: GPT-6.3 Astra Arrives in Microsoft Copilot\n• Discussion Thread: https://x.com/MSFTCopilot/status/2133702748000464936\n• Paper / Code: https://msft.it/6019xwubL\n\nStory 6: Ex-Safety Staff Give Sworn Statements on Frontier Labs\n• Discussion Thread: https://x.com/wilhelmscreamin/status/2133309244091019528\n• Also posted by: @hilbertspaess, @repligate\n\nStory 7: Gemini 4 Helium Spotted in Cloud SKUs With Pricing\n• Discussion Thread: https://x.com/chetaslua/status/2133838917573267588\n• Also posted by: @AiBattle_, @StatsWire, @testingcatalog\n\nStory 8: Google: Gemini 4 Helped Engineer Faster Rubisco\n• Discussion Thread: https://x.com/IterIntellectus/status/2133473774527791503\n\nStory 9: Claude Code Prompt Hints at Newer Opus Model\n• Discussion Thread: https://x.com/aiwithadb/status/2133604887208599822\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Mathematicians Petition Over Anthropic Researcher's Lean Proofs: https://x.com/dummerspast39/status/2133549222179774621\n• Vals AI: IBM Bob Trails All Models on SWE-bench Multimodal: https://x.com/ValsAI/status/2133764201533563099\n• Viral GPT-6.3 Astra Demos Spread Online: https://x.com/RezAIT00/status/2133550624008458515\n\n🔎 HOW WE PICKED:\nWe fetched 134 posts from 106 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-18 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT3M13S",
 "views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": []
 },
 {
 "id": "asHGQWq4z1E",
 "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
 "published": "2026-12-18T09:36:48Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence' WorldAtlas is a unified benchmark that compares video synthesis, camera-conditioned video generation, 3D and 4D scene generation, and interactive world models under one shared next-state protocol. It includes 5,000 core image-conditioned specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos, and it scores generative quality, spatiotemporal consistency, physical plausibility, and controllability, plus long-horizon memory. Across 44 models and variants and 113 leaderboard runs, the authors find a recurring tension between perceptual fidelity and world consistency, with strong visual quality often paired with weak camera control or implausible dynamics. Among 19 models tested at both 30 and 60 seconds, strict action accuracy drops for 18 and rendering recovery for 17, even as motion stays locally smooth. Paper URL: https://arxiv.org/abs/2612.29238 #AI #MachineLearning #DeepLearning #WorldModels #VideoGeneration #Benchmark #3DGeneration #WorldGeneration\n\nResources:\n- GitHub: https://github.com/OpenEnvision/WorldAtlas",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"3DGeneration",
+"4DGeneration",
+"AI",
+"Benchmark",
+"ComputerVision",
+"DeepLearning",
+"LongHorizonMemory",
+"MachineLearning",
+"PhysicalPlausibility",
+"Podcast",
+"Research",
+"SpatiotemporalConsistency",
+"VideoGeneration",
+"WorldAtlas",
+"WorldModels"
+],
+"duration": "PT2M43S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "RjgIcpSvVV8",
@@ -151,7 +177,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M31S",
-"views": 25,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -178,7 +204,7 @@
 "WorldModels"
 ],
 "duration": "PT3M26S",
-"views": 24,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -306,7 +332,7 @@
 "Supervised Fine-Tuning"
 ],
 "duration": "PT3M29S",
-"views": 44,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -379,7 +405,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 1900,
+"views": 2047,
 "playlists": []
 },
 {
@@ -404,7 +430,7 @@
 "Turn-Taking"
 ],
 "duration": "PT3M44S",
-"views": 40,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -432,7 +458,7 @@
 "Taproot"
 ],
 "duration": "PT3M6S",
-"views": 29,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -506,7 +532,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 38,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -604,7 +630,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 590,
+"views": 594,
 "playlists": []
 },
 {
@@ -645,7 +671,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M15S",
-"views": 48,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -719,7 +745,7 @@
 "Research"
 ],
 "duration": "PT3M6S",
-"views": 62,
+"views": 63,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -745,7 +771,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M17S",
-"views": 49,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1082,7 +1108,7 @@
 "System Card"
 ],
 "duration": "PT6M5S",
-"views": 31,
+"views": 33,
 "playlists": []
 },
 {
