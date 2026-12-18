@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 900
+"count": 901
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2377
+"count": 2378
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -129,7 +129,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M31S",
-"views": 3,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -156,7 +156,7 @@
 "WorldModels"
 ],
 "duration": "PT3M26S",
-"views": 16,
+"views": 24,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -183,7 +183,7 @@
 "SentienceEngineering"
 ],
 "duration": "PT3M1S",
-"views": 29,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -205,7 +205,7 @@
 "Tech News"
 ],
 "duration": "PT3M4S",
-"views": 69,
+"views": 82,
 "playlists": []
 },
 {
@@ -230,7 +230,7 @@
 "VisualPrompting"
 ],
 "duration": "PT3M10S",
-"views": 24,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -257,7 +257,7 @@
 "Verilog"
 ],
 "duration": "PT3M5S",
-"views": 43,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -284,7 +284,7 @@
 "Supervised Fine-Tuning"
 ],
 "duration": "PT3M29S",
-"views": 43,
+"views": 44,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -312,7 +312,7 @@
 "VisionLanguageModel"
 ],
 "duration": "PT3M16S",
-"views": 45,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -340,7 +340,7 @@
 "VideoUnderstanding"
 ],
 "duration": "PT3M21S",
-"views": 26,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -357,7 +357,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 1853,
+"views": 1900,
 "playlists": []
 },
 {
@@ -410,7 +410,7 @@
 "Taproot"
 ],
 "duration": "PT3M6S",
-"views": 27,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -484,7 +484,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 37,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -538,7 +538,7 @@
 "VerifierFeedback"
 ],
 "duration": "PT3M38S",
-"views": 45,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -565,7 +565,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M25S",
-"views": 38,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -582,7 +582,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 587,
+"views": 590,
 "playlists": []
 },
 {
@@ -597,7 +597,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 318,
+"views": 321,
 "playlists": []
 },
 {
@@ -697,7 +697,7 @@
 "Research"
 ],
 "duration": "PT3M6S",
-"views": 61,
+"views": 62,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -805,7 +805,7 @@
 "World Models"
 ],
 "duration": "PT3M48S",
-"views": 37,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -876,7 +876,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3896,
+"views": 3906,
 "playlists": []
 },
 {
@@ -949,7 +949,7 @@
 "Research"
 ],
 "duration": "PT3M49S",
-"views": 41,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -1060,7 +1060,7 @@
 "System Card"
 ],
 "duration": "PT6M5S",
-"views": 29,
+"views": 31,
 "playlists": []
 },
 {
@@ -1262,7 +1262,7 @@
 "UV Atlas"
 ],
 "duration": "PT2M55S",
-"views": 43,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
