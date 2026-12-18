@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1889
+"count": 1890
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -112,17 +112,33 @@
 "title": "DuckIR: Can Local Indexes Improve Vector Search?",
 "published": "2026-12-18T22:30:09Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Rethinking Vector Search in Databases with Local Indexes' The authors argue that vector indexing should use the storage and execution facilities of a database rather than being added as an external library. They introduce DuckIR, a deep integration of PDX vector indexing in DuckDB that builds one local index per DuckDB row group. This design is meant to address standing vector search problems such as ingestion at scale, distribution drift, parallelism, and queries that combine database and vector predicates. The authors also suggest that local indexes could work for other data types such as text and geo, and could help with indexing in Data Lakes. DuckIR is open-sourced as a DuckDB community extension. Paper URL: https://arxiv.org/pdf/2612.21906 #AI #MachineLearning #DeepLearning #VectorSearch #DuckDB #Databases #VectorIndexing #DataLakes\n\nResources:\n- GitHub: https://github.com/cwida/DuckIR",
+"tags": [
+"AI",
+"DataLakes",
+"Databases",
+"DeepLearning",
+"DuckDB",
+"DuckIR",
+"HybridQueries",
+"IVF",
+"LocalIndexes",
+"MachineLearning",
+"Podcast",
+"Research",
+"VectorIndexing",
+"VectorSearch"
+],
+"duration": "PT3M18S",
 "views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "hVP5BnCtm5o",
 "title": "OpenAI measures how well its researchers track Codex's research design decisions",
 "published": "2026-12-18T20:29:50Z",
-"description": "OpenAI studied human oversight of agent-mediated AI research inside the company. Codex made sixteen times more research design decisions from April to November, disclosed just under half of its consequential ones, and researchers answered 51 percent of questions correctly on decisions they rated most important, against 33 percent by chance. The findings come from OpenAI's own internal data and surveys.\n\nChapters\n00:00 Human oversight of agent-mediated AI research\n00:35 Time to user objection\n01:16 Self-rated understanding vs. quiz accuracy\n01:52 Key takeaways\n\nSource: Staying in the loop: Measuring human oversight of agent-mediated AI research (OpenAI)\nhttps://openai.com/index/human-oversight-of-ai-research/\n\nNarrated by Alex, an AI presenter.",
+"description": "OpenAI studied human oversight of agent-mediated AI research inside the company. Codex made sixteen times more research design decisions from April to November, disclosed just under half of its consequential ones, and researchers answered 51 percent of questions correctly on decisions they rated most important, against 33 percent by chance. The findings come from OpenAI's own internal data and surveys.\n\nChapters\n00:00 Human oversight of agent-mediated AI research\n00:35 Time to user objection\n01:16 Self-rated understanding vs. quiz accuracy\n01:52 Key takeaways\n\nSource: Staying in the loop: Measuring human oversight of agent-mediated AI research (OpenAI)\nhttps://openai.com/index/human-oversight-of-ai-research/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/hVP5BnCtm5o/",
 "tags": [
 "AI Research Roundup",
 "AI research",
@@ -130,7 +146,7 @@
 "OpenAI"
 ],
 "duration": "PT2M4S",
-"views": 1,
+"views": 2,
 "playlists": []
 },
 {
@@ -145,7 +161,7 @@
 "OpenAI"
 ],
 "duration": "PT1M7S",
-"views": 3,
+"views": 4,
 "playlists": []
 },
 {
@@ -160,7 +176,7 @@
 "Google"
 ],
 "duration": "PT2M46S",
-"views": 371,
+"views": 809,
 "playlists": []
 },
 {
@@ -233,7 +249,7 @@
 "Tech News"
 ],
 "duration": "PT3M13S",
-"views": 26,
+"views": 37,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -261,7 +277,7 @@
 "WorldModels"
 ],
 "duration": "PT2M43S",
-"views": 30,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -367,7 +383,7 @@
 "Tech News"
 ],
 "duration": "PT3M4S",
-"views": 144,
+"views": 179,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -449,7 +465,7 @@
 "Supervised Fine-Tuning"
 ],
 "duration": "PT3M29S",
-"views": 48,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -525,7 +541,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 2218,
+"views": 2289,
 "playlists": []
 },
 {
@@ -628,7 +644,7 @@
 "World Models"
 ],
 "duration": "PT3M36S",
-"views": 33,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -656,7 +672,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 45,
+"views": 46,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -758,7 +774,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 617,
+"views": 625,
 "playlists": []
 },
 {
@@ -773,7 +789,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 330,
+"views": 335,
 "playlists": []
 },
 {
@@ -877,7 +893,7 @@
 "Research"
 ],
 "duration": "PT3M6S",
-"views": 64,
+"views": 66,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1063,7 +1079,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3946,
+"views": 3959,
 "playlists": []
 },
 {
