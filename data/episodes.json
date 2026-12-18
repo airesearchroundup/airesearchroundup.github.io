@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "RMjOCDKanaA",
+"title": "DuckIR: Can Local Indexes Improve Vector Search?",
+"published": "2026-12-18T22:30:09Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Rethinking Vector Search in Databases with Local Indexes' The authors argue that vector indexing should use the storage and execution facilities of a database rather than being added as an external library. They introduce DuckIR, a deep integration of PDX vector indexing in DuckDB that builds one local index per DuckDB row group. This design is meant to address standing vector search problems such as ingestion at scale, distribution drift, parallelism, and queries that combine database and vector predicates. The authors also suggest that local indexes could work for other data types such as text and geo, and could help with indexing in Data Lakes. DuckIR is open-sourced as a DuckDB community extension. Paper URL: https://arxiv.org/pdf/2612.21906 #AI #MachineLearning #DeepLearning #VectorSearch #DuckDB #Databases #VectorIndexing #DataLakes\n\nResources:\n- GitHub: https://github.com/cwida/DuckIR",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "hVP5BnCtm5o",
 "title": "OpenAI measures how well its researchers track Codex's research design decisions",
 "published": "2026-12-18T20:29:50Z",
