@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "Hzj6K2CaWD8",
+"title": "Dec. 18, '26: Mistral Previews Open-Weight Mistral 5 Nano and Flash",
+"published": "2026-12-18T10:12:58Z",
+"description": "What the AI research community is buzzing about today (Dec 18, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Mistral 5 Nano and Flash\n00:31 - Sabi Noema-1.5\n01:00 - DeepSeek V4.1 Flash on One DGX Spark\n01:19 - Meta Muse Realtime Voice API\n01:37 - GPT-6.3 Astra in Copilot\n01:58 - Ex-Safety Staff Sworn Statements\n02:18 - Gemini 4 Helium Pricing Spotted\n02:35 - Gemini 4 and Faster Rubisco\n02:48 - Claude Code Prompt Hints at New Opus\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Mistral Previews Open-Weight Mistral 5 Nano and Flash\n• Discussion Thread: https://x.com/MistralAI/status/2133629913743663493\n• Also posted by: @kimmonismus, @qtnx_\n\nStory 2: Sabi Releases Noema-1.5, 27B Open-Weight Model\n• Discussion Thread: https://x.com/kimmonismus/status/2133486927470874662\n\nStory 3: DeepSeek V4.1 Flash Now Fits One DGX Spark\n• Discussion Thread: https://x.com/MiaAI_lab/status/2133589604024422503\n\nStory 4: Meta Opens Muse Realtime Voice to the API\n• Discussion Thread: https://x.com/alexandr_wang/status/2133624759003001014\n\nStory 5: GPT-6.3 Astra Arrives in Microsoft Copilot\n• Discussion Thread: https://x.com/MSFTCopilot/status/2133702748000464936\n• Paper / Code: https://msft.it/6019xwubL\n\nStory 6: Ex-Safety Staff Give Sworn Statements on Frontier Labs\n• Discussion Thread: https://x.com/wilhelmscreamin/status/2133309244091019528\n• Also posted by: @hilbertspaess, @repligate\n\nStory 7: Gemini 4 Helium Spotted in Cloud SKUs With Pricing\n• Discussion Thread: https://x.com/chetaslua/status/2133838917573267588\n• Also posted by: @AiBattle_, @StatsWire, @testingcatalog\n\nStory 8: Google: Gemini 4 Helped Engineer Faster Rubisco\n• Discussion Thread: https://x.com/IterIntellectus/status/2133473774527791503\n\nStory 9: Claude Code Prompt Hints at Newer Opus Model\n• Discussion Thread: https://x.com/aiwithadb/status/2133604887208599822\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Mathematicians Petition Over Anthropic Researcher's Lean Proofs: https://x.com/dummerspast39/status/2133549222179774621\n• Vals AI: IBM Bob Trails All Models on SWE-bench Multimodal: https://x.com/ValsAI/status/2133764201533563099\n• Viral GPT-6.3 Astra Demos Spread Online: https://x.com/RezAIT00/status/2133550624008458515\n\n🔎 HOW WE PICKED:\nWe fetched 134 posts from 106 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-18 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "asHGQWq4z1E",
 "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
 "published": "2026-12-18T09:36:48Z",
