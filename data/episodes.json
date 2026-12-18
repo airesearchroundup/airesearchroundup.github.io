@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "hVP5BnCtm5o",
+"title": "OpenAI measures how well its researchers track Codex's research design decisions",
+"published": "2026-12-18T20:29:50Z",
+"description": "OpenAI studied human oversight of agent-mediated AI research inside the company. Codex made sixteen times more research design decisions from April to November, disclosed just under half of its consequential ones, and researchers answered 51 percent of questions correctly on decisions they rated most important, against 33 percent by chance. The findings come from OpenAI's own internal data and surveys.\n\nChapters\n00:00 Human oversight of agent-mediated AI research\n00:35 Time to user objection\n01:16 Self-rated understanding vs. quiz accuracy\n01:52 Key takeaways\n\nSource: Staying in the loop: Measuring human oversight of agent-mediated AI research (OpenAI)\nhttps://openai.com/index/human-oversight-of-ai-research/\n\nNarrated by Alex, an AI presenter.",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "w98H2nnu2T0",
 "title": "OpenAI launches ChatGPT for Marketing with partner plugins for every campaign stage",
 "published": "2026-12-18T18:11:07Z",
