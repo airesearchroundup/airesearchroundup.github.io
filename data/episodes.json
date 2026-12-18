@@ -111,7 +111,7 @@
 "id": "RjgIcpSvVV8",
 "title": "PixVerse-Omni: Cuts Serving Compute Cost by About 60%",
 "published": "2026-12-18T01:37:55Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation' The paper introduces PixVerse-Omni, a unified video model that generates 90-second videos at 2K resolution from text, images, and multimodal references without routing tasks to separate specialist models. Its PixVerse Omni-One architecture combines Flow-Adaptive Sparse Attention, which reaches up to 99% video attention sparsity, with Pix-MoE, a mixture of experts that selects experts for each visual token. A co-designed inference stack with sparse kernels, NVFP4 expert execution and overlapped sequence parallelism reduces serving compute cost by approximately 60% relative to the full-precision baseline. The model supports up to 40 shots and accepts up to 30 images, 5 video clips and 5 audio clips as references. The authors report first place in both text-to-video tracks on the Artificial Analysis leaderboards and introduce V-Pitfalls, a benchmark for physical plausibility and causal event progression. Paper URL: https://arxiv.org/abs/2612.25958 #AI #MachineLearning #DeepLearning #VideoGeneration #SparseAttention #MixtureOfExperts #MultimodalAI\n\nResources:\n- GitHub: https://github.com/DAGroup-PKU/PixVerse-Omni",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation' The paper introduces PixVerse-Omni, a unified video model that generates 90-second videos at 2K resolution from text, images, and multimodal references without routing tasks to separate specialist models. Its PixVerse Omni-One architecture combines Flow-Adaptive Sparse Attention, which reaches up to 99% video attention sparsity, with Pix-MoE, a mixture of experts that selects experts for each visual token. A co-designed inference stack with sparse kernels, NVFP4 expert execution and overlapped sequence parallelism reduces serving compute cost by approximately 60% relative to the full-precision baseline. The model supports up to 40 shots and accepts up to 30 images, 5 video clips and 5 audio clips as references. The authors report first place in both text-to-video tracks on the Artificial Analysis leaderboards and introduce V-Pitfalls, a benchmark for physical plausibility and causal event progression. Paper URL: https://arxiv.org/abs/2612.25958 #AI #MachineLearning #DeepLearning #VideoGeneration #SparseAttention #MixtureOfExperts #MultimodalAI\n\nResources:\n- GitHub: https://github.com/DAGroup-PKU/PixVerse-Omni\n\nEpisode page: https://airesearchroundup.github.io/episodes/RjgIcpSvVV8/",
 "tags": [
 "AI",
 "Benchmark",
@@ -129,7 +129,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M31S",
-"views": 2,
+"views": 3,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -156,7 +156,7 @@
 "WorldModels"
 ],
 "duration": "PT3M26S",
-"views": 5,
+"views": 16,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -183,7 +183,7 @@
 "SentienceEngineering"
 ],
 "duration": "PT3M1S",
-"views": 24,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -257,7 +257,7 @@
 "Verilog"
 ],
 "duration": "PT3M5S",
-"views": 42,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -284,7 +284,7 @@
 "Supervised Fine-Tuning"
 ],
 "duration": "PT3M29S",
-"views": 41,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -340,7 +340,7 @@
 "VideoUnderstanding"
 ],
 "duration": "PT3M21S",
-"views": 25,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -357,7 +357,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 1768,
+"views": 1853,
 "playlists": []
 },
 {
@@ -457,7 +457,7 @@
 "World Models"
 ],
 "duration": "PT3M36S",
-"views": 29,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -484,7 +484,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 35,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -538,7 +538,7 @@
 "VerifierFeedback"
 ],
 "duration": "PT3M38S",
-"views": 43,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -582,7 +582,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 579,
+"views": 587,
 "playlists": []
 },
 {
@@ -597,7 +597,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 316,
+"views": 318,
 "playlists": []
 },
 {
@@ -623,7 +623,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M15S",
-"views": 47,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -697,7 +697,7 @@
 "Research"
 ],
 "duration": "PT3M6S",
-"views": 60,
+"views": 61,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -723,7 +723,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M17S",
-"views": 46,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -750,7 +750,7 @@
 "Research"
 ],
 "duration": "PT3M35S",
-"views": 56,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -777,7 +777,7 @@
 "Superquadrics"
 ],
 "duration": "PT3M28S",
-"views": 26,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -832,7 +832,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 17,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -859,7 +859,7 @@
 "Steganography"
 ],
 "duration": "PT3M",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -876,7 +876,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3878,
+"views": 3896,
 "playlists": []
 },
 {
@@ -1080,7 +1080,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 26,
+"views": 25,
 "playlists": []
 },
 {
