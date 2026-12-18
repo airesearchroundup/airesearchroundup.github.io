@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "okFSAo9Kev0",
+"title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and…",
+"published": "2026-12-18T11:41:24Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks' AASIST4 is a speech deepfake detector that pairs a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours of audio from 42 corpora in more than 40 languages. On 15 public benchmarks it reaches a pooled EER of 4.05%, against 16.3% for the best released detector scored on all of them. A study of more than 80 trained models finds that the front-end matters most, that training data rather than architecture explains the gap to released systems, that augmentation is essential, and that KAN layers do not help at scale. Remaining hard cases include unseen generator families, adversarial filtering, unit selection and commercial voices. The authors also introduce the Speech Anti-Spoofing Arena, an open leaderboard, and three new benchmarks: LRLspoof, EchoOfDysarthria and RuASD. Paper URL: https://arxiv.org/abs/2612.23279 #AI #MachineLearning #DeepLearning #SpeechDeepfake #AntiSpoofing #AASIST #SelfSupervisedLearning #AudioSecurity\n\nResources:\n- GitHub: https://github.com/lab260ai/AASIST4\n- Hugging Face model: https://huggingface.co/lab260/spectra_0\n- Hugging Face model 2: https://huggingface.co/lab260/Spectra-AASIST3\n- Hugging Face model 3: https://huggingface.co/lab260/Spectra-AASIST",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "Hzj6K2CaWD8",
 "title": "Dec. 18, '26: Mistral Previews Open-Weight Mistral 5 Nano and Flash",
 "published": "2026-12-18T10:12:58Z",
