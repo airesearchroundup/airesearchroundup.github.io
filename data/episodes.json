@@ -111,7 +111,7 @@
 "id": "ASZUmH-sS6Q",
 "title": "User Attention: Can Models Predict User Focus?",
 "published": "2026-12-19T16:08:01Z",
-"description": "In this AI Research Roundup episode, Alex discusses the publication: 'What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction' The paper examines how AI assistants often give on-topic replies packed with content outside what the user is immediately focused on, forcing users to sift for what matters. The authors define the User Attention Prediction task and build a 40,375-turn real-world benchmark that checks whether models can anticipate the focus shown in each follow-up reply. They find that user focus falls before the end of the reply in nearly half of all turns, and that new post-focus content sees under 1% proactive uptake. Controlled experiments show that front-loading predicted focus without changing the reply text cuts dialogue turns and restores task completion. Yet all evaluated LLMs score below 46% top-1 hit rate on mid-response turns, and user profiling, memory and agent frameworks add limited gains. #AI #MachineLearning #DeepLearning #UserAttention #HumanAIInteraction #LLMs #MultiTurnDialogue #Benchmark",
+"description": "In this AI Research Roundup episode, Alex discusses the publication: 'What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction' The paper examines how AI assistants often give on-topic replies packed with content outside what the user is immediately focused on, forcing users to sift for what matters. The authors define the User Attention Prediction task and build a 40,375-turn real-world benchmark that checks whether models can anticipate the focus shown in each follow-up reply. They find that user focus falls before the end of the reply in nearly half of all turns, and that new post-focus content sees under 1% proactive uptake. Controlled experiments show that front-loading predicted focus without changing the reply text cuts dialogue turns and restores task completion. Yet all evaluated LLMs score below 46% top-1 hit rate on mid-response turns, and user profiling, memory and agent frameworks add limited gains. #AI #MachineLearning #DeepLearning #UserAttention #HumanAIInteraction #LLMs #MultiTurnDialogue #Benchmark\n\nEpisode page: https://airesearchroundup.github.io/episodes/ASZUmH-sS6Q/",
 "tags": [
 "AI",
 "AIAssistants",
@@ -129,7 +129,7 @@
 "UserAttention"
 ],
 "duration": "PT4M57S",
-"views": 2,
+"views": 5,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -156,7 +156,7 @@
 "VectorSearch"
 ],
 "duration": "PT3M18S",
-"views": 28,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -188,7 +188,7 @@
 "OpenAI"
 ],
 "duration": "PT1M7S",
-"views": 44,
+"views": 43,
 "playlists": []
 },
 {
@@ -253,7 +253,7 @@
 "W2V-BERT 2.0"
 ],
 "duration": "PT3M19S",
-"views": 17,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -304,7 +304,7 @@
 "WorldModels"
 ],
 "duration": "PT2M43S",
-"views": 40,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -359,7 +359,7 @@
 "WorldModels"
 ],
 "duration": "PT3M26S",
-"views": 32,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x"
@@ -465,7 +465,7 @@
 "Verilog"
 ],
 "duration": "PT3M5S",
-"views": 49,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -492,7 +492,7 @@
 "Supervised Fine-Tuning"
 ],
 "duration": "PT3M29S",
-"views": 62,
+"views": 66,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -568,7 +568,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 2615,
+"views": 2657,
 "playlists": []
 },
 {
@@ -671,7 +671,7 @@
 "World Models"
 ],
 "duration": "PT3M36S",
-"views": 37,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -699,7 +699,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 54,
+"views": 55,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -801,7 +801,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 651,
+"views": 652,
 "playlists": []
 },
 {
@@ -816,7 +816,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 343,
+"views": 344,
 "playlists": []
 },
 {
@@ -1060,7 +1060,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M13S",
-"views": 18,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1088,7 +1088,7 @@
 "Steganography"
 ],
 "duration": "PT3M",
-"views": 32,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
