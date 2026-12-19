@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "ASZUmH-sS6Q",
+"title": "User Attention: Can Models Predict User Focus?",
+"published": "2026-12-19T16:08:01Z",
+"description": "In this AI Research Roundup episode, Alex discusses the publication: 'What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction' The paper examines how AI assistants often give on-topic replies packed with content outside what the user is immediately focused on, forcing users to sift for what matters. The authors define the User Attention Prediction task and build a 40,375-turn real-world benchmark that checks whether models can anticipate the focus shown in each follow-up reply. They find that user focus falls before the end of the reply in nearly half of all turns, and that new post-focus content sees under 1% proactive uptake. Controlled experiments show that front-loading predicted focus without changing the reply text cuts dialogue turns and restores task completion. Yet all evaluated LLMs score below 46% top-1 hit rate on mid-response turns, and user profiling, memory and agent frameworks add limited gains. #AI #MachineLearning #DeepLearning #UserAttention #HumanAIInteraction #LLMs #MultiTurnDialogue #Benchmark",
+"views": 2,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "RMjOCDKanaA",
 "title": "DuckIR: Can Local Indexes Improve Vector Search?",
 "published": "2026-12-18T22:30:09Z",
