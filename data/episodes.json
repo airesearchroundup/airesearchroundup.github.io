@@ -111,7 +111,7 @@
 "id": "RMjOCDKanaA",
 "title": "DuckIR: Can Local Indexes Improve Vector Search?",
 "published": "2026-12-18T22:30:09Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Rethinking Vector Search in Databases with Local Indexes' The authors argue that vector indexing should use the storage and execution facilities of a database rather than being added as an external library. They introduce DuckIR, a deep integration of PDX vector indexing in DuckDB that builds one local index per DuckDB row group. This design is meant to address standing vector search problems such as ingestion at scale, distribution drift, parallelism, and queries that combine database and vector predicates. The authors also suggest that local indexes could work for other data types such as text and geo, and could help with indexing in Data Lakes. DuckIR is open-sourced as a DuckDB community extension. Paper URL: https://arxiv.org/pdf/2612.21906 #AI #MachineLearning #DeepLearning #VectorSearch #DuckDB #Databases #VectorIndexing #DataLakes\n\nResources:\n- GitHub: https://github.com/cwida/DuckIR",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Rethinking Vector Search in Databases with Local Indexes' The authors argue that vector indexing should use the storage and execution facilities of a database rather than being added as an external library. They introduce DuckIR, a deep integration of PDX vector indexing in DuckDB that builds one local index per DuckDB row group. This design is meant to address standing vector search problems such as ingestion at scale, distribution drift, parallelism, and queries that combine database and vector predicates. The authors also suggest that local indexes could work for other data types such as text and geo, and could help with indexing in Data Lakes. DuckIR is open-sourced as a DuckDB community extension. Paper URL: https://arxiv.org/pdf/2612.21906 #AI #MachineLearning #DeepLearning #VectorSearch #DuckDB #Databases #VectorIndexing #DataLakes\n\nResources:\n- GitHub: https://github.com/cwida/DuckIR\n\nEpisode page: https://airesearchroundup.github.io/episodes/RMjOCDKanaA/",
 "tags": [
 "AI",
 "DataLakes",
@@ -129,7 +129,7 @@
 "VectorSearch"
 ],
 "duration": "PT3M18S",
-"views": 1,
+"views": 4,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -161,7 +161,7 @@
 "OpenAI"
 ],
 "duration": "PT1M7S",
-"views": 4,
+"views": 5,
 "playlists": []
 },
 {
@@ -176,7 +176,7 @@
 "Google"
 ],
 "duration": "PT2M46S",
-"views": 809,
+"views": 1037,
 "playlists": []
 },
 {
@@ -201,7 +201,7 @@
 "Scientific Discovery"
 ],
 "duration": "PT5M40S",
-"views": 4,
+"views": 5,
 "playlists": []
 },
 {
@@ -249,7 +249,7 @@
 "Tech News"
 ],
 "duration": "PT3M13S",
-"views": 37,
+"views": 48,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -277,7 +277,7 @@
 "WorldModels"
 ],
 "duration": "PT2M43S",
-"views": 31,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -332,7 +332,7 @@
 "WorldModels"
 ],
 "duration": "PT3M26S",
-"views": 27,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x"
@@ -360,7 +360,7 @@
 "SentienceEngineering"
 ],
 "duration": "PT3M1S",
-"views": 33,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -383,7 +383,7 @@
 "Tech News"
 ],
 "duration": "PT3M4S",
-"views": 179,
+"views": 180,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -465,7 +465,7 @@
 "Supervised Fine-Tuning"
 ],
 "duration": "PT3M29S",
-"views": 50,
+"views": 52,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -541,7 +541,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 2289,
+"views": 2317,
 "playlists": []
 },
 {
@@ -774,7 +774,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 625,
+"views": 626,
 "playlists": []
 },
 {
@@ -789,7 +789,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 335,
+"views": 338,
 "playlists": []
 },
 {
@@ -920,7 +920,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M17S",
-"views": 50,
+"views": 51,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii"
@@ -1079,7 +1079,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3959,
+"views": 3970,
 "playlists": []
 },
 {
