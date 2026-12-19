@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "ovRhetgXgn8",
+"title": "Signal Security: Can AI Verify Compiled Machine Code?",
+"published": "2026-12-19T22:35:21Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Formally Verifying Signal's Security at the Machine-Code Level' This paper introduces AlphaProof Code, a Google DeepMind framework in which AI agents and humans work together in the Lean proof assistant to verify security properties of unmodified compiled code. The target is libsignal, the reference implementation of the Signal messaging protocol, checked directly at the level of the compiled AArch64 executable. The authors report about 4.0 million lines of machine-checked Lean proofs and roughly 20 person-weeks of human effort spent on directing agents and on writing and reviewing specifications. To test whether the specifications catch real mistakes, they reintroduced four previously fixed vulnerabilities and injected synthetic and realistic bugs, then proved the buggy executables violate the specifications. The authors argue the main bottleneck in formal verification is shifting from proofs to specifications. Paper URL: https://arxiv.org/pdf/2612.26424 #AI #MachineLearning #DeepLearning #FormalVerification #Lean #Signal #Cryptography #AlphaProof",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "ASZUmH-sS6Q",
 "title": "User Attention: Can Models Predict User Focus?",
 "published": "2026-12-19T16:08:01Z",
