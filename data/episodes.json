@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "b1Cb00rREbQ",
+"title": "ARC-AGI-3D: Testing Agents on Abstract 3D Goals",
+"published": "2026-12-19T23:42:30Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments' ARC-AGI-3D is a physics-based benchmark that tests whether embodied agents can carry out tasks from abstract goals through visual interaction in simulated 3D scenes. It covers 12 scenes, five domains and 48 task families across four difficulty levels, with standard and abstract prompts giving 96 variants. It compares a High-Level track, which isolates cognitive decision-making, with a Native track that exposes low-level robot control. Across ten model-harness configurations on the High-Level track, the top agent solved 44 of 96 variants versus 846 of 960 episodes for 20 human volunteers, and timed emergencies remained largely unsolved. Privileged-state replay confirmed the Native track tasks are solvable, leaving autonomous visuomotor benchmarking open. Paper URL: https://arxiv.org/abs/2612.28817 #AI #MachineLearning #DeepLearning #EmbodiedAI #Benchmark #Robotics #3DSimulation #AgentEvaluation\n\nResources:\n- GitHub: https://github.com/Tulirous/ARC-AGI-3D",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "ovRhetgXgn8",
 "title": "Signal Security: Can AI Verify Compiled Machine Code?",
 "published": "2026-12-19T22:35:21Z",
