@@ -79,7 +79,7 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1890
+"count": 1891
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
@@ -112,11 +112,27 @@
 "title": "User Attention: Can Models Predict User Focus?",
 "published": "2026-12-19T16:08:01Z",
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction' The paper examines how AI assistants often give on-topic replies packed with content outside what the user is immediately focused on, forcing users to sift for what matters. The authors define the User Attention Prediction task and build a 40,375-turn real-world benchmark that checks whether models can anticipate the focus shown in each follow-up reply. They find that user focus falls before the end of the reply in nearly half of all turns, and that new post-focus content sees under 1% proactive uptake. Controlled experiments show that front-loading predicted focus without changing the reply text cuts dialogue turns and restores task completion. Yet all evaluated LLMs score below 46% top-1 hit rate on mid-response turns, and user profiling, memory and agent frameworks add limited gains. #AI #MachineLearning #DeepLearning #UserAttention #HumanAIInteraction #LLMs #MultiTurnDialogue #Benchmark",
+"tags": [
+"AI",
+"AIAssistants",
+"AttentionPrediction",
+"Benchmark",
+"DeepLearning",
+"Fudan University",
+"HumanAIInteraction",
+"LLMs",
+"MachineLearning",
+"MultiTurnDialogue",
+"Podcast",
+"Research",
+"SoftwareEngineering",
+"UserAttention"
+],
+"duration": "PT4M57S",
 "views": 2,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "RMjOCDKanaA",
@@ -140,7 +156,7 @@
 "VectorSearch"
 ],
 "duration": "PT3M18S",
-"views": 4,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -157,7 +173,7 @@
 "OpenAI"
 ],
 "duration": "PT2M4S",
-"views": 2,
+"views": 6,
 "playlists": []
 },
 {
@@ -172,7 +188,7 @@
 "OpenAI"
 ],
 "duration": "PT1M7S",
-"views": 5,
+"views": 44,
 "playlists": []
 },
 {
@@ -187,7 +203,7 @@
 "Google"
 ],
 "duration": "PT2M46S",
-"views": 1037,
+"views": 1666,
 "playlists": []
 },
 {
@@ -212,7 +228,7 @@
 "Scientific Discovery"
 ],
 "duration": "PT5M40S",
-"views": 5,
+"views": 21,
 "playlists": []
 },
 {
@@ -237,7 +253,7 @@
 "W2V-BERT 2.0"
 ],
 "duration": "PT3M19S",
-"views": 15,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -260,7 +276,7 @@
 "Tech News"
 ],
 "duration": "PT3M13S",
-"views": 48,
+"views": 60,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -288,7 +304,7 @@
 "WorldModels"
 ],
 "duration": "PT2M43S",
-"views": 33,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -316,7 +332,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M31S",
-"views": 40,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -343,7 +359,7 @@
 "WorldModels"
 ],
 "duration": "PT3M26S",
-"views": 29,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x"
@@ -394,7 +410,7 @@
 "Tech News"
 ],
 "duration": "PT3M4S",
-"views": 180,
+"views": 514,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -421,7 +437,7 @@
 "VisualPrompting"
 ],
 "duration": "PT3M10S",
-"views": 26,
+"views": 29,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -449,7 +465,7 @@
 "Verilog"
 ],
 "duration": "PT3M5S",
-"views": 44,
+"views": 49,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -476,7 +492,7 @@
 "Supervised Fine-Tuning"
 ],
 "duration": "PT3M29S",
-"views": 52,
+"views": 62,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -505,7 +521,7 @@
 "VisionLanguageModel"
 ],
 "duration": "PT3M16S",
-"views": 46,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -552,7 +568,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 2317,
+"views": 2615,
 "playlists": []
 },
 {
@@ -577,7 +593,7 @@
 "Turn-Taking"
 ],
 "duration": "PT3M44S",
-"views": 42,
+"views": 45,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -606,7 +622,7 @@
 "Taproot"
 ],
 "duration": "PT3M6S",
-"views": 32,
+"views": 34,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -628,7 +644,7 @@
 "Tech News"
 ],
 "duration": "PT3M17S",
-"views": 36,
+"views": 39,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -655,7 +671,7 @@
 "World Models"
 ],
 "duration": "PT3M36S",
-"views": 34,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -683,7 +699,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 46,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -739,7 +755,7 @@
 "VerifierFeedback"
 ],
 "duration": "PT3M38S",
-"views": 44,
+"views": 43,
 "playlists": [
 "PLaqtT9NC6DWIemmOv8MzimR_I8CQYAmqQ",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -785,7 +801,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 626,
+"views": 651,
 "playlists": []
 },
 {
@@ -800,7 +816,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 338,
+"views": 343,
 "playlists": []
 },
 {
@@ -826,7 +842,7 @@
 "WorldActionModels"
 ],
 "duration": "PT3M15S",
-"views": 52,
+"views": 54,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -849,7 +865,7 @@
 "Tech News"
 ],
 "duration": "PT2M11S",
-"views": 40,
+"views": 41,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -876,7 +892,7 @@
 "Vision Language Models"
 ],
 "duration": "PT3M20S",
-"views": 60,
+"views": 61,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -931,7 +947,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M17S",
-"views": 51,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii"
@@ -987,7 +1003,7 @@
 "Superquadrics"
 ],
 "duration": "PT3M28S",
-"views": 30,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1016,7 +1032,7 @@
 "World Models"
 ],
 "duration": "PT3M48S",
-"views": 38,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1090,7 +1106,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 3970,
+"views": 3998,
 "playlists": []
 },
 {
@@ -1138,7 +1154,7 @@
 "Tech News"
 ],
 "duration": "PT2M13S",
-"views": 17,
+"views": 19,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1194,7 +1210,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M18S",
-"views": 37,
+"views": 38,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -1280,7 +1296,7 @@
 "System Card"
 ],
 "duration": "PT6M5S",
-"views": 40,
+"views": 41,
 "playlists": []
 },
 {
@@ -1300,7 +1316,7 @@
 "Tech News"
 ],
 "duration": "PT3M7S",
-"views": 25,
+"views": 26,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -1380,7 +1396,7 @@
 "Tech News"
 ],
 "duration": "PT2M3S",
-"views": 50,
+"views": 51,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
