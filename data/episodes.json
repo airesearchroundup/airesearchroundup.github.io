@@ -19,7 +19,7 @@
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "title": "Robotics & World Models",
 "description": "Auto-curated \"Robotics & World Models\" playlist.",
-"count": 439
+"count": 440
 },
 {
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2383
+"count": 2384
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -108,10 +108,38 @@
 ],
 "episodes": [
 {
+"id": "8RUhcj2xQwQ",
+"title": "Recurva: Can Recursive Self-Improvement Be Audited?",
+"published": "2026-12-20T05:32:31Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Recurva: Explicit Recursive Self-Improvement via Nested Loops' Recurva is an infrastructure for designing, executing, debugging, and auditing recursive self-improvement algorithms. It uses a nested-loops protocol in which an outer layer optimizes the improvement mechanism beneath it, and it separates method-visible feedback from sealed held-out evaluation. As a case study, the Harness2 system raises the CyberGym reproduction rate from 28.47% to 42.87%, but yields no significant gain on Harvey LAB, where objective online feedback is absent. Testing a held-out retention rule showed the filtering threshold falls within measurement noise, and inner-loop updates overfit visible feedback without generalizing to held-out tasks. Paper URL: https://arxiv.org/abs/2612.29132 #AI #MachineLearning #DeepLearning #RecursiveSelfImprovement #AIAgents #AgentHarness #CyberGym #Reproducibility\n\nResources:\n- GitHub: https://github.com/LARK-AI-Lab/Recurva",
+"tags": [
+"AI",
+"AI Agents",
+"AI Safety",
+"Agent Harness",
+"CyberGym",
+"DeepLearning",
+"Harness2",
+"Held-out Evaluation",
+"LLM Evaluation",
+"MachineLearning",
+"Nested Loops",
+"Podcast",
+"Recursive Self-Improvement",
+"Recurva",
+"Research"
+],
+"duration": "PT3M2S",
+"views": 1,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
+},
+{
 "id": "hsM5nAdY66c",
 "title": "FEAL: Can AI Agents Run Lab Experiments Safely?",
 "published": "2026-12-20T03:31:44Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'FEAL: The First Exam for Agentic Laboratories' FEAL is a benchmark that tests whether AI agents can operate laboratory instruments on their own, recognize failed measurements, select informative measurements within a fixed budget, detect compromised data, and stop or seek help when needed. It uses virtual experiments built from recorded measurements and instrument setups contributed by laboratories, covering 90 experiment families across 9 fields, and scientists who ran the experiments reviewed the tasks. Twelve models were tested, and the best model, GPT-6 Astra, passed every instance in only 15 of 90 tasks. Across all experiments, 50.1% of classified failures involved misreading measurements, mistaking artefacts for signal, or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. Paper URL: https://arxiv.org/abs/2612.25628 #AI #MachineLearning #DeepLearning #AgenticAI #LabAutomation #Benchmark #AIScientist #AISafety",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'FEAL: The First Exam for Agentic Laboratories' FEAL is a benchmark that tests whether AI agents can operate laboratory instruments on their own, recognize failed measurements, select informative measurements within a fixed budget, detect compromised data, and stop or seek help when needed. It uses virtual experiments built from recorded measurements and instrument setups contributed by laboratories, covering 90 experiment families across 9 fields, and scientists who ran the experiments reviewed the tasks. Twelve models were tested, and the best model, GPT-6 Astra, passed every instance in only 15 of 90 tasks. Across all experiments, 50.1% of classified failures involved misreading measurements, mistaking artefacts for signal, or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. Paper URL: https://arxiv.org/abs/2612.25628 #AI #MachineLearning #DeepLearning #AgenticAI #LabAutomation #Benchmark #AIScientist #AISafety\n\nEpisode page: https://airesearchroundup.github.io/episodes/hsM5nAdY66c/",
 "tags": [
 "AI",
 "AIAgents",
@@ -156,7 +184,7 @@
 "Research"
 ],
 "duration": "PT3M34S",
-"views": 8,
+"views": 22,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -182,7 +210,7 @@
 "Research"
 ],
 "duration": "PT3M3S",
-"views": 3,
+"views": 8,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -209,7 +237,7 @@
 "Robotics"
 ],
 "duration": "PT3M37S",
-"views": 11,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -237,7 +265,7 @@
 "libsignal"
 ],
 "duration": "PT2M55S",
-"views": 4,
+"views": 15,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -264,7 +292,7 @@
 "UserAttention"
 ],
 "duration": "PT4M57S",
-"views": 25,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -338,7 +366,7 @@
 "Google"
 ],
 "duration": "PT2M46S",
-"views": 1762,
+"views": 1772,
 "playlists": []
 },
 {
@@ -388,7 +416,7 @@
 "W2V-BERT 2.0"
 ],
 "duration": "PT3M19S",
-"views": 18,
+"views": 19,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -411,7 +439,7 @@
 "Tech News"
 ],
 "duration": "PT3M13S",
-"views": 63,
+"views": 64,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -545,7 +573,7 @@
 "Tech News"
 ],
 "duration": "PT3M4S",
-"views": 554,
+"views": 580,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -572,7 +600,7 @@
 "VisualPrompting"
 ],
 "duration": "PT3M10S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -656,7 +684,7 @@
 "VisionLanguageModel"
 ],
 "duration": "PT3M16S",
-"views": 47,
+"views": 48,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -703,7 +731,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 2816,
+"views": 2827,
 "playlists": []
 },
 {
@@ -936,7 +964,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 665,
+"views": 667,
 "playlists": []
 },
 {
