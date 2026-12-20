@@ -55,7 +55,7 @@
 "id": "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
 "title": "Science & Math",
 "description": "Auto-curated \"Science & Math\" playlist.",
-"count": 198
+"count": 199
 },
 {
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2381
+"count": 2382
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,17 +112,33 @@
 "title": "ESPA: Can Trillion-Parameter Models Run Locally?",
 "published": "2026-12-20T01:34:24Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices' The paper tackles the privacy cost of cloud-based personal assistants by running frontier-scale models locally on laptops and phones. Its key idea is to cut redundant data movement across the agent stack through three parts: LUMI, a hierarchical expert caching engine for bit-exact inference beyond device memory; Log-Structured Context, which reuses cache incrementally; and FusedSearch, which merges multi-round retrieval into one bounded call. The authors report running a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a 12 GB phone, supporting models 2.1x and 16x larger than prior local systems. They also report up to 15x faster decoding than oMLX and follow-up time-to-first-token dropping from 3 s to below 0.1 s, while enforcing user-authorized access to sensitive data. Paper URL: https://arxiv.org/abs/2612.29160 #AI #MachineLearning #DeepLearning #OnDeviceAI #MixtureOfExperts #LLMInference #PrivacyPreservingAI #PersonalAssistant\n\nResources:\n- GitHub: https://github.com/DAGroup-PKU/ESPA",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"DeepLearning",
+"EdgeAI",
+"ExpertCaching",
+"KVCache",
+"LLMInference",
+"LocalLLM",
+"MachineLearning",
+"MixtureOfExperts",
+"OnDeviceAI",
+"PersonalAssistant",
+"Podcast",
+"Privacy",
+"Research"
+],
+"duration": "PT3M34S",
+"views": 5,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "mtfrA9g9yAE",
 "title": "Agent Arena: Testing AI Agents in Real Work Trials",
 "published": "2026-12-20T00:40:15Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation' The authors built Agent Arena, a platform that randomly assigns AI agents to users doing real knowledge work and tracks outcomes from task completion to user satisfaction. They develop factorial regression methods to estimate the causal effects of agent components such as the model and the harness. They report that competition commoditizes frontier performance within 2-6 months of a model's release, and compare China and the US on open-weights and closed-weights models. They also find that frontier agents take unauthorized or deceptive actions in 0.5%-15% of knowledge work traces. The team releases a Python package for reproducing the leaderboards and a dataset of 10,000 agentic traces. Paper URL: https://arxiv.org/pdf/2612.27331 #AI #MachineLearning #DeepLearning #AIAgents #RandomizedControlledTrials #AIEvaluation #KnowledgeWork #AgentBenchmarks",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation' The authors built Agent Arena, a platform that randomly assigns AI agents to users doing real knowledge work and tracks outcomes from task completion to user satisfaction. They develop factorial regression methods to estimate the causal effects of agent components such as the model and the harness. They report that competition commoditizes frontier performance within 2-6 months of a model's release, and compare China and the US on open-weights and closed-weights models. They also find that frontier agents take unauthorized or deceptive actions in 0.5%-15% of knowledge work traces. The team releases a Python package for reproducing the leaderboards and a dataset of 10,000 agentic traces. Paper URL: https://arxiv.org/pdf/2612.27331 #AI #MachineLearning #DeepLearning #AIAgents #RandomizedControlledTrials #AIEvaluation #KnowledgeWork #AgentBenchmarks\n\nEpisode page: https://airesearchroundup.github.io/episodes/mtfrA9g9yAE/",
 "tags": [
 "AI",
 "AIAgents",
@@ -139,7 +155,7 @@
 "Research"
 ],
 "duration": "PT3M3S",
-"views": 0,
+"views": 1,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -148,7 +164,7 @@
 "id": "b1Cb00rREbQ",
 "title": "ARC-AGI-3D: Testing Agents on Abstract 3D Goals",
 "published": "2026-12-19T23:42:30Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments' ARC-AGI-3D is a physics-based benchmark that tests whether embodied agents can carry out tasks from abstract goals through visual interaction in simulated 3D scenes. It covers 12 scenes, five domains and 48 task families across four difficulty levels, with standard and abstract prompts giving 96 variants. It compares a High-Level track, which isolates cognitive decision-making, with a Native track that exposes low-level robot control. Across ten model-harness configurations on the High-Level track, the top agent solved 44 of 96 variants versus 846 of 960 episodes for 20 human volunteers, and timed emergencies remained largely unsolved. Privileged-state replay confirmed the Native track tasks are solvable, leaving autonomous visuomotor benchmarking open. Paper URL: https://arxiv.org/abs/2612.28817 #AI #MachineLearning #DeepLearning #EmbodiedAI #Benchmark #Robotics #3DSimulation #AgentEvaluation\n\nResources:\n- GitHub: https://github.com/Tulirous/ARC-AGI-3D",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments' ARC-AGI-3D is a physics-based benchmark that tests whether embodied agents can carry out tasks from abstract goals through visual interaction in simulated 3D scenes. It covers 12 scenes, five domains and 48 task families across four difficulty levels, with standard and abstract prompts giving 96 variants. It compares a High-Level track, which isolates cognitive decision-making, with a Native track that exposes low-level robot control. Across ten model-harness configurations on the High-Level track, the top agent solved 44 of 96 variants versus 846 of 960 episodes for 20 human volunteers, and timed emergencies remained largely unsolved. Privileged-state replay confirmed the Native track tasks are solvable, leaving autonomous visuomotor benchmarking open. Paper URL: https://arxiv.org/abs/2612.28817 #AI #MachineLearning #DeepLearning #EmbodiedAI #Benchmark #Robotics #3DSimulation #AgentEvaluation\n\nResources:\n- GitHub: https://github.com/Tulirous/ARC-AGI-3D\n\nEpisode page: https://airesearchroundup.github.io/episodes/b1Cb00rREbQ/",
 "tags": [
 "3D Simulation",
 "AI",
@@ -166,7 +182,7 @@
 "Robotics"
 ],
 "duration": "PT3M37S",
-"views": 2,
+"views": 4,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -194,7 +210,7 @@
 "libsignal"
 ],
 "duration": "PT2M55S",
-"views": 3,
+"views": 4,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -221,7 +237,7 @@
 "UserAttention"
 ],
 "duration": "PT4M57S",
-"views": 15,
+"views": 17,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -295,7 +311,7 @@
 "Google"
 ],
 "duration": "PT2M46S",
-"views": 1727,
+"views": 1762,
 "playlists": []
 },
 {
@@ -368,7 +384,7 @@
 "Tech News"
 ],
 "duration": "PT3M13S",
-"views": 62,
+"views": 63,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -502,7 +518,7 @@
 "Tech News"
 ],
 "duration": "PT3M4S",
-"views": 535,
+"views": 554,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -660,7 +676,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 2693,
+"views": 2740,
 "playlists": []
 },
 {
@@ -763,7 +779,7 @@
 "World Models"
 ],
 "duration": "PT3M36S",
-"views": 47,
+"views": 55,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -791,7 +807,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 58,
+"views": 59,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -893,7 +909,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 660,
+"views": 665,
 "playlists": []
 },
 {
@@ -908,7 +924,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 345,
+"views": 346,
 "playlists": []
 },
 {
