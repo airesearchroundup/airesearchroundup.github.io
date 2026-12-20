@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "I8fOGkj7X5I",
+"title": "COOK-E: Can Robots Collaborate in Kitchen Tasks?",
+"published": "2026-12-20T07:29:33Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks' The paper introduces COOK-E, a human-robot collaboration benchmark with five long-horizon kitchen tasks covering sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. The authors build an adaptive human partner that combines a vision-language model with a custom state engine for dynamic collaboration. Frontier generalist embodied agents and vision-language-action models are evaluated in simulation and the real world. On average, human-robot teams perform worse than humans working alone. The failures come from compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which obstruct shared workspaces and require human recovery. Paper URL: https://arxiv.org/abs/2612.27404 #AI #MachineLearning #DeepLearning #HumanRobotCollaboration #Robotics #EmbodiedAI #VisionLanguageAction #Benchmark\n\nResources:\n- GitHub: https://github.com/worv-ai/COOK-E",
+"views": 4,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "8RUhcj2xQwQ",
 "title": "Recurva: Can Recursive Self-Improvement Be Audited?",
 "published": "2026-12-20T05:32:31Z",
