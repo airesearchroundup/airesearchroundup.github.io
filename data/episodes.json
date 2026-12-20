@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "hsM5nAdY66c",
+"title": "FEAL: Can AI Agents Run Lab Experiments Safely?",
+"published": "2026-12-20T03:31:44Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'FEAL: The First Exam for Agentic Laboratories' FEAL is a benchmark that tests whether AI agents can operate laboratory instruments on their own, recognize failed measurements, select informative measurements within a fixed budget, detect compromised data, and stop or seek help when needed. It uses virtual experiments built from recorded measurements and instrument setups contributed by laboratories, covering 90 experiment families across 9 fields, and scientists who ran the experiments reviewed the tasks. Twelve models were tested, and the best model, GPT-6 Astra, passed every instance in only 15 of 90 tasks. Across all experiments, 50.1% of classified failures involved misreading measurements, mistaking artefacts for signal, or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. Paper URL: https://arxiv.org/abs/2612.25628 #AI #MachineLearning #DeepLearning #AgenticAI #LabAutomation #Benchmark #AIScientist #AISafety",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "ax67gyVfGmc",
 "title": "ESPA: Can Trillion-Parameter Models Run Locally?",
 "published": "2026-12-20T01:34:24Z",
