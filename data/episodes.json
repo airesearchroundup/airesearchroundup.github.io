@@ -112,17 +112,33 @@
 "title": "COOK-E: Can Robots Collaborate in Kitchen Tasks?",
 "published": "2026-12-20T07:29:33Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks' The paper introduces COOK-E, a human-robot collaboration benchmark with five long-horizon kitchen tasks covering sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. The authors build an adaptive human partner that combines a vision-language model with a custom state engine for dynamic collaboration. Frontier generalist embodied agents and vision-language-action models are evaluated in simulation and the real world. On average, human-robot teams perform worse than humans working alone. The failures come from compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which obstruct shared workspaces and require human recovery. Paper URL: https://arxiv.org/abs/2612.27404 #AI #MachineLearning #DeepLearning #HumanRobotCollaboration #Robotics #EmbodiedAI #VisionLanguageAction #Benchmark\n\nResources:\n- GitHub: https://github.com/worv-ai/COOK-E",
+"tags": [
+"AI",
+"Benchmark",
+"COOK-E",
+"DeepLearning",
+"EmbodiedAI",
+"HumanRobotCollaboration",
+"InferenceLatency",
+"KitchenTasks",
+"MachineLearning",
+"Podcast",
+"Research",
+"Robotics",
+"VLA",
+"VisionLanguageAction"
+],
+"duration": "PT3M37S",
 "views": 4,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "8RUhcj2xQwQ",
 "title": "Recurva: Can Recursive Self-Improvement Be Audited?",
 "published": "2026-12-20T05:32:31Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Recurva: Explicit Recursive Self-Improvement via Nested Loops' Recurva is an infrastructure for designing, executing, debugging, and auditing recursive self-improvement algorithms. It uses a nested-loops protocol in which an outer layer optimizes the improvement mechanism beneath it, and it separates method-visible feedback from sealed held-out evaluation. As a case study, the Harness2 system raises the CyberGym reproduction rate from 28.47% to 42.87%, but yields no significant gain on Harvey LAB, where objective online feedback is absent. Testing a held-out retention rule showed the filtering threshold falls within measurement noise, and inner-loop updates overfit visible feedback without generalizing to held-out tasks. Paper URL: https://arxiv.org/abs/2612.29132 #AI #MachineLearning #DeepLearning #RecursiveSelfImprovement #AIAgents #AgentHarness #CyberGym #Reproducibility\n\nResources:\n- GitHub: https://github.com/LARK-AI-Lab/Recurva",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Recurva: Explicit Recursive Self-Improvement via Nested Loops' Recurva is an infrastructure for designing, executing, debugging, and auditing recursive self-improvement algorithms. It uses a nested-loops protocol in which an outer layer optimizes the improvement mechanism beneath it, and it separates method-visible feedback from sealed held-out evaluation. As a case study, the Harness2 system raises the CyberGym reproduction rate from 28.47% to 42.87%, but yields no significant gain on Harvey LAB, where objective online feedback is absent. Testing a held-out retention rule showed the filtering threshold falls within measurement noise, and inner-loop updates overfit visible feedback without generalizing to held-out tasks. Paper URL: https://arxiv.org/abs/2612.29132 #AI #MachineLearning #DeepLearning #RecursiveSelfImprovement #AIAgents #AgentHarness #CyberGym #Reproducibility\n\nResources:\n- GitHub: https://github.com/LARK-AI-Lab/Recurva\n\nEpisode page: https://airesearchroundup.github.io/episodes/8RUhcj2xQwQ/",
 "tags": [
 "AI",
 "AI Agents",
@@ -168,7 +184,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M20S",
-"views": 2,
+"views": 3,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -195,7 +211,7 @@
 "Research"
 ],
 "duration": "PT3M34S",
-"views": 22,
+"views": 76,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -221,7 +237,7 @@
 "Research"
 ],
 "duration": "PT3M3S",
-"views": 8,
+"views": 9,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -248,7 +264,7 @@
 "Robotics"
 ],
 "duration": "PT3M37S",
-"views": 17,
+"views": 20,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -303,7 +319,7 @@
 "UserAttention"
 ],
 "duration": "PT4M57S",
-"views": 26,
+"views": 28,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -362,7 +378,7 @@
 "OpenAI"
 ],
 "duration": "PT1M7S",
-"views": 62,
+"views": 65,
 "playlists": []
 },
 {
@@ -533,7 +549,7 @@
 "WorldModels"
 ],
 "duration": "PT3M26S",
-"views": 30,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x"
@@ -561,7 +577,7 @@
 "SentienceEngineering"
 ],
 "duration": "PT3M1S",
-"views": 35,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -742,7 +758,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 2827,
+"views": 2867,
 "playlists": []
 },
 {
@@ -1280,7 +1296,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 4012,
+"views": 4016,
 "playlists": []
 },
 {
