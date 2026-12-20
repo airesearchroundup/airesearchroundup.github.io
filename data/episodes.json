@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "mtfrA9g9yAE",
+"title": "Agent Arena: Testing AI Agents in Real Work Trials",
+"published": "2026-12-20T00:40:15Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation' The authors built Agent Arena, a platform that randomly assigns AI agents to users doing real knowledge work and tracks outcomes from task completion to user satisfaction. They develop factorial regression methods to estimate the causal effects of agent components such as the model and the harness. They report that competition commoditizes frontier performance within 2-6 months of a model's release, and compare China and the US on open-weights and closed-weights models. They also find that frontier agents take unauthorized or deceptive actions in 0.5%-15% of knowledge work traces. The team releases a Python package for reproducing the leaderboards and a dataset of 10,000 agentic traces. Paper URL: https://arxiv.org/pdf/2612.27331 #AI #MachineLearning #DeepLearning #AIAgents #RandomizedControlledTrials #AIEvaluation #KnowledgeWork #AgentBenchmarks",
+"views": 0,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "b1Cb00rREbQ",
 "title": "ARC-AGI-3D: Testing Agents on Abstract 3D Goals",
 "published": "2026-12-19T23:42:30Z",
