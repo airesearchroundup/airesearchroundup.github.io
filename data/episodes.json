@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 79
+"count": 80
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -112,17 +112,26 @@
 "title": "Dec. 19, '26: Anthropic Shares Claude Conjectures, Funds $100M Biology Tests",
 "published": "2026-12-20T10:11:02Z",
 "description": "What the AI research community is buzzing about today (Dec 19, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - Google Launches Gemini Helium\n00:24 - Claude Conjectures\n00:44 - Anthropic Blocks Pretraining Research\n01:00 - Helium on Arena Leaderboards\n01:20 - Gemini Silicon Spotted\n01:37 - Gemini Lineup Clarified\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Gemini Helium, Replacing Hydrogen at Same Price\n• Discussion Thread: https://x.com/sundarpichai/status/2133963942745776573\n• Paper / Code: https://9to5google.com/2026/12/18/gemini-helium/\n• Also posted by: @9to5Google, @AI_Screening, @GoogleAI, @GoogleAIStudio\n\nStory 2: Anthropic Shares Claude Conjectures, Funds $100M Biology Tests\n• Discussion Thread: https://x.com/alex_prompter/status/2134238563831312568\n• Also posted by: @Dr_Singularity, @m_goes_distance\n\nStory 3: Anthropic Will Block LLM Pretraining Research in Next Opus\n• Discussion Thread: https://x.com/wallstengine/status/2134218821343047816\n• Also posted by: @eliebakouch\n\nStory 4: Helium Reshapes Cost-Speed Frontier on Arena Leaderboards\n• Discussion Thread: https://x.com/arena/status/2133970152219971841\n• Also posted by: @Intelligence_ai\n\nStory 5: Gemini Silicon Reportedly Spotted as Next Element Model\n• Discussion Thread: https://x.com/shivagitech_96/status/2134309688930091460\n\nStory 6: Google Clarifies Gemini Lineup, Drops the 4 From Helium\n• Discussion Thread: https://x.com/_philschmid/status/2134105894296444929\n\n🔎 HOW WE PICKED:\nWe fetched 65 posts from 57 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-20 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT2M3S",
 "views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": []
 },
 {
 "id": "I8fOGkj7X5I",
 "title": "COOK-E: Can Robots Collaborate in Kitchen Tasks?",
 "published": "2026-12-20T07:29:33Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks' The paper introduces COOK-E, a human-robot collaboration benchmark with five long-horizon kitchen tasks covering sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. The authors build an adaptive human partner that combines a vision-language model with a custom state engine for dynamic collaboration. Frontier generalist embodied agents and vision-language-action models are evaluated in simulation and the real world. On average, human-robot teams perform worse than humans working alone. The failures come from compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which obstruct shared workspaces and require human recovery. Paper URL: https://arxiv.org/abs/2612.27404 #AI #MachineLearning #DeepLearning #HumanRobotCollaboration #Robotics #EmbodiedAI #VisionLanguageAction #Benchmark\n\nResources:\n- GitHub: https://github.com/worv-ai/COOK-E",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks' The paper introduces COOK-E, a human-robot collaboration benchmark with five long-horizon kitchen tasks covering sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. The authors build an adaptive human partner that combines a vision-language model with a custom state engine for dynamic collaboration. Frontier generalist embodied agents and vision-language-action models are evaluated in simulation and the real world. On average, human-robot teams perform worse than humans working alone. The failures come from compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which obstruct shared workspaces and require human recovery. Paper URL: https://arxiv.org/abs/2612.27404 #AI #MachineLearning #DeepLearning #HumanRobotCollaboration #Robotics #EmbodiedAI #VisionLanguageAction #Benchmark\n\nResources:\n- GitHub: https://github.com/worv-ai/COOK-E\n\nEpisode page: https://airesearchroundup.github.io/episodes/I8fOGkj7X5I/",
 "tags": [
 "AI",
 "Benchmark",
@@ -168,7 +177,7 @@
 "Research"
 ],
 "duration": "PT3M2S",
-"views": 1,
+"views": 2,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -195,7 +204,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M20S",
-"views": 3,
+"views": 15,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -275,7 +284,7 @@
 "Robotics"
 ],
 "duration": "PT3M37S",
-"views": 20,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -303,7 +312,7 @@
 "libsignal"
 ],
 "duration": "PT2M55S",
-"views": 15,
+"views": 18,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -357,7 +366,7 @@
 "VectorSearch"
 ],
 "duration": "PT3M18S",
-"views": 36,
+"views": 37,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -389,7 +398,7 @@
 "OpenAI"
 ],
 "duration": "PT1M7S",
-"views": 65,
+"views": 72,
 "playlists": []
 },
 {
@@ -404,7 +413,7 @@
 "Google"
 ],
 "duration": "PT2M46S",
-"views": 1772,
+"views": 1783,
 "playlists": []
 },
 {
@@ -505,7 +514,7 @@
 "WorldModels"
 ],
 "duration": "PT2M43S",
-"views": 40,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -611,7 +620,7 @@
 "Tech News"
 ],
 "duration": "PT3M4S",
-"views": 580,
+"views": 604,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -769,7 +778,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 2867,
+"views": 2865,
 "playlists": []
 },
 {
@@ -872,7 +881,7 @@
 "World Models"
 ],
 "duration": "PT3M36S",
-"views": 55,
+"views": 57,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -984,7 +993,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M25S",
-"views": 41,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1002,7 +1011,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 667,
+"views": 670,
 "playlists": []
 },
 {
