@@ -31,7 +31,7 @@
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use",
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
-"count": 534
+"count": 535
 },
 {
 "id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2382
+"count": 2383
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,17 +112,33 @@
 "title": "FEAL: Can AI Agents Run Lab Experiments Safely?",
 "published": "2026-12-20T03:31:44Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'FEAL: The First Exam for Agentic Laboratories' FEAL is a benchmark that tests whether AI agents can operate laboratory instruments on their own, recognize failed measurements, select informative measurements within a fixed budget, detect compromised data, and stop or seek help when needed. It uses virtual experiments built from recorded measurements and instrument setups contributed by laboratories, covering 90 experiment families across 9 fields, and scientists who ran the experiments reviewed the tasks. Twelve models were tested, and the best model, GPT-6 Astra, passed every instance in only 15 of 90 tasks. Across all experiments, 50.1% of classified failures involved misreading measurements, mistaking artefacts for signal, or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. Paper URL: https://arxiv.org/abs/2612.25628 #AI #MachineLearning #DeepLearning #AgenticAI #LabAutomation #Benchmark #AIScientist #AISafety",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI",
+"AIAgents",
+"AISafety",
+"AgenticAI",
+"AutonomousLaboratories",
+"Benchmark",
+"DeepLearning",
+"FEAL",
+"LLMEvaluation",
+"LabAutomation",
+"MachineLearning",
+"Podcast",
+"Research",
+"ScientificDiscovery"
+],
+"duration": "PT3M20S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "ax67gyVfGmc",
 "title": "ESPA: Can Trillion-Parameter Models Run Locally?",
 "published": "2026-12-20T01:34:24Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices' The paper tackles the privacy cost of cloud-based personal assistants by running frontier-scale models locally on laptops and phones. Its key idea is to cut redundant data movement across the agent stack through three parts: LUMI, a hierarchical expert caching engine for bit-exact inference beyond device memory; Log-Structured Context, which reuses cache incrementally; and FusedSearch, which merges multi-round retrieval into one bounded call. The authors report running a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a 12 GB phone, supporting models 2.1x and 16x larger than prior local systems. They also report up to 15x faster decoding than oMLX and follow-up time-to-first-token dropping from 3 s to below 0.1 s, while enforcing user-authorized access to sensitive data. Paper URL: https://arxiv.org/abs/2612.29160 #AI #MachineLearning #DeepLearning #OnDeviceAI #MixtureOfExperts #LLMInference #PrivacyPreservingAI #PersonalAssistant\n\nResources:\n- GitHub: https://github.com/DAGroup-PKU/ESPA",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices' The paper tackles the privacy cost of cloud-based personal assistants by running frontier-scale models locally on laptops and phones. Its key idea is to cut redundant data movement across the agent stack through three parts: LUMI, a hierarchical expert caching engine for bit-exact inference beyond device memory; Log-Structured Context, which reuses cache incrementally; and FusedSearch, which merges multi-round retrieval into one bounded call. The authors report running a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a 12 GB phone, supporting models 2.1x and 16x larger than prior local systems. They also report up to 15x faster decoding than oMLX and follow-up time-to-first-token dropping from 3 s to below 0.1 s, while enforcing user-authorized access to sensitive data. Paper URL: https://arxiv.org/abs/2612.29160 #AI #MachineLearning #DeepLearning #OnDeviceAI #MixtureOfExperts #LLMInference #PrivacyPreservingAI #PersonalAssistant\n\nResources:\n- GitHub: https://github.com/DAGroup-PKU/ESPA\n\nEpisode page: https://airesearchroundup.github.io/episodes/ax67gyVfGmc/",
 "tags": [
 "AI",
 "DeepLearning",
@@ -140,7 +156,7 @@
 "Research"
 ],
 "duration": "PT3M34S",
-"views": 5,
+"views": 8,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -166,7 +182,7 @@
 "Research"
 ],
 "duration": "PT3M3S",
-"views": 1,
+"views": 3,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -193,7 +209,7 @@
 "Robotics"
 ],
 "duration": "PT3M37S",
-"views": 4,
+"views": 11,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -248,7 +264,7 @@
 "UserAttention"
 ],
 "duration": "PT4M57S",
-"views": 17,
+"views": 25,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -275,7 +291,7 @@
 "VectorSearch"
 ],
 "duration": "PT3M18S",
-"views": 35,
+"views": 36,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -292,7 +308,7 @@
 "OpenAI"
 ],
 "duration": "PT2M4S",
-"views": 9,
+"views": 10,
 "playlists": []
 },
 {
@@ -307,7 +323,7 @@
 "OpenAI"
 ],
 "duration": "PT1M7S",
-"views": 55,
+"views": 62,
 "playlists": []
 },
 {
@@ -478,7 +494,7 @@
 "WorldModels"
 ],
 "duration": "PT3M26S",
-"views": 29,
+"views": 30,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x"
@@ -506,7 +522,7 @@
 "SentienceEngineering"
 ],
 "duration": "PT3M1S",
-"views": 34,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -611,7 +627,7 @@
 "Supervised Fine-Tuning"
 ],
 "duration": "PT3M29S",
-"views": 69,
+"views": 71,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -687,7 +703,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 2740,
+"views": 2816,
 "playlists": []
 },
 {
@@ -935,7 +951,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 346,
+"views": 349,
 "playlists": []
 },
 {
@@ -1094,7 +1110,7 @@
 "Research"
 ],
 "duration": "PT3M35S",
-"views": 58,
+"views": 59,
 "playlists": [
 "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
@@ -1225,7 +1241,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 4011,
+"views": 4012,
 "playlists": []
 },
 {
