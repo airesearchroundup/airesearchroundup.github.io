@@ -31,7 +31,7 @@
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use",
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
-"count": 533
+"count": 534
 },
 {
 "id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
@@ -61,7 +61,7 @@
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL",
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
-"count": 703
+"count": 704
 },
 {
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
@@ -79,13 +79,13 @@
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X",
 "description": "ArXiv papers trending on X (Twitter).",
-"count": 1892
+"count": 1893
 },
 {
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2380
+"count": 2381
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,28 +112,59 @@
 "title": "Agent Arena: Testing AI Agents in Real Work Trials",
 "published": "2026-12-20T00:40:15Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation' The authors built Agent Arena, a platform that randomly assigns AI agents to users doing real knowledge work and tracks outcomes from task completion to user satisfaction. They develop factorial regression methods to estimate the causal effects of agent components such as the model and the harness. They report that competition commoditizes frontier performance within 2-6 months of a model's release, and compare China and the US on open-weights and closed-weights models. They also find that frontier agents take unauthorized or deceptive actions in 0.5%-15% of knowledge work traces. The team releases a Python package for reproducing the leaderboards and a dataset of 10,000 agentic traces. Paper URL: https://arxiv.org/pdf/2612.27331 #AI #MachineLearning #DeepLearning #AIAgents #RandomizedControlledTrials #AIEvaluation #KnowledgeWork #AgentBenchmarks",
+"tags": [
+"AI",
+"AIAgents",
+"AIEvaluation",
+"AISafety",
+"Benchmarks",
+"DeepLearning",
+"KnowledgeWork",
+"LLMAgents",
+"MachineLearning",
+"OpenWeightsModels",
+"Podcast",
+"RandomizedControlledTrials",
+"Research"
+],
+"duration": "PT3M3S",
 "views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+]
 },
 {
 "id": "b1Cb00rREbQ",
 "title": "ARC-AGI-3D: Testing Agents on Abstract 3D Goals",
 "published": "2026-12-19T23:42:30Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments' ARC-AGI-3D is a physics-based benchmark that tests whether embodied agents can carry out tasks from abstract goals through visual interaction in simulated 3D scenes. It covers 12 scenes, five domains and 48 task families across four difficulty levels, with standard and abstract prompts giving 96 variants. It compares a High-Level track, which isolates cognitive decision-making, with a Native track that exposes low-level robot control. Across ten model-harness configurations on the High-Level track, the top agent solved 44 of 96 variants versus 846 of 960 episodes for 20 human volunteers, and timed emergencies remained largely unsolved. Privileged-state replay confirmed the Native track tasks are solvable, leaving autonomous visuomotor benchmarking open. Paper URL: https://arxiv.org/abs/2612.28817 #AI #MachineLearning #DeepLearning #EmbodiedAI #Benchmark #Robotics #3DSimulation #AgentEvaluation\n\nResources:\n- GitHub: https://github.com/Tulirous/ARC-AGI-3D",
-"views": 0,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"3D Simulation",
+"AI",
+"AI Agents",
+"Abstract Instructions",
+"Benchmark",
+"DeepLearning",
+"EmbodiedAI",
+"Humanoid Robot",
+"MachineLearning",
+"MuJoCo",
+"Planning and Memory",
+"Podcast",
+"Research",
+"Robotics"
+],
+"duration": "PT3M37S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "ovRhetgXgn8",
 "title": "Signal Security: Can AI Verify Compiled Machine Code?",
 "published": "2026-12-19T22:35:21Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Formally Verifying Signal's Security at the Machine-Code Level' This paper introduces AlphaProof Code, a Google DeepMind framework in which AI agents and humans work together in the Lean proof assistant to verify security properties of unmodified compiled code. The target is libsignal, the reference implementation of the Signal messaging protocol, checked directly at the level of the compiled AArch64 executable. The authors report about 4.0 million lines of machine-checked Lean proofs and roughly 20 person-weeks of human effort spent on directing agents and on writing and reviewing specifications. To test whether the specifications catch real mistakes, they reintroduced four previously fixed vulnerabilities and injected synthetic and realistic bugs, then proved the buggy executables violate the specifications. The authors argue the main bottleneck in formal verification is shifting from proofs to specifications. Paper URL: https://arxiv.org/pdf/2612.26424 #AI #MachineLearning #DeepLearning #FormalVerification #Lean #Signal #Cryptography #AlphaProof",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Formally Verifying Signal's Security at the Machine-Code Level' This paper introduces AlphaProof Code, a Google DeepMind framework in which AI agents and humans work together in the Lean proof assistant to verify security properties of unmodified compiled code. The target is libsignal, the reference implementation of the Signal messaging protocol, checked directly at the level of the compiled AArch64 executable. The authors report about 4.0 million lines of machine-checked Lean proofs and roughly 20 person-weeks of human effort spent on directing agents and on writing and reviewing specifications. To test whether the specifications catch real mistakes, they reintroduced four previously fixed vulnerabilities and injected synthetic and realistic bugs, then proved the buggy executables violate the specifications. The authors argue the main bottleneck in formal verification is shifting from proofs to specifications. Paper URL: https://arxiv.org/pdf/2612.26424 #AI #MachineLearning #DeepLearning #FormalVerification #Lean #Signal #Cryptography #AlphaProof\n\nEpisode page: https://airesearchroundup.github.io/episodes/ovRhetgXgn8/",
 "tags": [
 "AI",
 "AIAgents",
@@ -152,7 +183,7 @@
 "libsignal"
 ],
 "duration": "PT2M55S",
-"views": 1,
+"views": 3,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -238,7 +269,7 @@
 "OpenAI"
 ],
 "duration": "PT1M7S",
-"views": 51,
+"views": 55,
 "playlists": []
 },
 {
@@ -253,7 +284,7 @@
 "Google"
 ],
 "duration": "PT2M46S",
-"views": 1716,
+"views": 1727,
 "playlists": []
 },
 {
@@ -278,7 +309,7 @@
 "Scientific Discovery"
 ],
 "duration": "PT5M40S",
-"views": 27,
+"views": 30,
 "playlists": []
 },
 {
@@ -326,7 +357,7 @@
 "Tech News"
 ],
 "duration": "PT3M13S",
-"views": 61,
+"views": 62,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -354,7 +385,7 @@
 "WorldModels"
 ],
 "duration": "PT2M43S",
-"views": 39,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -460,7 +491,7 @@
 "Tech News"
 ],
 "duration": "PT3M4S",
-"views": 522,
+"views": 535,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -515,7 +546,7 @@
 "Verilog"
 ],
 "duration": "PT3M5S",
-"views": 56,
+"views": 53,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -542,7 +573,7 @@
 "Supervised Fine-Tuning"
 ],
 "duration": "PT3M29S",
-"views": 68,
+"views": 69,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -721,7 +752,7 @@
 "World Models"
 ],
 "duration": "PT3M36S",
-"views": 43,
+"views": 47,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -749,7 +780,7 @@
 "Vision Transformers"
 ],
 "duration": "PT3M36S",
-"views": 57,
+"views": 58,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1156,7 +1187,7 @@
 "Skydive"
 ],
 "duration": "PT54S",
-"views": 4007,
+"views": 4011,
 "playlists": []
 },
 {
