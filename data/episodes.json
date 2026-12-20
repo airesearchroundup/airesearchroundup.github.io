@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "ax67gyVfGmc",
+"title": "ESPA: Can Trillion-Parameter Models Run Locally?",
+"published": "2026-12-20T01:34:24Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices' The paper tackles the privacy cost of cloud-based personal assistants by running frontier-scale models locally on laptops and phones. Its key idea is to cut redundant data movement across the agent stack through three parts: LUMI, a hierarchical expert caching engine for bit-exact inference beyond device memory; Log-Structured Context, which reuses cache incrementally; and FusedSearch, which merges multi-round retrieval into one bounded call. The authors report running a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a 12 GB phone, supporting models 2.1x and 16x larger than prior local systems. They also report up to 15x faster decoding than oMLX and follow-up time-to-first-token dropping from 3 s to below 0.1 s, while enforcing user-authorized access to sensitive data. Paper URL: https://arxiv.org/abs/2612.29160 #AI #MachineLearning #DeepLearning #OnDeviceAI #MixtureOfExperts #LLMInference #PrivacyPreservingAI #PersonalAssistant\n\nResources:\n- GitHub: https://github.com/DAGroup-PKU/ESPA",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "mtfrA9g9yAE",
 "title": "Agent Arena: Testing AI Agents in Real Work Trials",
 "published": "2026-12-20T00:40:15Z",
