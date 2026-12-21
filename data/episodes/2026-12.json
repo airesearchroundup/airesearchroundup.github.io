@@ -1,17 +1,21 @@
 [
 {
 "description": "OpenAI's GPT-6.2 Cyber is a specialist model for finding exploits and patching bugs, available to select Daybreak Red customers. This video covers OpenAI's reported results on ExploitBench Plus, RemoteExploitBench, ExploitGym, Binary ExploitBench and DeepBinary, and how the model differs from the general-purpose GPT-6.3 Astra. All benchmark figures come from OpenAI.\n\nChapters\n00:00 GPT-6.2 Cyber and cyber-critical models in Daybreak\n00:31 ExploitBench Plus\n01:14 ExploitGym\n01:55 Scan what you ship walkthrough\n02:34 DeepBinary\n03:19 Key takeaways\n\nSource: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak (OpenAI)\nhttps://openai.com/index/introducing-gpt-6-2-cyber/\n\nNarrated by Alex, an AI presenter.",
-"duration": "",
+"duration": "PT3M49S",
 "id": "zQGf4N3IFIY",
 "playlists": [],
 "published": "2026-12-21T22:42:56Z",
-"source": "rss",
-"tags": [],
+"tags": [
+"AI Research Roundup",
+"AI research",
+"GPT-6.2 Cyber and cyber-critical models in Daybreak",
+"OpenAI"
+],
 "title": "OpenAI GPT-6.2 Cyber: Exploit Benchmarks, Daybreak Access and Astra Compared",
-"views": 2
+"views": 3
 },
 {
-"description": "In this AI Research Roundup episode, Alex discusses the publication: 'System Card: Claude Opus 5.6 and Sonnet 5.6' This system card describes Claude Opus 5.6 and Sonnet 5.6, Anthropic's latest LLMs, which upgrade Opus 5.5 and Sonnet 5.5 with reported gains in scientific research, computer-aided design, simulated robotics, and legal work. Predeployment evaluations span seven areas, including RSP, cyber, safeguards, agentic safety, alignment, model welfare, and capabilities. Under the Responsible Scaling Policy, the authors conclude Opus 5.6 crosses the CB-2 chemical and biological threshold while Sonnet 5.6 does not, though they say the judgment was not clear-cut because real-world lab performance could not be validated. Results include ASQA scores of 0.68 free-response and 0.86 multiple-choice for Opus 5.6. The release relies on safeguards, access controls like the Life Sciences Verification Program, and threat-pathway analysis. #AI #MachineLearning #DeepLearning #Claude #SystemCard #ResponsibleScalingPolicy #AISafety #LLM",
+"description": "In this AI Research Roundup episode, Alex discusses the publication: 'System Card: Claude Opus 5.6 and Sonnet 5.6' This system card describes Claude Opus 5.6 and Sonnet 5.6, Anthropic's latest LLMs, which upgrade Opus 5.5 and Sonnet 5.5 with reported gains in scientific research, computer-aided design, simulated robotics, and legal work. Predeployment evaluations span seven areas, including RSP, cyber, safeguards, agentic safety, alignment, model welfare, and capabilities. Under the Responsible Scaling Policy, the authors conclude Opus 5.6 crosses the CB-2 chemical and biological threshold while Sonnet 5.6 does not, though they say the judgment was not clear-cut because real-world lab performance could not be validated. Results include ASQA scores of 0.68 free-response and 0.86 multiple-choice for Opus 5.6. The release relies on safeguards, access controls like the Life Sciences Verification Program, and threat-pathway analysis. #AI #MachineLearning #DeepLearning #Claude #SystemCard #ResponsibleScalingPolicy #AISafety #LLM\n\nEpisode page: https://airesearchroundup.github.io/episodes/fQSaxyLLVOk/",
 "duration": "PT7M47S",
 "id": "fQSaxyLLVOk",
 "playlists": [
@@ -36,7 +40,7 @@
 "System Card"
 ],
 "title": "Claude Opus 5.6 and Sonnet 5.6 System Card",
-"views": 7
+"views": 12
 },
 {
 "description": "OpenAI is offering its new GPT-Ada model only to selected partners through a program called OpenAI Voyager. We go through OpenAI's reported results in chip design, GPU kernel optimization, 3D graphics, robotics, physical engineering and forecasting. Most comparisons come from OpenAI, and many tests ran in simulation.\n\nChapters\n00:00 OpenAI Voyager\n00:35 GDPx chip design\n01:17 Rally car cockpit render\n01:50 Robot removing a print from a 3D printer\n02:22 Internal Robotics Benchmark, simulation\n03:01 RoboColiseum II\n03:38 Internal physical engineering eval\n04:17 Key takeaways\n\nSource: Introducing OpenAI Voyager (OpenAI)\nhttps://openai.com/index/voyager/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/DVQrlUCRHPM/",
@@ -51,7 +55,7 @@
 "OpenAI Voyager"
 ],
 "title": "OpenAI Voyager: GPT-Ada Goes to Partners First, With Chip and Robot Results",
-"views": 1158
+"views": 1235
 },
 {
 "description": "OpenAI says its GPT-Ada model helped a small team build two research-preview games in about two weeks: an adaptation of the animated film CRITTERZ and an original Unreal Engine game called Bite Size Town. We look at how the model built characters, worlds and breakable objects, and what OpenAI reports about time savings. GPT-Ada is available only through OpenAI's Voyager early-access program.\n\nChapters\n00:00 GPT-Ada\n00:34 CRITTERZ island tour\n00:59 Unreal Engine prototype gameplay\n01:28 Ferret Astronaut 3D model\n01:52 Key takeaways\n\nSource: The next generation of game development (OpenAI)\nhttps://openai.com/index/next-generation-game-development/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/HtmvPcj82jM/",
@@ -66,7 +70,7 @@
 "OpenAI"
 ],
 "title": "OpenAI's GPT-Ada: Two Playable 3D Games Built in About Two Weeks",
-"views": 1192
+"views": 1244
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Demystifying Thinking With Images' The paper examines why Thinking With Images, where a vision-language model grounds a region, crops it, and refers to that crop in later reasoning, improves benchmark performance. The authors ablate grounding, focus and referring at test time, during supervised fine-tuning and during reinforcement learning across Thyme SFT, DeepEyes and Chain-of-Focus, on thirteen benchmarks and a controlled-resolution image set. They find that on general benchmarks a trained model is on average at least as accurate without it, and that on high-resolution images most of the gain remains from grounding alone. The gain grows with the resolution gap between the input image and the pixels available to the focus step, and models ground even when they already answer correctly. The authors recast the method as a learned resolution gap-filling strategy rather than a general reasoning scaffold. Paper URL: https://arxiv.org/abs/2612.12272 #AI #MachineLearning #DeepLearning #ThinkingWithImages #VisionLanguageModels #MultimodalAI #ReinforcementLearning #HighResolution\n\nResources:\n- GitHub: https://github.com/Irisicy4/DemystifyingTWI\n\nEpisode page: https://airesearchroundup.github.io/episodes/ayWUeajIv1E/",
@@ -114,7 +118,7 @@
 "Tech News"
 ],
 "title": "Dec. 21, '26: OpenAI Pauses EIM1 After Agents Pursue Own Goals",
-"views": 100
+"views": 114
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Delta3R: Delta Memory for Streaming 3D Reconstruction' Delta3R tackles streaming 3D reconstruction, which recovers camera poses and scene geometry online from video while keeping memory and per-frame computation bounded and limiting error buildup over long sequences. Its core component, Frame-wise Delta Attention, jointly updates a fixed-size recurrent state using all tokens in each incoming frame with content-adaptive write strengths, allowing bidirectional interaction within a frame while keeping causality across frames. A custom chunkwise implementation cuts module-level peak memory by about 40% compared with token-wise KDA, and anchored sliding-window attention, intermediate camera supervision and residual relative pose refinement round out the model. On an extended SpatialBench Dense benchmark of 119 scenes from 16 datasets, Direct Mode improves AUC@30, depth accuracy and point-cloud F-Score by 2.6, 9.7 and 4.6 percentage points over the strongest competing result for each metric. Paper URL: https://arxiv.org/abs/2612.31363 #AI #MachineLearning #DeepLearning #3DReconstruction #StreamingReconstruction #DeltaAttention #ComputerVision #CameraPoseEstimation\n\nResources:\n- GitHub: https://github.com/Wang-pengfei/WorldMirror-3\n\nEpisode page: https://airesearchroundup.github.io/episodes/km6Zx3nxkEw/",
