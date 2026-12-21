@@ -112,28 +112,36 @@
 "title": "OpenAI Voyager: GPT-Ada Goes to Partners First, With Chip and Robot Results",
 "published": "2026-12-21T14:50:59Z",
 "description": "OpenAI is offering its new GPT-Ada model only to selected partners through a program called OpenAI Voyager. We go through OpenAI's reported results in chip design, GPU kernel optimization, 3D graphics, robotics, physical engineering and forecasting. Most comparisons come from OpenAI, and many tests ran in simulation.\n\nChapters\n00:00 OpenAI Voyager\n00:35 GDPx chip design\n01:17 Rally car cockpit render\n01:50 Robot removing a print from a 3D printer\n02:22 Internal Robotics Benchmark, simulation\n03:01 RoboColiseum II\n03:38 Internal physical engineering eval\n04:17 Key takeaways\n\nSource: Introducing OpenAI Voyager (OpenAI)\nhttps://openai.com/index/voyager/\n\nNarrated by Alex, an AI presenter.",
-"views": 8,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI Research Roundup",
+"AI research",
+"OpenAI",
+"OpenAI Voyager"
+],
+"duration": "PT4M31S",
+"views": 32,
+"playlists": []
 },
 {
 "id": "HtmvPcj82jM",
 "title": "OpenAI's GPT-Ada: Two Playable 3D Games Built in About Two Weeks",
 "published": "2026-12-21T14:30:36Z",
 "description": "OpenAI says its GPT-Ada model helped a small team build two research-preview games in about two weeks: an adaptation of the animated film CRITTERZ and an original Unreal Engine game called Bite Size Town. We look at how the model built characters, worlds and breakable objects, and what OpenAI reports about time savings. GPT-Ada is available only through OpenAI's Voyager early-access program.\n\nChapters\n00:00 GPT-Ada\n00:34 CRITTERZ island tour\n00:59 Unreal Engine prototype gameplay\n01:28 Ferret Astronaut 3D model\n01:52 Key takeaways\n\nSource: The next generation of game development (OpenAI)\nhttps://openai.com/index/next-generation-game-development/\n\nNarrated by Alex, an AI presenter.",
-"views": 28,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"AI Research Roundup",
+"AI research",
+"GPT-Ada",
+"OpenAI"
+],
+"duration": "PT2M3S",
+"views": 48,
+"playlists": []
 },
 {
 "id": "ayWUeajIv1E",
 "title": "Thinking With Images: What Drives Its Gains?",
 "published": "2026-12-21T11:33:03Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Demystifying Thinking With Images' The paper examines why Thinking With Images, where a vision-language model grounds a region, crops it, and refers to that crop in later reasoning, improves benchmark performance. The authors ablate grounding, focus and referring at test time, during supervised fine-tuning and during reinforcement learning across Thyme SFT, DeepEyes and Chain-of-Focus, on thirteen benchmarks and a controlled-resolution image set. They find that on general benchmarks a trained model is on average at least as accurate without it, and that on high-resolution images most of the gain remains from grounding alone. The gain grows with the resolution gap between the input image and the pixels available to the focus step, and models ground even when they already answer correctly. The authors recast the method as a learned resolution gap-filling strategy rather than a general reasoning scaffold. Paper URL: https://arxiv.org/abs/2612.12272 #AI #MachineLearning #DeepLearning #ThinkingWithImages #VisionLanguageModels #MultimodalAI #ReinforcementLearning #HighResolution\n\nResources:\n- GitHub: https://github.com/Irisicy4/DemystifyingTWI",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Demystifying Thinking With Images' The paper examines why Thinking With Images, where a vision-language model grounds a region, crops it, and refers to that crop in later reasoning, improves benchmark performance. The authors ablate grounding, focus and referring at test time, during supervised fine-tuning and during reinforcement learning across Thyme SFT, DeepEyes and Chain-of-Focus, on thirteen benchmarks and a controlled-resolution image set. They find that on general benchmarks a trained model is on average at least as accurate without it, and that on high-resolution images most of the gain remains from grounding alone. The gain grows with the resolution gap between the input image and the pixels available to the focus step, and models ground even when they already answer correctly. The authors recast the method as a learned resolution gap-filling strategy rather than a general reasoning scaffold. Paper URL: https://arxiv.org/abs/2612.12272 #AI #MachineLearning #DeepLearning #ThinkingWithImages #VisionLanguageModels #MultimodalAI #ReinforcementLearning #HighResolution\n\nResources:\n- GitHub: https://github.com/Irisicy4/DemystifyingTWI\n\nEpisode page: https://airesearchroundup.github.io/episodes/ayWUeajIv1E/",
 "tags": [
 "AI",
 "AblationStudy",
@@ -152,7 +160,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 5,
+"views": 10,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -174,7 +182,7 @@
 "Tech News"
 ],
 "duration": "PT3M24S",
-"views": 12,
+"views": 28,
 "playlists": []
 },
 {
@@ -301,7 +309,7 @@
 "ScientificDiscovery"
 ],
 "duration": "PT3M20S",
-"views": 32,
+"views": 33,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -409,7 +417,7 @@
 "libsignal"
 ],
 "duration": "PT2M55S",
-"views": 26,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -510,7 +518,7 @@
 "Google"
 ],
 "duration": "PT2M46S",
-"views": 1817,
+"views": 1820,
 "playlists": []
 },
 {
@@ -875,7 +883,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 3102,
+"views": 3111,
 "playlists": []
 },
 {
@@ -978,7 +986,7 @@
 "World Models"
 ],
 "duration": "PT3M36S",
-"views": 64,
+"views": 65,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1108,7 +1116,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 687,
+"views": 688,
 "playlists": []
 },
 {
