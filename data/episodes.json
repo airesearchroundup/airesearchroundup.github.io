@@ -108,6 +108,17 @@
 ],
 "episodes": [
 {
+"id": "km6Zx3nxkEw",
+"title": "Delta3R: Up to 9.7-Point Depth Accuracy Gain",
+"published": "2026-12-21T09:31:41Z",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Delta3R: Delta Memory for Streaming 3D Reconstruction' Delta3R tackles streaming 3D reconstruction, which recovers camera poses and scene geometry online from video while keeping memory and per-frame computation bounded and limiting error buildup over long sequences. Its core component, Frame-wise Delta Attention, jointly updates a fixed-size recurrent state using all tokens in each incoming frame with content-adaptive write strengths, allowing bidirectional interaction within a frame while keeping causality across frames. A custom chunkwise implementation cuts module-level peak memory by about 40% compared with token-wise KDA, and anchored sliding-window attention, intermediate camera supervision and residual relative pose refinement round out the model. On an extended SpatialBench Dense benchmark of 119 scenes from 16 datasets, Direct Mode improves AUC@30, depth accuracy and point-cloud F-Score by 2.6, 9.7 and 4.6 percentage points over the strongest competing result for each metric. Paper URL: https://arxiv.org/abs/2612.31363 #AI #MachineLearning #DeepLearning #3DReconstruction #StreamingReconstruction #DeltaAttention #ComputerVision #CameraPoseEstimation\n\nResources:\n- GitHub: https://github.com/Wang-pengfei/WorldMirror-3",
+"views": 1,
+"tags": [],
+"duration": "",
+"playlists": [],
+"source": "rss"
+},
+{
 "id": "cOCLEIu9_Tc",
 "title": "Dec. 19, '26: Anthropic Shares Claude Conjectures, Funds $100M Biology Tests",
 "published": "2026-12-20T10:11:02Z",
