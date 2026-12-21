@@ -111,7 +111,7 @@
 "id": "DVQrlUCRHPM",
 "title": "OpenAI Voyager: GPT-Ada Goes to Partners First, With Chip and Robot Results",
 "published": "2026-12-21T14:50:59Z",
-"description": "OpenAI is offering its new GPT-Ada model only to selected partners through a program called OpenAI Voyager. We go through OpenAI's reported results in chip design, GPU kernel optimization, 3D graphics, robotics, physical engineering and forecasting. Most comparisons come from OpenAI, and many tests ran in simulation.\n\nChapters\n00:00 OpenAI Voyager\n00:35 GDPx chip design\n01:17 Rally car cockpit render\n01:50 Robot removing a print from a 3D printer\n02:22 Internal Robotics Benchmark, simulation\n03:01 RoboColiseum II\n03:38 Internal physical engineering eval\n04:17 Key takeaways\n\nSource: Introducing OpenAI Voyager (OpenAI)\nhttps://openai.com/index/voyager/\n\nNarrated by Alex, an AI presenter.",
+"description": "OpenAI is offering its new GPT-Ada model only to selected partners through a program called OpenAI Voyager. We go through OpenAI's reported results in chip design, GPU kernel optimization, 3D graphics, robotics, physical engineering and forecasting. Most comparisons come from OpenAI, and many tests ran in simulation.\n\nChapters\n00:00 OpenAI Voyager\n00:35 GDPx chip design\n01:17 Rally car cockpit render\n01:50 Robot removing a print from a 3D printer\n02:22 Internal Robotics Benchmark, simulation\n03:01 RoboColiseum II\n03:38 Internal physical engineering eval\n04:17 Key takeaways\n\nSource: Introducing OpenAI Voyager (OpenAI)\nhttps://openai.com/index/voyager/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/DVQrlUCRHPM/",
 "tags": [
 "AI Research Roundup",
 "AI research",
@@ -119,14 +119,14 @@
 "OpenAI Voyager"
 ],
 "duration": "PT4M31S",
-"views": 32,
+"views": 255,
 "playlists": []
 },
 {
 "id": "HtmvPcj82jM",
 "title": "OpenAI's GPT-Ada: Two Playable 3D Games Built in About Two Weeks",
 "published": "2026-12-21T14:30:36Z",
-"description": "OpenAI says its GPT-Ada model helped a small team build two research-preview games in about two weeks: an adaptation of the animated film CRITTERZ and an original Unreal Engine game called Bite Size Town. We look at how the model built characters, worlds and breakable objects, and what OpenAI reports about time savings. GPT-Ada is available only through OpenAI's Voyager early-access program.\n\nChapters\n00:00 GPT-Ada\n00:34 CRITTERZ island tour\n00:59 Unreal Engine prototype gameplay\n01:28 Ferret Astronaut 3D model\n01:52 Key takeaways\n\nSource: The next generation of game development (OpenAI)\nhttps://openai.com/index/next-generation-game-development/\n\nNarrated by Alex, an AI presenter.",
+"description": "OpenAI says its GPT-Ada model helped a small team build two research-preview games in about two weeks: an adaptation of the animated film CRITTERZ and an original Unreal Engine game called Bite Size Town. We look at how the model built characters, worlds and breakable objects, and what OpenAI reports about time savings. GPT-Ada is available only through OpenAI's Voyager early-access program.\n\nChapters\n00:00 GPT-Ada\n00:34 CRITTERZ island tour\n00:59 Unreal Engine prototype gameplay\n01:28 Ferret Astronaut 3D model\n01:52 Key takeaways\n\nSource: The next generation of game development (OpenAI)\nhttps://openai.com/index/next-generation-game-development/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/HtmvPcj82jM/",
 "tags": [
 "AI Research Roundup",
 "AI research",
@@ -134,7 +134,7 @@
 "OpenAI"
 ],
 "duration": "PT2M3S",
-"views": 48,
+"views": 288,
 "playlists": []
 },
 {
@@ -160,7 +160,7 @@
 "VisionLanguageModels"
 ],
 "duration": "PT3M41S",
-"views": 10,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -182,7 +182,7 @@
 "Tech News"
 ],
 "duration": "PT3M24S",
-"views": 28,
+"views": 68,
 "playlists": []
 },
 {
@@ -207,7 +207,7 @@
 "Streaming 3D Reconstruction"
 ],
 "duration": "PT3M5S",
-"views": 7,
+"views": 15,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -254,7 +254,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M37S",
-"views": 27,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -282,7 +282,7 @@
 "Research"
 ],
 "duration": "PT3M2S",
-"views": 32,
+"views": 31,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -336,7 +336,7 @@
 "Research"
 ],
 "duration": "PT3M34S",
-"views": 162,
+"views": 161,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -389,7 +389,7 @@
 "Robotics"
 ],
 "duration": "PT3M37S",
-"views": 59,
+"views": 60,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -417,7 +417,7 @@
 "libsignal"
 ],
 "duration": "PT2M55S",
-"views": 27,
+"views": 26,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -471,7 +471,7 @@
 "VectorSearch"
 ],
 "duration": "PT3M18S",
-"views": 40,
+"views": 41,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -488,7 +488,7 @@
 "OpenAI"
 ],
 "duration": "PT2M4S",
-"views": 24,
+"views": 25,
 "playlists": []
 },
 {
@@ -503,7 +503,7 @@
 "OpenAI"
 ],
 "duration": "PT1M7S",
-"views": 127,
+"views": 135,
 "playlists": []
 },
 {
@@ -518,7 +518,7 @@
 "Google"
 ],
 "duration": "PT2M46S",
-"views": 1820,
+"views": 1823,
 "playlists": []
 },
 {
@@ -543,7 +543,7 @@
 "Scientific Discovery"
 ],
 "duration": "PT5M40S",
-"views": 47,
+"views": 51,
 "playlists": []
 },
 {
@@ -780,7 +780,7 @@
 "Verilog"
 ],
 "duration": "PT3M5S",
-"views": 56,
+"views": 57,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -807,7 +807,7 @@
 "Supervised Fine-Tuning"
 ],
 "duration": "PT3M29S",
-"views": 73,
+"views": 74,
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
@@ -883,7 +883,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 3111,
+"views": 3119,
 "playlists": []
 },
 {
@@ -1116,7 +1116,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 688,
+"views": 690,
 "playlists": []
 },
 {
