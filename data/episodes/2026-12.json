@@ -1,5 +1,16 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents' The paper introduces Recursive Task Evolution (RTE), which uses a model's own attempts on existing terminal tasks to decide what new training tasks to build. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting starts a new task from an intermediate state the model reached. An Environment Builder implements each change and a separate Verifier Author writes tests from the public instructions and the resulting environment. After two rounds of evolution, 5.8k reviewed trajectories were used for supervised fine-tuning, and on Terminal-Bench 2.1 Qwen3.5-27B's pass@1 rose from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%. Paper URL: https://arxiv.org/abs/2612.10994 #AI #MachineLearning #DeepLearning #TerminalAgents #TaskSynthesis #Curriculum #SupervisedFineTuning #AgentTraining\n\nResources:\n- GitHub: https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
+"duration": "",
+"id": "Zaho8AS1ZRo",
+"playlists": [],
+"published": "2026-12-21T23:35:07Z",
+"source": "rss",
+"tags": [],
+"title": "Recursive Task Evolution: Can Learners Guide Task Design?",
+"views": 0
+},
+{
 "description": "OpenAI's GPT-6.2 Cyber is a specialist model for finding exploits and patching bugs, available to select Daybreak Red customers. This video covers OpenAI's reported results on ExploitBench Plus, RemoteExploitBench, ExploitGym, Binary ExploitBench and DeepBinary, and how the model differs from the general-purpose GPT-6.3 Astra. All benchmark figures come from OpenAI.\n\nChapters\n00:00 GPT-6.2 Cyber and cyber-critical models in Daybreak\n00:31 ExploitBench Plus\n01:14 ExploitGym\n01:55 Scan what you ship walkthrough\n02:34 DeepBinary\n03:19 Key takeaways\n\nSource: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak (OpenAI)\nhttps://openai.com/index/introducing-gpt-6-2-cyber/\n\nNarrated by Alex, an AI presenter.",
 "duration": "PT3M49S",
 "id": "zQGf4N3IFIY",
