@@ -1,5 +1,16 @@
 [
 {
+"description": "OpenAI's GPT-6.2 Cyber is a specialist model for finding exploits and patching bugs, available to select Daybreak Red customers. This video covers OpenAI's reported results on ExploitBench Plus, RemoteExploitBench, ExploitGym, Binary ExploitBench and DeepBinary, and how the model differs from the general-purpose GPT-6.3 Astra. All benchmark figures come from OpenAI.\n\nChapters\n00:00 GPT-6.2 Cyber and cyber-critical models in Daybreak\n00:31 ExploitBench Plus\n01:14 ExploitGym\n01:55 Scan what you ship walkthrough\n02:34 DeepBinary\n03:19 Key takeaways\n\nSource: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak (OpenAI)\nhttps://openai.com/index/introducing-gpt-6-2-cyber/\n\nNarrated by Alex, an AI presenter.",
+"duration": "",
+"id": "zQGf4N3IFIY",
+"playlists": [],
+"published": "2026-12-21T22:42:56Z",
+"source": "rss",
+"tags": [],
+"title": "OpenAI GPT-6.2 Cyber: Exploit Benchmarks, Daybreak Access and Astra Compared",
+"views": 2
+},
+{
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'System Card: Claude Opus 5.6 and Sonnet 5.6' This system card describes Claude Opus 5.6 and Sonnet 5.6, Anthropic's latest LLMs, which upgrade Opus 5.5 and Sonnet 5.5 with reported gains in scientific research, computer-aided design, simulated robotics, and legal work. Predeployment evaluations span seven areas, including RSP, cyber, safeguards, agentic safety, alignment, model welfare, and capabilities. Under the Responsible Scaling Policy, the authors conclude Opus 5.6 crosses the CB-2 chemical and biological threshold while Sonnet 5.6 does not, though they say the judgment was not clear-cut because real-world lab performance could not be validated. Results include ASQA scores of 0.68 free-response and 0.86 multiple-choice for Opus 5.6. The release relies on safeguards, access controls like the Life Sciences Verification Program, and threat-pathway analysis. #AI #MachineLearning #DeepLearning #Claude #SystemCard #ResponsibleScalingPolicy #AISafety #LLM",
 "duration": "PT7M47S",
 "id": "fQSaxyLLVOk",
