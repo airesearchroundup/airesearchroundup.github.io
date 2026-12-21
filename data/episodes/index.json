@@ -1,0 +1,109 @@
+{
+"channel_id": "UCgan40EwxkwM9ot1pV8lTFA",
+"channel_title": "AI Research Roundup",
+"custom_url": "@airesearchroundup",
+"playlists": [
+{
+"count": 81,
+"description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
+"id": "PLHnqMyh87C9Y",
+"title": "The AI Pulse on X"
+},
+{
+"count": 61,
+"description": "Auto-curated \"Healthcare, Bio & Medical\" playlist.",
+"id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
+"title": "Healthcare, Bio & Medical"
+},
+{
+"count": 440,
+"description": "Auto-curated \"Robotics & World Models\" playlist.",
+"id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
+"title": "Robotics & World Models"
+},
+{
+"count": 200,
+"description": "Auto-curated \"Safety, Privacy & Alignment\" playlist.",
+"id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
+"title": "Safety, Privacy & Alignment"
+},
+{
+"count": 535,
+"description": "Auto-curated \"Agents & Computer-Use\" playlist.",
+"id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
+"title": "Agents & Computer-Use"
+},
+{
+"count": 36,
+"description": "Auto-curated \"Finance, Markets & Quant\" playlist.",
+"id": "PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9",
+"title": "Finance, Markets & Quant"
+},
+{
+"count": 48,
+"description": "Auto-curated \"New Frontier Models\" playlist.",
+"id": "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67",
+"title": "New Frontier Models"
+},
+{
+"count": 375,
+"description": "Auto-curated \"LLM Reasoning, Planning & RAG\" playlist.",
+"id": "PLaqtT9NC6DWIemmOv8MzimR_I8CQYAmqQ",
+"title": "LLM Reasoning, Planning & RAG"
+},
+{
+"count": 199,
+"description": "Auto-curated \"Science & Math\" playlist.",
+"id": "PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
+"title": "Science & Math"
+},
+{
+"count": 704,
+"description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
+"id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
+"title": "Architectures, Optimization & RL"
+},
+{
+"count": 904,
+"description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
+"id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
+"title": "VLMs, Image & Video Generation"
+},
+{
+"count": 52,
+"description": "Papers from the ICLR (International Conference on Learning Representations).",
+"id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
+"title": "ICLR papers"
+},
+{
+"count": 1894,
+"description": "ArXiv papers trending on X (Twitter).",
+"id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
+"title": "Trending on X"
+},
+{
+"count": 2386,
+"description": "Huggingface trending papers from https://huggingface.co/papers.",
+"id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"title": "Huggingface trending papers"
+},
+{
+"count": 48,
+"description": "Google Research blog posts",
+"id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
+"title": "Google Research blog posts"
+},
+{
+"count": 10,
+"description": "OpenAI research and product blog posts",
+"id": "PLaqtT9NC6DWKsPuVPjvuh0dUzw2Hqhfsl",
+"title": "OpenAI blog posts"
+},
+{
+"count": 25,
+"description": "Anthropic research and product blog posts",
+"id": "PLaqtT9NC6DWLuoiOuIWLK8HH-LMgMxDlq",
+"title": "Anthropic blog posts"
+}
+]
+}

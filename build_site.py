@@ -1,6 +1,6 @@
 """Static site generator for the AI Research Roundup website.
 
-Inputs: data/episodes.json, data/transcripts.json (optional), config.json.
+Inputs: the data folder (see site_data.py) and config.json.
 Output: an allowlisted folder (default site/) with episode pages, topic hubs, monthly archive,
 about/privacy pages, XML and text sitemaps (indexable pages only), robots.txt and feed.xml.
 Usage: python build_site.py [--out site] [--config config.json]
@@ -15,6 +15,8 @@ import re
 import shutil
 from collections import defaultdict
 from pathlib import Path
+
+import site_data
 
 HERE = Path(__file__).resolve().parent
 E = html.escape
@@ -534,9 +536,7 @@ def main():
     ap.add_argument("--data", default=str(HERE / "data"))
     a = ap.parse_args()
     cfg = json.loads(Path(a.config).read_text(encoding="utf-8"))
-    data = json.loads((Path(a.data) / "episodes.json").read_text(encoding="utf-8"))
-    tp = Path(a.data) / "transcripts.json"
-    transcripts = json.loads(tp.read_text(encoding="utf-8")) if tp.exists() else {}
+    data, transcripts = site_data.load(a.data)
     Site(cfg, data, transcripts, Path(a.out), Path(a.data) / "infographics").build()
 
 

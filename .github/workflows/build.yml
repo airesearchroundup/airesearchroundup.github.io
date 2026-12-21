@@ -26,13 +26,13 @@ jobs:
         with:
           python-version: "3.12"
       - name: Add new episodes from the public RSS feed
-        run: python update_from_rss.py data/episodes.json
+        run: python update_from_rss.py data
       - name: Commit data if RSS added episodes
         run: |
-          if ! git diff --quiet -- data/episodes.json; then
+          git add data/episodes  # staged first: a new month is a new file, which a plain diff does not see
+          if ! git diff --cached --quiet; then
             git config user.name "site-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/episodes.json
             git commit -m "data: new episodes from RSS"
             if ! git push; then
               echo "newer data was pushed meanwhile; that push starts its own build, so this run stops here"
