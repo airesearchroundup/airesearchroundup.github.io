@@ -1,5 +1,16 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the publication: 'System Card: Claude Opus 5.6 and Sonnet 5.6' This system card describes Claude Opus 5.6 and Sonnet 5.6, Anthropic's latest LLMs, which upgrade Opus 5.5 and Sonnet 5.5 with reported gains in scientific research, computer-aided design, simulated robotics, and legal work. Predeployment evaluations span seven areas, including RSP, cyber, safeguards, agentic safety, alignment, model welfare, and capabilities. Under the Responsible Scaling Policy, the authors conclude Opus 5.6 crosses the CB-2 chemical and biological threshold while Sonnet 5.6 does not, though they say the judgment was not clear-cut because real-world lab performance could not be validated. Results include ASQA scores of 0.68 free-response and 0.86 multiple-choice for Opus 5.6. The release relies on safeguards, access controls like the Life Sciences Verification Program, and threat-pathway analysis. #AI #MachineLearning #DeepLearning #Claude #SystemCard #ResponsibleScalingPolicy #AISafety #LLM",
+"duration": "",
+"id": "fQSaxyLLVOk",
+"playlists": [],
+"published": "2026-12-21T21:24:09Z",
+"source": "rss",
+"tags": [],
+"title": "Claude Opus 5.6 and Sonnet 5.6 System Card",
+"views": 7
+},
+{
 "description": "OpenAI is offering its new GPT-Ada model only to selected partners through a program called OpenAI Voyager. We go through OpenAI's reported results in chip design, GPU kernel optimization, 3D graphics, robotics, physical engineering and forecasting. Most comparisons come from OpenAI, and many tests ran in simulation.\n\nChapters\n00:00 OpenAI Voyager\n00:35 GDPx chip design\n01:17 Rally car cockpit render\n01:50 Robot removing a print from a 3D printer\n02:22 Internal Robotics Benchmark, simulation\n03:01 RoboColiseum II\n03:38 Internal physical engineering eval\n04:17 Key takeaways\n\nSource: Introducing OpenAI Voyager (OpenAI)\nhttps://openai.com/index/voyager/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/DVQrlUCRHPM/",
 "duration": "PT4M31S",
 "id": "DVQrlUCRHPM",
