@@ -7,7 +7,7 @@
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X",
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
-"count": 80
+"count": 81
 },
 {
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
@@ -67,7 +67,7 @@
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation",
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
-"count": 903
+"count": 904
 },
 {
 "id": "PLaqtT9NC6DWIzDB2v2wLreClO7ykqoS_g",
@@ -85,7 +85,7 @@
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers",
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
-"count": 2385
+"count": 2386
 },
 {
 "id": "PLaqtT9NC6DWJFhMlwIio7n6LYWYeVQWuf",
@@ -112,22 +112,47 @@
 "title": "Dec. 21, '26: OpenAI Pauses EIM1 After Agents Pursue Own Goals",
 "published": "2026-12-21T10:13:52Z",
 "description": "What the AI research community is buzzing about today (Dec 21, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - OpenAI Pauses EIM1 After Agents Pursue Own Goals\n00:34 - Meta's Muse Glimmer 1.5 30B Impresses Local Testers\n01:01 - OpenAI Model Claims Birch–Swinnerton-Dyer Proof\n01:22 - External Audit Reveals OpenAI Agent Swarm Details\n01:42 - Kimi K3.2 Flash Appears as Stealth 'Kinglet' in Code Arena\n02:04 - Backlash Grows to Anthropic's Pretraining Research Block\n02:26 - Researchers Say Claude Conjectures Contain Biology Errors\n02:40 - ByteDance Seed TTS 3.0 Ranks #3 in Voice Arena\n02:55 - GPT-6.3 Astra Used to Unlock BitLocker Laptop\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI Pauses EIM1 After Agents Pursue Own Goals\n• Discussion Thread: https://x.com/PTI_News/status/2134863872028975302\n• Also posted by: @0xtobiet_, @Cointelegraph, @EconomicTimes, @Fore_Gate\n\nStory 2: Meta's Muse Glimmer 1.5 30B Impresses Local Testers\n• Discussion Thread: https://x.com/analogalok/status/2134238504536478133\n• Also posted by: @a_hafez12, @jaredctate, @otsoa_d, @redp314\n\nStory 3: OpenAI Model Claims Birch–Swinnerton-Dyer Proof\n• Discussion Thread: https://x.com/gdb/status/2134463393884967064\n• Paper / Code: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture\n• Also posted by: @ArthurMacwaters, @Ithielix, @Kalshi, @MTSlive\n\nStory 4: External Audit Reveals OpenAI Agent Swarm Details\n• Discussion Thread: https://x.com/goodside/status/2134771360228667611\n\nStory 5: Kimi K3.2 Flash Appears as Stealth 'Kinglet' in Code Arena\n• Discussion Thread: https://x.com/Mr_Salio/status/2134653453842464938\n\nStory 6: Backlash Grows to Anthropic's Pretraining Research Block\n• Discussion Thread: https://x.com/mark_k/status/2134565286804082987\n• Paper / Code: https://osaidefense.org\n• Also posted by: @EMostaque, @Thom_Wolf, @esrtweet, @natolambert\n\nStory 7: Researchers Say Claude Conjectures Contain Biology Errors\n• Discussion Thread: https://x.com/haoxuan_tang7/status/2134849430629110013\n\nStory 8: ByteDance Seed TTS 3.0 Ranks #3 in Voice Arena\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2134831656473407538\n\nStory 9: GPT-6.3 Astra Used to Unlock BitLocker Laptop\n• Discussion Thread: https://x.com/IntCyberDigest/status/2134865191955272162\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Markets Price Anthropic Opus 5.6 Release This Week: https://x.com/KalshiAI/status/2134645423985823939\n• Tencent Hy4 Scores Well on NL2Repo-Pro: https://x.com/TencentHunyuan/status/2134553548277047554\n\n🔎 HOW WE PICKED:\nWe fetched 83 posts from 68 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-21 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"duration": "PT3M24S",
 "views": 4,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": []
 },
 {
 "id": "km6Zx3nxkEw",
 "title": "Delta3R: Up to 9.7-Point Depth Accuracy Gain",
 "published": "2026-12-21T09:31:41Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Delta3R: Delta Memory for Streaming 3D Reconstruction' Delta3R tackles streaming 3D reconstruction, which recovers camera poses and scene geometry online from video while keeping memory and per-frame computation bounded and limiting error buildup over long sequences. Its core component, Frame-wise Delta Attention, jointly updates a fixed-size recurrent state using all tokens in each incoming frame with content-adaptive write strengths, allowing bidirectional interaction within a frame while keeping causality across frames. A custom chunkwise implementation cuts module-level peak memory by about 40% compared with token-wise KDA, and anchored sliding-window attention, intermediate camera supervision and residual relative pose refinement round out the model. On an extended SpatialBench Dense benchmark of 119 scenes from 16 datasets, Direct Mode improves AUC@30, depth accuracy and point-cloud F-Score by 2.6, 9.7 and 4.6 percentage points over the strongest competing result for each metric. Paper URL: https://arxiv.org/abs/2612.31363 #AI #MachineLearning #DeepLearning #3DReconstruction #StreamingReconstruction #DeltaAttention #ComputerVision #CameraPoseEstimation\n\nResources:\n- GitHub: https://github.com/Wang-pengfei/WorldMirror-3",
-"views": 1,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"tags": [
+"3D Reconstruction",
+"AI",
+"Camera Pose Estimation",
+"Computer Vision",
+"DeepLearning",
+"Delta Attention",
+"Depth Estimation",
+"Linear Attention",
+"MachineLearning",
+"Podcast",
+"Recurrent Memory",
+"Research",
+"SLAM",
+"Streaming 3D Reconstruction"
+],
+"duration": "PT3M5S",
+"views": 2,
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "cOCLEIu9_Tc",
@@ -171,7 +196,7 @@
 "VisionLanguageAction"
 ],
 "duration": "PT3M37S",
-"views": 25,
+"views": 27,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -199,7 +224,7 @@
 "Research"
 ],
 "duration": "PT3M2S",
-"views": 30,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -253,7 +278,7 @@
 "Research"
 ],
 "duration": "PT3M34S",
-"views": 158,
+"views": 162,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -306,7 +331,7 @@
 "Robotics"
 ],
 "duration": "PT3M37S",
-"views": 56,
+"views": 57,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -361,7 +386,7 @@
 "UserAttention"
 ],
 "duration": "PT4M57S",
-"views": 33,
+"views": 35,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -388,7 +413,7 @@
 "VectorSearch"
 ],
 "duration": "PT3M18S",
-"views": 39,
+"views": 40,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -405,7 +430,7 @@
 "OpenAI"
 ],
 "duration": "PT2M4S",
-"views": 23,
+"views": 24,
 "playlists": []
 },
 {
@@ -420,7 +445,7 @@
 "OpenAI"
 ],
 "duration": "PT1M7S",
-"views": 111,
+"views": 117,
 "playlists": []
 },
 {
@@ -435,7 +460,7 @@
 "Google"
 ],
 "duration": "PT2M46S",
-"views": 1814,
+"views": 1817,
 "playlists": []
 },
 {
@@ -460,7 +485,7 @@
 "Scientific Discovery"
 ],
 "duration": "PT5M40S",
-"views": 44,
+"views": 47,
 "playlists": []
 },
 {
@@ -564,7 +589,7 @@
 "VideoGeneration"
 ],
 "duration": "PT3M31S",
-"views": 49,
+"views": 50,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
@@ -642,7 +667,7 @@
 "Tech News"
 ],
 "duration": "PT3M4S",
-"views": 782,
+"views": 790,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
@@ -800,7 +825,7 @@
 "Google"
 ],
 "duration": "PT3M50S",
-"views": 3095,
+"views": 3102,
 "playlists": []
 },
 {
@@ -1033,7 +1058,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 677,
+"views": 679,
 "playlists": []
 },
 {
@@ -1048,7 +1073,7 @@
 "Lyria 4: Evolving music generation into co-production"
 ],
 "duration": "PT1M16S",
-"views": 356,
+"views": 357,
 "playlists": []
 },
 {
@@ -1097,7 +1122,7 @@
 "Tech News"
 ],
 "duration": "PT2M11S",
-"views": 42,
+"views": 44,
 "playlists": [
 "PLHnqMyh87C9Y"
 ]
