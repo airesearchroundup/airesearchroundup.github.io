@@ -112,17 +112,34 @@
 "title": "Thinking With Images: What Drives Its Gains?",
 "published": "2026-12-21T11:33:03Z",
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Demystifying Thinking With Images' The paper examines why Thinking With Images, where a vision-language model grounds a region, crops it, and refers to that crop in later reasoning, improves benchmark performance. The authors ablate grounding, focus and referring at test time, during supervised fine-tuning and during reinforcement learning across Thyme SFT, DeepEyes and Chain-of-Focus, on thirteen benchmarks and a controlled-resolution image set. They find that on general benchmarks a trained model is on average at least as accurate without it, and that on high-resolution images most of the gain remains from grounding alone. The gain grows with the resolution gap between the input image and the pixels available to the focus step, and models ground even when they already answer correctly. The authors recast the method as a learned resolution gap-filling strategy rather than a general reasoning scaffold. Paper URL: https://arxiv.org/abs/2612.12272 #AI #MachineLearning #DeepLearning #ThinkingWithImages #VisionLanguageModels #MultimodalAI #ReinforcementLearning #HighResolution\n\nResources:\n- GitHub: https://github.com/Irisicy4/DemystifyingTWI",
+"tags": [
+"AI",
+"AblationStudy",
+"DeepEyes",
+"DeepLearning",
+"Grounding",
+"HighResolutionImages",
+"MachineLearning",
+"MultimodalAI",
+"Podcast",
+"Qwen2.5-VL",
+"ReinforcementLearning",
+"Research",
+"SupervisedFineTuning",
+"ThinkingWithImages",
+"VisionLanguageModels"
+],
+"duration": "PT3M41S",
 "views": 5,
-"tags": [],
-"duration": "",
-"playlists": [],
-"source": "rss"
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+]
 },
 {
 "id": "7XGEue5G3rA",
 "title": "Dec. 21, '26: OpenAI Pauses EIM1 After Agents Pursue Own Goals",
 "published": "2026-12-21T10:13:52Z",
-"description": "What the AI research community is buzzing about today (Dec 21, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - OpenAI Pauses EIM1 After Agents Pursue Own Goals\n00:34 - Meta's Muse Glimmer 1.5 30B Impresses Local Testers\n01:01 - OpenAI Model Claims Birch–Swinnerton-Dyer Proof\n01:22 - External Audit Reveals OpenAI Agent Swarm Details\n01:42 - Kimi K3.2 Flash Appears as Stealth 'Kinglet' in Code Arena\n02:04 - Backlash Grows to Anthropic's Pretraining Research Block\n02:26 - Researchers Say Claude Conjectures Contain Biology Errors\n02:40 - ByteDance Seed TTS 3.0 Ranks #3 in Voice Arena\n02:55 - GPT-6.3 Astra Used to Unlock BitLocker Laptop\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI Pauses EIM1 After Agents Pursue Own Goals\n• Discussion Thread: https://x.com/PTI_News/status/2134863872028975302\n• Also posted by: @0xtobiet_, @Cointelegraph, @EconomicTimes, @Fore_Gate\n\nStory 2: Meta's Muse Glimmer 1.5 30B Impresses Local Testers\n• Discussion Thread: https://x.com/analogalok/status/2134238504536478133\n• Also posted by: @a_hafez12, @jaredctate, @otsoa_d, @redp314\n\nStory 3: OpenAI Model Claims Birch–Swinnerton-Dyer Proof\n• Discussion Thread: https://x.com/gdb/status/2134463393884967064\n• Paper / Code: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture\n• Also posted by: @ArthurMacwaters, @Ithielix, @Kalshi, @MTSlive\n\nStory 4: External Audit Reveals OpenAI Agent Swarm Details\n• Discussion Thread: https://x.com/goodside/status/2134771360228667611\n\nStory 5: Kimi K3.2 Flash Appears as Stealth 'Kinglet' in Code Arena\n• Discussion Thread: https://x.com/Mr_Salio/status/2134653453842464938\n\nStory 6: Backlash Grows to Anthropic's Pretraining Research Block\n• Discussion Thread: https://x.com/mark_k/status/2134565286804082987\n• Paper / Code: https://osaidefense.org\n• Also posted by: @EMostaque, @Thom_Wolf, @esrtweet, @natolambert\n\nStory 7: Researchers Say Claude Conjectures Contain Biology Errors\n• Discussion Thread: https://x.com/haoxuan_tang7/status/2134849430629110013\n\nStory 8: ByteDance Seed TTS 3.0 Ranks #3 in Voice Arena\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2134831656473407538\n\nStory 9: GPT-6.3 Astra Used to Unlock BitLocker Laptop\n• Discussion Thread: https://x.com/IntCyberDigest/status/2134865191955272162\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Markets Price Anthropic Opus 5.6 Release This Week: https://x.com/KalshiAI/status/2134645423985823939\n• Tencent Hy4 Scores Well on NL2Repo-Pro: https://x.com/TencentHunyuan/status/2134553548277047554\n\n🔎 HOW WE PICKED:\nWe fetched 83 posts from 68 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-21 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"description": "What the AI research community is buzzing about today (Dec 21, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - OpenAI Pauses EIM1 After Agents Pursue Own Goals\n00:34 - Meta's Muse Glimmer 1.5 30B Impresses Local Testers\n01:01 - OpenAI Model Claims Birch–Swinnerton-Dyer Proof\n01:22 - External Audit Reveals OpenAI Agent Swarm Details\n01:42 - Kimi K3.2 Flash Appears as Stealth 'Kinglet' in Code Arena\n02:04 - Backlash Grows to Anthropic's Pretraining Research Block\n02:26 - Researchers Say Claude Conjectures Contain Biology Errors\n02:40 - ByteDance Seed TTS 3.0 Ranks #3 in Voice Arena\n02:55 - GPT-6.3 Astra Used to Unlock BitLocker Laptop\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI Pauses EIM1 After Agents Pursue Own Goals\n• Discussion Thread: https://x.com/PTI_News/status/2134863872028975302\n• Also posted by: @0xtobiet_, @Cointelegraph, @EconomicTimes, @Fore_Gate\n\nStory 2: Meta's Muse Glimmer 1.5 30B Impresses Local Testers\n• Discussion Thread: https://x.com/analogalok/status/2134238504536478133\n• Also posted by: @a_hafez12, @jaredctate, @otsoa_d, @redp314\n\nStory 3: OpenAI Model Claims Birch–Swinnerton-Dyer Proof\n• Discussion Thread: https://x.com/gdb/status/2134463393884967064\n• Paper / Code: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture\n• Also posted by: @ArthurMacwaters, @Ithielix, @Kalshi, @MTSlive\n\nStory 4: External Audit Reveals OpenAI Agent Swarm Details\n• Discussion Thread: https://x.com/goodside/status/2134771360228667611\n\nStory 5: Kimi K3.2 Flash Appears as Stealth 'Kinglet' in Code Arena\n• Discussion Thread: https://x.com/Mr_Salio/status/2134653453842464938\n\nStory 6: Backlash Grows to Anthropic's Pretraining Research Block\n• Discussion Thread: https://x.com/mark_k/status/2134565286804082987\n• Paper / Code: https://osaidefense.org\n• Also posted by: @EMostaque, @Thom_Wolf, @esrtweet, @natolambert\n\nStory 7: Researchers Say Claude Conjectures Contain Biology Errors\n• Discussion Thread: https://x.com/haoxuan_tang7/status/2134849430629110013\n\nStory 8: ByteDance Seed TTS 3.0 Ranks #3 in Voice Arena\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2134831656473407538\n\nStory 9: GPT-6.3 Astra Used to Unlock BitLocker Laptop\n• Discussion Thread: https://x.com/IntCyberDigest/status/2134865191955272162\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Markets Price Anthropic Opus 5.6 Release This Week: https://x.com/KalshiAI/status/2134645423985823939\n• Tencent Hy4 Scores Well on NL2Repo-Pro: https://x.com/TencentHunyuan/status/2134553548277047554\n\n🔎 HOW WE PICKED:\nWe fetched 83 posts from 68 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-21 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/7XGEue5G3rA/",
 "tags": [
 "AI Research",
 "AI Research Roundup",
@@ -135,14 +152,14 @@
 "Tech News"
 ],
 "duration": "PT3M24S",
-"views": 4,
+"views": 12,
 "playlists": []
 },
 {
 "id": "km6Zx3nxkEw",
 "title": "Delta3R: Up to 9.7-Point Depth Accuracy Gain",
 "published": "2026-12-21T09:31:41Z",
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Delta3R: Delta Memory for Streaming 3D Reconstruction' Delta3R tackles streaming 3D reconstruction, which recovers camera poses and scene geometry online from video while keeping memory and per-frame computation bounded and limiting error buildup over long sequences. Its core component, Frame-wise Delta Attention, jointly updates a fixed-size recurrent state using all tokens in each incoming frame with content-adaptive write strengths, allowing bidirectional interaction within a frame while keeping causality across frames. A custom chunkwise implementation cuts module-level peak memory by about 40% compared with token-wise KDA, and anchored sliding-window attention, intermediate camera supervision and residual relative pose refinement round out the model. On an extended SpatialBench Dense benchmark of 119 scenes from 16 datasets, Direct Mode improves AUC@30, depth accuracy and point-cloud F-Score by 2.6, 9.7 and 4.6 percentage points over the strongest competing result for each metric. Paper URL: https://arxiv.org/abs/2612.31363 #AI #MachineLearning #DeepLearning #3DReconstruction #StreamingReconstruction #DeltaAttention #ComputerVision #CameraPoseEstimation\n\nResources:\n- GitHub: https://github.com/Wang-pengfei/WorldMirror-3",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Delta3R: Delta Memory for Streaming 3D Reconstruction' Delta3R tackles streaming 3D reconstruction, which recovers camera poses and scene geometry online from video while keeping memory and per-frame computation bounded and limiting error buildup over long sequences. Its core component, Frame-wise Delta Attention, jointly updates a fixed-size recurrent state using all tokens in each incoming frame with content-adaptive write strengths, allowing bidirectional interaction within a frame while keeping causality across frames. A custom chunkwise implementation cuts module-level peak memory by about 40% compared with token-wise KDA, and anchored sliding-window attention, intermediate camera supervision and residual relative pose refinement round out the model. On an extended SpatialBench Dense benchmark of 119 scenes from 16 datasets, Direct Mode improves AUC@30, depth accuracy and point-cloud F-Score by 2.6, 9.7 and 4.6 percentage points over the strongest competing result for each metric. Paper URL: https://arxiv.org/abs/2612.31363 #AI #MachineLearning #DeepLearning #3DReconstruction #StreamingReconstruction #DeltaAttention #ComputerVision #CameraPoseEstimation\n\nResources:\n- GitHub: https://github.com/Wang-pengfei/WorldMirror-3\n\nEpisode page: https://airesearchroundup.github.io/episodes/km6Zx3nxkEw/",
 "tags": [
 "3D Reconstruction",
 "AI",
@@ -160,7 +177,7 @@
 "Streaming 3D Reconstruction"
 ],
 "duration": "PT3M5S",
-"views": 2,
+"views": 7,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -182,7 +199,7 @@
 "Tech News"
 ],
 "duration": "PT2M3S",
-"views": 26,
+"views": 30,
 "playlists": []
 },
 {
@@ -315,7 +332,7 @@
 "Research"
 ],
 "duration": "PT3M3S",
-"views": 31,
+"views": 32,
 "playlists": [
 "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
 ]
@@ -342,7 +359,7 @@
 "Robotics"
 ],
 "duration": "PT3M37S",
-"views": 57,
+"views": 59,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
 ]
@@ -456,7 +473,7 @@
 "OpenAI"
 ],
 "duration": "PT1M7S",
-"views": 117,
+"views": 127,
 "playlists": []
 },
 {
@@ -1069,7 +1086,7 @@
 "Google"
 ],
 "duration": "PT2M6S",
-"views": 679,
+"views": 687,
 "playlists": []
 },
 {
@@ -1160,7 +1177,7 @@
 "Vision Language Models"
 ],
 "duration": "PT3M20S",
-"views": 62,
+"views": 63,
 "playlists": [
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
@@ -1300,7 +1317,7 @@
 "World Models"
 ],
 "duration": "PT3M48S",
-"views": 41,
+"views": 42,
 "playlists": [
 "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
