@@ -1,5 +1,16 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Can Video Generation Models Really Learn to Reason?' The paper asks whether post-training pretrained video generation models teaches real reasoning or just fits familiar task patterns. The authors build VideoGym, a framework for procedural task synthesis, post-training, frame-by-frame full-video verification, and evaluation across seven generalization levels. Base models score near zero, and post-trained models improve only within familiar task patterns, dropping near zero on unseen tasks and combined rules even when each rule is mastered alone. The same boundary holds across different backbones, training sets, and SFT or RLVR post-training, which suggests that building visual reasoners will likely require large-scale pretraining on visual reasoning tasks. Paper URL: https://arxiv.org/abs/2612.19990 #AI #MachineLearning #DeepLearning #VideoGeneration #VisualReasoning #Generalization #ReinforcementLearning #Benchmarks\n\nResources:\n- GitHub: https://github.com/VideoGym/VideoGym\n- Hugging Face model: https://huggingface.co/OpenMOSS-Team/VideoGym-LTX-2.3",
+"duration": "",
+"id": "voCaDRCBRtM",
+"playlists": [],
+"published": "2026-12-22T01:45:22Z",
+"source": "rss",
+"tags": [],
+"title": "VideoGym: Can Video Models Learn to Reason?",
+"views": 2
+},
+{
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents' The paper introduces Recursive Task Evolution (RTE), which uses a model's own attempts on existing terminal tasks to decide what new training tasks to build. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting starts a new task from an intermediate state the model reached. An Environment Builder implements each change and a separate Verifier Author writes tests from the public instructions and the resulting environment. After two rounds of evolution, 5.8k reviewed trajectories were used for supervised fine-tuning, and on Terminal-Bench 2.1 Qwen3.5-27B's pass@1 rose from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%. Paper URL: https://arxiv.org/abs/2612.10994 #AI #MachineLearning #DeepLearning #TerminalAgents #TaskSynthesis #Curriculum #SupervisedFineTuning #AgentTraining\n\nResources:\n- GitHub: https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
 "duration": "PT3M10S",
 "id": "Zaho8AS1ZRo",
