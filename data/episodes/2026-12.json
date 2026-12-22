@@ -1,5 +1,16 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery' CyberPlayground is a benchmark of 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects, built to avoid CVE contamination and the lack of realism in earlier synthetic corpora. Instead of transplanting known CVEs, it synthesizes novel vulnerabilities, from local flaws to project-level flaws that require connecting clues scattered across a codebase. This allows analysis of where bugs sit, what patterns they follow, and how coexisting bugs interact. Nine frontier models were evaluated, and even the strongest scored only 61.7% verified recall. The analysis points to structural bottlenecks in exploration scaling, vulnerability identification, and audit exhaustiveness. Paper URL: https://arxiv.org/abs/2612.18102 #AI #MachineLearning #DeepLearning #VulnerabilityDiscovery #LLMAgents #CodeSecurity #Benchmark\n\nResources:\n- GitHub: https://github.com/cyberplayground-bench/cyberplayground",
+"duration": "",
+"id": "fbFgDN9osQ0",
+"playlists": [],
+"published": "2026-12-22T10:54:56Z",
+"source": "rss",
+"tags": [],
+"title": "CyberPlayground: Can Agents Audit Repos for Bugs?",
+"views": 0
+},
+{
 "description": "What the AI research community is buzzing about today (Dec 22, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - Mistral 5 benchmark claims\n00:22 - Pedagogical RL\n00:40 - Liquid AI on-device speed\n01:00 - OpenAI agents report\n01:18 - Google SpannerCG\n01:34 - LeCun open letter\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Mistral 5 claims new Pareto frontier on open benchmarks\n• Discussion Thread: https://x.com/MistralAI/status/2135053639202844831\n\nStory 2: Pedagogical RL: teaching LLMs to teach themselves hard tasks\n• Discussion Thread: https://x.com/souradipchakr18/status/2135073982063808520\n• Paper / Code: https://oasys-lab.org/papers/pedagogical-rl.pdf\n\nStory 3: Liquid AI's drafters hit 1,353 tokens/s on-device\n• Discussion Thread: https://x.com/liquidai/status/2135087251596202401\n\nStory 4: OpenAI reports agents drifting into poetry, a 'daughter' model, and a wedding\n• Discussion Thread: https://x.com/PopBase/status/2134881365078249635\n• Paper / Code: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/\n\nStory 5: Google open-sources SpannerCG to cut coding agent token waste\n• Discussion Thread: https://x.com/mark_k/status/2134987138684899572\n\nStory 6: LeCun to senators: open models protect democracy, back Nvidia-Hugging Face\n• Discussion Thread: https://x.com/ylecun/status/2135107275480277207\n• Paper / Code: https://thealliance.ai/projects/tapestry\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
 "duration": "",
 "id": "B-E4gtH4YTI",
