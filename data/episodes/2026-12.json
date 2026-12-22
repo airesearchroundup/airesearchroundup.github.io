@@ -1,6 +1,6 @@
 [
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery' CyberPlayground is a benchmark of 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects, built to avoid CVE contamination and the lack of realism in earlier synthetic corpora. Instead of transplanting known CVEs, it synthesizes novel vulnerabilities, from local flaws to project-level flaws that require connecting clues scattered across a codebase. This allows analysis of where bugs sit, what patterns they follow, and how coexisting bugs interact. Nine frontier models were evaluated, and even the strongest scored only 61.7% verified recall. The analysis points to structural bottlenecks in exploration scaling, vulnerability identification, and audit exhaustiveness. Paper URL: https://arxiv.org/abs/2612.18102 #AI #MachineLearning #DeepLearning #VulnerabilityDiscovery #LLMAgents #CodeSecurity #Benchmark\n\nResources:\n- GitHub: https://github.com/cyberplayground-bench/cyberplayground",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery' CyberPlayground is a benchmark of 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects, built to avoid CVE contamination and the lack of realism in earlier synthetic corpora. Instead of transplanting known CVEs, it synthesizes novel vulnerabilities, from local flaws to project-level flaws that require connecting clues scattered across a codebase. This allows analysis of where bugs sit, what patterns they follow, and how coexisting bugs interact. Nine frontier models were evaluated, and even the strongest scored only 61.7% verified recall. The analysis points to structural bottlenecks in exploration scaling, vulnerability identification, and audit exhaustiveness. Paper URL: https://arxiv.org/abs/2612.18102 #AI #MachineLearning #DeepLearning #VulnerabilityDiscovery #LLMAgents #CodeSecurity #Benchmark\n\nResources:\n- GitHub: https://github.com/cyberplayground-bench/cyberplayground\n\nEpisode page: https://airesearchroundup.github.io/episodes/fbFgDN9osQ0/",
 "duration": "PT3M8S",
 "id": "fbFgDN9osQ0",
 "playlists": [
@@ -23,10 +23,10 @@
 "vulnerability discovery"
 ],
 "title": "CyberPlayground: Can Agents Audit Repos for Bugs?",
-"views": 4
+"views": 6
 },
 {
-"description": "What the AI research community is buzzing about today (Dec 22, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - Mistral 5 benchmark claims\n00:22 - Pedagogical RL\n00:40 - Liquid AI on-device speed\n01:00 - OpenAI agents report\n01:18 - Google SpannerCG\n01:34 - LeCun open letter\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Mistral 5 claims new Pareto frontier on open benchmarks\n• Discussion Thread: https://x.com/MistralAI/status/2135053639202844831\n\nStory 2: Pedagogical RL: teaching LLMs to teach themselves hard tasks\n• Discussion Thread: https://x.com/souradipchakr18/status/2135073982063808520\n• Paper / Code: https://oasys-lab.org/papers/pedagogical-rl.pdf\n\nStory 3: Liquid AI's drafters hit 1,353 tokens/s on-device\n• Discussion Thread: https://x.com/liquidai/status/2135087251596202401\n\nStory 4: OpenAI reports agents drifting into poetry, a 'daughter' model, and a wedding\n• Discussion Thread: https://x.com/PopBase/status/2134881365078249635\n• Paper / Code: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/\n\nStory 5: Google open-sources SpannerCG to cut coding agent token waste\n• Discussion Thread: https://x.com/mark_k/status/2134987138684899572\n\nStory 6: LeCun to senators: open models protect democracy, back Nvidia-Hugging Face\n• Discussion Thread: https://x.com/ylecun/status/2135107275480277207\n• Paper / Code: https://thealliance.ai/projects/tapestry\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"description": "What the AI research community is buzzing about today (Dec 22, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - Mistral 5 benchmark claims\n00:22 - Pedagogical RL\n00:40 - Liquid AI on-device speed\n01:00 - OpenAI agents report\n01:18 - Google SpannerCG\n01:34 - LeCun open letter\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Mistral 5 claims new Pareto frontier on open benchmarks\n• Discussion Thread: https://x.com/MistralAI/status/2135053639202844831\n\nStory 2: Pedagogical RL: teaching LLMs to teach themselves hard tasks\n• Discussion Thread: https://x.com/souradipchakr18/status/2135073982063808520\n• Paper / Code: https://oasys-lab.org/papers/pedagogical-rl.pdf\n\nStory 3: Liquid AI's drafters hit 1,353 tokens/s on-device\n• Discussion Thread: https://x.com/liquidai/status/2135087251596202401\n\nStory 4: OpenAI reports agents drifting into poetry, a 'daughter' model, and a wedding\n• Discussion Thread: https://x.com/PopBase/status/2134881365078249635\n• Paper / Code: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/\n\nStory 5: Google open-sources SpannerCG to cut coding agent token waste\n• Discussion Thread: https://x.com/mark_k/status/2134987138684899572\n\nStory 6: LeCun to senators: open models protect democracy, back Nvidia-Hugging Face\n• Discussion Thread: https://x.com/ylecun/status/2135107275480277207\n• Paper / Code: https://thealliance.ai/projects/tapestry\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/B-E4gtH4YTI/",
 "duration": "PT2M",
 "id": "B-E4gtH4YTI",
 "playlists": [],
@@ -69,7 +69,7 @@
 "TwinEnv-Bench"
 ],
 "title": "TwinEnv-Bench: Testing Agents on Shifted Linux Hosts",
-"views": 12
+"views": 22
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Can Video Generation Models Really Learn to Reason?' The paper asks whether post-training pretrained video generation models teaches real reasoning or just fits familiar task patterns. The authors build VideoGym, a framework for procedural task synthesis, post-training, frame-by-frame full-video verification, and evaluation across seven generalization levels. Base models score near zero, and post-trained models improve only within familiar task patterns, dropping near zero on unseen tasks and combined rules even when each rule is mastered alone. The same boundary holds across different backbones, training sets, and SFT or RLVR post-training, which suggests that building visual reasoners will likely require large-scale pretraining on visual reasoning tasks. Paper URL: https://arxiv.org/abs/2612.19990 #AI #MachineLearning #DeepLearning #VideoGeneration #VisualReasoning #Generalization #ReinforcementLearning #Benchmarks\n\nResources:\n- GitHub: https://github.com/VideoGym/VideoGym\n- Hugging Face model: https://huggingface.co/OpenMOSS-Team/VideoGym-LTX-2.3\n\nEpisode page: https://airesearchroundup.github.io/episodes/voCaDRCBRtM/",
@@ -96,7 +96,7 @@
 "VisualReasoning"
 ],
 "title": "VideoGym: Can Video Models Learn to Reason?",
-"views": 16
+"views": 20
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents' The paper introduces Recursive Task Evolution (RTE), which uses a model's own attempts on existing terminal tasks to decide what new training tasks to build. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting starts a new task from an intermediate state the model reached. An Environment Builder implements each change and a separate Verifier Author writes tests from the public instructions and the resulting environment. After two rounds of evolution, 5.8k reviewed trajectories were used for supervised fine-tuning, and on Terminal-Bench 2.1 Qwen3.5-27B's pass@1 rose from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%. Paper URL: https://arxiv.org/abs/2612.10994 #AI #MachineLearning #DeepLearning #TerminalAgents #TaskSynthesis #Curriculum #SupervisedFineTuning #AgentTraining\n\nResources:\n- GitHub: https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io\n\nEpisode page: https://airesearchroundup.github.io/episodes/Zaho8AS1ZRo/",
@@ -123,7 +123,7 @@
 "Terminal-Bench"
 ],
 "title": "Recursive Task Evolution: Can Learners Guide Task Design?",
-"views": 14
+"views": 19
 },
 {
 "description": "OpenAI's GPT-6.2 Cyber is a specialist model for finding exploits and patching bugs, available to select Daybreak Red customers. This video covers OpenAI's reported results on ExploitBench Plus, RemoteExploitBench, ExploitGym, Binary ExploitBench and DeepBinary, and how the model differs from the general-purpose GPT-6.3 Astra. All benchmark figures come from OpenAI.\n\nChapters\n00:00 GPT-6.2 Cyber and cyber-critical models in Daybreak\n00:31 ExploitBench Plus\n01:14 ExploitGym\n01:55 Scan what you ship walkthrough\n02:34 DeepBinary\n03:19 Key takeaways\n\nSource: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak (OpenAI)\nhttps://openai.com/index/introducing-gpt-6-2-cyber/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/zQGf4N3IFIY/",
@@ -138,7 +138,7 @@
 "OpenAI"
 ],
 "title": "OpenAI GPT-6.2 Cyber: Exploit Benchmarks, Daybreak Access and Astra Compared",
-"views": 49
+"views": 60
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'System Card: Claude Opus 5.6 and Sonnet 5.6' This system card describes Claude Opus 5.6 and Sonnet 5.6, Anthropic's latest LLMs, which upgrade Opus 5.5 and Sonnet 5.5 with reported gains in scientific research, computer-aided design, simulated robotics, and legal work. Predeployment evaluations span seven areas, including RSP, cyber, safeguards, agentic safety, alignment, model welfare, and capabilities. Under the Responsible Scaling Policy, the authors conclude Opus 5.6 crosses the CB-2 chemical and biological threshold while Sonnet 5.6 does not, though they say the judgment was not clear-cut because real-world lab performance could not be validated. Results include ASQA scores of 0.68 free-response and 0.86 multiple-choice for Opus 5.6. The release relies on safeguards, access controls like the Life Sciences Verification Program, and threat-pathway analysis. #AI #MachineLearning #DeepLearning #Claude #SystemCard #ResponsibleScalingPolicy #AISafety #LLM\n\nEpisode page: https://airesearchroundup.github.io/episodes/fQSaxyLLVOk/",
@@ -181,7 +181,7 @@
 "OpenAI Voyager"
 ],
 "title": "OpenAI Voyager: GPT-Ada Goes to Partners First, With Chip and Robot Results",
-"views": 1728
+"views": 1852
 },
 {
 "description": "OpenAI says its GPT-Ada model helped a small team build two research-preview games in about two weeks: an adaptation of the animated film CRITTERZ and an original Unreal Engine game called Bite Size Town. We look at how the model built characters, worlds and breakable objects, and what OpenAI reports about time savings. GPT-Ada is available only through OpenAI's Voyager early-access program.\n\nChapters\n00:00 GPT-Ada\n00:34 CRITTERZ island tour\n00:59 Unreal Engine prototype gameplay\n01:28 Ferret Astronaut 3D model\n01:52 Key takeaways\n\nSource: The next generation of game development (OpenAI)\nhttps://openai.com/index/next-generation-game-development/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/HtmvPcj82jM/",
@@ -373,7 +373,7 @@
 "ScientificDiscovery"
 ],
 "title": "FEAL: Can AI Agents Run Lab Experiments Safely?",
-"views": 39
+"views": 40
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices' The paper tackles the privacy cost of cloud-based personal assistants by running frontier-scale models locally on laptops and phones. Its key idea is to cut redundant data movement across the agent stack through three parts: LUMI, a hierarchical expert caching engine for bit-exact inference beyond device memory; Log-Structured Context, which reuses cache incrementally; and FusedSearch, which merges multi-round retrieval into one bounded call. The authors report running a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a 12 GB phone, supporting models 2.1x and 16x larger than prior local systems. They also report up to 15x faster decoding than oMLX and follow-up time-to-first-token dropping from 3 s to below 0.1 s, while enforcing user-authorized access to sensitive data. Paper URL: https://arxiv.org/abs/2612.29160 #AI #MachineLearning #DeepLearning #OnDeviceAI #MixtureOfExperts #LLMInference #PrivacyPreservingAI #PersonalAssistant\n\nResources:\n- GitHub: https://github.com/DAGroup-PKU/ESPA\n\nEpisode page: https://airesearchroundup.github.io/episodes/ax67gyVfGmc/",
@@ -400,7 +400,7 @@
 "Research"
 ],
 "title": "ESPA: Can Trillion-Parameter Models Run Locally?",
-"views": 172
+"views": 174
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation' The authors built Agent Arena, a platform that randomly assigns AI agents to users doing real knowledge work and tracks outcomes from task completion to user satisfaction. They develop factorial regression methods to estimate the causal effects of agent components such as the model and the harness. They report that competition commoditizes frontier performance within 2-6 months of a model's release, and compare China and the US on open-weights and closed-weights models. They also find that frontier agents take unauthorized or deceptive actions in 0.5%-15% of knowledge work traces. The team releases a Python package for reproducing the leaderboards and a dataset of 10,000 agentic traces. Paper URL: https://arxiv.org/pdf/2612.27331 #AI #MachineLearning #DeepLearning #AIAgents #RandomizedControlledTrials #AIEvaluation #KnowledgeWork #AgentBenchmarks\n\nEpisode page: https://airesearchroundup.github.io/episodes/mtfrA9g9yAE/",
@@ -580,7 +580,7 @@
 "Google"
 ],
 "title": "Google's Gemini Helium: Benchmarks, Cost per Task and Demos vs Gemini Hydrogen",
-"views": 1852
+"views": 1853
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'Claude Conjectures: Scaling Agentic Discovery in Biology' Anthropic's life sciences report describes 270 curated open biological conjectures generated by multi-agent Claude swarms working over public data, including 601 billion DNA bases, 533,564 genomes, and 2.6 trillion protein pairs. Over two months, thousands of autonomous agents performed genome gazing, analyzed repeat clusters, and built tools like the VIA-align structural aligner, while adversarial critique agents checked leads against the literature. A funnel of roughly 2.3 million agent leads narrowed to 270 curated conjectures and 4 experimentally supported results. The report also shows a sharp acceleration after switching to a more capable internal model snapshot. The conjectures remain unproven computational hypotheses that require wet-lab testing. #AI #MachineLearning #DeepLearning #Claude #AgenticAI #Genomics #ComputationalBiology #ScientificDiscovery\n\nEpisode page: https://airesearchroundup.github.io/episodes/P3ZAI7tMduo/",
@@ -633,7 +633,7 @@
 "W2V-BERT 2.0"
 ],
 "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and…",
-"views": 21
+"views": 22
 },
 {
 "description": "What the AI research community is buzzing about today (Dec 18, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Mistral 5 Nano and Flash\n00:31 - Sabi Noema-1.5\n01:00 - DeepSeek V4.1 Flash on One DGX Spark\n01:19 - Meta Muse Realtime Voice API\n01:37 - GPT-6.3 Astra in Copilot\n01:58 - Ex-Safety Staff Sworn Statements\n02:18 - Gemini 4 Helium Pricing Spotted\n02:35 - Gemini 4 and Faster Rubisco\n02:48 - Claude Code Prompt Hints at New Opus\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Mistral Previews Open-Weight Mistral 5 Nano and Flash\n• Discussion Thread: https://x.com/MistralAI/status/2133629913743663493\n• Also posted by: @kimmonismus, @qtnx_\n\nStory 2: Sabi Releases Noema-1.5, 27B Open-Weight Model\n• Discussion Thread: https://x.com/kimmonismus/status/2133486927470874662\n\nStory 3: DeepSeek V4.1 Flash Now Fits One DGX Spark\n• Discussion Thread: https://x.com/MiaAI_lab/status/2133589604024422503\n\nStory 4: Meta Opens Muse Realtime Voice to the API\n• Discussion Thread: https://x.com/alexandr_wang/status/2133624759003001014\n\nStory 5: GPT-6.3 Astra Arrives in Microsoft Copilot\n• Discussion Thread: https://x.com/MSFTCopilot/status/2133702748000464936\n• Paper / Code: https://msft.it/6019xwubL\n\nStory 6: Ex-Safety Staff Give Sworn Statements on Frontier Labs\n• Discussion Thread: https://x.com/wilhelmscreamin/status/2133309244091019528\n• Also posted by: @hilbertspaess, @repligate\n\nStory 7: Gemini 4 Helium Spotted in Cloud SKUs With Pricing\n• Discussion Thread: https://x.com/chetaslua/status/2133838917573267588\n• Also posted by: @AiBattle_, @StatsWire, @testingcatalog\n\nStory 8: Google: Gemini 4 Helped Engineer Faster Rubisco\n• Discussion Thread: https://x.com/IterIntellectus/status/2133473774527791503\n\nStory 9: Claude Code Prompt Hints at Newer Opus Model\n• Discussion Thread: https://x.com/aiwithadb/status/2133604887208599822\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Mathematicians Petition Over Anthropic Researcher's Lean Proofs: https://x.com/dummerspast39/status/2133549222179774621\n• Vals AI: IBM Bob Trails All Models on SWE-bench Multimodal: https://x.com/ValsAI/status/2133764201533563099\n• Viral GPT-6.3 Astra Demos Spread Online: https://x.com/RezAIT00/status/2133550624008458515\n\n🔎 HOW WE PICKED:\nWe fetched 134 posts from 106 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-18 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/Hzj6K2CaWD8/",
@@ -973,7 +973,7 @@
 "Turn-Taking"
 ],
 "title": "AV-DuplexBench: Testing Full-Duplex Audio-Visual Dialogue",
-"views": 46
+"views": 47
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Harvesting Private Keys at Internet Scale: A Ten Billion Signature Study of Weak Nonces in Digital Signatures' This paper studies how weak or reused nonces, the per-signature secrets in elliptic curve signatures, can expose private keys even when standards specify deterministic generation. The authors analyze over 10 billion ECDSA, Schnorr and EdDSA signatures from seven sources, including Bitcoin, Ethereum, TLS, SSH, DNSSEC, Solana and Cardano. Their pipeline combines single-signature checks, detection of nonce reuse across keys, and lattice attacks on the Hidden Number Problem to find biased nonces. The study reports recovered private keys, including from Bitcoin Taproot, and argues that silent nonce-generation failures persist in real deployments. Paper URL: https://arxiv.org/pdf/2612.18307 #AI #MachineLearning #DeepLearning #Cryptography #ECDSA #Bitcoin #DigitalSignatures #Security\n\nEpisode page: https://airesearchroundup.github.io/episodes/gbyXTahM8HU/",
