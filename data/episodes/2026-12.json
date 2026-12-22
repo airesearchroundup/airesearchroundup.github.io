@@ -1,5 +1,16 @@
 [
 {
+"description": "Google Research’s Model Specializer helps researchers adapt language models to their own data. Using the Civil Comments and TrialGPT examples, we explain how the prototype catches misleading accuracy scores and data leaks, then look at the paper’s comparison with a human expert. The evaluations used simulated users. Real-world usability is still unproven.\n\nChapters\n00:00 Model Specializer\n00:32 Model Specializer walkthrough\n01:10 Results across 13 datasets\n01:46 Autorater failure and defect rates\n02:19 Key takeaways\n\nSource: Beyond the bottleneck: Rapid AI prototyping with Model Specializer (Google Research)\nhttps://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/\n\nResearch paper and figures\nhttps://arxiv.org/pdf/2612.25603v2\n\nNarrated by Alex, an AI presenter.",
+"duration": "",
+"id": "EQHRJFdNPG8",
+"playlists": [],
+"published": "2026-12-22T15:36:39Z",
+"source": "rss",
+"tags": [],
+"title": "Google's Model Specializer Catches Mistakes Before AI Training",
+"views": 2
+},
+{
 "description": "Anthropic has published new data on how AI is changing its own research. About half of its AI R&D work is now driven by AI under human supervision, but no workstream is fully autonomous. This video covers agent spending, code output, the decisions humans still make, and the growth in staff time spent on risk mitigation.\n\nChapters\n00:00 Automation Index\n00:25 Anthropic R&D Automation Index\n01:01 Agent spend by researcher percentile\n01:33 Automation level by type of R&D task\n02:08 Completed AI R&D work per person\n02:41 Autonomous completion rate by length of work\n03:13 Share of work at AL4 or above\n03:45 Staff time by area of work\n04:19 Key takeaways\n\nSource: How AI is changing AI research (Anthropic)\nhttps://www.anthropic.com/research/ai-changing-ai-research\n\nNarrated by Alex, an AI presenter.",
 "duration": "PT4M43S",
 "id": "R1NwSWSMiXE",
