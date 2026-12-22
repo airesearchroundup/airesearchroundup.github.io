@@ -1,17 +1,33 @@
 [
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents' The paper introduces Recursive Task Evolution (RTE), which uses a model's own attempts on existing terminal tasks to decide what new training tasks to build. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting starts a new task from an intermediate state the model reached. An Environment Builder implements each change and a separate Verifier Author writes tests from the public instructions and the resulting environment. After two rounds of evolution, 5.8k reviewed trajectories were used for supervised fine-tuning, and on Terminal-Bench 2.1 Qwen3.5-27B's pass@1 rose from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%. Paper URL: https://arxiv.org/abs/2612.10994 #AI #MachineLearning #DeepLearning #TerminalAgents #TaskSynthesis #Curriculum #SupervisedFineTuning #AgentTraining\n\nResources:\n- GitHub: https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
-"duration": "",
+"duration": "PT3M10S",
 "id": "Zaho8AS1ZRo",
-"playlists": [],
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+],
 "published": "2026-12-21T23:35:07Z",
-"source": "rss",
-"tags": [],
+"tags": [
+"AI",
+"Curriculum Learning",
+"DeepLearning",
+"Environment Scaling",
+"LLM Agents",
+"MachineLearning",
+"Podcast",
+"Qwen3.5",
+"Recursive Task Evolution",
+"Research",
+"Supervised Fine-Tuning",
+"Task Synthesis",
+"Terminal Agents",
+"Terminal-Bench"
+],
 "title": "Recursive Task Evolution: Can Learners Guide Task Design?",
-"views": 0
+"views": 2
 },
 {
-"description": "OpenAI's GPT-6.2 Cyber is a specialist model for finding exploits and patching bugs, available to select Daybreak Red customers. This video covers OpenAI's reported results on ExploitBench Plus, RemoteExploitBench, ExploitGym, Binary ExploitBench and DeepBinary, and how the model differs from the general-purpose GPT-6.3 Astra. All benchmark figures come from OpenAI.\n\nChapters\n00:00 GPT-6.2 Cyber and cyber-critical models in Daybreak\n00:31 ExploitBench Plus\n01:14 ExploitGym\n01:55 Scan what you ship walkthrough\n02:34 DeepBinary\n03:19 Key takeaways\n\nSource: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak (OpenAI)\nhttps://openai.com/index/introducing-gpt-6-2-cyber/\n\nNarrated by Alex, an AI presenter.",
+"description": "OpenAI's GPT-6.2 Cyber is a specialist model for finding exploits and patching bugs, available to select Daybreak Red customers. This video covers OpenAI's reported results on ExploitBench Plus, RemoteExploitBench, ExploitGym, Binary ExploitBench and DeepBinary, and how the model differs from the general-purpose GPT-6.3 Astra. All benchmark figures come from OpenAI.\n\nChapters\n00:00 GPT-6.2 Cyber and cyber-critical models in Daybreak\n00:31 ExploitBench Plus\n01:14 ExploitGym\n01:55 Scan what you ship walkthrough\n02:34 DeepBinary\n03:19 Key takeaways\n\nSource: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak (OpenAI)\nhttps://openai.com/index/introducing-gpt-6-2-cyber/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/zQGf4N3IFIY/",
 "duration": "PT3M49S",
 "id": "zQGf4N3IFIY",
 "playlists": [],
@@ -23,7 +39,7 @@
 "OpenAI"
 ],
 "title": "OpenAI GPT-6.2 Cyber: Exploit Benchmarks, Daybreak Access and Astra Compared",
-"views": 3
+"views": 4
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'System Card: Claude Opus 5.6 and Sonnet 5.6' This system card describes Claude Opus 5.6 and Sonnet 5.6, Anthropic's latest LLMs, which upgrade Opus 5.5 and Sonnet 5.5 with reported gains in scientific research, computer-aided design, simulated robotics, and legal work. Predeployment evaluations span seven areas, including RSP, cyber, safeguards, agentic safety, alignment, model welfare, and capabilities. Under the Responsible Scaling Policy, the authors conclude Opus 5.6 crosses the CB-2 chemical and biological threshold while Sonnet 5.6 does not, though they say the judgment was not clear-cut because real-world lab performance could not be validated. Results include ASQA scores of 0.68 free-response and 0.86 multiple-choice for Opus 5.6. The release relies on safeguards, access controls like the Life Sciences Verification Program, and threat-pathway analysis. #AI #MachineLearning #DeepLearning #Claude #SystemCard #ResponsibleScalingPolicy #AISafety #LLM\n\nEpisode page: https://airesearchroundup.github.io/episodes/fQSaxyLLVOk/",
@@ -51,7 +67,7 @@
 "System Card"
 ],
 "title": "Claude Opus 5.6 and Sonnet 5.6 System Card",
-"views": 12
+"views": 36
 },
 {
 "description": "OpenAI is offering its new GPT-Ada model only to selected partners through a program called OpenAI Voyager. We go through OpenAI's reported results in chip design, GPU kernel optimization, 3D graphics, robotics, physical engineering and forecasting. Most comparisons come from OpenAI, and many tests ran in simulation.\n\nChapters\n00:00 OpenAI Voyager\n00:35 GDPx chip design\n01:17 Rally car cockpit render\n01:50 Robot removing a print from a 3D printer\n02:22 Internal Robotics Benchmark, simulation\n03:01 RoboColiseum II\n03:38 Internal physical engineering eval\n04:17 Key takeaways\n\nSource: Introducing OpenAI Voyager (OpenAI)\nhttps://openai.com/index/voyager/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/DVQrlUCRHPM/",
@@ -66,7 +82,7 @@
 "OpenAI Voyager"
 ],
 "title": "OpenAI Voyager: GPT-Ada Goes to Partners First, With Chip and Robot Results",
-"views": 1235
+"views": 1363
 },
 {
 "description": "OpenAI says its GPT-Ada model helped a small team build two research-preview games in about two weeks: an adaptation of the animated film CRITTERZ and an original Unreal Engine game called Bite Size Town. We look at how the model built characters, worlds and breakable objects, and what OpenAI reports about time savings. GPT-Ada is available only through OpenAI's Voyager early-access program.\n\nChapters\n00:00 GPT-Ada\n00:34 CRITTERZ island tour\n00:59 Unreal Engine prototype gameplay\n01:28 Ferret Astronaut 3D model\n01:52 Key takeaways\n\nSource: The next generation of game development (OpenAI)\nhttps://openai.com/index/next-generation-game-development/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/HtmvPcj82jM/",
@@ -129,7 +145,7 @@
 "Tech News"
 ],
 "title": "Dec. 21, '26: OpenAI Pauses EIM1 After Agents Pursue Own Goals",
-"views": 114
+"views": 152
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Delta3R: Delta Memory for Streaming 3D Reconstruction' Delta3R tackles streaming 3D reconstruction, which recovers camera poses and scene geometry online from video while keeping memory and per-frame computation bounded and limiting error buildup over long sequences. Its core component, Frame-wise Delta Attention, jointly updates a fixed-size recurrent state using all tokens in each incoming frame with content-adaptive write strengths, allowing bidirectional interaction within a frame while keeping causality across frames. A custom chunkwise implementation cuts module-level peak memory by about 40% compared with token-wise KDA, and anchored sliding-window attention, intermediate camera supervision and residual relative pose refinement round out the model. On an extended SpatialBench Dense benchmark of 119 scenes from 16 datasets, Direct Mode improves AUC@30, depth accuracy and point-cloud F-Score by 2.6, 9.7 and 4.6 percentage points over the strongest competing result for each metric. Paper URL: https://arxiv.org/abs/2612.31363 #AI #MachineLearning #DeepLearning #3DReconstruction #StreamingReconstruction #DeltaAttention #ComputerVision #CameraPoseEstimation\n\nResources:\n- GitHub: https://github.com/Wang-pengfei/WorldMirror-3\n\nEpisode page: https://airesearchroundup.github.io/episodes/km6Zx3nxkEw/",
@@ -156,7 +172,7 @@
 "Streaming 3D Reconstruction"
 ],
 "title": "Delta3R: Up to 9.7-Point Depth Accuracy Gain",
-"views": 30
+"views": 31
 },
 {
 "description": "What the AI research community is buzzing about today (Dec 19, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - Google Launches Gemini Helium\n00:24 - Claude Conjectures\n00:44 - Anthropic Blocks Pretraining Research\n01:00 - Helium on Arena Leaderboards\n01:20 - Gemini Silicon Spotted\n01:37 - Gemini Lineup Clarified\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Gemini Helium, Replacing Hydrogen at Same Price\n• Discussion Thread: https://x.com/sundarpichai/status/2133963942745776573\n• Paper / Code: https://9to5google.com/2026/12/18/gemini-helium/\n• Also posted by: @9to5Google, @AI_Screening, @GoogleAI, @GoogleAIStudio\n\nStory 2: Anthropic Shares Claude Conjectures, Funds $100M Biology Tests\n• Discussion Thread: https://x.com/alex_prompter/status/2134238563831312568\n• Also posted by: @Dr_Singularity, @m_goes_distance\n\nStory 3: Anthropic Will Block LLM Pretraining Research in Next Opus\n• Discussion Thread: https://x.com/wallstengine/status/2134218821343047816\n• Also posted by: @eliebakouch\n\nStory 4: Helium Reshapes Cost-Speed Frontier on Arena Leaderboards\n• Discussion Thread: https://x.com/arena/status/2133970152219971841\n• Also posted by: @Intelligence_ai\n\nStory 5: Gemini Silicon Reportedly Spotted as Next Element Model\n• Discussion Thread: https://x.com/shivagitech_96/status/2134309688930091460\n\nStory 6: Google Clarifies Gemini Lineup, Drops the 4 From Helium\n• Discussion Thread: https://x.com/_philschmid/status/2134105894296444929\n\n🔎 HOW WE PICKED:\nWe fetched 65 posts from 57 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-20 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/cOCLEIu9_Tc/",
@@ -176,7 +192,7 @@
 "Tech News"
 ],
 "title": "Dec. 19, '26: Anthropic Shares Claude Conjectures, Funds $100M Biology Tests",
-"views": 33
+"views": 38
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks' The paper introduces COOK-E, a human-robot collaboration benchmark with five long-horizon kitchen tasks covering sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. The authors build an adaptive human partner that combines a vision-language model with a custom state engine for dynamic collaboration. Frontier generalist embodied agents and vision-language-action models are evaluated in simulation and the real world. On average, human-robot teams perform worse than humans working alone. The failures come from compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which obstruct shared workspaces and require human recovery. Paper URL: https://arxiv.org/abs/2612.27404 #AI #MachineLearning #DeepLearning #HumanRobotCollaboration #Robotics #EmbodiedAI #VisionLanguageAction #Benchmark\n\nResources:\n- GitHub: https://github.com/worv-ai/COOK-E\n\nEpisode page: https://airesearchroundup.github.io/episodes/I8fOGkj7X5I/",
@@ -258,7 +274,7 @@
 "ScientificDiscovery"
 ],
 "title": "FEAL: Can AI Agents Run Lab Experiments Safely?",
-"views": 36
+"views": 38
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices' The paper tackles the privacy cost of cloud-based personal assistants by running frontier-scale models locally on laptops and phones. Its key idea is to cut redundant data movement across the agent stack through three parts: LUMI, a hierarchical expert caching engine for bit-exact inference beyond device memory; Log-Structured Context, which reuses cache incrementally; and FusedSearch, which merges multi-round retrieval into one bounded call. The authors report running a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a 12 GB phone, supporting models 2.1x and 16x larger than prior local systems. They also report up to 15x faster decoding than oMLX and follow-up time-to-first-token dropping from 3 s to below 0.1 s, while enforcing user-authorized access to sensitive data. Paper URL: https://arxiv.org/abs/2612.29160 #AI #MachineLearning #DeepLearning #OnDeviceAI #MixtureOfExperts #LLMInference #PrivacyPreservingAI #PersonalAssistant\n\nResources:\n- GitHub: https://github.com/DAGroup-PKU/ESPA\n\nEpisode page: https://airesearchroundup.github.io/episodes/ax67gyVfGmc/",
@@ -393,7 +409,7 @@
 "UserAttention"
 ],
 "title": "User Attention: Can Models Predict User Focus?",
-"views": 38
+"views": 39
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Rethinking Vector Search in Databases with Local Indexes' The authors argue that vector indexing should use the storage and execution facilities of a database rather than being added as an external library. They introduce DuckIR, a deep integration of PDX vector indexing in DuckDB that builds one local index per DuckDB row group. This design is meant to address standing vector search problems such as ingestion at scale, distribution drift, parallelism, and queries that combine database and vector predicates. The authors also suggest that local indexes could work for other data types such as text and geo, and could help with indexing in Data Lakes. DuckIR is open-sourced as a DuckDB community extension. Paper URL: https://arxiv.org/pdf/2612.21906 #AI #MachineLearning #DeepLearning #VectorSearch #DuckDB #Databases #VectorIndexing #DataLakes\n\nResources:\n- GitHub: https://github.com/cwida/DuckIR\n\nEpisode page: https://airesearchroundup.github.io/episodes/RMjOCDKanaA/",
@@ -450,7 +466,7 @@
 "OpenAI"
 ],
 "title": "OpenAI launches ChatGPT for Marketing with partner plugins for every campaign stage",
-"views": 147
+"views": 156
 },
 {
 "description": "Google has released Gemini Helium, a faster, lower-cost successor to Gemini Hydrogen for high-volume work. It is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. We walk through Google's benchmark table, two cost-per-task charts and several demos, all as reported by Google.\n\nChapters\n00:00 Gemini Helium\n00:34 SWE-sweep\n01:07 Brasswork Bastion demo\n01:39 Pelican Swarm bug-fix demo\n02:07 When Did Americans Stop Wearing Hats?\n\nSource: Introducing Gemini Helium (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/NaRmOQwg-ts/",
@@ -1063,7 +1079,7 @@
 "Google"
 ],
 "title": "Google's Gemini Decision 2: Faster Decision Model, Tied First on AA Index",
-"views": 694
+"views": 696
 },
 {
 "description": "Google DeepMind's Lyria 4 drafts a timestamped song plan before it generates audio, so you can change one section, instrument or genre without starting over. It can also start from your own recordings. Google notes that very short tweaks inside dense mixes are still improving.\n\nChapters\n00:00 Lyria 4: Evolving music generation into co-production\n00:30 In-painting demo\n01:05 Key takeaways\n\nSource: Lyria 4: Evolving music generation into co-production (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/VRA6ndeSwbw/",
