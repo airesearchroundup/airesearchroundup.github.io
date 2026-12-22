@@ -1,6 +1,6 @@
 [
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents' The paper introduces TwinEnv-Bench, a benchmark of 93 scripting, systems, and data-engineering tasks, each run in a baseline Linux container and a sandbox shifted along a single system property. It separates exposed shifts that produce visible errors from latent shifts that pass sample tests but can be found by inspecting the host. Across nine frontier models and 5,022 paired trajectories, baseline competence of 99.0% falls to 48.3% End-to-End Target Pass@1, and many failing latent runs stop early even when the constraint appeared in tool output. Pre-flight system prompts raise latent accuracy but add token overhead, hurt strong models on exposed shifts, and are fragile in external harnesses. The authors argue that proactive environment exploration must be built into agent policies rather than handled by static prompts. Paper URL: https://arxiv.org/abs/2612.28863 #AI #MachineLearning #DeepLearning #SoftwareAgents #Benchmarks #EnvironmentAdaptation #TerminalAgents #LLMEvaluation\n\nResources:\n- GitHub: https://github.com/TraceLite-AI/TwinEnv-Bench",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents' The paper introduces TwinEnv-Bench, a benchmark of 93 scripting, systems, and data-engineering tasks, each run in a baseline Linux container and a sandbox shifted along a single system property. It separates exposed shifts that produce visible errors from latent shifts that pass sample tests but can be found by inspecting the host. Across nine frontier models and 5,022 paired trajectories, baseline competence of 99.0% falls to 48.3% End-to-End Target Pass@1, and many failing latent runs stop early even when the constraint appeared in tool output. Pre-flight system prompts raise latent accuracy but add token overhead, hurt strong models on exposed shifts, and are fragile in external harnesses. The authors argue that proactive environment exploration must be built into agent policies rather than handled by static prompts. Paper URL: https://arxiv.org/abs/2612.28863 #AI #MachineLearning #DeepLearning #SoftwareAgents #Benchmarks #EnvironmentAdaptation #TerminalAgents #LLMEvaluation\n\nResources:\n- GitHub: https://github.com/TraceLite-AI/TwinEnv-Bench\n\nEpisode page: https://airesearchroundup.github.io/episodes/41A2jsgA2u4/",
 "duration": "PT3M45S",
 "id": "41A2jsgA2u4",
 "playlists": [
@@ -23,7 +23,7 @@
 "TwinEnv-Bench"
 ],
 "title": "TwinEnv-Bench: Testing Agents on Shifted Linux Hosts",
-"views": 2
+"views": 3
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Can Video Generation Models Really Learn to Reason?' The paper asks whether post-training pretrained video generation models teaches real reasoning or just fits familiar task patterns. The authors build VideoGym, a framework for procedural task synthesis, post-training, frame-by-frame full-video verification, and evaluation across seven generalization levels. Base models score near zero, and post-trained models improve only within familiar task patterns, dropping near zero on unseen tasks and combined rules even when each rule is mastered alone. The same boundary holds across different backbones, training sets, and SFT or RLVR post-training, which suggests that building visual reasoners will likely require large-scale pretraining on visual reasoning tasks. Paper URL: https://arxiv.org/abs/2612.19990 #AI #MachineLearning #DeepLearning #VideoGeneration #VisualReasoning #Generalization #ReinforcementLearning #Benchmarks\n\nResources:\n- GitHub: https://github.com/VideoGym/VideoGym\n- Hugging Face model: https://huggingface.co/OpenMOSS-Team/VideoGym-LTX-2.3\n\nEpisode page: https://airesearchroundup.github.io/episodes/voCaDRCBRtM/",
@@ -50,7 +50,7 @@
 "VisualReasoning"
 ],
 "title": "VideoGym: Can Video Models Learn to Reason?",
-"views": 7
+"views": 11
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents' The paper introduces Recursive Task Evolution (RTE), which uses a model's own attempts on existing terminal tasks to decide what new training tasks to build. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting starts a new task from an intermediate state the model reached. An Environment Builder implements each change and a separate Verifier Author writes tests from the public instructions and the resulting environment. After two rounds of evolution, 5.8k reviewed trajectories were used for supervised fine-tuning, and on Terminal-Bench 2.1 Qwen3.5-27B's pass@1 rose from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%. Paper URL: https://arxiv.org/abs/2612.10994 #AI #MachineLearning #DeepLearning #TerminalAgents #TaskSynthesis #Curriculum #SupervisedFineTuning #AgentTraining\n\nResources:\n- GitHub: https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io\n\nEpisode page: https://airesearchroundup.github.io/episodes/Zaho8AS1ZRo/",
@@ -77,7 +77,7 @@
 "Terminal-Bench"
 ],
 "title": "Recursive Task Evolution: Can Learners Guide Task Design?",
-"views": 4
+"views": 9
 },
 {
 "description": "OpenAI's GPT-6.2 Cyber is a specialist model for finding exploits and patching bugs, available to select Daybreak Red customers. This video covers OpenAI's reported results on ExploitBench Plus, RemoteExploitBench, ExploitGym, Binary ExploitBench and DeepBinary, and how the model differs from the general-purpose GPT-6.3 Astra. All benchmark figures come from OpenAI.\n\nChapters\n00:00 GPT-6.2 Cyber and cyber-critical models in Daybreak\n00:31 ExploitBench Plus\n01:14 ExploitGym\n01:55 Scan what you ship walkthrough\n02:34 DeepBinary\n03:19 Key takeaways\n\nSource: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak (OpenAI)\nhttps://openai.com/index/introducing-gpt-6-2-cyber/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/zQGf4N3IFIY/",
@@ -92,7 +92,7 @@
 "OpenAI"
 ],
 "title": "OpenAI GPT-6.2 Cyber: Exploit Benchmarks, Daybreak Access and Astra Compared",
-"views": 21
+"views": 38
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'System Card: Claude Opus 5.6 and Sonnet 5.6' This system card describes Claude Opus 5.6 and Sonnet 5.6, Anthropic's latest LLMs, which upgrade Opus 5.5 and Sonnet 5.5 with reported gains in scientific research, computer-aided design, simulated robotics, and legal work. Predeployment evaluations span seven areas, including RSP, cyber, safeguards, agentic safety, alignment, model welfare, and capabilities. Under the Responsible Scaling Policy, the authors conclude Opus 5.6 crosses the CB-2 chemical and biological threshold while Sonnet 5.6 does not, though they say the judgment was not clear-cut because real-world lab performance could not be validated. Results include ASQA scores of 0.68 free-response and 0.86 multiple-choice for Opus 5.6. The release relies on safeguards, access controls like the Life Sciences Verification Program, and threat-pathway analysis. #AI #MachineLearning #DeepLearning #Claude #SystemCard #ResponsibleScalingPolicy #AISafety #LLM\n\nEpisode page: https://airesearchroundup.github.io/episodes/fQSaxyLLVOk/",
@@ -120,7 +120,7 @@
 "System Card"
 ],
 "title": "Claude Opus 5.6 and Sonnet 5.6 System Card",
-"views": 49
+"views": 54
 },
 {
 "description": "OpenAI is offering its new GPT-Ada model only to selected partners through a program called OpenAI Voyager. We go through OpenAI's reported results in chip design, GPU kernel optimization, 3D graphics, robotics, physical engineering and forecasting. Most comparisons come from OpenAI, and many tests ran in simulation.\n\nChapters\n00:00 OpenAI Voyager\n00:35 GDPx chip design\n01:17 Rally car cockpit render\n01:50 Robot removing a print from a 3D printer\n02:22 Internal Robotics Benchmark, simulation\n03:01 RoboColiseum II\n03:38 Internal physical engineering eval\n04:17 Key takeaways\n\nSource: Introducing OpenAI Voyager (OpenAI)\nhttps://openai.com/index/voyager/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/DVQrlUCRHPM/",
@@ -135,7 +135,7 @@
 "OpenAI Voyager"
 ],
 "title": "OpenAI Voyager: GPT-Ada Goes to Partners First, With Chip and Robot Results",
-"views": 1584
+"views": 1650
 },
 {
 "description": "OpenAI says its GPT-Ada model helped a small team build two research-preview games in about two weeks: an adaptation of the animated film CRITTERZ and an original Unreal Engine game called Bite Size Town. We look at how the model built characters, worlds and breakable objects, and what OpenAI reports about time savings. GPT-Ada is available only through OpenAI's Voyager early-access program.\n\nChapters\n00:00 GPT-Ada\n00:34 CRITTERZ island tour\n00:59 Unreal Engine prototype gameplay\n01:28 Ferret Astronaut 3D model\n01:52 Key takeaways\n\nSource: The next generation of game development (OpenAI)\nhttps://openai.com/index/next-generation-game-development/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/HtmvPcj82jM/",
@@ -150,7 +150,7 @@
 "OpenAI"
 ],
 "title": "OpenAI's GPT-Ada: Two Playable 3D Games Built in About Two Weeks",
-"views": 1504
+"views": 1619
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Demystifying Thinking With Images' The paper examines why Thinking With Images, where a vision-language model grounds a region, crops it, and refers to that crop in later reasoning, improves benchmark performance. The authors ablate grounding, focus and referring at test time, during supervised fine-tuning and during reinforcement learning across Thyme SFT, DeepEyes and Chain-of-Focus, on thirteen benchmarks and a controlled-resolution image set. They find that on general benchmarks a trained model is on average at least as accurate without it, and that on high-resolution images most of the gain remains from grounding alone. The gain grows with the resolution gap between the input image and the pixels available to the focus step, and models ground even when they already answer correctly. The authors recast the method as a learned resolution gap-filling strategy rather than a general reasoning scaffold. Paper URL: https://arxiv.org/abs/2612.12272 #AI #MachineLearning #DeepLearning #ThinkingWithImages #VisionLanguageModels #MultimodalAI #ReinforcementLearning #HighResolution\n\nResources:\n- GitHub: https://github.com/Irisicy4/DemystifyingTWI\n\nEpisode page: https://airesearchroundup.github.io/episodes/ayWUeajIv1E/",
@@ -198,7 +198,7 @@
 "Tech News"
 ],
 "title": "Dec. 21, '26: OpenAI Pauses EIM1 After Agents Pursue Own Goals",
-"views": 166
+"views": 168
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Delta3R: Delta Memory for Streaming 3D Reconstruction' Delta3R tackles streaming 3D reconstruction, which recovers camera poses and scene geometry online from video while keeping memory and per-frame computation bounded and limiting error buildup over long sequences. Its core component, Frame-wise Delta Attention, jointly updates a fixed-size recurrent state using all tokens in each incoming frame with content-adaptive write strengths, allowing bidirectional interaction within a frame while keeping causality across frames. A custom chunkwise implementation cuts module-level peak memory by about 40% compared with token-wise KDA, and anchored sliding-window attention, intermediate camera supervision and residual relative pose refinement round out the model. On an extended SpatialBench Dense benchmark of 119 scenes from 16 datasets, Direct Mode improves AUC@30, depth accuracy and point-cloud F-Score by 2.6, 9.7 and 4.6 percentage points over the strongest competing result for each metric. Paper URL: https://arxiv.org/abs/2612.31363 #AI #MachineLearning #DeepLearning #3DReconstruction #StreamingReconstruction #DeltaAttention #ComputerVision #CameraPoseEstimation\n\nResources:\n- GitHub: https://github.com/Wang-pengfei/WorldMirror-3\n\nEpisode page: https://airesearchroundup.github.io/episodes/km6Zx3nxkEw/",
@@ -300,7 +300,7 @@
 "Research"
 ],
 "title": "Recurva: Can Recursive Self-Improvement Be Audited?",
-"views": 35
+"views": 36
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'FEAL: The First Exam for Agentic Laboratories' FEAL is a benchmark that tests whether AI agents can operate laboratory instruments on their own, recognize failed measurements, select informative measurements within a fixed budget, detect compromised data, and stop or seek help when needed. It uses virtual experiments built from recorded measurements and instrument setups contributed by laboratories, covering 90 experiment families across 9 fields, and scientists who ran the experiments reviewed the tasks. Twelve models were tested, and the best model, GPT-6 Astra, passed every instance in only 15 of 90 tasks. Across all experiments, 50.1% of classified failures involved misreading measurements, mistaking artefacts for signal, or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. Paper URL: https://arxiv.org/abs/2612.25628 #AI #MachineLearning #DeepLearning #AgenticAI #LabAutomation #Benchmark #AIScientist #AISafety\n\nEpisode page: https://airesearchroundup.github.io/episodes/hsM5nAdY66c/",
@@ -380,7 +380,7 @@
 "Research"
 ],
 "title": "Agent Arena: Testing AI Agents in Real Work Trials",
-"views": 32
+"views": 34
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments' ARC-AGI-3D is a physics-based benchmark that tests whether embodied agents can carry out tasks from abstract goals through visual interaction in simulated 3D scenes. It covers 12 scenes, five domains and 48 task families across four difficulty levels, with standard and abstract prompts giving 96 variants. It compares a High-Level track, which isolates cognitive decision-making, with a Native track that exposes low-level robot control. Across ten model-harness configurations on the High-Level track, the top agent solved 44 of 96 variants versus 846 of 960 episodes for 20 human volunteers, and timed emergencies remained largely unsolved. Privileged-state replay confirmed the Native track tasks are solvable, leaving autonomous visuomotor benchmarking open. Paper URL: https://arxiv.org/abs/2612.28817 #AI #MachineLearning #DeepLearning #EmbodiedAI #Benchmark #Robotics #3DSimulation #AgentEvaluation\n\nResources:\n- GitHub: https://github.com/Tulirous/ARC-AGI-3D\n\nEpisode page: https://airesearchroundup.github.io/episodes/b1Cb00rREbQ/",
@@ -489,7 +489,7 @@
 "VectorSearch"
 ],
 "title": "DuckIR: Can Local Indexes Improve Vector Search?",
-"views": 43
+"views": 44
 },
 {
 "description": "OpenAI studied human oversight of agent-mediated AI research inside the company. Codex made sixteen times more research design decisions from April to November, disclosed just under half of its consequential ones, and researchers answered 51 percent of questions correctly on decisions they rated most important, against 33 percent by chance. The findings come from OpenAI's own internal data and surveys.\n\nChapters\n00:00 Human oversight of agent-mediated AI research\n00:35 Time to user objection\n01:16 Self-rated understanding vs. quiz accuracy\n01:52 Key takeaways\n\nSource: Staying in the loop: Measuring human oversight of agent-mediated AI research (OpenAI)\nhttps://openai.com/index/human-oversight-of-ai-research/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/hVP5BnCtm5o/",
@@ -504,7 +504,7 @@
 "OpenAI"
 ],
 "title": "OpenAI measures how well its researchers track Codex's research design decisions",
-"views": 29
+"views": 30
 },
 {
 "description": "OpenAI has introduced ChatGPT for Marketing, a Marketing plugin that connects ChatGPT to partner tools and draws on a team's brand guidelines. We walk through the apps it connects and OpenAI's illustrative Runway, Magnific and Canva demos.\n\nChapters\n00:00 ChatGPT for Marketing\n00:26 Magnific demo\n00:54 Key takeaways\n\nSource: Market beyond your means (OpenAI)\nhttps://openai.com/index/market-beyond-your-means/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/w98H2nnu2T0/",
@@ -519,7 +519,7 @@
 "OpenAI"
 ],
 "title": "OpenAI launches ChatGPT for Marketing with partner plugins for every campaign stage",
-"views": 161
+"views": 167
 },
 {
 "description": "Google has released Gemini Helium, a faster, lower-cost successor to Gemini Hydrogen for high-volume work. It is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. We walk through Google's benchmark table, two cost-per-task charts and several demos, all as reported by Google.\n\nChapters\n00:00 Gemini Helium\n00:34 SWE-sweep\n01:07 Brasswork Bastion demo\n01:39 Pelican Swarm bug-fix demo\n02:07 When Did Americans Stop Wearing Hats?\n\nSource: Introducing Gemini Helium (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/NaRmOQwg-ts/",
@@ -534,7 +534,7 @@
 "Google"
 ],
 "title": "Google's Gemini Helium: Benchmarks, Cost per Task and Demos vs Gemini Hydrogen",
-"views": 1845
+"views": 1850
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'Claude Conjectures: Scaling Agentic Discovery in Biology' Anthropic's life sciences report describes 270 curated open biological conjectures generated by multi-agent Claude swarms working over public data, including 601 billion DNA bases, 533,564 genomes, and 2.6 trillion protein pairs. Over two months, thousands of autonomous agents performed genome gazing, analyzed repeat clusters, and built tools like the VIA-align structural aligner, while adversarial critique agents checked leads against the literature. A funnel of roughly 2.3 million agent leads narrowed to 270 curated conjectures and 4 experimentally supported results. The report also shows a sharp acceleration after switching to a more capable internal model snapshot. The conjectures remain unproven computational hypotheses that require wet-lab testing. #AI #MachineLearning #DeepLearning #Claude #AgenticAI #Genomics #ComputationalBiology #ScientificDiscovery\n\nEpisode page: https://airesearchroundup.github.io/episodes/P3ZAI7tMduo/",
@@ -609,7 +609,7 @@
 "Tech News"
 ],
 "title": "Dec. 18, '26: Mistral Previews Open-Weight Mistral 5 Nano and Flash",
-"views": 69
+"views": 70
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence' WorldAtlas is a unified benchmark that compares video synthesis, camera-conditioned video generation, 3D and 4D scene generation, and interactive world models under one shared next-state protocol. It includes 5,000 core image-conditioned specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos, and it scores generative quality, spatiotemporal consistency, physical plausibility, and controllability, plus long-horizon memory. Across 44 models and variants and 113 leaderboard runs, the authors find a recurring tension between perceptual fidelity and world consistency, with strong visual quality often paired with weak camera control or implausible dynamics. Among 19 models tested at both 30 and 60 seconds, strict action accuracy drops for 18 and rendering recovery for 17, even as motion stays locally smooth. Paper URL: https://arxiv.org/abs/2612.29238 #AI #MachineLearning #DeepLearning #WorldModels #VideoGeneration #Benchmark #3DGeneration #WorldGeneration\n\nResources:\n- GitHub: https://github.com/OpenEnvision/WorldAtlas\n\nEpisode page: https://airesearchroundup.github.io/episodes/asHGQWq4z1E/",
@@ -798,7 +798,7 @@
 "Verilog"
 ],
 "title": "LLMs and RTL: Do They Understand Synthesis?",
-"views": 57
+"views": 59
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation' The paper tackles a core problem in recursive self-improvement for LLM post-training: when an autonomous loop keeps selecting checkpoints against a static benchmark, the benchmark saturates and adaptive overfitting, test-item leakage and rubric gaming distort the measured gains. The authors propose a dual-loop framework. Sage Atlas is a blackbox dynamic evaluation component that uses evolving item banks and a capability matrix, and it diagnoses gaps while sharing only aggregate scores with the training side. The second loop is a seven-stage capability self-evolution cycle with experiment-tree memory, data admission gates and rollbacks. Applied to a 35B-parameter MoE model with 3B active parameters, trained over 24 autonomous iterations from Qwen3.5-35B-A3B-Base, the resulting model is evaluated on long-context, instruction-following and coding benchmarks. Paper URL: https://arxiv.org/abs/2612.24800 #AI #MachineLearning #DeepLearning #SelfEvolvingModels #RecursiveSelfImprovement #DynamicEvaluation #LLMPostTraining #MixtureOfExperts\n\nResources:\n- GitHub: https://github.com/InternLM/Sage-Evolve\n- Hugging Face model: https://huggingface.co/internlm/Sage-Evolve-35B\n\nEpisode page: https://airesearchroundup.github.io/episodes/XCp5cieUGJk/",
@@ -1117,7 +1117,7 @@
 "VisionLanguageModels"
 ],
 "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
-"views": 43
+"views": 44
 },
 {
 "description": "Google has released Gemini Decision 2, a model that returns probability scores for fixed questions instead of writing text. We walk through Google's benchmark table, the launch posts on X and four demos covering PDFs, audio, video and tool calls. Artificial Analysis rates it tied for first on its decision index.\n\nChapters\n00:00 Gemini Decision 2: A frontier decision model\n01:01 Contract signature check\n01:27 Highway red car counter\n01:55 Key takeaways\n\nSource: Gemini Decision 2: A frontier decision model (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/_Y9XMR_0MDw/",
@@ -1132,7 +1132,7 @@
 "Google"
 ],
 "title": "Google's Gemini Decision 2: Faster Decision Model, Tied First on AA Index",
-"views": 698
+"views": 699
 },
 {
 "description": "Google DeepMind's Lyria 4 drafts a timestamped song plan before it generates audio, so you can change one section, instrument or genre without starting over. It can also start from your own recordings. Google notes that very short tweaks inside dense mixes are still improving.\n\nChapters\n00:00 Lyria 4: Evolving music generation into co-production\n00:30 In-painting demo\n01:05 Key takeaways\n\nSource: Lyria 4: Evolving music generation into co-production (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/VRA6ndeSwbw/",
