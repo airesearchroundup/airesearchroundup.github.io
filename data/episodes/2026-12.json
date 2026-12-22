@@ -1,5 +1,16 @@
 [
 {
+"description": "Anthropic has published new data on how AI is changing its own research. About half of its AI R&D work is now driven by AI under human supervision, but no workstream is fully autonomous. This video covers agent spending, code output, the decisions humans still make, and the growth in staff time spent on risk mitigation.\n\nChapters\n00:00 Automation Index\n00:25 Anthropic R&D Automation Index\n01:01 Agent spend by researcher percentile\n01:33 Automation level by type of R&D task\n02:08 Completed AI R&D work per person\n02:41 Autonomous completion rate by length of work\n03:13 Share of work at AL4 or above\n03:45 Staff time by area of work\n04:19 Key takeaways\n\nSource: How AI is changing AI research (Anthropic)\nhttps://www.anthropic.com/research/ai-changing-ai-research\n\nNarrated by Alex, an AI presenter.",
+"duration": "",
+"id": "R1NwSWSMiXE",
+"playlists": [],
+"published": "2026-12-22T14:51:22Z",
+"source": "rss",
+"tags": [],
+"title": "Anthropic: AI Now Drives Half of Its AI R&D, With Humans Supervising",
+"views": 0
+},
+{
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery' CyberPlayground is a benchmark of 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects, built to avoid CVE contamination and the lack of realism in earlier synthetic corpora. Instead of transplanting known CVEs, it synthesizes novel vulnerabilities, from local flaws to project-level flaws that require connecting clues scattered across a codebase. This allows analysis of where bugs sit, what patterns they follow, and how coexisting bugs interact. Nine frontier models were evaluated, and even the strongest scored only 61.7% verified recall. The analysis points to structural bottlenecks in exploration scaling, vulnerability identification, and audit exhaustiveness. Paper URL: https://arxiv.org/abs/2612.18102 #AI #MachineLearning #DeepLearning #VulnerabilityDiscovery #LLMAgents #CodeSecurity #Benchmark\n\nResources:\n- GitHub: https://github.com/cyberplayground-bench/cyberplayground\n\nEpisode page: https://airesearchroundup.github.io/episodes/fbFgDN9osQ0/",
 "duration": "PT3M8S",
 "id": "fbFgDN9osQ0",
