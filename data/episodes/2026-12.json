@@ -1,5 +1,16 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Self-Managing Agent Teams Achieve Collective Intelligence' The paper introduces Self-Managing Agent Teams (SMAT), where every language model agent has equal authority to decide when members join, pause, resume, and leave. Every member can also curate shared context to keep the team's knowledge current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, the authors report that SMAT surpasses independent runs in aggregate, as well as orchestrator-led and fixed-size decentralized teams, at no greater cost. On ProgramBench, it beat 32-agent teams by 8.9 points at 43% lower cost. In a case study, SMAT built an SMT solver from scratch in three hours with up to 147 active agents, and in local evaluation it outscored all five SMT-COMP 2026 track winners. Paper URL: https://arxiv.org/abs/2612.34628 #AI #MachineLearning #DeepLearning #MultiAgentSystems #LLMAgents #CollectiveIntelligence #AgentTeams",
+"duration": "",
+"id": "pBE1JSBD81I",
+"playlists": [],
+"published": "2026-12-23T00:01:29Z",
+"source": "rss",
+"tags": [],
+"title": "Agent Teams: Can Self-Management Beat Fixed Designs?",
+"views": 0
+},
+{
 "description": "Google Research’s Model Specializer helps researchers adapt language models to their own data. Using the Civil Comments and TrialGPT examples, we explain how the prototype catches misleading accuracy scores and data leaks, then look at the paper’s comparison with a human expert. The evaluations used simulated users. Real-world usability is still unproven.\n\nChapters\n00:00 Model Specializer\n00:32 Model Specializer walkthrough\n01:10 Results across 13 datasets\n01:46 Autorater failure and defect rates\n02:19 Key takeaways\n\nSource: Beyond the bottleneck: Rapid AI prototyping with Model Specializer (Google Research)\nhttps://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/\n\nResearch paper and figures\nhttps://arxiv.org/pdf/2612.25603v2\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/EQHRJFdNPG8/",
 "duration": "PT2M31S",
 "id": "EQHRJFdNPG8",
