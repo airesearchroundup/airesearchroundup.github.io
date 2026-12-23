@@ -1,5 +1,16 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality' The paper examines how code retrieval benchmarks can treat valid alternative implementations as negatives, with an audit of 11,861 sampled query-code pairs across six benchmarks. The authors propose a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt. They also build MegaCode, a dataset of 193M positive text-code pairs filtered by an LLM-supervised reranker, and train embedding models from 0.5B to 7B parameters. Under the LLM-judged protocol, the fine-tuned 0.5B model achieves a higher average MRR@10 than the evaluated prior open code-retrieval embeddings with up to 8B parameters, while results under the original labels are not uniformly best. The authors caution that the LLM judge is not validated ground truth, evaluation stops at rank 10, and each configuration was trained once without variance estimates. Paper URL: https://arxiv.org/abs/2612.33656 #AI #MachineLearning #DeepLearning #CodeSearch #CodeRetrieval #Embeddings #LLMEvaluation #MegaCode\n\nResources:\n- GitHub: https://github.com/GigaCode-AI/MegaCode-Embeddings",
+"duration": "",
+"id": "V7miXjaG4VY",
+"playlists": [],
+"published": "2026-12-23T01:51:50Z",
+"source": "rss",
+"tags": [],
+"title": "Code Search: Up to 92.6% of GPT-5.4 Matches Unlabeled",
+"views": 2
+},
+{
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Self-Managing Agent Teams Achieve Collective Intelligence' The paper introduces Self-Managing Agent Teams (SMAT), where every language model agent has equal authority to decide when members join, pause, resume, and leave. Every member can also curate shared context to keep the team's knowledge current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, the authors report that SMAT surpasses independent runs in aggregate, as well as orchestrator-led and fixed-size decentralized teams, at no greater cost. On ProgramBench, it beat 32-agent teams by 8.9 points at 43% lower cost. In a case study, SMAT built an SMT solver from scratch in three hours with up to 147 active agents, and in local evaluation it outscored all five SMT-COMP 2026 track winners. Paper URL: https://arxiv.org/abs/2612.34628 #AI #MachineLearning #DeepLearning #MultiAgentSystems #LLMAgents #CollectiveIntelligence #AgentTeams",
 "duration": "PT3M47S",
 "id": "pBE1JSBD81I",
