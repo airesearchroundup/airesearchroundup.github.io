@@ -1,17 +1,33 @@
 [
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality' The paper examines how code retrieval benchmarks can treat valid alternative implementations as negatives, with an audit of 11,861 sampled query-code pairs across six benchmarks. The authors propose a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt. They also build MegaCode, a dataset of 193M positive text-code pairs filtered by an LLM-supervised reranker, and train embedding models from 0.5B to 7B parameters. Under the LLM-judged protocol, the fine-tuned 0.5B model achieves a higher average MRR@10 than the evaluated prior open code-retrieval embeddings with up to 8B parameters, while results under the original labels are not uniformly best. The authors caution that the LLM judge is not validated ground truth, evaluation stops at rank 10, and each configuration was trained once without variance estimates. Paper URL: https://arxiv.org/abs/2612.33656 #AI #MachineLearning #DeepLearning #CodeSearch #CodeRetrieval #Embeddings #LLMEvaluation #MegaCode\n\nResources:\n- GitHub: https://github.com/GigaCode-AI/MegaCode-Embeddings",
-"duration": "",
+"duration": "PT3M21S",
 "id": "V7miXjaG4VY",
-"playlists": [],
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+],
 "published": "2026-12-23T01:51:50Z",
-"source": "rss",
-"tags": [],
+"tags": [
+"AI",
+"Benchmarks",
+"Code Embeddings",
+"Code Retrieval",
+"Code Search",
+"Contrastive Learning",
+"Data Curation",
+"DeepLearning",
+"Hard Negative Mining",
+"LLM Evaluation",
+"MachineLearning",
+"MegaCode",
+"Podcast",
+"Research"
+],
 "title": "Code Search: Up to 92.6% of GPT-5.4 Matches Unlabeled",
 "views": 2
 },
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Self-Managing Agent Teams Achieve Collective Intelligence' The paper introduces Self-Managing Agent Teams (SMAT), where every language model agent has equal authority to decide when members join, pause, resume, and leave. Every member can also curate shared context to keep the team's knowledge current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, the authors report that SMAT surpasses independent runs in aggregate, as well as orchestrator-led and fixed-size decentralized teams, at no greater cost. On ProgramBench, it beat 32-agent teams by 8.9 points at 43% lower cost. In a case study, SMAT built an SMT solver from scratch in three hours with up to 147 active agents, and in local evaluation it outscored all five SMT-COMP 2026 track winners. Paper URL: https://arxiv.org/abs/2612.34628 #AI #MachineLearning #DeepLearning #MultiAgentSystems #LLMAgents #CollectiveIntelligence #AgentTeams",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Self-Managing Agent Teams Achieve Collective Intelligence' The paper introduces Self-Managing Agent Teams (SMAT), where every language model agent has equal authority to decide when members join, pause, resume, and leave. Every member can also curate shared context to keep the team's knowledge current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, the authors report that SMAT surpasses independent runs in aggregate, as well as orchestrator-led and fixed-size decentralized teams, at no greater cost. On ProgramBench, it beat 32-agent teams by 8.9 points at 43% lower cost. In a case study, SMAT built an SMT solver from scratch in three hours with up to 147 active agents, and in local evaluation it outscored all five SMT-COMP 2026 track winners. Paper URL: https://arxiv.org/abs/2612.34628 #AI #MachineLearning #DeepLearning #MultiAgentSystems #LLMAgents #CollectiveIntelligence #AgentTeams\n\nEpisode page: https://airesearchroundup.github.io/episodes/pBE1JSBD81I/",
 "duration": "PT3M47S",
 "id": "pBE1JSBD81I",
 "playlists": [
@@ -36,7 +52,7 @@
 "Terminal-Bench"
 ],
 "title": "Agent Teams: Can Self-Management Beat Fixed Designs?",
-"views": 1
+"views": 4
 },
 {
 "description": "Google Research’s Model Specializer helps researchers adapt language models to their own data. Using the Civil Comments and TrialGPT examples, we explain how the prototype catches misleading accuracy scores and data leaks, then look at the paper’s comparison with a human expert. The evaluations used simulated users. Real-world usability is still unproven.\n\nChapters\n00:00 Model Specializer\n00:32 Model Specializer walkthrough\n01:10 Results across 13 datasets\n01:46 Autorater failure and defect rates\n02:19 Key takeaways\n\nSource: Beyond the bottleneck: Rapid AI prototyping with Model Specializer (Google Research)\nhttps://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/\n\nResearch paper and figures\nhttps://arxiv.org/pdf/2612.25603v2\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/EQHRJFdNPG8/",
@@ -51,7 +67,7 @@
 "Model Specializer"
 ],
 "title": "Google's Model Specializer Catches Mistakes Before AI Training",
-"views": 3
+"views": 4
 },
 {
 "description": "Anthropic has published new data on how AI is changing its own research. About half of its AI R&D work is now driven by AI under human supervision, but no workstream is fully autonomous. This video covers agent spending, code output, the decisions humans still make, and the growth in staff time spent on risk mitigation.\n\nChapters\n00:00 Automation Index\n00:25 Anthropic R&D Automation Index\n01:01 Agent spend by researcher percentile\n01:33 Automation level by type of R&D task\n02:08 Completed AI R&D work per person\n02:41 Autonomous completion rate by length of work\n03:13 Share of work at AL4 or above\n03:45 Staff time by area of work\n04:19 Key takeaways\n\nSource: How AI is changing AI research (Anthropic)\nhttps://www.anthropic.com/research/ai-changing-ai-research\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/R1NwSWSMiXE/",
@@ -66,7 +82,7 @@
 "Automation Index"
 ],
 "title": "Anthropic: AI Now Drives Half of Its AI R&D, With Humans Supervising",
-"views": 2
+"views": 6
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery' CyberPlayground is a benchmark of 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects, built to avoid CVE contamination and the lack of realism in earlier synthetic corpora. Instead of transplanting known CVEs, it synthesizes novel vulnerabilities, from local flaws to project-level flaws that require connecting clues scattered across a codebase. This allows analysis of where bugs sit, what patterns they follow, and how coexisting bugs interact. Nine frontier models were evaluated, and even the strongest scored only 61.7% verified recall. The analysis points to structural bottlenecks in exploration scaling, vulnerability identification, and audit exhaustiveness. Paper URL: https://arxiv.org/abs/2612.18102 #AI #MachineLearning #DeepLearning #VulnerabilityDiscovery #LLMAgents #CodeSecurity #Benchmark\n\nResources:\n- GitHub: https://github.com/cyberplayground-bench/cyberplayground\n\nEpisode page: https://airesearchroundup.github.io/episodes/fbFgDN9osQ0/",
@@ -192,7 +208,7 @@
 "Terminal-Bench"
 ],
 "title": "Recursive Task Evolution: Can Learners Guide Task Design?",
-"views": 21
+"views": 22
 },
 {
 "description": "OpenAI's GPT-6.2 Cyber is a specialist model for finding exploits and patching bugs, available to select Daybreak Red customers. This video covers OpenAI's reported results on ExploitBench Plus, RemoteExploitBench, ExploitGym, Binary ExploitBench and DeepBinary, and how the model differs from the general-purpose GPT-6.3 Astra. All benchmark figures come from OpenAI.\n\nChapters\n00:00 GPT-6.2 Cyber and cyber-critical models in Daybreak\n00:31 ExploitBench Plus\n01:14 ExploitGym\n01:55 Scan what you ship walkthrough\n02:34 DeepBinary\n03:19 Key takeaways\n\nSource: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak (OpenAI)\nhttps://openai.com/index/introducing-gpt-6-2-cyber/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/zQGf4N3IFIY/",
@@ -207,7 +223,7 @@
 "OpenAI"
 ],
 "title": "OpenAI GPT-6.2 Cyber: Exploit Benchmarks, Daybreak Access and Astra Compared",
-"views": 87
+"views": 104
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'System Card: Claude Opus 5.6 and Sonnet 5.6' This system card describes Claude Opus 5.6 and Sonnet 5.6, Anthropic's latest LLMs, which upgrade Opus 5.5 and Sonnet 5.5 with reported gains in scientific research, computer-aided design, simulated robotics, and legal work. Predeployment evaluations span seven areas, including RSP, cyber, safeguards, agentic safety, alignment, model welfare, and capabilities. Under the Responsible Scaling Policy, the authors conclude Opus 5.6 crosses the CB-2 chemical and biological threshold while Sonnet 5.6 does not, though they say the judgment was not clear-cut because real-world lab performance could not be validated. Results include ASQA scores of 0.68 free-response and 0.86 multiple-choice for Opus 5.6. The release relies on safeguards, access controls like the Life Sciences Verification Program, and threat-pathway analysis. #AI #MachineLearning #DeepLearning #Claude #SystemCard #ResponsibleScalingPolicy #AISafety #LLM\n\nEpisode page: https://airesearchroundup.github.io/episodes/fQSaxyLLVOk/",
@@ -250,7 +266,7 @@
 "OpenAI Voyager"
 ],
 "title": "OpenAI Voyager: GPT-Ada Goes to Partners First, With Chip and Robot Results",
-"views": 2003
+"views": 2019
 },
 {
 "description": "OpenAI says its GPT-Ada model helped a small team build two research-preview games in about two weeks: an adaptation of the animated film CRITTERZ and an original Unreal Engine game called Bite Size Town. We look at how the model built characters, worlds and breakable objects, and what OpenAI reports about time savings. GPT-Ada is available only through OpenAI's Voyager early-access program.\n\nChapters\n00:00 GPT-Ada\n00:34 CRITTERZ island tour\n00:59 Unreal Engine prototype gameplay\n01:28 Ferret Astronaut 3D model\n01:52 Key takeaways\n\nSource: The next generation of game development (OpenAI)\nhttps://openai.com/index/next-generation-game-development/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/HtmvPcj82jM/",
@@ -265,7 +281,7 @@
 "OpenAI"
 ],
 "title": "OpenAI's GPT-Ada: Two Playable 3D Games Built in About Two Weeks",
-"views": 1850
+"views": 1868
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Demystifying Thinking With Images' The paper examines why Thinking With Images, where a vision-language model grounds a region, crops it, and refers to that crop in later reasoning, improves benchmark performance. The authors ablate grounding, focus and referring at test time, during supervised fine-tuning and during reinforcement learning across Thyme SFT, DeepEyes and Chain-of-Focus, on thirteen benchmarks and a controlled-resolution image set. They find that on general benchmarks a trained model is on average at least as accurate without it, and that on high-resolution images most of the gain remains from grounding alone. The gain grows with the resolution gap between the input image and the pixels available to the focus step, and models ground even when they already answer correctly. The authors recast the method as a learned resolution gap-filling strategy rather than a general reasoning scaffold. Paper URL: https://arxiv.org/abs/2612.12272 #AI #MachineLearning #DeepLearning #ThinkingWithImages #VisionLanguageModels #MultimodalAI #ReinforcementLearning #HighResolution\n\nResources:\n- GitHub: https://github.com/Irisicy4/DemystifyingTWI\n\nEpisode page: https://airesearchroundup.github.io/episodes/ayWUeajIv1E/",
@@ -340,7 +356,7 @@
 "Streaming 3D Reconstruction"
 ],
 "title": "Delta3R: Up to 9.7-Point Depth Accuracy Gain",
-"views": 34
+"views": 38
 },
 {
 "description": "What the AI research community is buzzing about today (Dec 19, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - Google Launches Gemini Helium\n00:24 - Claude Conjectures\n00:44 - Anthropic Blocks Pretraining Research\n01:00 - Helium on Arena Leaderboards\n01:20 - Gemini Silicon Spotted\n01:37 - Gemini Lineup Clarified\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Gemini Helium, Replacing Hydrogen at Same Price\n• Discussion Thread: https://x.com/sundarpichai/status/2133963942745776573\n• Paper / Code: https://9to5google.com/2026/12/18/gemini-helium/\n• Also posted by: @9to5Google, @AI_Screening, @GoogleAI, @GoogleAIStudio\n\nStory 2: Anthropic Shares Claude Conjectures, Funds $100M Biology Tests\n• Discussion Thread: https://x.com/alex_prompter/status/2134238563831312568\n• Also posted by: @Dr_Singularity, @m_goes_distance\n\nStory 3: Anthropic Will Block LLM Pretraining Research in Next Opus\n• Discussion Thread: https://x.com/wallstengine/status/2134218821343047816\n• Also posted by: @eliebakouch\n\nStory 4: Helium Reshapes Cost-Speed Frontier on Arena Leaderboards\n• Discussion Thread: https://x.com/arena/status/2133970152219971841\n• Also posted by: @Intelligence_ai\n\nStory 5: Gemini Silicon Reportedly Spotted as Next Element Model\n• Discussion Thread: https://x.com/shivagitech_96/status/2134309688930091460\n\nStory 6: Google Clarifies Gemini Lineup, Drops the 4 From Helium\n• Discussion Thread: https://x.com/_philschmid/status/2134105894296444929\n\n🔎 HOW WE PICKED:\nWe fetched 65 posts from 57 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-20 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/cOCLEIu9_Tc/",
@@ -442,7 +458,7 @@
 "ScientificDiscovery"
 ],
 "title": "FEAL: Can AI Agents Run Lab Experiments Safely?",
-"views": 44
+"views": 45
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices' The paper tackles the privacy cost of cloud-based personal assistants by running frontier-scale models locally on laptops and phones. Its key idea is to cut redundant data movement across the agent stack through three parts: LUMI, a hierarchical expert caching engine for bit-exact inference beyond device memory; Log-Structured Context, which reuses cache incrementally; and FusedSearch, which merges multi-round retrieval into one bounded call. The authors report running a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a 12 GB phone, supporting models 2.1x and 16x larger than prior local systems. They also report up to 15x faster decoding than oMLX and follow-up time-to-first-token dropping from 3 s to below 0.1 s, while enforcing user-authorized access to sensitive data. Paper URL: https://arxiv.org/abs/2612.29160 #AI #MachineLearning #DeepLearning #OnDeviceAI #MixtureOfExperts #LLMInference #PrivacyPreservingAI #PersonalAssistant\n\nResources:\n- GitHub: https://github.com/DAGroup-PKU/ESPA\n\nEpisode page: https://airesearchroundup.github.io/episodes/ax67gyVfGmc/",
@@ -1014,7 +1030,7 @@
 "Google"
 ],
 "title": "Google's Gemini Titanium: A Gated Cyber Defense Model and Its Benchmarks",
-"views": 3146
+"views": 3159
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue' The paper introduces AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction, where an assistant must continuously integrate audio and visual streams to decide when to change its behavior and when to preserve it. The benchmark organizes interactions along assistant state (speaking vs. silent), cue modality (audio vs. visual), and expected behavior (change vs. preserve), forming a 2 x 2 x 2 taxonomy. These eight combinations are instantiated into nine interaction tasks across 845 curated audio-video clips. Task-specific metrics are aggregated through harmonic means into an overall interaction score. Evaluations of existing real-time audio-visual systems reveal substantial gaps, including difficulty grounding decisions in continuous visual streams while speaking and balancing timely behavior change with robust behavior preservation. Paper URL: https://arxiv.org/abs/2612.11004 #AI #MachineLearning #DeepLearning #FullDuplex #AudioVisual #Benchmark #SpokenDialogue #MultimodalAI\n\nResources:\n- GitHub: https://github.com/SeerRay-Lab/AV-DuplexBench\n\nEpisode page: https://airesearchroundup.github.io/episodes/-eKIfNY1mrg/",
