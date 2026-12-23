@@ -22,13 +22,13 @@
 "title": "Robotics & World Models"
 },
 {
-"count": 200,
+"count": 201,
 "description": "Auto-curated \"Safety, Privacy & Alignment\" playlist.",
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "title": "Safety, Privacy & Alignment"
 },
 {
-"count": 540,
+"count": 541,
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use"
@@ -76,13 +76,13 @@
 "title": "ICLR papers"
 },
 {
-"count": 1894,
+"count": 1895,
 "description": "ArXiv papers trending on X (Twitter).",
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X"
 },
 {
-"count": 2394,
+"count": 2395,
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers"
