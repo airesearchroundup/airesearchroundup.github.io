@@ -1,5 +1,16 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction' MiniSkydive is a training-free, full-duplex agent designed for real-time desktop collaboration, where a user can speak and interrupt while the agent works. It separates continuous audio-visual perception from action execution, and combines fast GUI control with on-demand slower reasoning over a shared context. A compact rolling context is paired with recall of raw interaction history to support long-horizon tasks. On OSWorld-Verified, it matches deliberative computer-use agents with 18.4% fewer steps. The authors also evaluate real-time and streaming interaction, including a clear gap between current open-source agents and closed-source Skydive on their controlled Skydive-Arena benchmark. Paper URL: https://arxiv.org/abs/2612.35593 #AI #MachineLearning #DeepLearning #ComputerUseAgents #FullDuplexAI #MiniSkydive #HumanAICollaboration\n\nResources:\n- GitHub: https://github.com/MiG-NJU/MiniSkydive",
+"duration": "",
+"id": "aP-7IJsWx94",
+"playlists": [],
+"published": "2026-12-23T05:32:33Z",
+"source": "rss",
+"tags": [],
+"title": "OSWorld: MiniSkydive Matches Deliberative Agents",
+"views": 2
+},
+{
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality' The paper examines how code retrieval benchmarks can treat valid alternative implementations as negatives, with an audit of 11,861 sampled query-code pairs across six benchmarks. The authors propose a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt. They also build MegaCode, a dataset of 193M positive text-code pairs filtered by an LLM-supervised reranker, and train embedding models from 0.5B to 7B parameters. Under the LLM-judged protocol, the fine-tuned 0.5B model achieves a higher average MRR@10 than the evaluated prior open code-retrieval embeddings with up to 8B parameters, while results under the original labels are not uniformly best. The authors caution that the LLM judge is not validated ground truth, evaluation stops at rank 10, and each configuration was trained once without variance estimates. Paper URL: https://arxiv.org/abs/2612.33656 #AI #MachineLearning #DeepLearning #CodeSearch #CodeRetrieval #Embeddings #LLMEvaluation #MegaCode\n\nResources:\n- GitHub: https://github.com/GigaCode-AI/MegaCode-Embeddings\n\nEpisode page: https://airesearchroundup.github.io/episodes/V7miXjaG4VY/",
 "duration": "PT3M21S",
 "id": "V7miXjaG4VY",
