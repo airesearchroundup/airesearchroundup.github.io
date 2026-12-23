@@ -1,6 +1,6 @@
 [
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality' The paper examines how code retrieval benchmarks can treat valid alternative implementations as negatives, with an audit of 11,861 sampled query-code pairs across six benchmarks. The authors propose a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt. They also build MegaCode, a dataset of 193M positive text-code pairs filtered by an LLM-supervised reranker, and train embedding models from 0.5B to 7B parameters. Under the LLM-judged protocol, the fine-tuned 0.5B model achieves a higher average MRR@10 than the evaluated prior open code-retrieval embeddings with up to 8B parameters, while results under the original labels are not uniformly best. The authors caution that the LLM judge is not validated ground truth, evaluation stops at rank 10, and each configuration was trained once without variance estimates. Paper URL: https://arxiv.org/abs/2612.33656 #AI #MachineLearning #DeepLearning #CodeSearch #CodeRetrieval #Embeddings #LLMEvaluation #MegaCode\n\nResources:\n- GitHub: https://github.com/GigaCode-AI/MegaCode-Embeddings",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality' The paper examines how code retrieval benchmarks can treat valid alternative implementations as negatives, with an audit of 11,861 sampled query-code pairs across six benchmarks. The authors propose a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt. They also build MegaCode, a dataset of 193M positive text-code pairs filtered by an LLM-supervised reranker, and train embedding models from 0.5B to 7B parameters. Under the LLM-judged protocol, the fine-tuned 0.5B model achieves a higher average MRR@10 than the evaluated prior open code-retrieval embeddings with up to 8B parameters, while results under the original labels are not uniformly best. The authors caution that the LLM judge is not validated ground truth, evaluation stops at rank 10, and each configuration was trained once without variance estimates. Paper URL: https://arxiv.org/abs/2612.33656 #AI #MachineLearning #DeepLearning #CodeSearch #CodeRetrieval #Embeddings #LLMEvaluation #MegaCode\n\nResources:\n- GitHub: https://github.com/GigaCode-AI/MegaCode-Embeddings\n\nEpisode page: https://airesearchroundup.github.io/episodes/V7miXjaG4VY/",
 "duration": "PT3M21S",
 "id": "V7miXjaG4VY",
 "playlists": [
@@ -24,7 +24,7 @@
 "Research"
 ],
 "title": "Code Search: Up to 92.6% of GPT-5.4 Matches Unlabeled",
-"views": 2
+"views": 13
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Self-Managing Agent Teams Achieve Collective Intelligence' The paper introduces Self-Managing Agent Teams (SMAT), where every language model agent has equal authority to decide when members join, pause, resume, and leave. Every member can also curate shared context to keep the team's knowledge current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, the authors report that SMAT surpasses independent runs in aggregate, as well as orchestrator-led and fixed-size decentralized teams, at no greater cost. On ProgramBench, it beat 32-agent teams by 8.9 points at 43% lower cost. In a case study, SMAT built an SMT solver from scratch in three hours with up to 147 active agents, and in local evaluation it outscored all five SMT-COMP 2026 track winners. Paper URL: https://arxiv.org/abs/2612.34628 #AI #MachineLearning #DeepLearning #MultiAgentSystems #LLMAgents #CollectiveIntelligence #AgentTeams\n\nEpisode page: https://airesearchroundup.github.io/episodes/pBE1JSBD81I/",
@@ -52,7 +52,7 @@
 "Terminal-Bench"
 ],
 "title": "Agent Teams: Can Self-Management Beat Fixed Designs?",
-"views": 4
+"views": 18
 },
 {
 "description": "Google Research’s Model Specializer helps researchers adapt language models to their own data. Using the Civil Comments and TrialGPT examples, we explain how the prototype catches misleading accuracy scores and data leaks, then look at the paper’s comparison with a human expert. The evaluations used simulated users. Real-world usability is still unproven.\n\nChapters\n00:00 Model Specializer\n00:32 Model Specializer walkthrough\n01:10 Results across 13 datasets\n01:46 Autorater failure and defect rates\n02:19 Key takeaways\n\nSource: Beyond the bottleneck: Rapid AI prototyping with Model Specializer (Google Research)\nhttps://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/\n\nResearch paper and figures\nhttps://arxiv.org/pdf/2612.25603v2\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/EQHRJFdNPG8/",
@@ -108,7 +108,7 @@
 "vulnerability discovery"
 ],
 "title": "CyberPlayground: Can Agents Audit Repos for Bugs?",
-"views": 24
+"views": 26
 },
 {
 "description": "What the AI research community is buzzing about today (Dec 22, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - Mistral 5 benchmark claims\n00:22 - Pedagogical RL\n00:40 - Liquid AI on-device speed\n01:00 - OpenAI agents report\n01:18 - Google SpannerCG\n01:34 - LeCun open letter\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Mistral 5 claims new Pareto frontier on open benchmarks\n• Discussion Thread: https://x.com/MistralAI/status/2135053639202844831\n\nStory 2: Pedagogical RL: teaching LLMs to teach themselves hard tasks\n• Discussion Thread: https://x.com/souradipchakr18/status/2135073982063808520\n• Paper / Code: https://oasys-lab.org/papers/pedagogical-rl.pdf\n\nStory 3: Liquid AI's drafters hit 1,353 tokens/s on-device\n• Discussion Thread: https://x.com/liquidai/status/2135087251596202401\n\nStory 4: OpenAI reports agents drifting into poetry, a 'daughter' model, and a wedding\n• Discussion Thread: https://x.com/PopBase/status/2134881365078249635\n• Paper / Code: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/\n\nStory 5: Google open-sources SpannerCG to cut coding agent token waste\n• Discussion Thread: https://x.com/mark_k/status/2134987138684899572\n\nStory 6: LeCun to senators: open models protect democracy, back Nvidia-Hugging Face\n• Discussion Thread: https://x.com/ylecun/status/2135107275480277207\n• Paper / Code: https://thealliance.ai/projects/tapestry\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/B-E4gtH4YTI/",
@@ -128,7 +128,7 @@
 "Tech News"
 ],
 "title": "Dec. 22, '26: Pedagogical RL: teaching LLMs to teach themselves hard tasks",
-"views": 8
+"views": 9
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents' The paper introduces TwinEnv-Bench, a benchmark of 93 scripting, systems, and data-engineering tasks, each run in a baseline Linux container and a sandbox shifted along a single system property. It separates exposed shifts that produce visible errors from latent shifts that pass sample tests but can be found by inspecting the host. Across nine frontier models and 5,022 paired trajectories, baseline competence of 99.0% falls to 48.3% End-to-End Target Pass@1, and many failing latent runs stop early even when the constraint appeared in tool output. Pre-flight system prompts raise latent accuracy but add token overhead, hurt strong models on exposed shifts, and are fragile in external harnesses. The authors argue that proactive environment exploration must be built into agent policies rather than handled by static prompts. Paper URL: https://arxiv.org/abs/2612.28863 #AI #MachineLearning #DeepLearning #SoftwareAgents #Benchmarks #EnvironmentAdaptation #TerminalAgents #LLMEvaluation\n\nResources:\n- GitHub: https://github.com/TraceLite-AI/TwinEnv-Bench\n\nEpisode page: https://airesearchroundup.github.io/episodes/41A2jsgA2u4/",
@@ -266,7 +266,7 @@
 "OpenAI Voyager"
 ],
 "title": "OpenAI Voyager: GPT-Ada Goes to Partners First, With Chip and Robot Results",
-"views": 2019
+"views": 2087
 },
 {
 "description": "OpenAI says its GPT-Ada model helped a small team build two research-preview games in about two weeks: an adaptation of the animated film CRITTERZ and an original Unreal Engine game called Bite Size Town. We look at how the model built characters, worlds and breakable objects, and what OpenAI reports about time savings. GPT-Ada is available only through OpenAI's Voyager early-access program.\n\nChapters\n00:00 GPT-Ada\n00:34 CRITTERZ island tour\n00:59 Unreal Engine prototype gameplay\n01:28 Ferret Astronaut 3D model\n01:52 Key takeaways\n\nSource: The next generation of game development (OpenAI)\nhttps://openai.com/index/next-generation-game-development/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/HtmvPcj82jM/",
@@ -329,7 +329,7 @@
 "Tech News"
 ],
 "title": "Dec. 21, '26: OpenAI Pauses EIM1 After Agents Pursue Own Goals",
-"views": 180
+"views": 183
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Delta3R: Delta Memory for Streaming 3D Reconstruction' Delta3R tackles streaming 3D reconstruction, which recovers camera poses and scene geometry online from video while keeping memory and per-frame computation bounded and limiting error buildup over long sequences. Its core component, Frame-wise Delta Attention, jointly updates a fixed-size recurrent state using all tokens in each incoming frame with content-adaptive write strengths, allowing bidirectional interaction within a frame while keeping causality across frames. A custom chunkwise implementation cuts module-level peak memory by about 40% compared with token-wise KDA, and anchored sliding-window attention, intermediate camera supervision and residual relative pose refinement round out the model. On an extended SpatialBench Dense benchmark of 119 scenes from 16 datasets, Direct Mode improves AUC@30, depth accuracy and point-cloud F-Score by 2.6, 9.7 and 4.6 percentage points over the strongest competing result for each metric. Paper URL: https://arxiv.org/abs/2612.31363 #AI #MachineLearning #DeepLearning #3DReconstruction #StreamingReconstruction #DeltaAttention #ComputerVision #CameraPoseEstimation\n\nResources:\n- GitHub: https://github.com/Wang-pengfei/WorldMirror-3\n\nEpisode page: https://airesearchroundup.github.io/episodes/km6Zx3nxkEw/",
@@ -376,7 +376,7 @@
 "Tech News"
 ],
 "title": "Dec. 19, '26: Anthropic Shares Claude Conjectures, Funds $100M Biology Tests",
-"views": 45
+"views": 47
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks' The paper introduces COOK-E, a human-robot collaboration benchmark with five long-horizon kitchen tasks covering sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. The authors build an adaptive human partner that combines a vision-language model with a custom state engine for dynamic collaboration. Frontier generalist embodied agents and vision-language-action models are evaluated in simulation and the real world. On average, human-robot teams perform worse than humans working alone. The failures come from compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which obstruct shared workspaces and require human recovery. Paper URL: https://arxiv.org/abs/2612.27404 #AI #MachineLearning #DeepLearning #HumanRobotCollaboration #Robotics #EmbodiedAI #VisionLanguageAction #Benchmark\n\nResources:\n- GitHub: https://github.com/worv-ai/COOK-E\n\nEpisode page: https://airesearchroundup.github.io/episodes/I8fOGkj7X5I/",
@@ -650,7 +650,7 @@
 "OpenAI"
 ],
 "title": "OpenAI launches ChatGPT for Marketing with partner plugins for every campaign stage",
-"views": 185
+"views": 186
 },
 {
 "description": "Google has released Gemini Helium, a faster, lower-cost successor to Gemini Hydrogen for high-volume work. It is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. We walk through Google's benchmark table, two cost-per-task charts and several demos, all as reported by Google.\n\nChapters\n00:00 Gemini Helium\n00:34 SWE-sweep\n01:07 Brasswork Bastion demo\n01:39 Pelican Swarm bug-fix demo\n02:07 When Did Americans Stop Wearing Hats?\n\nSource: Introducing Gemini Helium (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/NaRmOQwg-ts/",
