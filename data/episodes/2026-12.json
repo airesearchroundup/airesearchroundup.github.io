@@ -1,5 +1,16 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'WorkX: A Privacy-first and Cost-efficient AI Assistant' WorkX is a desktop agent that combines on-device and cloud models to address the privacy and inference-cost concerns of relying only on cloud LLMs for long, multi-turn tasks. An on-device classifier routes each turn based on task domain and estimated difficulty, while a shared session log and model-specific working contexts help preserve continuity across model switches. The local runtime uses quantization, speculative decoding, hierarchical prefix caching, and adaptive thermal control to work within consumer hardware limits. In nine simulated multi-turn conversations, hybrid routing used 42.61% fewer cloud tokens and had a 38.05% lower estimated API cost than cloud-only execution, but the mean composite score fell from 95.53 to 86.44. The episode covers this tradeoff and limitations such as routing that relies mainly on request difficulty and handed-off models that may fail to follow earlier decisions. Paper URL: https://arxiv.org/abs/2612.36899 #AI #MachineLearning #DeepLearning #AIAgents #OnDeviceAI #HybridInference #LLMRouting\n\nResources:\n- GitHub: https://github.com/AMAP-ML/WorkX",
+"duration": "",
+"id": "X86WMLKqbP8",
+"playlists": [],
+"published": "2026-12-23T09:33:16Z",
+"source": "rss",
+"tags": [],
+"title": "WorkX: Can Desktop Agents Mix Local and Cloud AI?",
+"views": 0
+},
+{
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots' The paper introduces SIMON, a framework in which a coding agent writes editable Python programs that generate whole-body motion references for a Unitree G1 humanoid. The agent runs each program through a frozen global motion tracker, uses detailed diagnostics to address failures, and carries reusable experience and skills across sessions without updating model weights. In simulation, the authors report that SIMON solves 98.4% of 1,856 scenes in one session, starting without motion priors or a walking policy. Verified programs can also be compiled into an agent-free data generator, used to train an egocentric-depth vision-language planner that succeeds in 53 of 60 real-robot navigation and box-transport trials. The work also explores agentic learning directly on hardware from RGB-D observations. Paper URL: https://arxiv.org/abs/2612.35514 #AI #MachineLearning #DeepLearning #HumanoidRobots #CodingAgents #MotionSynthesis #Robotics",
 "duration": "PT3M39S",
 "id": "IyrpFzqiJ2E",
