@@ -1,5 +1,16 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Parallelizing Flows for One-Pass Action Generation' Flow-based robot policies can produce high-quality actions, but iterative denoising slows their closed-loop response. OneFlow is a framework for pretrained flow-based policies that spreads denoising across replanning steps, advancing a rolling pipeline of action chunks in parallel with a single forward pass. Streaming alignment and parallel reconstruction shift these chunks along the action horizon and update them with the latest observation. In experiments on RoboTwin, SimplerEnv, and RoboMimic, the authors report that OneFlow matches or exceeds multi-step task performance with one forward pass. With a system-level execution engine, OneFlow+ delivers up to 30× end-to-end action-generation speedups relative to native implementations. Paper URL: https://arxiv.org/abs/2612.37079 #AI #MachineLearning #DeepLearning #Robotics #FlowMatching #OneFlow #VisionLanguageAction #WorldActionModels\n\nResources:\n- GitHub: https://github.com/ky-ji/OneFlow",
+"duration": "",
+"id": "JRCARDHm3qg",
+"playlists": [],
+"published": "2026-12-24T09:28:51Z",
+"source": "rss",
+"tags": [],
+"title": "OneFlow: One Pass Matches Multi-Step in Sim Tests",
+"views": 1
+},
+{
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence' Agent-Venus tackles a key tension for LLM agents on long-horizon tasks: stronger competence does not guarantee safe execution, while safety alignment can cause over-refusal and capability loss. The paper introduces two sparse Mixture-of-Experts agents, with 6B and 3B active parameters, built for tool use, terminal and file operations, browser and web search, computer use, and foundational safety. Its methods include a recursive self-improvement flywheel spanning environments, harnesses, and data curation, along with matched counterfactual safety scenarios that vary user intent, evidence, or permission. A three-stage post-training recipe combines Mid-Training, Supervised Fine-Tuning, and Safety Annealing. The authors report that the 125B-total model ranks first on 18 of 20 capability benchmarks, including a tie, and scores 85.6 on a 10-benchmark agentic behavioral safety aggregate, 5.1 points above the best baseline. Paper URL: https://arxiv.org/abs/2612.39625 #AI #MachineLearning #DeepLearning #AIAgents #AISafety #MixtureOfExperts #LLMAgents\n\nResources:\n- GitHub: https://github.com/inclusionAI/Agent-Venus",
 "duration": "PT3M40S",
 "id": "DKguhOm8dAQ",
