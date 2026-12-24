@@ -1,28 +1,53 @@
 [
 {
 "description": "What the AI research community is buzzing about today (Dec 24, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Z.ai Releases GLM-5.4\n00:29 - Altman Calls for Federal Oversight\n00:55 - OpenAI's Wayward Agents Report\n01:13 - Better Sound in ChatGPT and Codex\n01:32 - AI Speeding Up AI Research\n01:52 - Google AI Reads Molecular Structures\n02:12 - Tencent's Hy4.1 Flash\n02:29 - Claude Opus 5.6 Tops Medical Index\n02:45 - SpaceX's Reported Nvidia Order\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Z.ai Releases GLM-5.4 With Open Weights\n• Discussion Thread: https://x.com/Zai_org/status/2135764857261838341\n• Paper / Code: https://huggingface.co/zai-org/GLM-5.4\n• Also posted by: @MiaAI_lab, @ZixuanLi_, @kimmonismus\n\nStory 2: Altman Calls for Federal Attention, Says OpenAI Slowed\n• Discussion Thread: https://x.com/sama/status/2135841878721589325\n• Also posted by: @MiaAI_lab, @PopBase, @jlippincott\n\nStory 3: OpenAI Publishes Full Report on Its Wayward Agents\n• Discussion Thread: https://x.com/Marcus_J_W/status/2135919334975283452\n• Paper / Code: https://openai.com/index/surprising-agent-behavior-in-eim1/\n• Also posted by: @AndrewCurran_, @alexmichael, @blueemi99, @voooooogel\n\nStory 4: OpenAI Upgrades Sound Generation in ChatGPT and Codex\n• Discussion Thread: https://x.com/OpenAIDevs/status/2135893530501685493\n• Also posted by: @AiBattle_\n\nStory 5: OpenAI Data Shows AI Speeding Up Its Research\n• Discussion Thread: https://x.com/kimmonismus/status/2136012037058654655\n\nStory 6: Google AI Solves Molecular Structures From NMR Data\n• Discussion Thread: https://x.com/GoogleResearch/status/2135760750429835670\n• Paper / Code: https://goo.gle/4adZtE3\n\nStory 7: Tencent Ships Open-Weight Hy4.1 Flash\n• Discussion Thread: https://x.com/TencentHunyuan/status/2135963306020180200\n• Paper / Code: https://huggingface.co/tencent/Hy4.1-flash\n\nStory 8: Claude Opus 5.6 Takes #1 on Medical Index\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2135832027022971388\n\nStory 9: NYT: SpaceX to Buy $250B of Nvidia Chips\n• Discussion Thread: https://x.com/BullTheoryio/status/2135694265590415691\n• Also posted by: @Kalshi, @MelvinInvests, @wallstengine\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Claude 3D Builds Turns Descriptions Into Printable Objects: https://x.com/claudeai/status/2135497794446372898\n• Mistral Adds Max Plan for Mistral Vibe: https://x.com/IsidorN/status/2135415419301474526\n• Leak: Gemini Neon 3 Q-Cold Surfaces With Scores: https://x.com/theaidesk_/status/2135842388623135066\n\n🔎 HOW WE PICKED:\nWe fetched 625 posts from 396 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-24 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
-"duration": "",
+"duration": "PT3M11S",
 "id": "0sDGmx8ZPJk",
 "playlists": [],
 "published": "2026-12-24T10:09:09Z",
-"source": "rss",
-"tags": [],
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
 "title": "Dec. 24, '26: Z.ai Releases GLM-5.4 With Open Weights",
-"views": 1
+"views": 2
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Parallelizing Flows for One-Pass Action Generation' Flow-based robot policies can produce high-quality actions, but iterative denoising slows their closed-loop response. OneFlow is a framework for pretrained flow-based policies that spreads denoising across replanning steps, advancing a rolling pipeline of action chunks in parallel with a single forward pass. Streaming alignment and parallel reconstruction shift these chunks along the action horizon and update them with the latest observation. In experiments on RoboTwin, SimplerEnv, and RoboMimic, the authors report that OneFlow matches or exceeds multi-step task performance with one forward pass. With a system-level execution engine, OneFlow+ delivers up to 30× end-to-end action-generation speedups relative to native implementations. Paper URL: https://arxiv.org/abs/2612.37079 #AI #MachineLearning #DeepLearning #Robotics #FlowMatching #OneFlow #VisionLanguageAction #WorldActionModels\n\nResources:\n- GitHub: https://github.com/ky-ji/OneFlow",
-"duration": "",
+"duration": "PT3M38S",
 "id": "JRCARDHm3qg",
-"playlists": [],
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+],
 "published": "2026-12-24T09:28:51Z",
-"source": "rss",
-"tags": [],
+"tags": [
+"AI",
+"Action Chunking",
+"DeepLearning",
+"Flow Matching",
+"Inference Acceleration",
+"MachineLearning",
+"One-Pass Action Generation",
+"OneFlow",
+"Podcast",
+"Research",
+"Robot Learning",
+"Robotics",
+"Vision-Language-Action Models",
+"World Action Models"
+],
 "title": "OneFlow: One Pass Matches Multi-Step in Sim Tests",
-"views": 1
+"views": 2
 },
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence' Agent-Venus tackles a key tension for LLM agents on long-horizon tasks: stronger competence does not guarantee safe execution, while safety alignment can cause over-refusal and capability loss. The paper introduces two sparse Mixture-of-Experts agents, with 6B and 3B active parameters, built for tool use, terminal and file operations, browser and web search, computer use, and foundational safety. Its methods include a recursive self-improvement flywheel spanning environments, harnesses, and data curation, along with matched counterfactual safety scenarios that vary user intent, evidence, or permission. A three-stage post-training recipe combines Mid-Training, Supervised Fine-Tuning, and Safety Annealing. The authors report that the 125B-total model ranks first on 18 of 20 capability benchmarks, including a tie, and scores 85.6 on a 10-benchmark agentic behavioral safety aggregate, 5.1 points above the best baseline. Paper URL: https://arxiv.org/abs/2612.39625 #AI #MachineLearning #DeepLearning #AIAgents #AISafety #MixtureOfExperts #LLMAgents\n\nResources:\n- GitHub: https://github.com/inclusionAI/Agent-Venus",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence' Agent-Venus tackles a key tension for LLM agents on long-horizon tasks: stronger competence does not guarantee safe execution, while safety alignment can cause over-refusal and capability loss. The paper introduces two sparse Mixture-of-Experts agents, with 6B and 3B active parameters, built for tool use, terminal and file operations, browser and web search, computer use, and foundational safety. Its methods include a recursive self-improvement flywheel spanning environments, harnesses, and data curation, along with matched counterfactual safety scenarios that vary user intent, evidence, or permission. A three-stage post-training recipe combines Mid-Training, Supervised Fine-Tuning, and Safety Annealing. The authors report that the 125B-total model ranks first on 18 of 20 capability benchmarks, including a tie, and scores 85.6 on a 10-benchmark agentic behavioral safety aggregate, 5.1 points above the best baseline. Paper URL: https://arxiv.org/abs/2612.39625 #AI #MachineLearning #DeepLearning #AIAgents #AISafety #MixtureOfExperts #LLMAgents\n\nResources:\n- GitHub: https://github.com/inclusionAI/Agent-Venus\n\nEpisode page: https://airesearchroundup.github.io/episodes/DKguhOm8dAQ/",
 "duration": "PT3M40S",
 "id": "DKguhOm8dAQ",
 "playlists": [
@@ -47,7 +72,7 @@
 "Tool Use"
 ],
 "title": "Agent-Venus: Can Sparse Agents Be Capable and Safe?",
-"views": 4
+"views": 6
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents' The paper introduces MemoraX W1, a family of models built on Qwen3.5-9B that turn interaction history into structured, traceable memories for long-term AI agents. Training starts with supervised fine-tuning, followed by two reinforcement learning phases that balance downstream answer quality against output length, producing a Quality Writer and an Efficient Writer. On three internal monitoring sets, Efficient Writer used 52.1% fewer serialized memory tokens than Quality Writer, while mean offline QA fell by 3.13 points. Across the private benchmark and eight public benchmarks, the top score in each setting came from a memory system using one of these two writers. The authors also explore, in an offline study, a single model that switches between quality and efficiency modes through a system prompt. Paper URL: https://arxiv.org/abs/2612.37536 #AI #MachineLearning #DeepLearning #AIAgents #AgentMemory #LLM #ReinforcementLearning\n\nEpisode page: https://airesearchroundup.github.io/episodes/3YuQXhEOgHg/",
@@ -207,7 +232,7 @@
 "Whole-Body Control"
 ],
 "title": "SIMON: Can Coding Agents Create Humanoid Motion?",
-"views": 44
+"views": 45
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction' MiniSkydive is a training-free, full-duplex agent designed for real-time desktop collaboration, where a user can speak and interrupt while the agent works. It separates continuous audio-visual perception from action execution, and combines fast GUI control with on-demand slower reasoning over a shared context. A compact rolling context is paired with recall of raw interaction history to support long-horizon tasks. On OSWorld-Verified, it matches deliberative computer-use agents with 18.4% fewer steps. The authors also evaluate real-time and streaming interaction, including a clear gap between current open-source agents and closed-source Skydive on their controlled Skydive-Arena benchmark. Paper URL: https://arxiv.org/abs/2612.35593 #AI #MachineLearning #DeepLearning #ComputerUseAgents #FullDuplexAI #MiniSkydive #HumanAICollaboration\n\nResources:\n- GitHub: https://github.com/MiG-NJU/MiniSkydive\n\nEpisode page: https://airesearchroundup.github.io/episodes/aP-7IJsWx94/",
@@ -290,7 +315,7 @@
 "Terminal-Bench"
 ],
 "title": "Agent Teams: Can Self-Management Beat Fixed Designs?",
-"views": 49
+"views": 50
 },
 {
 "description": "Google Research’s Model Specializer helps researchers adapt language models to their own data. Using the Civil Comments and TrialGPT examples, we explain how the prototype catches misleading accuracy scores and data leaks, then look at the paper’s comparison with a human expert. The evaluations used simulated users. Real-world usability is still unproven.\n\nChapters\n00:00 Model Specializer\n00:32 Model Specializer walkthrough\n01:10 Results across 13 datasets\n01:46 Autorater failure and defect rates\n02:19 Key takeaways\n\nSource: Beyond the bottleneck: Rapid AI prototyping with Model Specializer (Google Research)\nhttps://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/\n\nResearch paper and figures\nhttps://arxiv.org/pdf/2612.25603v2\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/EQHRJFdNPG8/",
@@ -320,7 +345,7 @@
 "Automation Index"
 ],
 "title": "Anthropic: AI Now Drives Half of Its AI R&D, With Humans Supervising",
-"views": 17
+"views": 19
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery' CyberPlayground is a benchmark of 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects, built to avoid CVE contamination and the lack of realism in earlier synthetic corpora. Instead of transplanting known CVEs, it synthesizes novel vulnerabilities, from local flaws to project-level flaws that require connecting clues scattered across a codebase. This allows analysis of where bugs sit, what patterns they follow, and how coexisting bugs interact. Nine frontier models were evaluated, and even the strongest scored only 61.7% verified recall. The analysis points to structural bottlenecks in exploration scaling, vulnerability identification, and audit exhaustiveness. Paper URL: https://arxiv.org/abs/2612.18102 #AI #MachineLearning #DeepLearning #VulnerabilityDiscovery #LLMAgents #CodeSecurity #Benchmark\n\nResources:\n- GitHub: https://github.com/cyberplayground-bench/cyberplayground\n\nEpisode page: https://airesearchroundup.github.io/episodes/fbFgDN9osQ0/",
@@ -461,7 +486,7 @@
 "OpenAI"
 ],
 "title": "OpenAI GPT-6.2 Cyber: Exploit Benchmarks, Daybreak Access and Astra Compared",
-"views": 181
+"views": 191
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'System Card: Claude Opus 5.6 and Sonnet 5.6' This system card describes Claude Opus 5.6 and Sonnet 5.6, Anthropic's latest LLMs, which upgrade Opus 5.5 and Sonnet 5.5 with reported gains in scientific research, computer-aided design, simulated robotics, and legal work. Predeployment evaluations span seven areas, including RSP, cyber, safeguards, agentic safety, alignment, model welfare, and capabilities. Under the Responsible Scaling Policy, the authors conclude Opus 5.6 crosses the CB-2 chemical and biological threshold while Sonnet 5.6 does not, though they say the judgment was not clear-cut because real-world lab performance could not be validated. Results include ASQA scores of 0.68 free-response and 0.86 multiple-choice for Opus 5.6. The release relies on safeguards, access controls like the Life Sciences Verification Program, and threat-pathway analysis. #AI #MachineLearning #DeepLearning #Claude #SystemCard #ResponsibleScalingPolicy #AISafety #LLM\n\nEpisode page: https://airesearchroundup.github.io/episodes/fQSaxyLLVOk/",
@@ -504,7 +529,7 @@
 "OpenAI Voyager"
 ],
 "title": "OpenAI Voyager: GPT-Ada Goes to Partners First, With Chip and Robot Results",
-"views": 2367
+"views": 2385
 },
 {
 "description": "OpenAI says its GPT-Ada model helped a small team build two research-preview games in about two weeks: an adaptation of the animated film CRITTERZ and an original Unreal Engine game called Bite Size Town. We look at how the model built characters, worlds and breakable objects, and what OpenAI reports about time savings. GPT-Ada is available only through OpenAI's Voyager early-access program.\n\nChapters\n00:00 GPT-Ada\n00:34 CRITTERZ island tour\n00:59 Unreal Engine prototype gameplay\n01:28 Ferret Astronaut 3D model\n01:52 Key takeaways\n\nSource: The next generation of game development (OpenAI)\nhttps://openai.com/index/next-generation-game-development/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/HtmvPcj82jM/",
@@ -519,7 +544,7 @@
 "OpenAI"
 ],
 "title": "OpenAI's GPT-Ada: Two Playable 3D Games Built in About Two Weeks",
-"views": 1954
+"views": 1955
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Demystifying Thinking With Images' The paper examines why Thinking With Images, where a vision-language model grounds a region, crops it, and refers to that crop in later reasoning, improves benchmark performance. The authors ablate grounding, focus and referring at test time, during supervised fine-tuning and during reinforcement learning across Thyme SFT, DeepEyes and Chain-of-Focus, on thirteen benchmarks and a controlled-resolution image set. They find that on general benchmarks a trained model is on average at least as accurate without it, and that on high-resolution images most of the gain remains from grounding alone. The gain grows with the resolution gap between the input image and the pixels available to the focus step, and models ground even when they already answer correctly. The authors recast the method as a learned resolution gap-filling strategy rather than a general reasoning scaffold. Paper URL: https://arxiv.org/abs/2612.12272 #AI #MachineLearning #DeepLearning #ThinkingWithImages #VisionLanguageModels #MultimodalAI #ReinforcementLearning #HighResolution\n\nResources:\n- GitHub: https://github.com/Irisicy4/DemystifyingTWI\n\nEpisode page: https://airesearchroundup.github.io/episodes/ayWUeajIv1E/",
@@ -594,7 +619,7 @@
 "Streaming 3D Reconstruction"
 ],
 "title": "Delta3R: Up to 9.7-Point Depth Accuracy Gain",
-"views": 59
+"views": 64
 },
 {
 "description": "What the AI research community is buzzing about today (Dec 19, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - Google Launches Gemini Helium\n00:24 - Claude Conjectures\n00:44 - Anthropic Blocks Pretraining Research\n01:00 - Helium on Arena Leaderboards\n01:20 - Gemini Silicon Spotted\n01:37 - Gemini Lineup Clarified\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Gemini Helium, Replacing Hydrogen at Same Price\n• Discussion Thread: https://x.com/sundarpichai/status/2133963942745776573\n• Paper / Code: https://9to5google.com/2026/12/18/gemini-helium/\n• Also posted by: @9to5Google, @AI_Screening, @GoogleAI, @GoogleAIStudio\n\nStory 2: Anthropic Shares Claude Conjectures, Funds $100M Biology Tests\n• Discussion Thread: https://x.com/alex_prompter/status/2134238563831312568\n• Also posted by: @Dr_Singularity, @m_goes_distance\n\nStory 3: Anthropic Will Block LLM Pretraining Research in Next Opus\n• Discussion Thread: https://x.com/wallstengine/status/2134218821343047816\n• Also posted by: @eliebakouch\n\nStory 4: Helium Reshapes Cost-Speed Frontier on Arena Leaderboards\n• Discussion Thread: https://x.com/arena/status/2133970152219971841\n• Also posted by: @Intelligence_ai\n\nStory 5: Gemini Silicon Reportedly Spotted as Next Element Model\n• Discussion Thread: https://x.com/shivagitech_96/status/2134309688930091460\n\nStory 6: Google Clarifies Gemini Lineup, Drops the 4 From Helium\n• Discussion Thread: https://x.com/_philschmid/status/2134105894296444929\n\n🔎 HOW WE PICKED:\nWe fetched 65 posts from 57 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-20 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/cOCLEIu9_Tc/",
@@ -641,7 +666,7 @@
 "VisionLanguageAction"
 ],
 "title": "COOK-E: Can Robots Collaborate in Kitchen Tasks?",
-"views": 33
+"views": 34
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Recurva: Explicit Recursive Self-Improvement via Nested Loops' Recurva is an infrastructure for designing, executing, debugging, and auditing recursive self-improvement algorithms. It uses a nested-loops protocol in which an outer layer optimizes the improvement mechanism beneath it, and it separates method-visible feedback from sealed held-out evaluation. As a case study, the Harness2 system raises the CyberGym reproduction rate from 28.47% to 42.87%, but yields no significant gain on Harvey LAB, where objective online feedback is absent. Testing a held-out retention rule showed the filtering threshold falls within measurement noise, and inner-loop updates overfit visible feedback without generalizing to held-out tasks. Paper URL: https://arxiv.org/abs/2612.29132 #AI #MachineLearning #DeepLearning #RecursiveSelfImprovement #AIAgents #AgentHarness #CyberGym #Reproducibility\n\nResources:\n- GitHub: https://github.com/LARK-AI-Lab/Recurva\n\nEpisode page: https://airesearchroundup.github.io/episodes/8RUhcj2xQwQ/",
@@ -888,7 +913,7 @@
 "OpenAI"
 ],
 "title": "OpenAI launches ChatGPT for Marketing with partner plugins for every campaign stage",
-"views": 214
+"views": 215
 },
 {
 "description": "Google has released Gemini Helium, a faster, lower-cost successor to Gemini Hydrogen for high-volume work. It is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. We walk through Google's benchmark table, two cost-per-task charts and several demos, all as reported by Google.\n\nChapters\n00:00 Gemini Helium\n00:34 SWE-sweep\n01:07 Brasswork Bastion demo\n01:39 Pelican Swarm bug-fix demo\n02:07 When Did Americans Stop Wearing Hats?\n\nSource: Introducing Gemini Helium (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/NaRmOQwg-ts/",
@@ -903,7 +928,7 @@
 "Google"
 ],
 "title": "Google's Gemini Helium: Benchmarks, Cost per Task and Demos vs Gemini Hydrogen",
-"views": 1860
+"views": 1861
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'Claude Conjectures: Scaling Agentic Discovery in Biology' Anthropic's life sciences report describes 270 curated open biological conjectures generated by multi-agent Claude swarms working over public data, including 601 billion DNA bases, 533,564 genomes, and 2.6 trillion protein pairs. Over two months, thousands of autonomous agents performed genome gazing, analyzed repeat clusters, and built tools like the VIA-align structural aligner, while adversarial critique agents checked leads against the literature. A funnel of roughly 2.3 million agent leads narrowed to 270 curated conjectures and 4 experimentally supported results. The report also shows a sharp acceleration after switching to a more capable internal model snapshot. The conjectures remain unproven computational hypotheses that require wet-lab testing. #AI #MachineLearning #DeepLearning #Claude #AgenticAI #Genomics #ComputationalBiology #ScientificDiscovery\n\nEpisode page: https://airesearchroundup.github.io/episodes/P3ZAI7tMduo/",
@@ -956,7 +981,7 @@
 "W2V-BERT 2.0"
 ],
 "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and…",
-"views": 23
+"views": 24
 },
 {
 "description": "What the AI research community is buzzing about today (Dec 18, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Mistral 5 Nano and Flash\n00:31 - Sabi Noema-1.5\n01:00 - DeepSeek V4.1 Flash on One DGX Spark\n01:19 - Meta Muse Realtime Voice API\n01:37 - GPT-6.3 Astra in Copilot\n01:58 - Ex-Safety Staff Sworn Statements\n02:18 - Gemini 4 Helium Pricing Spotted\n02:35 - Gemini 4 and Faster Rubisco\n02:48 - Claude Code Prompt Hints at New Opus\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Mistral Previews Open-Weight Mistral 5 Nano and Flash\n• Discussion Thread: https://x.com/MistralAI/status/2133629913743663493\n• Also posted by: @kimmonismus, @qtnx_\n\nStory 2: Sabi Releases Noema-1.5, 27B Open-Weight Model\n• Discussion Thread: https://x.com/kimmonismus/status/2133486927470874662\n\nStory 3: DeepSeek V4.1 Flash Now Fits One DGX Spark\n• Discussion Thread: https://x.com/MiaAI_lab/status/2133589604024422503\n\nStory 4: Meta Opens Muse Realtime Voice to the API\n• Discussion Thread: https://x.com/alexandr_wang/status/2133624759003001014\n\nStory 5: GPT-6.3 Astra Arrives in Microsoft Copilot\n• Discussion Thread: https://x.com/MSFTCopilot/status/2133702748000464936\n• Paper / Code: https://msft.it/6019xwubL\n\nStory 6: Ex-Safety Staff Give Sworn Statements on Frontier Labs\n• Discussion Thread: https://x.com/wilhelmscreamin/status/2133309244091019528\n• Also posted by: @hilbertspaess, @repligate\n\nStory 7: Gemini 4 Helium Spotted in Cloud SKUs With Pricing\n• Discussion Thread: https://x.com/chetaslua/status/2133838917573267588\n• Also posted by: @AiBattle_, @StatsWire, @testingcatalog\n\nStory 8: Google: Gemini 4 Helped Engineer Faster Rubisco\n• Discussion Thread: https://x.com/IterIntellectus/status/2133473774527791503\n\nStory 9: Claude Code Prompt Hints at Newer Opus Model\n• Discussion Thread: https://x.com/aiwithadb/status/2133604887208599822\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Mathematicians Petition Over Anthropic Researcher's Lean Proofs: https://x.com/dummerspast39/status/2133549222179774621\n• Vals AI: IBM Bob Trails All Models on SWE-bench Multimodal: https://x.com/ValsAI/status/2133764201533563099\n• Viral GPT-6.3 Astra Demos Spread Online: https://x.com/RezAIT00/status/2133550624008458515\n\n🔎 HOW WE PICKED:\nWe fetched 134 posts from 106 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-18 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/Hzj6K2CaWD8/",
@@ -1062,7 +1087,7 @@
 "WorldModels"
 ],
 "title": "Embodied-SafeWorld: 23 Models Show Widespread Safety Gaps",
-"views": 33
+"views": 34
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Sentience Engineering: How to Stop Worrying About AI Consciousness' The authors argue that granting legal rights to AIs carries serious risks and creates a slippery slope. They propose sentience engineering, a research avenue that measures and controls the functional properties that proponents of AI consciousness cite as the basis for subjective experience. The paper builds an evaluation suite covering consciousness properties and emotional range, then applies a neutralization method that significantly reduces functional sentience across different open-weight AIs while preserving capabilities, though more neutralization is possible. It also demonstrates brightening, which shifts valenced states toward positive functional wellbeing. Code and data are released at sentience-engineering.ai. Paper URL: https://arxiv.org/pdf/2612.25026 #AI #MachineLearning #DeepLearning #AIConsciousness #Sentience #AIEthics #AIRights #OpenWeightModels\n\nEpisode page: https://airesearchroundup.github.io/episodes/0NTKitGAxso/",
