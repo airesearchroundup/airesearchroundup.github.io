@@ -1,5 +1,16 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?' WebsiteBench evaluates whether AI agents can explore an unfamiliar full-stack website solely through a browser and rebuild a working offline replica without access to its source code. The benchmark includes 70 expert-built websites across nine categories, giving each agent 16 hours per task before grading its compiled submission with 46,916 hidden binary tests covering HTTP requests, visual checkpoints, interactive workflows, and restarts. Across eight frontier models, overall test pass rates range from 7.3% for Qwen3.8-Max to 26.1% for Claude Opus 5.5, followed by GPT-6.1 Sol at 20.2%. Models struggle most with stateful logic: Claude Opus 5.5 passes 71.2% of individual page response tests but only 21.8% of interactive browser workflows, and trajectory analysis traces failures to underexploration, unimplemented observed behavior (89.7% of explored stateful workflows fail), and early stopping. In a separate 18-website experiment, giving Grok 4.6 human exploration traces lifts its mean per-site score from 2.8% to 9.8%, underscoring that both site discovery and faithful implementation remain hard for current agents. Paper URL: https://arxiv.org/abs/2612.39766 #AI #MachineLearning #DeepLearning #WebsiteBench #AIAgents #WebAgents #AIBenchmarks #SoftwareEngineering\n\nResources:\n- GitHub: https://github.com/TIGER-AI-Lab/WebsiteBench",
+"duration": "",
+"id": "wPcHqqtHwLY",
+"playlists": [],
+"published": "2026-12-24T23:51:02Z",
+"source": "rss",
+"tags": [],
+"title": "WebsiteBench: Can AI Agents Rebuild Sites by Browsing?",
+"views": 0
+},
+{
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning' The paper studies catastrophic forgetting in Multimodal Large Language Models trained on sequential tasks with LoRA-based continual instruction tuning. The authors find that forgetting is amplified not only by shared high-sensitivity parameters, but also by how strongly new tasks concentrate their updates on them. Their method, Dominant-direction Gradient Projection (DiGPro), extracts a dominant subspace from recent gradients and attenuates the parallel component at each optimizer step. It requires no prior-task data or stored subspaces. Experiments on cross-modal and vision-centric benchmarks show that DiGPro consistently reduces forgetting while attaining competitive final results. Paper URL: https://arxiv.org/abs/2612.32044 #AI #MachineLearning #DeepLearning #ContinualLearning #MultimodalLLM #CatastrophicForgetting #LoRA #GradientProjection\n\nResources:\n- GitHub: https://github.com/AMAP-ML/DiGPro\n\nEpisode page: https://airesearchroundup.github.io/episodes/B9j6yvgmu9Q/",
 "duration": "PT3M4S",
 "id": "B9j6yvgmu9Q",
