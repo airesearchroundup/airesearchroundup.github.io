@@ -1,5 +1,16 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence' Agent-Venus tackles a key tension for LLM agents on long-horizon tasks: stronger competence does not guarantee safe execution, while safety alignment can cause over-refusal and capability loss. The paper introduces two sparse Mixture-of-Experts agents, with 6B and 3B active parameters, built for tool use, terminal and file operations, browser and web search, computer use, and foundational safety. Its methods include a recursive self-improvement flywheel spanning environments, harnesses, and data curation, along with matched counterfactual safety scenarios that vary user intent, evidence, or permission. A three-stage post-training recipe combines Mid-Training, Supervised Fine-Tuning, and Safety Annealing. The authors report that the 125B-total model ranks first on 18 of 20 capability benchmarks, including a tie, and scores 85.6 on a 10-benchmark agentic behavioral safety aggregate, 5.1 points above the best baseline. Paper URL: https://arxiv.org/abs/2612.39625 #AI #MachineLearning #DeepLearning #AIAgents #AISafety #MixtureOfExperts #LLMAgents\n\nResources:\n- GitHub: https://github.com/inclusionAI/Agent-Venus",
+"duration": "",
+"id": "DKguhOm8dAQ",
+"playlists": [],
+"published": "2026-12-24T07:30:33Z",
+"source": "rss",
+"tags": [],
+"title": "Agent-Venus: Can Sparse Agents Be Capable and Safe?",
+"views": 4
+},
+{
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents' The paper introduces MemoraX W1, a family of models built on Qwen3.5-9B that turn interaction history into structured, traceable memories for long-term AI agents. Training starts with supervised fine-tuning, followed by two reinforcement learning phases that balance downstream answer quality against output length, producing a Quality Writer and an Efficient Writer. On three internal monitoring sets, Efficient Writer used 52.1% fewer serialized memory tokens than Quality Writer, while mean offline QA fell by 3.13 points. Across the private benchmark and eight public benchmarks, the top score in each setting came from a memory system using one of these two writers. The authors also explore, in an offline study, a single model that switches between quality and efficiency modes through a system prompt. Paper URL: https://arxiv.org/abs/2612.37536 #AI #MachineLearning #DeepLearning #AIAgents #AgentMemory #LLM #ReinforcementLearning",
 "duration": "PT3M15S",
 "id": "3YuQXhEOgHg",
