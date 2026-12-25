@@ -4,7 +4,7 @@
 "custom_url": "@airesearchroundup",
 "playlists": [
 {
-"count": 84,
+"count": 85,
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X"
@@ -28,7 +28,7 @@
 "title": "Safety, Privacy & Alignment"
 },
 {
-"count": 544,
+"count": 545,
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use"
@@ -82,7 +82,7 @@
 "title": "Trending on X"
 },
 {
-"count": 2405,
+"count": 2406,
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers"
