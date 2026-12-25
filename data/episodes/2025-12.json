@@ -83,7 +83,7 @@
 "Transformers"
 ],
 "title": "Test-Time Training for Long Context LLMs",
-"views": 256
+"views": 257
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'DreamOmni3: Scribble-based Editing and Generation' DreamOmni3 introduces scribble-based editing and generation to overcome the limits of text-only image editing, especially when you need precise locations and fine-grained visual control. The paper defines two task families that combine freehand scribbles, text prompts, and image references: scribble-based editing (including scribble+instruction, multimodal instruction, image fusion, and doodle editing) and scribble-based generation (including multimodal, instruction-only, and doodle generation). To solve the training-data gap, the authors build a large synthetic data pipeline using a Refseg service, a scribble-symbol template library, and a doodle-generation routine, producing multiple datasets ranging from 8K to 32K samples per task. On the modeling side, DreamOmni3 replaces binary masks with a joint-input scheme that feeds both the original image and a color-coded scribbled image to better preserve context while following user intent. Paper URL: https://arxiv.org/abs/2512.22525 #AI #MachineLearning #DeepLearning #ImageEditing #ImageGeneration #ScribbleGuided #DiffusionModels #Multimodal\n\nResources:\n- GitHub: https://github.com/dvlab-research/DreamOmni3",
@@ -169,7 +169,7 @@
 "VideoSuperResolution"
 ],
 "title": "Stream-DiffVSR: Low-Latency Video SR",
-"views": 591
+"views": 592
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Diffusion Knows Transparency: Repurposing Video Diffusion for Transparent Object Depth and Normal Estimation' The paper tackles why depth sensors and discriminative depth models fail on transparent and reflective objects, often producing missing regions and temporally unstable results in video. The key insight is that large pretrained video diffusion models can already generate realistic refraction and reflection, suggesting they encode useful light-transport priors. The authors repurpose a video diffusion model for temporally consistent depth and surface-normal estimation by framing it as video-to-video translation and finetuning with lightweight LoRA adapters, avoiding real-world labels. They also introduce TransPhy3D, a large synthetic dataset of 11,000 rendered sequences designed specifically for transparent and reflective scenes. Paper URL: https://arxiv.org/abs/2512.23705 #AI #MachineLearning #DeepLearning #VideoDiffusion #DepthEstimation #SurfaceNormals #TransparentObjects #LoRA\n\nResources:\n- GitHub: https://github.com/Daniellli/DKT",
@@ -227,7 +227,7 @@
 "video diffusion"
 ],
 "title": "LiveTalk: Real-Time Video Diffusion Chat",
-"views": 701
+"views": 718
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Yume-1.5: A Text-Controlled Interactive World Generation Model' Yume-1.5 is an interactive world-generation framework that creates persistent, explorable video worlds from a single image or a text prompt. It targets three pain points in prior video diffusion world models: growing memory/compute with long context, slow multi-step inference that blocks real-time exploration, and limited text-controlled event generation. The paper introduces Joint Temporal–Spatial–Channel Modeling (TSCM) to compress historical frames across time, space, and channels while preserving long-range context. It also adds real-time streaming acceleration by combining Self-Forcing-style autoregressive training with distribution-matching distillation, turning many diffusion steps into a few. Finally, the system supports discrete keyboard-and-mouse actions like W/A/S/D plus camera tokens to control movement and viewpoint during generation. Paper URL: https://arxiv.org/abs/2512.22096 #AI #MachineLearning #DeepLearning #WorldModels #VideoDiffusion #TextToVideo #RealTimeGeneration #InteractiveSimulation\n\nResources:\n- GitHub: https://github.com/stdstu12/YUME\n- Hugging Face model: https://huggingface.co/stdstu123/Yume-5B-720P",
@@ -401,7 +401,7 @@
 "trajectory data"
 ],
 "title": "MAI-UI: Foundation GUI Agents for Phones",
-"views": 224
+"views": 225
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'InsertAnywhere: Bridging 4D Scene Geometry and Diffusion Models for Realistic Video Object Insertion' InsertAnywhere tackles realistic video object insertion by combining 4D scene understanding with diffusion-based video generation. The method first reconstructs a temporally consistent 4D scene from a monocular video using pretrained depth, optical flow, camera pose, and segmentation predictors, then generates occlusion-aware, temporally coherent masks for the inserted object. A user sets the object’s initial pose and scale in 4D space, while motion is propagated across frames via scene flow and refined with SAM2. In the second stage, a pretrained diffusion video model is adapted with LoRA to synthesize the inserted object along with local effects like lighting, shadows, and surrounding appearance changes. The result aims to fix common VOI issues like inconsistent placement, broken occlusions, and photometric mismatches. Paper URL: https://arxiv.org/abs/2512.17504 #AI #MachineLearning #DeepLearning #VideoDiffusion #VideoEditing #4DReconstruction #ObjectInsertion #SceneFlow\n\nResources:\n- GitHub: https://github.com/myyzzzoooo/InsertAnywhere",
@@ -604,7 +604,7 @@
 "Visual SLAM"
 ],
 "title": "Spatia: Video Gen with 3D Memory",
-"views": 174
+"views": 176
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Schoenfeld's Anatomy of Mathematical Reasoning by Language Models' The paper introduces ThinkARM, an episode-level framework that adapts Schoenfeld’s Episode Theory to make LLM reasoning structure explicit and analyzable. Instead of relying on token-level metrics or final-answer accuracy, it labels chain-of-thought sentences into eight interpretable episodes: Read, Analyze, Plan, Implement, Explore, Verify, Monitor, and Answer. The authors curate 1,500 responses from 15 models on Omni-MATH and build a human-verified gold set to benchmark automatic episode annotators, selecting GPT-5 for full-corpus labeling. They then study episode vocabularies, time-normalized reasoning dynamics, and transition patterns, and show episode features can help predict correctness and efficiency. Paper URL: https://arxiv.org/abs/2512.19995 #AI #MachineLearning #DeepLearning #LLM #MathematicalReasoning #ChainOfThought #Interpretability #Evaluation\n\nResources:\n- GitHub: https://github.com/MingLiiii/ThinkARM",
@@ -720,7 +720,7 @@
 "video diffusion"
 ],
 "title": "HiStream: Efficient 1080p Video Diffusion",
-"views": 182
+"views": 190
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Beyond Memorization: A Multi-Modal Ordinal Regression Benchmark to Expose Popularity Bias in Vision-Language Models' The paper introduces YearGuessr, an open benchmark of 55,546 Wikipedia-sourced building façade images labeled with construction years from 1001–2024, plus GPS, long-form text, and Wikipedia page-view counts as a popularity proxy. It shows that state-of-the-art vision-language models can exhibit strong popularity or memorization bias, performing better on well-known, highly viewed buildings than on less popular ones. Methodologically, the authors frame construction-year prediction as ordinal regression and propose YearCLIP, a CLIP-based model that fuses image features with GPS embeddings and uses predefined reasoning prompts to produce more human-verifiable rationales. Evaluation adds popularity-stratified scoring alongside MAE and interval accuracy to quantify how memorization impacts fine-grained visual understanding. Paper URL: https://arxiv.org/abs/2512.21337 #AI #MachineLearning #DeepLearning #VisionLanguageModels #CLIP #OrdinalRegression #Dataset #PopularityBias #Benchmark\n\nResources:\n- GitHub: https://github.com/Sytwu/BeyondMemo",
@@ -836,7 +836,7 @@
 "video generation"
 ],
 "title": "TurboDiffusion: 100–200x Faster Video Diffusion",
-"views": 407
+"views": 408
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Learning to Reason in 4D: Dynamic Spatial Understanding for Vision Language Models' This paper tackles a key weakness of vision-language models: dynamic spatial reasoning, or understanding how 3D geometry and object relationships change over time (4D). The authors argue the main bottleneck is the lack of scalable 4D-aware training data and evaluations, and introduce DSR Suite to address data, benchmarking, and model integration together. DSR Suite includes DSR-Train, an automated pipeline that turns in-the-wild videos into large-scale multiple-choice QA pairs using camera pose, segmentation/tracking, orientation estimation, and trajectory lifting to 3D. It also introduces DSR-Bench, a human-refined benchmark with 1,484 questions spanning distance, direction, orientation, speed, speed comparison, and direction prediction, including viewpoint transforms and multi-object interactions. The episode also covers their Geometry Selection Module (GSM), designed to inject 4D geometric priors into VLMs. Paper URL: https://arxiv.org/abs/2512.20557 #AI #MachineLearning #DeepLearning #VisionLanguageModels #DynamicSpatialReasoning #4DUnderstanding #VideoUnderstanding #3DVision\n\nResources:\n- GitHub: https://github.com/TencentARC/DSR_Suite",
@@ -923,7 +923,7 @@
 "token efficiency"
 ],
 "title": "MemEvolve: Evolving LLM Agent Memory",
-"views": 141
+"views": 142
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'LongVideoAgent: Multi-Agent Reasoning with Long Videos' The paper tackles long-form video question answering where key evidence is scattered across hour-long episodes, making temporal grounding and fine-grained visual cues easy to miss. LongVideoAgent introduces a modular multi-agent framework: a MasterAgent coordinates a GroundingAgent to localize relevant time segments and a VisionAgent to extract targeted visual observations like objects, attributes, OCR, and scene cues. The system runs an iterative, bounded action loop with structured decisions each step, accumulating subtitles, clip tags, and vision outputs before producing an answer. For open-source master models, the authors fine-tune the action policy with reinforcement learning using GRPO, rewarding both valid structured actions and final answer correctness. They also build LongTVQA and LongTVQA+ by aggregating shorter TVQA/TVQA+ clips into episode-level, hour-scale benchmarks. Paper URL: https://arxiv.org/abs/2512.20618 #AI #MachineLearning #DeepLearning #VideoQA #MultiAgent #LLM #ReinforcementLearning #TemporalGrounding",
@@ -1297,7 +1297,7 @@
 "VisualQuestionAnswering"
 ],
 "title": "4D-RGPT: Region-Level 4D Video Reasoning",
-"views": 80
+"views": 81
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Both Semantics and Reconstruction Matter: Making Representation Encoders Ready for Text-to-Image Generation and Editing' The paper explains why modern representation encoders like DINOv2 and SigLIP2, despite strong semantic features, are poor latent spaces for latent diffusion models. The authors identify two key issues: diffusion drifts off-manifold in high-dimensional discriminative feature spaces, and these encoders are not trained for pixel-accurate reconstruction, leading to missing geometry and texture. They propose a two-stage approach: first a semantic VAE (S-VAE) compresses features into a compact KL-regularized semantic latent, then a Pixel–Semantic VAE (PS-VAE) adds pixel-level reconstruction to restore fine detail. A toy manifold analysis and theory motivate how high ambient dimensionality amplifies off-manifold generation and complicates learning. Paper URL: https://arxiv.org/abs/2512.17909 #AI #MachineLearning #DeepLearning #DiffusionModels #TextToImage #LatentDiffusion #VAE #RepresentationLearning",
@@ -1616,7 +1616,7 @@
 "visual language model"
 ],
 "title": "Kling-Omni: Multimodal Video Generator",
-"views": 54
+"views": 56
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Next-Embedding Prediction Makes Strong Vision Learners' The episode breaks down NEPA, a minimalist self-supervised pretraining method for vision that learns by predicting the next patch embedding in a causal, autoregressive sequence. Instead of pixel reconstruction or contrastive learning, NEPA uses a single causal Transformer and a negative cosine-similarity loss with stop-gradient to prevent collapse. Alex covers the key architectural choices (ViT backbone with RoPE, LayerScale, SwiGLU, and QK-Norm) and why the core ingredients are the autoregressive shift, causal masking, and stop-gradient. The discussion also highlights ablations showing that removing shift or stop-gradient can cause divergence/collapse, while removing causal masking hurts transfer—and that random input masking can actually harm NEPA. Paper URL: https://arxiv.org/abs/2512.16922 #AI #MachineLearning #DeepLearning #SelfSupervisedLearning #VisionTransformers #AutoregressiveModels #RepresentationLearning #ComputerVision\n\nResources:\n- GitHub: https://github.com/SihanXU/nepa\n- Hugging Face model: https://huggingface.co/SixAILab/nepa-base-patch14-224-sft\n- Hugging Face model 2: https://huggingface.co/SixAILab/nepa-large-patch14-224\n- Hugging Face model 3: https://huggingface.co/SixAILab/nepa-base-patch14-224",
@@ -1673,7 +1673,7 @@
 "synthetic data"
 ],
 "title": "DAP: Foundation Model for 360 Depth",
-"views": 49
+"views": 51
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Puzzle Curriculum GRPO for Vision-Centric Reasoning' Puzzle Curriculum GRPO (PC-GRPO) proposes a supervision-free RL-with-verifiable-rewards approach to induce chain-of-thought style reasoning in vision-language models without relying on costly labels or external verifiers. It replaces annotations with programmatically verifiable puzzle tasks like Rotation, PatchFit, and Jigsaw, using binary and partial-credit rewards to reduce sparse feedback. The method adds a difficulty-aware curriculum that weights training toward medium-difficulty prompts to avoid collapsed/easy groups and vanishing advantages. For Jigsaw, it uses a permutation-aware diversity statistic to measure difficulty beyond simple reward variance, and optimizes a token-level GRPO objective without KL anchoring while monitoring consistency between reasoning and final answers. Paper URL: https://arxiv.org/abs/2512.14944 #AI #MachineLearning #DeepLearning #VisionLanguageModels #ReinforcementLearning #GRPO #ChainOfThought",
@@ -1730,7 +1730,7 @@
 "vision transformer"
 ],
 "title": "HyperVL: Multimodal LLM for Edge Devices",
-"views": 218
+"views": 220
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Fast and Accurate Causal Parallel Decoding using Jacobi Forcing' Autoregressive LLM decoding is inherently sequential, creating latency bottlenecks at inference time. This paper introduces Jacobi Forcing, a progressive distillation method that turns standard causal LLMs into efficient causal parallel decoders while preserving the pretrained causal inference behavior. The approach collects self-generated parallel decoding trajectories via Jacobi fixed-point iterations, then distills the model on these trajectories using a progressive noise schedule and a consistency loss alongside the standard autoregressive loss. It also adds noise-aware causal attention and sequence packing to cut training complexity and compute losses efficiently in one pass. Paper URL: https://arxiv.org/abs/2512.14681 #AI #MachineLearning #DeepLearning #LLM #Transformers #Inference #Decoding #Distillation\n\nResources:\n- GitHub: https://github.com/hao-ai-lab/JacobiForcing",
@@ -2018,7 +2018,7 @@
 "Transformers"
 ],
 "title": "Sliding Window Attention for Long LLM Contexts",
-"views": 244
+"views": 245
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: \"MMGR: Multi-Modal Generative Reasoning\" This work introduces MMGR, a principled evaluation framework and benchmark for testing whether image and video generation models truly internalize physical, logical, spatial, and temporal constraints. The authors define five core reasoning abilities and evaluate generative reasoning across abstract puzzles, embodied navigation tasks, and physical commonsense video scenarios. MMGR converts classical reasoning and navigation tasks into generative challenges, requiring models to produce fully correct single images or video trajectories rather than merely plausible samples. The benchmark aggregates 1,853 evaluation samples and uses fine-grained metrics, combining automatic judging with a vision-language model and targeted human annotation to expose blind spots. Paper URL: https://arxiv.org/abs/2512.14691 #AI #MachineLearning #DeepLearning #GenerativeModels #Multimodal #Benchmarking #VideoGeneration #ImageGeneration",
@@ -2307,7 +2307,7 @@
 "ReasoningModels"
 ],
 "title": "Reasoning LLMs Pass All Levels of CFA",
-"views": 84
+"views": 85
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ReFusion: A Diffusion Large Language Model with Parallel Autoregressive Decoding' The paper tackles two major problems with masked diffusion models for language: high computational cost from bidirectional attention and incoherent text from treating tokens as conditionally independent. ReFusion introduces a slot-based approach that groups tokens into fixed-length sub-sequences, enabling parallel decoding at the slot level. It combines an iterative diffusion-based planning step with an autoregressive infilling step that verifies and completes high-confidence slots using causal attention and KV cache reuse. By reordering completed slots before masked ones while preserving positional information, ReFusion significantly improves decoding efficiency without sacrificing coherence. Paper URL: https://arxiv.org/abs/2512.13586 #AI #MachineLearning #DeepLearning #LLM #DiffusionModels #LanguageModels #AutoregressiveDecoding\n\nResources:\n- GitHub: https://github.com/ML-GSAI/ReFusion\n- Hugging Face model: https://huggingface.co/GSAI-ML/ReFusion",
@@ -2624,7 +2624,7 @@
 "ViewSynthesis"
 ],
 "title": "EgoX: First-Person Video from One Third-Person",
-"views": 564
+"views": 565
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'EgoX: Egocentric Video Generation from a Single Exocentric Video(2512.08269v1)' This work tackles the challenge of converting third-person (exocentric) footage into convincing first-person (egocentric) video, despite drastic camera pose changes and minimal view overlap. The authors introduce EgoX, a framework that adapts large-scale video diffusion models with lightweight LoRA tuning and a unified conditioning strategy that fuses exocentric and egocentric priors. A geometry-guided self-attention mechanism focuses the model on spatially relevant regions, helping maintain geometric consistency while hallucinating unseen content. The result is coherent, realistic egocentric video generation that scales robustly to unseen and in-the-wild inputs. Paper URL: https://arxiv.org/pdf/2512.08269 #AI #MachineLearning #DeepLearning #VideoGeneration #EgocentricVision #DiffusionModels #ComputerVision",
@@ -2653,7 +2653,7 @@
 "VideoSynthesis"
 ],
 "title": "EgoX: First-Person Video from One Third-Person",
-"views": 221
+"views": 223
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: \"SVG-T2I: Scaling Up Text-to-Image Latent Diffusion Model Without Variational Autoencoder\" This work explores whether large-scale, high-resolution text-to-image diffusion models can be trained entirely in the feature space of visual foundation models, avoiding traditional VAE latents. The authors introduce SVG-T2I, a pipeline that operates directly on DINOv3 features to unify reconstruction, perception, and generation. The system combines an autoencoder that maps between pixels and VFM features with a large diffusion transformer that jointly processes text and image tokens. They present two autoencoder variants for different detail levels and progressively scale training to 1024×1024 resolution, using flow-matching objectives and Gemma2-2B text conditioning. Paper URL: https://arxiv.org/abs/2512.11749 #AI #MachineLearning #DeepLearning #TextToImage #DiffusionModels #GenerativeModels #ComputerVision\n\nResources:\n- GitHub: https://github.com/KlingTeam/SVG-T2I\n- Hugging Face model: https://huggingface.co/KlingTeam/SVG-T2I",
@@ -2740,7 +2740,7 @@
 "Research"
 ],
 "title": "DentalGPT: Multimodal LLM for Dental Diagnosis",
-"views": 194
+"views": 198
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'OSMO: Open-Source Tactile Glove for Human-to-Robot Skill Transfer(2512.08920v1)' This work presents OSMO, an open-source wearable tactile glove that records rich contact forces to help transfer human manipulation skills to robots. The glove integrates 12 three-axis tactile sensors on the fingertips and palm, and is designed to work with modern hand-tracking for in-the-wild data collection. Using only human demonstrations captured with OSMO, the authors train a robot policy that can perform a challenging, contact-rich wiping task. By giving both humans and robots the same tactile interface, OSMO narrows the embodiment gap and significantly outperforms vision-only approaches on tasks requiring sustained contact. Paper URL: https://arxiv.org/pdf/2512.08920 #AI #MachineLearning #DeepLearning #Robotics #TactileSensing #HumanRobotInteraction #SkillTransfer",
@@ -2769,7 +2769,7 @@
 "WearableTechnology"
 ],
 "title": "OSMO: Open-Source Tactile Glove for Robots",
-"views": 425
+"views": 434
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'DeepCode: Open Agentic Coding(2512.07921v1)' DeepCode is a fully autonomous coding framework designed to turn complex documents like scientific papers into full code repositories. The authors frame document-to-codebase synthesis as an information-flow optimization problem, managing limited LLM context by carefully compressing, indexing, and retrieving relevant content. DeepCode coordinates blueprint distillation, stateful code memory, retrieval-augmented generation, and closed-loop error correction to keep the model focused on task-critical information. On the PaperBench benchmark, it outperforms leading commercial coding agents such as Cursor and Claude Code and even surpasses PhD-level human experts on key reproduction metrics, showing that LLM-based agents can reach production-grade implementation quality. Paper URL: https://arxiv.org/pdf/2512.07921 #AI #MachineLearning #DeepLearning #LLM #CodeGeneration #AutonomousAgents #SoftwareEngineering",
@@ -3086,7 +3086,7 @@
 "VirtualWorlds"
 ],
 "title": "Terrain Diffusion: Infinite Diffusion Terrain",
-"views": 335
+"views": 337
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Evaluating Gemini Robotics Policies in a Veo World Simulator(2512.10675v1)' This work introduces a generative evaluation system that uses the Veo video foundation model to simulate realistic environments for testing Gemini-based visuomotor robot policies. The system supports robot action conditioning, multi-view consistency, and generative image editing to create varied, realistic scene modifications. It is designed to evaluate robot performance across nominal tasks, out-of-distribution generalization, and both physical and semantic safety scenarios. The paper shows how video world models can move beyond in-distribution testing to cover a full spectrum of policy evaluation use cases in robotics. Paper URL: https://arxiv.org/pdf/2512.10675 #AI #MachineLearning #DeepLearning #Robotics #VideoModels #Simulation #RobotSafety",
@@ -3229,7 +3229,7 @@
 "Research"
 ],
 "title": "MoCapAnything: 3D Motion Capture from Video",
-"views": 433
+"views": 436
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: \"MoCapAnything: Unified 3D Motion Capture for Arbitrary Skeletons from Monocular Videos(2512.10881v1)\" This work introduces Category-Agnostic Motion Capture (CAMoCap), aiming to drive any rigged 3D character directly from a single RGB video. The authors propose MoCapAnything, a reference-guided framework that first predicts 3D joint trajectories and then recovers asset-specific rotations using constraint-aware inverse kinematics. The system combines a reference prompt encoder for arbitrary skeletons, a video feature extractor that reconstructs a coarse 4D deforming mesh, and a unified motion decoder for temporally coherent motion. They also present the Truebones Zoo dataset with over 1,000 motion clips, enabling robust cross-species motion retargeting across highly heterogeneous rigs. Paper URL: https://arxiv.org/pdf/2512.10881 #AI #MachineLearning #DeepLearning #3DMotionCapture #MonocularVideo #CharacterAnimation #InverseKinematics #ComputerGraphics",
@@ -3258,7 +3258,7 @@
 "rigging"
 ],
 "title": "MoCapAnything: 3D Motion Capture from Video",
-"views": 158
+"views": 163
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Achieving Olympia-Level Geometry Large Language Model Agent via Complexity Boosting Reinforcement Learning' This work introduces InternGeometry, a large language model agent designed to solve International Mathematical Olympiad-level geometry problems by coupling natural-language reasoning with a symbolic proof engine. The agent iteratively interacts with an enhanced prover, InternGeometry-DDAR, to construct points, propose propositions, and receive formal feedback, supported by dynamic diagram adjustment and richer geometry predicates. A dynamic memory module manages very long interaction traces, while a rejection-sampling prior reduces repeated or degenerate actions. Training combines supervised trajectories with Complexity-Boosting Reinforcement Learning, a curriculum that synthesizes geometry problems of increasing difficulty to push the agent toward medalist-level performance. Paper URL: https://arxiv.org/abs/2512.10534 #AI #MachineLearning #DeepLearning #LLM #Geometry #ReinforcementLearning #MathOlympiad #AutomatedReasoning",
@@ -3316,7 +3316,7 @@
 "VideoUnderstanding"
 ],
 "title": "D4RT: Fast 4D Scene Reconstruction from Video",
-"views": 673
+"views": 678
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'OPV: Outcome-based Process Verifier for Efficient Long Chain-of-Thought Verification' This work tackles the problem of reliably checking long chain-of-thought reasoning produced by large language models. Traditional outcome-based verifiers only inspect final answers and miss flawed intermediate steps, while process-based verifiers examine full reasoning traces but are expensive and brittle for very long solutions. OPV combines both ideas: it first compresses verbose reasoning into a concise, linear solution path, then verifies each step to locate the first error and generate a natural language explanation. The verifier is trained in an active learning, human-in-the-loop loop using expert-annotated first-error indices and explanations, along with rejection fine-tuning and reinforcement learning with verifiable rewards. Paper URL: https://arxiv.org/abs/2512.10756 #AI #MachineLearning #DeepLearning #ChainOfThought #LargeLanguageModels #Verification",
@@ -3345,7 +3345,7 @@
 "Verification"
 ],
 "title": "OPV: Verifying Long LLM Chain-of-Thoughts",
-"views": 21
+"views": 22
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Living the Novel: A System for Generating Self-Training Timeline-Aware Conversational Agents from Novels(2512.07474v1)' The paper presents Living Novel, an end-to-end system that turns any literary work into an immersive, multi-character conversational experience. It tackles two major problems for LLM-driven characters: staying in consistent persona and obeying the story’s internal logic and timeline. The authors introduce a two-stage pipeline with Deep Persona Alignment (DPA) for data-free reinforcement finetuning, and a Coherence and Robustness Enhancing (CRE) stage that uses a story-time–aware knowledge graph and retrieval-grounded training. They validate the approach using Jules Verne’s Twenty Thousand Leagues Under the Sea with a detailed, multi-phase evaluation. Paper URL: https://arxiv.org/pdf/2512.07474 #AI #MachineLearning #DeepLearning #LLM #ConversationalAgents #Storytelling",
@@ -3402,7 +3402,7 @@
 "Tokenization"
 ],
 "title": "T-pro 2.0: Efficient Russian Reasoning LLM",
-"views": 35
+"views": 36
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Hyperparameter Transfer Enables Consistent Gains of Matrix-Preconditioned Optimizers Across Scales(2512.05620v1)' This episode explores how matrix-preconditioned optimizers like Shampoo, SOAP, and Muon can be reliably scaled using hyperparameter transfer techniques inspired by µP. Alex breaks down how learning rate and weight decay should change with model width and depth, and why naive scaling often causes performance to degrade at larger model sizes. The discussion covers the roles of blocking, grafting, and spectral normalization in stabilizing finite-width behavior. Finally, Alex highlights how applying the proposed scaling rules yields consistent speedups over AdamW when training Llama-style language models from 190M to 1.4B parameters. Paper URL: https://arxiv.org/pdf/2512.05620 #AI #MachineLearning #DeepLearning #Optimizers #Hyperparameters #LLMTraining #AdamW",
@@ -3431,7 +3431,7 @@
 "TrainingEfficiency"
 ],
 "title": "Scaling Matrix-Preconditioned Optimizers for LLMs",
-"views": 48
+"views": 49
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'A Practical Guide for Designing, Developing, and Deploying Production-Grade Agentic AI Workflows(2512.08769v1)' This episode explores how agentic workflows move beyond single LLM prompts by coordinating multiple specialized agents, tools, and orchestration logic to handle complex multi-step tasks. Alex breaks down the paper's end-to-end engineering lifecycle for building production-quality agentic systems that can reason, plan, and act autonomously. The discussion covers how to make these workflows reliable, observable, and maintainable in real-world environments. It also touches on aligning such systems with safety, governance, and compliance requirements as organizations scale up adoption. Paper URL: https://arxiv.org/pdf/2512.08769 #AI #MachineLearning #DeepLearning #LLM #AutonomousAgents #MLOps #AgenticWorkflows",
@@ -3547,7 +3547,7 @@
 "TextTo3D"
 ],
 "title": "RL for Text-to-3D: Hi-GRPO and AR3D-R1",
-"views": 37
+"views": 38
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Comparing AI Agents to Cybersecurity Professionals in Real-World Penetration Testing(2512.09882v1)' This episode breaks down a live study comparing autonomous agent frameworks and professional penetration testers on a real university network with around 8,000 hosts. Alex explains how the new multi-agent scaffold, ARTEMIS, achieved second place overall, finding nine valid vulnerabilities and outperforming most human participants. The conversation explores where agent-based systems excel, such as systematic enumeration, parallel exploitation, and cost efficiency, as well as their weaknesses, including higher false-positive rates and difficulty with GUI-based tasks. Alex also highlights what this means for the future of offensive security workflows and professional red teaming. Paper URL: https://arxiv.org/pdf/2512.09882 #AI #MachineLearning #DeepLearning #CyberSecurity #PenetrationTesting #AutonomousAgents #RedTeam",
@@ -3576,7 +3576,7 @@
 "SecurityResearch"
 ],
 "title": "ARTEMIS Agents vs Human Penetration Testers",
-"views": 332
+"views": 336
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'InfiniteVL: Synergizing Linear and Sparse Attention for Highly-Efficient, Unlimited-Input Vision-Language Models' This work tackles the compute and memory limits that block vision-language models from handling very long or streaming inputs. The authors show how standard quadratic attention and growing KV caches break down at scale, while naive windowed or linear attention lose crucial detail for tasks like OCR and document understanding. InfiniteVL introduces a hybrid architecture that interleaves Sliding Window Attention with Gated DeltaNet linear attention, combining fine-grained local perception with a constant-size long-range memory. By stacking roughly 25 percent SWA layers with 75 percent Gated DeltaNet layers in a 4B-parameter decoder, the model achieves linear complexity while preserving high-resolution understanding for unlimited-length inputs. Paper URL: https://arxiv.org/abs/2512.08829 #AI #MachineLearning #DeepLearning #VisionLanguageModel #LongContext #LinearAttention #DocumentUnderstanding\n\nResources:\n- GitHub: https://github.com/hustvl/InfiniteVL",
@@ -3634,7 +3634,7 @@
 "VisionLanguageAction"
 ],
 "title": "Faster Real-Time Chunking for Robot Control",
-"views": 110
+"views": 112
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'OmniPSD: Layered PSD Generation with Diffusion Transformer' OmniPSD proposes a unified diffusion-transformer framework that can both generate and reconstruct multi-layer PSD files with explicit alpha channels. It tackles the gap between typical flat RGB image synthesis and professional design workflows by introducing an RGBA-aware variational autoencoder (RGBA-VAE) and two Flux-family diffusion transformers: Flux-dev for text-to-PSD and Flux-Kontext for image-to-PSD. Text-to-PSD uses hierarchical JSON prompts and a 2×2 grid layout (poster, foreground, midground, background) so spatial self-attention can model inter-layer relationships without extra cross-layer modules. For image-to-PSD, OmniPSD performs iterative in-context editing to alternately extract foreground elements and restore backgrounds, effectively decomposing a single flattened poster into editable RGBA layers. Paper URL: https://arxiv.org/abs/2512.09247 #AI #MachineLearning #DeepLearning #ImageGeneration #DiffusionModels #Photoshop #GenerativeDesign #ComputerVision",
@@ -3663,7 +3663,7 @@
 "VariationalAutoencoder"
 ],
 "title": "OmniPSD: Text-to-Layered PSD with Diffusion",
-"views": 72
+"views": 73
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'The Universal Weight Subspace Hypothesis(2512.05117v1)' This work presents large-scale empirical evidence that deep neural networks, across tasks and domains, converge to remarkably similar low-dimensional weight subspaces. By performing mode-wise spectral analysis on over 1100 models, including Mistral-7B LoRAs, Vision Transformers, and LLaMA-8B models, the authors uncover universal spectral subspaces that capture most of the variance in just a few principal directions. They show that shared, sparse subspaces emerge consistently within the same architecture family, suggesting an intrinsic organization of information inside deep networks. These findings open up promising directions for more efficient model reuse, multi-task learning, model merging, and greener training and inference methods. Paper URL: https://arxiv.org/pdf/2512.05117 #AI #MachineLearning #DeepLearning #NeuralNetworks #LLM #VisionTransformers #LoRA",
@@ -4007,7 +4007,7 @@
 "SpeculativeDecoding"
 ],
 "title": "ARBITRAGE: Faster LLM Reasoning via Routing",
-"views": 47
+"views": 48
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'On the Interplay of Pre-Training, Mid-Training, and RL on Reasoning Language Models(2512.07783v1)' This episode breaks down a fully controlled experimental framework for teasing apart how pre-training, mid-training, and RL-based post-training each contribute to reasoning in language models. Alex explains how the authors use synthetic reasoning tasks with explicit atomic operations and parseable step-by-step traces to precisely measure generalization. The discussion covers when RL truly adds new reasoning capabilities beyond pre-training, especially at the model's edge of competence, and how much pre-training is needed for RL to transfer contextual generalization. The episode also explores the surprising strength of mid-training in boosting performance under fixed compute budgets. Paper URL: https://arxiv.org/pdf/2512.07783 #AI #MachineLearning #DeepLearning #ReinforcementLearning #LanguageModels #Reasoning #Pretraining #RLHF",
@@ -4065,7 +4065,7 @@
 "VideoSegmentation"
 ],
 "title": "AutoQ-VIS: Unsupervised Video Instance Segmentation",
-"views": 28
+"views": 29
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'OneStory: Coherent Multi-Shot Video Generation with Adaptive Memory' This work tackles multi-shot video generation, where a story unfolds across multiple semantically connected but discontinuous shots, and where prior methods struggle to maintain long-range narrative coherence. OneStory reframes the task as next-shot generation, enabling autoregressive shot synthesis on top of a pretrained image-to-video diffusion transformer. The method introduces a Frame Selection module that builds a global memory over all previous frames and selects the most relevant ones using learnable query tokens. An Adaptive Conditioner then compresses these selected frames with importance-guided patchification, feeding compact context tokens into the generator so it can jointly attend to both noise and cross-shot context. Paper URL: https://arxiv.org/abs/2512.07802 #AI #MachineLearning #DeepLearning #VideoGeneration #DiffusionModels #ComputerVision #GenerativeModels",
@@ -4178,7 +4178,7 @@
 "Research"
 ],
 "title": "ThreadWeaver: Faster Parallel LLM Reasoning",
-"views": 88
+"views": 89
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Preserving Source Video Realism: High-Fidelity Face Swapping for Cinematic Quality' This work introduces LIVINGSWAP, a video reference–guided face swapping model designed to deliver high-fidelity, temporally consistent results suitable for cinematic production. Unlike GAN and inpainting approaches that suffer from flicker or loss of fine-grained attributes, LIVINGSWAP uses full-video latent references and controllable identity injection to preserve lighting, subtle expressions, and other source details. The method decomposes the task into keyframe-based identity anchoring, video reference completion via a DiT-based diffusion backbone, and temporal stitching across overlapping chunks for long-sequence stability. The authors also construct the Face2Face dataset by systematically generating and reversing GAN-based swaps to train the model at scale. Paper URL: https://arxiv.org/abs/2512.07951 #AI #MachineLearning #DeepLearning #FaceSwapping #VideoEditing #DiffusionModels #ComputerVision",
@@ -4207,7 +4207,7 @@
 "VisualEffects"
 ],
 "title": "LIVINGSWAP: Cinematic-Quality Video Face Swaps",
-"views": 99
+"views": 100
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'High-Performance DBMSs with io_uring: When and How to use it(2512.04859v1)' The episode explores how modern database management systems can use the Linux io_uring interface to achieve more efficient, low-overhead I/O. Alex breaks down why simply swapping traditional I/O calls for io_uring is not enough, and examines the paper’s two core use cases: storage-bound buffer management and high-throughput network-bound data shuffling. The discussion also covers advanced io_uring features like registered buffers and passthrough I/O, and how low-level optimizations translate into end-to-end performance gains. Finally, Alex highlights the paper’s practical guidelines, including a case study showing a 14% performance boost in PostgreSQL with a carefully tuned io_uring integration. Paper URL: https://arxiv.org/pdf/2512.04859 #AI #MachineLearning #DeepLearning #DatabaseSystems #Linux #io_uring #PostgreSQL #HighPerformanceComputing",
@@ -4322,7 +4322,7 @@
 "VoxelArt"
 ],
 "title": "Voxify3D: Mesh to Stylized Voxel Pixel Art",
-"views": 132
+"views": 133
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'On the Computability of Artificial General Intelligence(2512.05212v1)' The paper examines whether artificial general intelligence, defined as the ability to innovate and unlock genuinely new functional capabilities in a field, is even computable by any algorithm. The authors adopt a creativity-focused definition of AGI and then derive formal upper bounds on what machine-computable processes can do. They prove that no algorithm can exhibit truly new functional capabilities beyond what is already implicitly present in its initial specification, meaning it cannot be genuinely creative in science, engineering, art, sports, or any other domain. The episode also explores the implications of these theoretical limits for the future development and expectations of general-purpose machine intelligence. Paper URL: https://arxiv.org/pdf/2512.05212 #AI #MachineLearning #DeepLearning #AGI #Computability #AlgorithmicCreativity #TheoreticalCS",
@@ -4719,7 +4719,7 @@
 "unposed images"
 ],
 "title": "SaLon3R: Long‑Term 3DGS from Unposed Images",
-"views": 33
+"views": 39
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'DaMo: Data Mixing Optimizer in Fine-tuning Multimodal LLMs for Mobile Phone Agents'\nThis work tackles how to choose optimal training-data mixtures for multitask SFT of multimodal LLMs aimed at mobile phone agents. Prior approaches rely on pretraining metrics or fixed laws that miss nonlinear, conflicting task dynamics seen in SFT. DaMo uses a learnable predictor (DaPP) to map mixture ratios and training steps to downstream performance, trained from small-scale runs sampled from a large fixed mixing space. It then extrapolates across the space to pick top mixtures for full SFT, demonstrating strong fit (R^2≈0.81) using 250 sampled mixtures over 12 datasets (~220K instructions).\nPaper URL: https://arxiv.org/abs/2510.19336\n\n#AI #MachineLearning #DeepLearning #LLM #Multimodal #FineTuning #DataMixture #MobileAgents",
@@ -4804,7 +4804,7 @@
 "SelfSupervision"
 ],
 "title": "TwinFlow: One-Step Generation for Diffusion Models",
-"views": 208
+"views": 211
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Much Ado About Noising: Dispelling the Myths of Generative Robotic Control(2512.01809v1)' The authors systematically evaluate generative control policies such as flow-based models on standard behavior cloning benchmarks for robotic control. They show that these policies do not mainly succeed because of multi-modal distribution modeling or highly complex observation-to-action mappings. Instead, the key advantages come from iterative computation with supervised intermediate steps and an appropriate amount of stochasticity during training. A simple minimal iterative policy (MIP) can match or even outperform more complex generative policies, suggesting that distribution fitting is less important than often assumed and that future designs should focus directly on control performance. Paper URL: https://arxiv.org/pdf/2512.01809 #AI #MachineLearning #DeepLearning #Robotics #RobotControl #GenerativeModels #BehaviorCloning #DiffusionModels\n\nResources:\n- GitHub: https://github.com/simchowitzlabpublic/much-ado-about-noising",
@@ -4833,7 +4833,7 @@
 "Robotics"
 ],
 "title": "Why Generative Robot Policies Really Work",
-"views": 39
+"views": 41
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Entropy Ratio Clipping as a Soft Global Constraint for Stable Reinforcement Learning' The paper tackles instability in reinforcement learning when post-training large language models, focusing on distributional drift between behavior and new policies. The authors introduce the entropy ratio, a per-token measure of relative entropy change, to track global shifts in exploration. Building on this, they propose Entropy Ratio Clipping (ERC), which discards gradients for tokens whose entropy ratio falls outside a preset band, complementing PPO-style importance ratio clipping. Integrated into DAPO and GPPO, ERC provides a soft global constraint on the full action distribution and improves stability in math reasoning tasks with long-context LLMs. Paper URL: https://arxiv.org/abs/2512.05591 #AI #MachineLearning #DeepLearning #ReinforcementLearning #LLM #PolicyOptimization #PPO #LanguageModels",
@@ -4920,7 +4920,7 @@
 "research"
 ],
 "title": "EditThinker: Iterative Reasoning for Image Edits",
-"views": 30
+"views": 31
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Measuring Agents in Production(2512.04123v1)' This episode covers the first large-scale empirical study of autonomous agents deployed in real-world production systems, based on surveys of 306 practitioners and 20 in-depth case studies across 26 domains. Alex breaks down why organizations are building agents, how they implement them, and how these systems are evaluated in practice. The discussion highlights that most production agents are built with simple, controllable strategies, rely heavily on prompting off-the-shelf models, and depend primarily on human evaluation. Alex also explores reliability challenges, especially around ensuring and measuring correctness, and what these findings mean for bridging the gap between research and deployment. Paper URL: https://arxiv.org/pdf/2512.04123 #AI #MachineLearning #DeepLearning #AutonomousAgents #MLOps #AIEvaluation #ProductionSystems",
@@ -4977,7 +4977,7 @@
 "Robotics"
 ],
 "title": "AAWR: Active Perception RL for Real Robots",
-"views": 48
+"views": 49
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Semantic Soft Bootstrapping: Long Context Reasoning in LLMs without Reinforcement Learning(2512.05105v1)' This work introduces Semantic Soft Bootstrapping, a self-distillation method where a single language model acts as both teacher and student to improve long-context chain-of-thought reasoning. Instead of relying on reinforcement learning with verifiable rewards, the method uses multiple rollouts to identify correct and common incorrect answers, then conditions the model on these to generate robust, step-by-step explanations. This automatically creates teacher-student training pairs from raw problem-answer data with no human labeling, and trains the student to match the teacher’s logits using only the original questions. The authors showcase this on the open-source Qwen2.5-3B-Instruct model using the GSM8K math benchmark, aiming for more compute-efficient reasoning improvements. Paper URL: https://arxiv.org/pdf/2512.05105 #AI #MachineLearning #DeepLearning #LLM #ChainOfThought #SelfDistillation #ReinforcementLearning\n\nResources:\n- GitHub: https://github.com/purbeshmitra/semantic-soft-bootstrapping",
@@ -5035,7 +5035,7 @@
 "Research"
 ],
 "title": "ECLIPSE: Detecting LLM Hallucinations in Finance",
-"views": 95
+"views": 96
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Human-Agent Collaborative Paper-to-Page Crafting for Under $0.1'\nAutoPage is a multi-agent system that converts academic PDFs into interactive project webpages with human-agent collaboration, ultra-low cost, and fast turnaround. The authors frame paper-to-page as a hierarchical, coarse-to-fine generation task, not a single end-to-end step. The pipeline spans narrative planning, multimodal content generation with LLM/VLM checkers, and interactive HTML/CSS/JS rendering with template matching and layout verification. It supports fully autonomous runs or human-in-the-loop checkpoints to reduce hallucinations and ensure alignment.\nPaper URL: https://arxiv.org/abs/2510.19600\n\n#AI #MachineLearning #DeepLearning #LLM #MultiAgentSystems #WebGeneration #PDFParsing #HumanInTheLoop\n\nResources:\n- GitHub: https://github.com/AutoLab-SAI-SJTU/AutoPage",
@@ -5091,7 +5091,7 @@
 "WorldModel"
 ],
 "title": "Emu3.5: Multimodal World Model with DiDA",
-"views": 57
+"views": 58
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Continuous Autoregressive Language Models'\nCALM replaces discrete next-token prediction with next-vector prediction by compressing K tokens into a single latent and predicting these vectors autoregressively, cutting generation steps by factor K. A lightweight, variational autoencoder (l=128, σ≈0.3) reconstructs K=4 tokens with 99.9% accuracy, using KL regularization with clipping and dropout on latents and inputs for robustness. Because densities in the continuous space are intractable, CALM trains a likelihood-free Transformer with an energy-based head that draws multiple samples (N=8) and optimizes the Energy Score. The result is an LLM decoding scheme that preserves fidelity while accelerating long-form generation.\nPaper URL: https://arxiv.org/abs/2510.27688\n\n#AI #MachineLearning #DeepLearning #LLM #Autoregressive #Autoencoders #EnergyBasedModels #SequenceModeling\n\nResources:\n- GitHub: https://github.com/shaochenze/calm\n- Hugging Face model: https://huggingface.co/cccczshao/CALM-M\n- Hugging Face model 2: https://huggingface.co/cccczshao/CALM-L\n- Hugging Face model 3: https://huggingface.co/cccczshao/CALM-XL",
@@ -5206,7 +5206,7 @@
 "VisionLanguageModels"
 ],
 "title": "AutoNeural: NPU-Native Vision-Language Model",
-"views": 22
+"views": 23
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'PaperDebugger: A Plugin-Based Multi-Agent System for In-Editor Academic Writing, Review, and Editing' This work introduces PaperDebugger, a plugin-based multi-agent system that embeds LLM-powered writing, reviewing, and editing tools directly inside Overleaf. Instead of copy–pasting text into external tools, authors get in-editor, context-aware workflows that synchronize with the document, track fine-grained revisions, and manage state securely. The system runs as a Chrome extension connected to a Kubernetes-native backend that orchestrates stateless LLM agents over a streaming gRPC/SSE protocol. Using the XtraMCP toolchain and specialized agents like Reviewer, Enhancer, Scoring, and Researcher, PaperDebugger supports literature search, reference lookup, document scoring, and structured revision pipelines tuned for academic writing. Paper URL: https://arxiv.org/abs/2512.02589 #AI #MachineLearning #DeepLearning #LLM #Overleaf #AcademicWriting #MultiAgentSystems #ChromeExtension\n\nResources:\n- GitHub: https://github.com/PaperDebugger/PaperDebugger",
@@ -5235,7 +5235,7 @@
 "ResearchTools"
 ],
 "title": "PaperDebugger: LLM Co-Writer Inside Overleaf",
-"views": 246
+"views": 248
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Semantics Lead the Way: Harmonizing Semantic and Texture Modeling with Asynchronous Latent Diffusion' This work tackles an inefficiency in latent diffusion models, where high-level semantics and low-level textures are denoised together despite emerging at different stages. The authors introduce Semantic-First Diffusion (SFD), which explicitly separates semantic and texture latents and denoises them asynchronously so that semantic structure is formed before fine-grained details. SFD uses a Semantic VAE to compress vision foundation model features into a compact semantic latent, concatenated with a texture latent for a composite representation processed by a diffusion transformer. A three-stage denoising schedule with offset timesteps for semantics and textures aims to speed convergence and improve image quality. Paper URL: https://arxiv.org/abs/2512.04926 #AI #MachineLearning #DeepLearning #LatentDiffusion #GenerativeModels #ComputerVision #ImageGeneration #DiffusionModels\n\nResources:\n- GitHub: https://github.com/yuemingPAN/SFD\n- Hugging Face model: https://huggingface.co/SFD-Project/SFD",
@@ -5264,7 +5264,7 @@
 "TextureSynthesis"
 ],
 "title": "Semantic-First Latent Diffusion for Images",
-"views": 28
+"views": 29
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ARM-Thinker: Reinforcing Multimodal Generative Reward Models with Agentic Tool Use and Visual Reasoning' ARM-Thinker is a new multimodal reward model that evaluates vision–language systems using an active think–act–verify process instead of a single-pass judgment. It runs iterative reasoning cycles that plan, call external tools, and integrate tool responses into a shared memory of text and image crops, making reward decisions more interpretable and visually grounded. The toolkit spans image-level zoom and crop tools, document-page retrieval, and a suite of text validators for checking instruction-following, formatting, and constraints. The authors train ARM-Thinker with supervised fine-tuning plus a Group Relative Policy Optimization reinforcement-learning scheme, bootstrapping tool-use trajectories from stronger models and showing more reliable scoring for long-document QA, multi-step reasoning, and instruction-following tasks. Paper URL: https://arxiv.org/abs/2512.05111 #AI #MachineLearning #DeepLearning #VisionLanguage #ReinforcementLearning #Multimodal #RewardModeling #ToolUse\n\nResources:\n- GitHub: https://github.com/InternLM/ARM-Thinker",
@@ -5293,7 +5293,7 @@
 "VisionLanguage"
 ],
 "title": "ARM-Thinker: Tool-Using Vision-Language Judge",
-"views": 15
+"views": 16
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: \"DAComp: Benchmarking Data Agents across the Full Data Intelligence Lifecycle\" The episode explores DAComp, a benchmark of 210 tasks designed to rigorously evaluate LLM-based data agents across the full enterprise data intelligence lifecycle, from large-scale data engineering to open-ended data analysis. Alex walks through how DAComp models realistic enterprise complexity with multi-table schemas, thousands of lines of SQL pipeline code, and evolving requirements. The discussion covers the benchmark's mixed evaluation strategy, combining deterministic execution metrics for data engineering tasks with an LLM-judge guided by detailed hierarchical rubrics for open-ended analysis. Finally, Alex highlights how DAComp can be used to compare and improve data agents on planning, execution, interpretation, visualization, and actionable recommendations in realistic business scenarios. Paper URL: https://arxiv.org/abs/2512.04324 #AI #MachineLearning #DeepLearning #LLM #DataEngineering #DataAnalysis #Benchmarks #EnterpriseData",
@@ -5350,7 +5350,7 @@
 "VirtualAvatars"
 ],
 "title": "Live Avatar: Real-Time Speech-Driven Avatars",
-"views": 836
+"views": 858
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Nex-N1: Agentic Models Trained via a Unified Ecosystem for Large-Scale Environment Construction' The episode explores how Nex-N1 tackles the key limitation stopping large language models from becoming robust autonomous agents: the lack of scalable, diverse, interactive environments for long-horizon learning. Alex breaks down the NexAU runtime for standardized agent loops and hierarchical sub-agents, NexA4A for automatically generating agent personas and multi-agent frameworks, and NexGAP for turning these components into a full data pipeline. The discussion covers how these systems enable large-scale, synthetic but realistic interaction traces, and how Nex-N1 is trained and evaluated on agentic behavior, tool use, coding, and research tasks. Paper URL: https://arxiv.org/abs/2512.04987 #AI #MachineLearning #DeepLearning #LLM #AutonomousAgents #ToolUse #ReinforcementLearning\n\nResources:\n- GitHub: https://github.com/nex-agi/Nex-N1",
@@ -5379,7 +5379,7 @@
 "ToolUse"
 ],
 "title": "Nex-N1: Agentic LLM Trained in Massive Sims",
-"views": 55
+"views": 56
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Reward Forcing: Efficient Streaming Video Generation with Rewarded Distribution Matching Distillation' This work tackles a key failure mode in fast, streaming video generation, where autoregressive student models over-focus on static sink tokens and end up copying early frames instead of producing rich motion. The authors introduce EMA-Sink, a method that maintains a compact, exponentially updated summary of past frames so the model can use both detailed local context and compressed global history without extra runtime cost. They also propose Rewarded Distribution Matching Distillation (Re-DMD), which reweights the distillation objective using motion-quality rewards from a vision-language model, prioritizing dynamic content during training. Together, these components preserve long-horizon consistency while significantly improving motion quality and reducing stiff transitions in generated videos. Paper URL: https://arxiv.org/abs/2512.04678 #AI #MachineLearning #DeepLearning #VideoGeneration #DiffusionModels #KnowledgeDistillation #AutoregressiveModels\n\nResources:\n- GitHub: https://github.com/JaydenLyh/Reward-Forcing\n- Hugging Face model: https://huggingface.co/JaydenLu666/Reward-Forcing-T2V-1.3B",
@@ -5553,7 +5553,7 @@
 "SelfSupervisedLearning"
 ],
 "title": "PretrainZero: Self-Supervised RL for LLMs",
-"views": 120
+"views": 121
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Qwen3-VL Technical Report' Qwen3-VL is a family of vision–language foundation models that extends strong pure-text capabilities with advanced multimodal reasoning and long-context understanding. The series covers both dense (2B/4B/8B/32B) and Mixture-of-Experts variants, including a 235B-parameter flagship with 22B active parameters per token for efficient deployment. Architecturally, it combines a SigLIP-2 vision encoder, an MLP-based vision–language merger, and a Qwen3 LLM backbone, enhanced by interleaved-MRoPE for better spatio-temporal modeling, DeepStack fusion for tight vision–language alignment, and explicit text-based timestamp tokens for improved video grounding. Training innovations include square-root per-token loss reweighting and staged context scaling up to 256K tokens to support interleaved multimodal documents and long videos. Paper URL: https://arxiv.org/abs/2511.21631 #AI #MachineLearning #DeepLearning #VisionLanguage #Multimodal #LongContext #LargeLanguageModels",
@@ -5582,7 +5582,7 @@
 "VisionLanguage"
 ],
 "title": "Qwen3-VL: New Long-Context Vision-LLM",
-"views": 126
+"views": 129
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ViDiC: Video Difference Captioning' This work introduces Video Difference Captioning (ViDiC), a new task and benchmark for testing multimodal large language models on fine-grained comparative descriptions of video pairs. ViDiC extends image-difference captioning into the temporal domain, requiring models to capture both static and dynamic similarities and differences, including motion continuity, event evolution, and editing artifacts. The authors release ViDiC-1K, a curated test set of 1,000 real and synthetic video pairs annotated with over 4,000 checklist items across seven semantic dimensions such as subject, style, background, motion, and camera. They also propose a dual-checklist evaluation framework and an LLM-as-a-Judge protocol to measure factual accuracy of model-generated comparative captions beyond simple text overlap. Paper URL: https://arxiv.org/abs/2512.03405 #AI #MachineLearning #DeepLearning #MultimodalModels #VideoUnderstanding #Benchmark",
@@ -5784,7 +5784,7 @@
 "SelfPlay"
 ],
 "title": "R-FEW: Guided Self-Play for Stable LLMs",
-"views": 53
+"views": 56
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'TUNA: Taming Unified Visual Representations for Native Unified Multimodal Models(2512.02014v1)' TUNA is a native unified multimodal model that builds a single continuous visual representation by cascading a VAE encoder with a representation encoder. This unified visual space lets one model handle both images and videos for understanding and generation tasks, instead of relying on separate encoders with mismatched formats. The authors show that this unified approach outperforms decoupled multimodal systems across a wide range of tasks. They also find that stronger pretrained representation encoders consistently boost performance, underlining how crucial visual representation quality is for multimodal models. Paper URL: https://arxiv.org/pdf/2512.02014 #AI #MachineLearning #DeepLearning #MultimodalModels #VisionLanguage #ImageGeneration #VideoGeneration",
@@ -5870,7 +5870,7 @@
 "VisualLanguageModels"
 ],
 "title": "ImageCritic: Fixing Errors in Generated Images",
-"views": 32
+"views": 33
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Test-time scaling of diffusions with flow maps(2511.22688v1)' This work studies how to steer diffusion models at test-time using user-defined rewards, without relying on noisy denoiser-based estimates. The authors introduce Flow Map Trajectory Tilting (FMTT), which uses the flow map and its relationship to the underlying velocity field to more effectively ascend the reward landscape during sampling. Their method can be used for exact sampling via importance weighting or for principled search that finds local maximizers of a reward-tilted distribution. They also show how flow maps enable more complex reward functions, unlocking new forms of image editing and overcoming model biases, such as accurately generating precise clock times. Paper URL: https://arxiv.org/pdf/2511.22688 #AI #MachineLearning #DeepLearning #DiffusionModels #GenerativeModels #ImageGeneration #TestTimeOptimization #RewardGuidedSampling",
@@ -5928,7 +5928,7 @@
 "VideoGeneration"
 ],
 "title": "NewtonRewards: Physics-Aware Video Generation",
-"views": 78
+"views": 79
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Lotus-2: Advancing Geometric Dense Prediction with Powerful Image Generative Model(2512.01030v1)' This work tackles the challenge of recovering pixel-wise 3D geometric properties from a single 2D image, where ambiguity and non-unique mappings make the task fundamentally hard. Lotus-2 proposes a two-stage deterministic framework that adapts powerful pre-trained image generative priors for stable and accurate dense geometric prediction. The first stage uses a single-step deterministic core predictor with a clean-data objective and a local continuity module to produce globally coherent structures without grid artifacts. The second stage refines these predictions via constrained multi-step rectified-flow within the predictor’s manifold, sharpening fine-grained geometric details without adding noise. Paper URL: https://arxiv.org/pdf/2512.01030 #AI #MachineLearning #DeepLearning #3DVision #DepthEstimation #DiffusionModels #GenerativeModels",
@@ -5986,7 +5986,7 @@
 "Research"
 ],
 "title": "FINDER: Benchmarking Deep Research Agents",
-"views": 45
+"views": 46
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'EGG-Fusion: Efficient 3D Reconstruction with Geometry-aware Gaussian Surfel on the Fly(2512.01296v1)' This work introduces EGG-Fusion, a geometry-aware Gaussian surfel-based system for high-precision 3D reconstruction. The method uses differentiable Gaussian surfel mapping to model multi-view consistent surfaces while keeping parameter optimization efficient. On benchmark datasets like Replica and ScanNet++, it achieves a surface reconstruction error of just 0.6 cm, improving accuracy by over 20% compared to state-of-the-art Gaussian splatting methods. Remarkably, it maintains real-time performance at 24 FPS, making it one of the most accurate differentiable-rendering-based real-time reconstruction systems available. Paper URL: https://arxiv.org/pdf/2512.01296 #AI #MachineLearning #DeepLearning #3DReconstruction #GaussianSplatting #SLAM #DifferentiableRendering\n\nResources:\n- GitHub: https://github.com/panxkun/eggfusion",
@@ -6130,7 +6130,7 @@
 "WorldModeling"
 ],
 "title": "Envision: Benchmark for Causal Image Sequences",
-"views": 20
+"views": 21
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: \"LongVT: Incentivizing \"Thinking with Long Videos\" via Native Tool Calling\" LongVT is an agentic framework that helps large multimodal models reason more accurately over long videos by interleaving multimodal tool calls with chain-of-thought. Instead of relying only on text-based reasoning and uniform frame sampling, the model uses a crop_video tool to zoom into promising temporal segments and inspect denser frames. This enables a global-to-local hypothesis and verification loop that can better capture brief but decisive moments hidden in long-form video. To train this behavior, the authors introduce the VideoSIAH data suite and use a mix of supervised fine-tuning, agentic reinforcement learning, and reinforcement fine-tuning, along with a dedicated VideoSIAH-Eval benchmark for open-ended QA over long videos. Paper URL: https://arxiv.org/abs/2511.20785 #AI #MachineLearning #DeepLearning #VideoUnderstanding #MultimodalModels #ToolAugmentedModels #LongVideoReasoning\n\nResources:\n- GitHub: https://github.com/EvolvingLMMs-Lab/LongVT\n- Hugging Face model: https://huggingface.co/longvideotool/LongVT-RFT\n- Hugging Face model 2: https://huggingface.co/longvideotool/LongVT-SFT\n- Hugging Face model 3: https://huggingface.co/longvideotool/LongVT-RL",
@@ -6245,7 +6245,7 @@
 "test-time learning"
 ],
 "title": "ThetaEvolve: LLM Test-Time Program Evolution",
-"views": 47
+"views": 49
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'DeepSeekMath-V2: Towards Self-Verifiable Mathematical Reasoning' DeepSeekMath-V2 tackles a key limitation of current large language models in math: they can reach correct final answers but often with unreliable, non-rigorous proofs. The authors introduce a verifier-centered training pipeline where a dedicated verifier model scores proofs based on high-level rubrics and provides structured feedback. A meta-verifier is then used to ensure the verifier's critiques are faithful and not hallucinated, significantly boosting analysis quality. Finally, a proof generator is trained with this verifier as its reward model, encouraging the model to produce step-by-step solutions that are not only correct but also verifiable and trustworthy. Paper URL: https://arxiv.org/abs/2511.22570 #AI #MachineLearning #DeepLearning #LLM #MathematicalReasoning #TheoremProving #ReinforcementLearning",
@@ -6503,7 +6503,7 @@
 "TokenEfficiency"
 ],
 "title": "Hermes: Verified Math Reasoning for LLMs",
-"views": 222
+"views": 227
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Z-Image: An Efficient Image Generation Foundation Model with Single-Stream Diffusion Transformer' Z-Image is a compact 6.15B-parameter text-to-image foundation model that aims to close the practicality gap in image generation, where leading systems often require 20–80B parameters or proprietary infrastructure. The model is built on a Scalable Single-Stream Diffusion Transformer (S3-DiT) that unifies text tokens, VAE image tokens, and semantic image tokens into a single stream to maximize cross-modal interaction and parameter efficiency. The authors design a four-part data infrastructure pipeline for highly curated training data, including profiling, GPU-accelerated retrieval and deduplication, a world knowledge graph for balanced sampling, and human-in-the-loop active curation. Training follows a three-stage curriculum that moves from low-resolution pre-training to omni-pre-training and position-aware supervised fine-tuning for robust text-to-image and image-to-image generation. Paper URL: https://arxiv.org/abs/2511.22699 #AI #MachineLearning #DeepLearning #DiffusionModels #TextToImage #FoundationModels #GenerativeModels\n\nResources:\n- GitHub: https://github.com/Tongyi-MAI/Z-Image",
@@ -6561,6 +6561,6 @@
 "VideoGeneration"
 ],
 "title": "HunyuanVideo 1.5: Open Video Generation Model",
-"views": 109
+"views": 122
 }
 ]

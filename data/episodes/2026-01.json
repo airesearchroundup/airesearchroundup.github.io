@@ -52,7 +52,7 @@
 "Self-Play"
 ],
 "title": "SP3F: Enhancing Multilingual LLM Reasoning",
-"views": 23
+"views": 24
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models' Alex explores On-Policy Self-Distillation (OPSD), a new framework that allows a single model to act as both teacher and student to enhance reasoning. By conditioning on privileged information such as verified reasoning traces, the model provides dense token-level supervision for its own generated paths. This method effectively solves the distribution mismatch between training and inference seen in older off-policy distillation techniques. OPSD delivers impressive performance on math benchmarks, proving to be 4 to 8 times more token-efficient than reinforcement learning algorithms like GRPO. This breakthrough offers a streamlined approach to building smarter reasoning models without requiring separate, massive teacher LLMs. Paper URL: https://arxiv.org/pdf/2601.18734 #AI #MachineLearning #DeepLearning #LLM #Reasoning #SelfDistillation #OPSD #GRPO",
@@ -80,7 +80,7 @@
 "Token Efficiency"
 ],
 "title": "OPSD: Faster LLM Reasoning via Self-Distillation",
-"views": 270
+"views": 272
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Resonant Sparse Geometry Networks'. RSGN is a new brain-inspired architecture that uses self-organizing sparse hierarchical connectivity instead of dense attention mechanisms. By embedding nodes in hyperbolic space, the model achieves dynamic sparsity where connection strength is determined by geodesic distance. The system operates on two distinct timescales, combining fast differentiable activation propagation with slow Hebbian-inspired structural learning. This approach reduces computational complexity to O(n·k), allowing the model to outperform Transformers on long-range dependency tasks with 15 times fewer parameters. Paper URL: https://arxiv.org/pdf/2601.18064 #AI #MachineLearning #DeepLearning #HyperbolicSpace #HebbianLearning #SparseNetworks #Efficiency #NeuralArchitecture",
@@ -798,7 +798,7 @@
 "Vision Language Action"
 ],
 "title": "LingBot-VLA: Scaling VLA Models for Robotics",
-"views": 434
+"views": 437
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning' AdaReasoner introduces a framework that enables Multimodal Large Language Models to adaptively coordinate external tools for complex visual tasks. The authors developed a data curation pipeline featuring reflection and backtracking to help models correct errors and handle tool failures. Training is refined via Tool-GRPO, a reinforcement learning algorithm that rewards efficient tool usage and informative multi-step reasoning. Additionally, an Adaptive Learning mechanism enhances generalization by randomizing tool names and descriptions during training. This approach allows models to handle unseen tools and novel tasks more effectively than previous rigid systems. Paper URL: https://arxiv.org/abs/2601.18631 #AI #MachineLearning #DeepLearning #MLLM #VisualReasoning #ReinforcementLearning #ToolUse\n\nResources:\n- GitHub: https://github.com/ssmisya/AdaReasoner\n- Hugging Face model: https://huggingface.co/AdaReasoner/AdaReasoner-7B-Randomized\n- Hugging Face model 2: https://huggingface.co/AdaReasoner/AdaReasoner-TC-7B-Non-Randomized\n- Hugging Face model 3: https://huggingface.co/AdaReasoner/AdaReasoner-7B-Non-Randomized",
@@ -940,7 +940,7 @@
 "iFSQ"
 ],
 "title": "iFSQ: Better Image Generation in One Line",
-"views": 74
+"views": 75
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Scientific Image Synthesis: Benchmarking, Methodologies, and Downstream Utility'. This research addresses the visual-logic divergence where current image models create visually plausible but scientifically incorrect outputs. To solve this, the authors introduce ImgCoder, a logic-driven framework that generates executable Python code to ensure structural precision in scientific diagrams. The researchers also present SciGenBench, a comprehensive benchmark with 1,400 problems across STEM subjects like biology, chemistry, and physics. By decoupling reasoning from rendering, this method significantly improves the accuracy and reliability of generated scientific visuals. Paper URL: https://arxiv.org/abs/2601.17027 #AI #MachineLearning #DeepLearning #ScientificComputing #ComputerVision #ImgCoder #STEM #LMM\n\nResources:\n- GitHub: https://github.com/SciGenBench/SciGenBench",
@@ -1412,7 +1412,7 @@
 "VideoUnderstanding"
 ],
 "title": "HERMES: Efficient MLLM Video Understanding",
-"views": 67
+"views": 68
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'LLM-in-Sandbox Elicits General Agentic Intelligence' This research introduces a framework that gives Large Language Models access to a virtual Ubuntu-based Docker environment to solve complex problems. By using tools like bash execution and file manipulation, LLMs can move beyond coding to master fields like physics, chemistry, and biomedicine. The authors also present a reinforcement learning method that trains models to explore the sandbox for information rather than relying on prompts. This approach transforms LLMs into general agents capable of acquiring their own domain-specific tools through autonomous exploration. Paper URL: https://arxiv.org/abs/2601.16206 #AI #MachineLearning #DeepLearning #LLMAgents #ReinforcementLearning #AutonomousSystems #VirtualEnvironment\n\nResources:\n- GitHub: https://github.com/llm-in-sandbox/llm-in-sandbox",
@@ -1439,7 +1439,7 @@
 "Virtual Environment"
 ],
 "title": "LLM-in-Sandbox: Virtual Computers for LLM Agency",
-"views": 269
+"views": 272
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'The Flexibility Trap: Why Arbitrary Order Limits Reasoning Potential in Diffusion Language Models' This research challenges the assumption that the flexible generation order of Diffusion LLMs provides a reasoning advantage over traditional autoregressive models. The authors identify a phenomenon called entropy degradation, where models bypass high-uncertainty logical connectors to focus on low-uncertainty tokens. By deferring these critical branching points, the model prematurely collapses its solution space and limits its reasoning potential. This process effectively transforms deep logical exploration into simple semantic pattern matching. The study uses the Pass@k metric to demonstrate how this flexibility narrows the model's reasoning boundary. Paper URL: https://arxiv.org/abs/2601.15165 #AI #MachineLearning #DeepLearning #DiffusionModels #LLM #NLP #Reasoning\n\nResources:\n- GitHub: https://github.com/LeapLabTHU/JustGRPO",
@@ -1669,7 +1669,7 @@
 "Technology"
 ],
 "title": "Agentic Reasoning: New Framework for LLM Agents",
-"views": 197
+"views": 200
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Think3D: Thinking with Space for Spatial Reasoning' Think3D is a novel framework that enables Vision Large Models to perform active 3D spatial reasoning rather than passive 2D perception. The system uses 3D reconstruction to create point clouds and spatial anchors, allowing models to interpret depth and perspective consistently. By implementing a 3D Manipulation Toolkit, the framework facilitates an iterative loop where the model can rotate views and switch between global and ego-centric perspectives. These capabilities allow the agent to synthesize novel views and integrate them into a 3D Chain-of-Thought process. This approach significantly improves the performance of models like Qwen3-VL by providing a stable geometric reference for complex tasks. Paper URL: https://arxiv.org/abs/2601.13029 #AI #MachineLearning #DeepLearning #VLM #SpatialReasoning #3DReconstruction #ComputerVision\n\nResources:\n- GitHub: https://github.com/zhangzaibin/spagent",
@@ -1698,7 +1698,7 @@
 "Vision Large Models"
 ],
 "title": "Think3D: 3D Spatial Reasoning for VLMs",
-"views": 181
+"views": 183
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: OmniTransfer: All-in-one Framework for Spatio-temporal Video Transfer. OmniTransfer is a unified framework designed to improve spatio-temporal video transfer by addressing the limitations of static reference images. It leverages the Wan2.1 I2V 14B Diffusion Transformer to exploit multi-view appearance consistency and temporal motion cues. The system introduces Task-aware Positional Bias, which adaptively adjusts 3D Rotary Positional Embeddings for better spatial and temporal alignment. Additionally, a Reference-decoupled Causal Learning module prevents simple replication by separating reference and target information branches. This approach offers superior flexibility and generalization for complex video customization tasks like identity and style transfer. Paper URL: https://arxiv.org/abs/2601.14250 #AI #MachineLearning #DeepLearning #VideoGeneration #DiffusionTransformer #ComputerVision #OmniTransfer\n\nResources:\n- GitHub: https://github.com/PangzeCheung/OmniTransfer",
@@ -1926,7 +1926,7 @@
 "Uncertainty Quantification"
 ],
 "title": "NAACL: Calibrating LLM Confidence in Noisy RAG",
-"views": 83
+"views": 87
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Spurious Rewards Paradox: Mechanistically Understanding How RLVR Activates Memorization Shortcuts in LLMs' This research explores why Reinforcement Learning with Verifiable Rewards (RLVR) sometimes triggers memorization rather than actual reasoning. The authors reveal a Perplexity Paradox where models like Qwen 2.5 optimize for specific rewards by retrieving latent knowledge from pre-training rather than improving linguistic coherence. Using mechanistic interpretability tools like Path Patching and Logit Lens, the study localizes how these models bypass reasoning pathways. The findings suggest that performance gains under spurious rewards are often the result of activating memorization shortcuts for contaminated data. This work provides a critical understanding of the internal mechanics behind reward-seeking behavior in Large Language Models. Paper URL: https://arxiv.org/abs/2601.11061 #AI #MachineLearning #DeepLearning #RLVR #MechanisticInterpretability #LLM #ReinforcementLearning #Qwen\n\nResources:\n- GitHub: https://github.com/idwts/How-RLVR-Activates-Memorization-Shortcuts",
@@ -1982,7 +1982,7 @@
 "Ultrasound"
 ],
 "title": "Medical SAM3: Universal Medical Segmentation Model",
-"views": 260
+"views": 263
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ABC-Bench: Benchmarking Agentic Backend Coding in Real-World Development' ABC-Bench is a new comprehensive benchmark designed to evaluate LLM agents within the full lifecycle of real-world backend development. Unlike traditional benchmarks that focus on localized code, this study tests agents on complex workflows including environment configuration, dependency management, and containerized deployment. The researchers used the ABC-Pipeline to curate 224 development tasks from 2,000 open-source repositories across eight programming languages and 19 frameworks. Evaluation is execution-driven, requiring agents to build functional services in isolated sandboxes that pass external API integration tests. This approach highlights the gap between current model capabilities and the requirements of dynamic backend engineering. Paper URL: https://arxiv.org/abs/2601.11077 #AI #MachineLearning #DeepLearning #LLMAgents #SoftwareEngineering #BackendDevelopment #CodingBenchmark #DevOps\n\nResources:\n- GitHub: https://github.com/OpenMOSS/ABC-Bench\n- Hugging Face model: https://huggingface.co/OpenMOSS-Team/Qwen3-32B-ABC\n- Hugging Face model 2: https://huggingface.co/OpenMOSS-Team/Qwen3-8B-ABC",
@@ -2517,7 +2517,7 @@
 "Vision-Language-Action"
 ],
 "title": "Fast-ThinkAct: Real-Time VLM Reasoning for Robotics",
-"views": 154
+"views": 155
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Distribution-Aligned Sequence Distillation for Superior Long-CoT Reasoning' The researchers introduce DASD-4B-Thinking, an open-source model that sets new performance standards for its size using a novel distillation method. They address limitations in current long Chain-of-Thought training by improving teacher-student alignment and reducing exposure bias. The approach uses a two-stage curriculum that transitions from low-temperature samples to high-temperature distributional diversity. Additionally, the framework employs Divergence-aware Sampling to identify and learn from specific patterns where the teacher and student models differ. This methodology enables a lightweight model to achieve superior reasoning capabilities through more effective knowledge transfer. Paper URL: https://arxiv.org/abs/2601.09088 #AI #MachineLearning #DeepLearning #LLM #Reasoning #Distillation #ChainOfThought #NLP\n\nResources:\n- GitHub: https://github.com/D2I-ai/dasd-thinking\n- Hugging Face model: https://huggingface.co/Alibaba-Apsara/DASD-4B-Thinking\n- Hugging Face model 2: https://huggingface.co/Alibaba-Apsara/DASD-30B-A3B-Thinking-Preview",
@@ -2546,7 +2546,7 @@
 "Research"
 ],
 "title": "DASD-4B: Better Long-CoT Reasoning for Small LLMs",
-"views": 140
+"views": 141
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'A^3-Bench: Benchmarking Memory-Driven Scientific Reasoning via Anchor and Attractor Activation' This paper introduces A3-Bench, a new benchmark designed to evaluate how Large Language Models (LLMs) use memory-driven mechanisms for scientific reasoning. Instead of just looking at final answers, the authors focus on Anchors, which are core foundational concepts, and Attractors, which are experiential templates that guide problem-solving. The benchmark contains 2,198 annotated problems across math, physics, and chemistry subdomains to distinguish between logical failures and retrieval gaps. The study also introduces the Anchor-Attractor Utilization Index (AAUI) to measure how effectively models apply these conceptual frameworks. Paper URL: https://arxiv.org/abs/2601.09274 #AI #MachineLearning #DeepLearning #LLMReasoning #ScientificComputing #A3Bench #Benchmark #LogicEvaluation\n\nResources:\n- GitHub: https://github.com/exoskeletonzj/A3-Bench",
@@ -2660,7 +2660,7 @@
 "Software Engineering"
 ],
 "title": "CSE: Optimized LLM Code with Genetic Evolution",
-"views": 87
+"views": 88
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ShowUI-π: Flow-based Generative Models as GUI Dexterous Hands' Current Graphical User Interface (GUI) agents are often limited to simple clicks, struggling with tasks like dragging sliders or solving rotation Captchas. ShowUI-π introduces a flow-based generative model that acts as a digital dexterous hand to overcome these limitations. By integrating a Vision-Language Model with a transformer-based action expert, it generates continuous trajectories instead of discrete coordinates. The model uses flow-matching to predict smooth cursor movements based on real-time visual feedback. This approach unifies clicks and drags into a single framework, enabling more complex and stable GUI automation. Paper URL: https://arxiv.org/abs/2512.24965 #AI #MachineLearning #DeepLearning #GUIAutomation #VLM #FlowMatching #ActionGeneration #ComputerVision\n\nResources:\n- GitHub: https://github.com/showlab/showui-pi",
@@ -2689,7 +2689,7 @@
 "Vision-Language Models"
 ],
 "title": "ShowUI-π: Flow-Based Model for Complex GUI Tasks",
-"views": 242
+"views": 244
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'KnowMe-Bench: Benchmarking Person Understanding for Lifelong Digital Companions' KnowMe-Bench introduces a new framework for evaluating how well LLMs understand a person's motivations and evolving self-concepts beyond simple fact retrieval. The researchers utilized a 4.7M-token corpus of autobiographical narratives to create complex datasets that link external actions with internal monologues. A key innovation is the Mnestic Realignment Protocol, which uses a state machine to organize non-linear storytelling and flashbacks into chronological cognitive streams. The benchmark uses Atomic Narrative Units to audit five cognitive primitives including mind, action, and background. This work aims to bridge the gap between simple memory and true person-level alignment for lifelong digital companions. Paper URL: https://arxiv.org/abs/2601.04745 #AI #MachineLearning #DeepLearning #LargeLanguageModels #DigitalCompanions #MemoryModels #NaturalLanguageUnderstanding #Benchmark\n\nResources:\n- GitHub: https://github.com/QuantaAlpha/KnowMeBench",
@@ -2775,7 +2775,7 @@
 "Software Engineering"
 ],
 "title": "MemGovern: Code Agents Learn from Human Debugging",
-"views": 19
+"views": 20
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'User-Oriented Multi-Turn Dialogue Generation with Tool Use at scale' This research introduces a user-oriented simulation paradigm to solve the lack of high-quality multi-turn training data for large reasoning models. The authors decouple task generation from the interaction loop, using a simulator that mimics human behavior with incremental requests and feedback Turn-by-turn. The framework features a modular pipeline that includes dynamic tool synthesis and execution-grounded supervision via SQL-driven agents. By avoiding the efficiency trap of single-shot trajectories, this approach generates more realistic and iterative human-agent collaboration data. This enables the development of more robust autonomous agents capable of complex state tracking and clarification. Paper URL: https://arxiv.org/abs/2601.08225 #AI #MachineLearning #DeepLearning #LLM #ReasoningModels #AutonomousAgents #DataScaling #MultiTurnDialogue",
@@ -2833,7 +2833,7 @@
 "VideoGeneration"
 ],
 "title": "MoCha: Swapping Video Characters with One Mask",
-"views": 82
+"views": 83
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Lost in the Noise: How Reasoning Models Fail with Contextual Distractors' Researchers introduced NoisyBench to evaluate how agentic LLMs handle real-world noisy environments versus sanitized benchmarks. The study tested state-of-the-art models like DeepSeek-R1 and Gemini on their ability to ignore irrelevant chat histories and task-specific distractors. The findings revealed a catastrophic performance drop of up to 80 percent when models were faced with these contextual distractors. Crucially, the authors discovered that agentic workflows can actually amplify these failures rather than mitigating them. This research highlights a critical gap in current LLM evaluation frameworks regarding real-world deployment robustness. Paper URL: https://arxiv.org/abs/2601.07226 #AI #MachineLearning #DeepLearning #LLM #NoisyBench #ReasoningModels #RAG #AIResearch",
@@ -2949,7 +2949,7 @@
 "X-Coder"
 ],
 "title": "X-Coder: Synthetic Data for Better LLM Coding",
-"views": 70
+"views": 71
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'BabyVision: Visual Reasoning Beyond Language' The researchers introduce BabyVision, a benchmark designed to evaluate basic visual reasoning in Multimodal Large Language Models independently of linguistic priors. This study reveals a significant gap where frontier models excel at expert-level tasks but fail at simple visual primitives that young children solve easily. The benchmark spans four domains including spatial perception and visual tracking, comprising 388 unique test items. Empirical results show that even leading models like Gemini3-Pro-Preview perform below the level of a six-year-old child. This suggests current models rely on language-based shortcuts rather than robust visual understanding. Paper URL: https://arxiv.org/abs/2601.06521 #AI #MachineLearning #DeepLearning #MLLM #ComputerVision #VisualReasoning #Benchmark\n\nResources:\n- GitHub: https://github.com/UniPat-AI/BabyVision",
@@ -2978,7 +2978,7 @@
 "Visual Reasoning"
 ],
 "title": "BabyVision: Benchmark for MLLM visual reasoning",
-"views": 73
+"views": 74
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Watching, Reasoning, and Searching: A Video Deep Research Benchmark on Open Web for Agentic Video Reasoning' VideoDR is the first benchmark designed to evaluate multimodal agents in open-domain, video-conditioned settings. Unlike traditional video question answering, this task focuses on deep research where answers must be synthesized through iterative retrieval and multi-hop reasoning across the open web. The researchers constructed a dataset across six semantic domains, requiring models to use localized visual anchors to find verifiable information online. Evaluation compares structured two-stage workflows against end-to-end agentic paradigms for complex video understanding. To ensure high quality, the authors implemented dependency testing to guarantee the tasks cannot be solved by video analysis or text search alone. Paper URL: https://arxiv.org/abs/2601.06943 #AI #MachineLearning #DeepLearning #VideoDR #MultimodalAgents #AgenticReasoning #VideoQA #DeepResearch\n\nResources:\n- GitHub: https://github.com/QuantaAlpha/VideoDR-Benchmark",
@@ -3346,7 +3346,7 @@
 "Yann LeCun"
 ],
 "title": "Latent Action World Models for Unlabeled Video",
-"views": 90
+"views": 92
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Talk2Move: Reinforcement Learning for Text-Instructed Object-Level Geometric Transformation in Scenes(2601.02356v1)' Talk2Move is a new reinforcement learning framework designed to perform precise geometric transformations on objects within images using natural language instructions. Unlike previous methods that mostly change appearance, this model can accurately translate, rotate, and resize specific objects by utilizing Group Relative Policy Optimization (GRPO). By removing the requirement for expensive paired datasets, the system uses a spatial reward model to align transformations with textual descriptions. The framework employs object-centric rewards to evaluate displacement and scaling, ensuring that the resulting image changes are both semantically faithful and coherent. This approach significantly improves learning efficiency through active step sampling and off-policy evaluations during the transformation process. Paper URL: https://arxiv.org/pdf/2601.02356 #AI #MachineLearning #DeepLearning #ReinforcementLearning #ComputerVision #DiffusionModels #ImageEditing #GRPO",
@@ -3432,7 +3432,7 @@
 "Test-Time Scaling"
 ],
 "title": "Falcon-H1R: High-Efficiency 7B Reasoning LLM",
-"views": 75
+"views": 76
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'InfiniteVGGT: Visual Geometry Grounded Transformer for Endless Streams(2601.02281v1)' InfiniteVGGT introduces a causal visual geometry transformer designed for processing endless video streams without catastrophic drift. By operationalizing a rolling memory through a bounded and adaptive KV cache, the model effectively discards obsolete information while maintaining long-term stability. This training-free approach is fully compatible with FlashAttention, bridging the gap between high-performance offline models and real-time streaming systems. To validate its performance over truly infinite horizons, the researchers also introduced the new Long3D benchmark. This breakthrough enables persistent, large-scale 3D visual geometry understanding for live applications. Paper URL: https://arxiv.org/pdf/2601.02281 #AI #MachineLearning #DeepLearning #ComputerVision #3DGeometry #VisualTransformers #KVPruning #StreamingData\n\nResources:\n- GitHub: https://github.com/AutoLab-SAI-SJTU/InfiniteVGGT",
@@ -3603,7 +3603,7 @@
 "Trade-R1"
 ],
 "title": "Trade-R1: Verifiable Reasoning for Trading LLMs",
-"views": 143
+"views": 147
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Beyond the Black Box: Theory and Mechanism of Large Language Models(2601.02907v1)' This survey proposes a unified lifecycle-based taxonomy that organizes LLM research into six distinct stages from data preparation to evaluation. It analyzes the mathematical foundations of data mixtures and the representational limits of various model architectures. The authors explore the optimization dynamics of alignment algorithms and the mechanistic origins of emergent intelligence. By identifying frontier challenges like synthetic data self-improvement and safety bounds, the work provides a scientific roadmap for model development. This research aims to move the field from engineering heuristics toward a rigorous theoretical understanding of how these systems function. Paper URL: https://arxiv.org/pdf/2601.02907 #AI #MachineLearning #DeepLearning #LLMTheory #ModelAlignment #TransformerMechanisms",
@@ -3798,7 +3798,7 @@
 "SoftActorCritic"
 ],
 "title": "RL-AWB: DRL for Night-time Auto White Balance",
-"views": 42
+"views": 43
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'InternVLA-A1: Unifying Understanding, Generation and Action for Robotic Manipulation(2601.02456v1)' InternVLA-A1 introduces a novel Vision-Language-Action model that integrates semantic understanding with physical world dynamics using a Mixture-of-Transformers architecture. The model coordinates three specialized experts for scene understanding, visual foresight generation, and action execution through a unified masked self-attention mechanism. By training on a massive hybrid dataset of over 533 million frames, the researchers effectively bridged the gap between synthetic simulations and real-world robotic performance. Evaluated across twelve real-world tasks, this model significantly outperforms existing methods by combining the strengths of semantic grounding and predictive world models. This advancement represents a major step toward more robust and physically-aware robotic manipulation systems. Paper URL: https://arxiv.org/pdf/2601.02456 #AI #MachineLearning #DeepLearning #Robotics #ComputerVision #VLA #WorldModels #RoboticManipulation",
@@ -3966,7 +3966,7 @@
 "Research"
 ],
 "title": "GDPO: Solving Reward Collapse in Multi-Reward RL",
-"views": 86
+"views": 88
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation(2601.03782v1)' PointWorld introduces a large pre-trained 3D world model that represents both robot state and actions as 3D point flows. By using point flows instead of specific joint positions, the model can learn across different robot types like single-arm Frankas and bimanual humanoids. The researchers trained this model on a massive dataset of 2 million trajectories spanning both real and simulated open-world environments. With a fast 0.1s inference speed, the model efficiently integrates into predictive control frameworks for real-world manipulation. This work provides key design principles for scaling 3D world modeling in robotic applications. Paper URL: https://arxiv.org/pdf/2601.03782 #AI #MachineLearning #DeepLearning #Robotics #3DWorldModels #PointClouds #RobotLearning #ComputerVision",
@@ -4305,7 +4305,7 @@
 "Video Distillation"
 ],
 "title": "CHORD: Realistic 4D Dynamics from Video Models",
-"views": 35
+"views": 36
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Vision-based Goal-Reaching Control for Mobile Robots Using a Hierarchical Learning Framework(2601.00610v1)' This paper introduces a hierarchical control framework designed for safe goal-reaching in large-scale robots weighing up to 6,000 kg. The system combines visual pose estimation with a reinforcement learning motion planner to navigate complex and unstable terrains. By utilizing supervised learning to model complex dynamics, a robust adaptive controller ensures precise wheel tracking even in slip-prone conditions. Additionally, a mathematical safety supervisor monitors for faults and autonomously guides the robot back to safe inspection areas. This integrated approach provides a stable and secure method for autonomous navigation in demanding real-world environments. Paper URL: https://arxiv.org/pdf/2601.00610 #AI #MachineLearning #DeepLearning #Robotics #ReinforcementLearning #AutonomousNavigation #ControlSystems",
@@ -4333,7 +4333,7 @@
 "Robotics"
 ],
 "title": "Safe RL Framework for Large Robot Navigation",
-"views": 60
+"views": 61
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'UniCorn: Towards Self-Improving Unified Multimodal Models through Self-Generated Supervision' Alex explores UniCorn, a framework designed to fix the disconnect between multimodal comprehension and generation known as Conduction Aphasia. The model uses a self-improving process where it partitions itself into three roles: a Proposer, a Solver, and a Judge. These agents work together to generate diverse prompts, produce image candidates, and evaluate them using task-specific rubrics. Through Cognitive Pattern Reconstruction, the model distills these interactions into training patterns that map images back to prompts and predict evaluative signals. This approach allows multimodal models to transform low-quality outputs into high-quality results without relying on external data. Paper URL: https://arxiv.org/abs/2601.03193 #AI #MachineLearning #DeepLearning #MultimodalModels #ImageGeneration #SelfSupervisedLearning #ComputerVision\n\nResources:\n- GitHub: https://github.com/Hungryyan1/UniCorn",
@@ -4534,7 +4534,7 @@
 "Speech To Text"
 ],
 "title": "MOSS: Unified MLLM for 90-Minute Transcription",
-"views": 164
+"views": 169
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'AI Agent Systems: Architectures, Applications, and Evaluation(2601.01743v1)' This research explores the shift from simply scaling LLM backbones to optimizing agent system design for improved performance. The authors introduce a structured framework for agent transformers and explicit interfaces required for real-world deployments. By utilizing tool-centric and retrieval-centric designs, the system grounds the model to reduce hallucinations and improve decision-making accuracy. The paper also details how test-time compute scaling, such as tree-style search and backtracking, can enhance reliability without additional retraining. Finally, it provides a practical recipe for managing compute budgets while building sophisticated agentic workflows. Paper URL: https://arxiv.org/pdf/2601.01743 #AI #MachineLearning #DeepLearning #LLMAgents #TestTimeCompute #SystemDesign #AgenticWorkflows",
@@ -4592,7 +4592,7 @@
 "Vision Transformer"
 ],
 "title": "InfiniDepth: Continuous Depth at Any Resolution",
-"views": 89
+"views": 90
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'DatBench: Discriminative, Faithful, and Efficient VLM Evaluations(2601.02316v1)' DatBench addresses critical flaws in current Vision-Language Model (VLM) evaluations, specifically targeting faithfulness, discriminability, and efficiency. The researchers identify issues such as multiple-choice guessing, blindly-solvable questions, and mislabeled samples that distort model performance rankings. Instead of building entirely new datasets, the team curates existing benchmarks by transforming multiple-choice questions into generative tasks and filtering out low-quality entries. These transformations reveal that current VLMs often experience sharp performance drops when evaluated more rigorously. This work provides a more reliable and cost-effective framework for measuring progress in multimodal foundation models. Paper URL: https://arxiv.org/pdf/2601.02316 #AI #MachineLearning #DeepLearning #VLM #Benchmarking #Multimodal #ComputerVision",
@@ -4705,7 +4705,7 @@
 "Text-to-Image"
 ],
 "title": "GARDO: Fixing Reward Hacking in Diffusion Models",
-"views": 30
+"views": 31
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Structured Decomposition for LLM Reasoning: Cross-Domain Validation and Semantic Web Integration(2601.01609v1)' This paper introduces a framework that combines the linguistic flexibility of LLMs with the deterministic guarantees of symbolic reasoning systems. The approach utilizes LLMs to translate unstructured text into formal ontology assertions based on expert-defined specifications. By integrating SWRL-based reasoners, the system ensures consistent and auditable rule application across legal, clinical, and scientific domains. Experiments validate that this structured decomposition significantly outperforms standard few-shot prompting in accuracy and reliability across multiple models. This hybrid methodology effectively bridges the gap between natural language interpretation and formal logical verification. Paper URL: https://arxiv.org/pdf/2601.01609 #AI #MachineLearning #DeepLearning #LLM #SemanticWeb #SymbolicAI #Ontology #KnowledgeRepresentation",
@@ -4789,7 +4789,7 @@
 "Self-Correction"
 ],
 "title": "LLM Self-Correction: Real Insight or Illusion?",
-"views": 74
+"views": 75
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Can LLMs Predict Their Own Failures? Self-Awareness via Internal Circuits' The authors introduce Gnosis, a lightweight mechanism that enables LLMs to recognize their own reasoning errors and hallucinations without relying on external judges. Instead of text-based self-critique, Gnosis decodes internal fingerprints of failures directly from a model's hidden states and attention patterns. It utilizes a dual-stream architecture to process these internal traces into fixed-budget descriptors, keeping the backbone LLM frozen during the process. This approach ensures that verification is computationally efficient and independent of sequence length. By analyzing internal circuits, Gnosis provides a scalable way to improve model reliability across various parameter sizes. Paper URL: https://arxiv.org/abs/2512.20578 #AI #MachineLearning #DeepLearning #LLM #Hallucinations #SelfVerification #ModelReliability\n\nResources:\n- GitHub: https://github.com/Amirhosein-gh98/Gnosis\n- Hugging Face model: https://huggingface.co/AmirhoseinGH/Gnosis-Qwen3-1.7B-Hybrid\n- Hugging Face model 2: https://huggingface.co/AmirhoseinGH/Gnosis-Qwen3-4B-Instruct-2507\n- Hugging Face model 3: https://huggingface.co/AmirhoseinGH/Gnosis-Qwen3-4B-Thinking-2507",
@@ -4846,7 +4846,7 @@
 "Video Face Swapping"
 ],
 "title": "DreamID-V: High-Fidelity Video Face Swapping",
-"views": 1132
+"views": 1149
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Can Small Training Runs Reliably Guide Data Curation? Rethinking Proxy-Model Practice(2512.24503v1)' Data teams often use small proxy models to select pretraining data recipes, but these small-scale experiments frequently fail to predict large-scale performance. This research identifies a flaw in current protocols that use fixed hyperparameters across different data mixtures, showing that optimal settings are actually data-dependent. To solve this, the authors propose a simple patch involving reduced learning rates for proxy model training. This method significantly improves the correlation between small-scale tests and fully tuned large-scale LLM pretraining runs. The findings suggest that better proxy practices can drastically reduce the cost of hyperparameter tuning while ensuring high-quality data selection. Paper URL: https://arxiv.org/pdf/2512.24503 #AI #MachineLearning #DeepLearning #LLMPretraining #DataCuration #HyperparameterTuning #ProxyModels #ScalingLaws",
@@ -4930,7 +4930,7 @@
 "Structured Latent"
 ],
 "title": "MorphAny3D: Smooth 3D Morphing Across Categories",
-"views": 62
+"views": 63
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'NextFlow: Unified Sequential Modeling Activates Multimodal Understanding and Generation' NextFlow is a unified decoder-only transformer developed by ByteDance to bridge the gap between multimodal understanding and high-fidelity generation. It replaces traditional raster-scan methods with a next-scale prediction paradigm that generates images from coarse structures to fine details. The model uses a dual-codebook tokenizer to capture both high-level semantic concepts and intricate visual features across 6 trillion tokens. Technical innovations like Multiscale 3D RoPE and scale-aware loss reweighting ensure stability during training on interleaved text and hierarchical vision data. This unified approach enables the model to handle diverse tasks from complex visual reasoning to high-resolution image synthesis. Paper URL: https://arxiv.org/abs/2601.02204 #AI #MachineLearning #DeepLearning #MultimodalLLM #ByteDance #ComputerVision #ImageGeneration #GenerativeModeling\n\nResources:\n- GitHub: https://github.com/ByteVisionLab/NextFlow",
@@ -5186,7 +5186,7 @@
 "Research"
 ],
 "title": "Avatar Forcing: Real-Time Interactive Head Avatars",
-"views": 374
+"views": 385
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'FoundationSLAM: Unleashing the Power of Depth Foundation Models for End-to-End Dense Visual SLAM(2512.25008v1)'. FoundationSLAM is a new end-to-end monocular dense SLAM system that improves tracking and mapping by integrating depth foundation models. It uses a Hybrid Flow Network to create geometry-aware correspondences for consistent depth and pose inference across diverse frames. To ensure global accuracy, the system introduces a Bi-Consistent Bundle Adjustment Layer for joint multi-view optimization. The method also features a Reliability-Aware Refinement mechanism that distinguishes between certain and uncertain regions for better updates. Extensive testing shows FoundationSLAM achieves high accuracy and real-time performance at 18 FPS across various challenging environments. Paper URL: https://arxiv.org/pdf/2512.25008 #AI #MachineLearning #DeepLearning #ComputerVision #SLAM #Robotics #DepthEstimation #VisualOdometry",
@@ -5214,7 +5214,7 @@
 "Visual Odometry"
 ],
 "title": "FoundationSLAM: Depth Models for Monocular SLAM",
-"views": 120
+"views": 122
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'NeoVerse: Enhancing 4D World Model with in-the-wild Monocular Videos' NeoVerse introduces a versatile 4D world model that overcomes the scalability limits of traditional multi-view data requirements. The framework utilizes a pose-free 4D Gaussian Splatting model with bidirectional motion encoding to efficiently interpolate temporal data. By integrating a 14B video diffusion transformer, the system can generate high-quality 4D content from diverse, in-the-wild monocular videos. This approach eliminates the need for expensive pre-reconstruction or heavy depth estimation during the modeling process. Ultimately, NeoVerse enables more generalized and versatile world modeling across various real-world domains. Paper URL: https://arxiv.org/abs/2601.00393 #AI #MachineLearning #DeepLearning #4DGaussianSplatting #ComputerVision #VideoGeneration #WorldModels\n\nResources:\n- GitHub: https://github.com/IamCreateAI/NeoVerse",
@@ -5355,7 +5355,7 @@
 "Vision-Language Models"
 ],
 "title": "RoboMirror: Video-to-Humanoid Locomotion",
-"views": 95
+"views": 99
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'What Drives Success in Physical Planning with Joint-Embedding Predictive World Models?(2512.24497v1)' This research investigates what makes Joint-Embedding Predictive World Models (JEPA-WMs) successful at solving physical tasks. The authors explore how model architecture, training objectives, and planning algorithms impact the efficiency of agents in navigation and manipulation. By abstracting irrelevant details in a learned representation space, these models allow for more efficient optimization during planning. The study introduces a new optimized model that outperforms established baselines like DINO-WM on both simulated and real-world robotic data. The findings provide a comprehensive guide for designing world models that generalize to new, unseen physical environments. Paper URL: https://arxiv.org/pdf/2512.24497 #AI #MachineLearning #DeepLearning #Robotics #WorldModels #JEPA #PhysicalPlanning",
@@ -5384,7 +5384,7 @@
 "World Models"
 ],
 "title": "JEPA-WMs: Improving Robotic Physical Planning",
-"views": 128
+"views": 130
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'SurgWorld: Learning Surgical Robot Policies from Videos via World Modeling(2512.23162v2)' Data scarcity is a major hurdle for autonomous surgical robots because existing datasets lack paired vision and kinematics data. To solve this, researchers introduced SurgWorld, a world model designed specifically for surgical physical systems. They also curated the Surgical Action-Text Alignment (SATA) dataset, which provides detailed action descriptions for surgical tasks. SurgWorld leverages vast amounts of unlabeled surgical videos to learn robot policies through advanced world modeling techniques. This approach enables the generation of diverse and generalized surgical actions, paving the way for more capable autonomous medical systems. Paper URL: https://arxiv.org/pdf/2512.23162 #AI #MachineLearning #DeepLearning #SurgicalRobotics #WorldModels #AutonomousSurgery #Robotics #ComputerVision",
@@ -5470,7 +5470,7 @@
 "World Models"
 ],
 "title": "LEWM: World Model for Predicting Human Emotions",
-"views": 223
+"views": 224
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'SCP: Accelerating Discovery with a Global Web of Autonomous Scientific Agents(2512.24189v1)' The researchers introduce SCP, an open-source protocol designed to unify autonomous scientific agents and heterogeneous laboratory resources. It addresses the challenge of bespoke agentic systems by providing a universal specification for software tools, datasets, and physical instruments. The system utilizes a centralized Hub and federated Servers to manage the entire experiment lifecycle, including planning and execution. This framework enables seamless collaboration between agents across different institutional boundaries while maintaining secure and traceable workflows. By standardizing resource integration, SCP aims to accelerate scientific discovery through a global, interconnected network of autonomous researchers. Paper URL: https://arxiv.org/pdf/2512.24189 #AI #MachineLearning #DeepLearning #AutonomousAgents #ScientificComputing #AgenticScience #LabAutomation #OpenSourceProtocol",
@@ -5546,7 +5546,7 @@
 "Research"
 ],
 "title": "Is Chain-of-Thought Really Not Explainability? Chain-of-Thought Can Be Faithful without Hint Verbali",
-"views": 163
+"views": 164
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Nested Learning: The Illusion of Deep Learning Architectures(2512.24695v1)' This paper introduces Nested Learning (NL), a new paradigm that reinterprets deep learning architectures as sets of nested, multi-level optimization problems. By analyzing the context flow within these models, the authors explain how in-context learning emerges naturally in large-scale systems. A key insight reveals that standard optimizers like Adam and SGD function as associative memory modules that compress gradient information. NL provides a framework for designing more expressive algorithms with multiple levels, aiming to unlock superior continual learning capabilities. This research challenges traditional views of architecture design by focusing on hierarchical optimization flows. Paper URL: https://arxiv.org/pdf/2512.24695 #AI #MachineLearning #DeepLearning #NestedLearning #Optimization #InContextLearning #NeuralArchitectures #ContinualLearning",
@@ -6053,7 +6053,7 @@
 "Transformer"
 ],
 "title": "DLCM: Improving LLM Efficiency with Latent Concepts",
-"views": 50
+"views": 52
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'PhyGDPO: Physics-Aware Groupwise Direct Preference Optimization for Physically Consistent Text-to-Video Generation' PhyGDPO addresses the persistent issue of physical inconsistency in current text-to-video generation models. The researchers propose a framework for learning implicit physical reasoning through a novel groupwise preference optimization approach. Central to this is the PhyVidGen-135K dataset, which features rich physical interactions curated via a difficulty-aware sampling strategy. By moving from standard pairwise comparisons to a groupwise Plackett-Luce model, the framework more effectively aligns video outputs with real-world physics. This methodology provides a scalable way to improve the realism and reliability of generated video content. Paper URL: https://arxiv.org/abs/2512.24551 #AI #MachineLearning #DeepLearning #VideoGeneration #TextToVideo #ComputerVision #PhysicalReasoning\n\nResources:\n- GitHub: https://github.com/caiyuanhao1998/Open-PhyGDPO",
@@ -6081,7 +6081,7 @@
 "Video Generation"
 ],
 "title": "PhyGDPO: Realistic Physics for Video Generation",
-"views": 75
+"views": 76
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'S&P 500 Stock's Movement Prediction using CNN(2512.21804v1)' This paper explores using Convolutional Neural Networks to forecast price movements within the S&P 500 index. Unlike traditional methods that rely on engineered features, this research utilizes multivariate raw data, including stock splits and dividends, in their original form. The model treats historical market data matrices as images, leveraging CNNs' powerful classification capabilities for financial forecasting. The approach can be applied to individual stocks, specific sectors, or entire portfolios to generate alpha. Initial results demonstrate that this image-based representation of stock data yields promising predictive accuracy. Paper URL: https://arxiv.org/pdf/2512.21804 #AI #MachineLearning #DeepLearning #StockMarket #CNN #FinancialForecasting #QuantTrading #SP500",
@@ -6166,7 +6166,7 @@
 "mHC"
 ],
 "title": "mHC: Stable and Scalable Hyper-Connections",
-"views": 123
+"views": 125
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'A unified framework for detecting point and collective anomalies in operating system logs via collaborative transformers' Alex introduces CoLog, a new framework that reframes operating system log anomaly detection as a multimodal sentiment analysis task. The model combines the semantic text of logs with their sequence context to better identify security threats. By using Collaborative Transformers and a unique Multi-Head Impressed Attention mechanism, CoLog learns complex dependencies between different data modalities. The architecture also features a Modality Adaptation Layer that uses adaptive weights to filter noise and extract pure global representations. This unified approach effectively detects both point and collective anomalies within large-scale log data. Paper URL: https://arxiv.org/abs/2512.23380 #AI #MachineLearning #DeepLearning #LogAnomalyDetection #Cybersecurity #CollaborativeTransformers #SentimentAnalysis #ComputerSystems\n\nResources:\n- GitHub: https://github.com/NasirzadehMoh/CoLog",
@@ -6193,7 +6193,7 @@
 "Research"
 ],
 "title": "CoLog: Multimodal OS Log Anomaly Detection",
-"views": 103
+"views": 104
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'The Bayesian Geometry of Transformer Attention(2512.22471v1)' The authors test whether transformers truly perform Bayesian reasoning by building controlled “Bayesian wind tunnels” where the exact posterior is known and memorization is impossible. In these settings, small transformers match Bayesian posteriors with extremely high accuracy, while capacity-matched MLPs fall far behind. Across tasks like bijection elimination and HMM state tracking, they identify a consistent geometric mechanism: residual streams represent beliefs, feed-forward networks update posteriors, and attention routes information via content-addressable lookup. The paper also reports geometric signatures such as orthogonal key bases, increasing query–key alignment, and a low-dimensional value manifold linked to posterior entropy. Paper URL: https://arxiv.org/pdf/2512.22471 #AI #MachineLearning #DeepLearning #Transformers #BayesianInference #AttentionMechanism #HiddenMarkovModel #InContextLearning",
@@ -6222,7 +6222,7 @@
 "Transformers"
 ],
 "title": "How Transformers Do Bayesian Inference",
-"views": 155
+"views": 157
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Let It Flow: Agentic Crafting on Rock and Roll, Building the ROME Model within an Open Agentic Learning Ecosystem' The paper tackles the challenge of training and deploying LLMs as multi-turn, environment-grounded agents, which the authors call agentic crafting. To address the lack of an end-to-end open-source stack, they introduce the Agentic Learning Ecosystem (ALE) and use it to build ROME (ROME is Obviously an Agentic ModEl). Alex breaks down ALE’s three core components: ROLL for scalable RL post-training with efficient rollouts and GPU utilization, ROCK for secure reproducible sandboxed environments with consistent training-to-deployment context handling, and the iFlow CLI for context engineering and tool/workflow orchestration. The episode also covers how these pieces fit together to make agent training more scalable, reproducible, and production-aligned. Paper URL: https://arxiv.org/abs/2512.24873 #AI #MachineLearning #DeepLearning #LLM #ReinforcementLearning #AgenticAI #LLMAgents #OpenSource",
@@ -6280,7 +6280,7 @@
 "vision-language-action"
 ],
 "title": "GR-Dexter: Bimanual Dexterous VLA",
-"views": 69
+"views": 70
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Youtu-LLM: Unlocking the Native Agentic Potential for Lightweight Large Language Models' Youtu-LLM is a 1.96B-parameter open-source language model arguing that compact LLMs can develop native agentic skills when those signals are injected early and systematically during pre-training. The paper introduces a compact dense Multi-Latent Attention architecture plus a STEM-oriented byte-level BPE tokenizer that enables up to a 128k context window with low memory overhead. It also details a multi-stage curriculum that shifts from commonsense to STEM/coding and then agentic trajectories across a curated ~11T-token pre-training pool. Finally, it scales agentic mid-training with 200B tokens of synthesized, verified trajectory data spanning Agentic-CoT, math, code, deep research, and tool-use/planning. Paper URL: https://arxiv.org/abs/2512.24618 #AI #MachineLearning #DeepLearning #LLM #AgenticAI #ToolUse #LongContext #Pretraining",
@@ -6309,7 +6309,7 @@
 "Youtu-LLM"
 ],
 "title": "Youtu-LLM: Agentic 2B Open LLM",
-"views": 164
+"views": 165
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'CosineGate: Semantic Dynamic Routing via Cosine Incompatibility in Residual Networks' CosineGate targets redundant computation in deep residual networks by dynamically skipping residual blocks on a per-input basis. The key idea is geometric: if a block’s residual update F(x) points in a similar direction to the input x, it adds little semantic novelty and can be skipped. The method measures this with a scale-invariant Cosine Incompatibility Ratio (CIR) = 1 − cos(x, F(x)), then turns it into a gate that multiplies the residual contribution in each block. Training uses differentiable binary routing with a Gumbel-Softmax relaxation, plus progressive FLOPs regularization to match a compute target and a consistency loss to stabilize representations between full and gated paths. Paper URL: https://arxiv.org/abs/2512.22206 #AI #MachineLearning #DeepLearning #ResidualNetworks #DynamicRouting #BlockSkipping #FLOPs #GumbelSoftmax\n\nResources:\n- GitHub: https://github.com/thotayogeswarreddy/CosineGate",

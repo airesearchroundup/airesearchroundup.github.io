@@ -45,7 +45,7 @@
 "QuantitativeFinance"
 ],
 "title": "RD-Agent(Q): Multi-Agent Quant Finance",
-"views": 873
+"views": 896
 },
 {
 "description": "In this episode of the AI Research Roundup, host Alex explores a cutting-edge paper on Autonomous Agent Architectures:\n\nAlita: Generalist Agent Enabling Scalable Agentic Reasoning with Minimal Predefinition and Maximal Self-Evolution\nPublished: 26 May 2025\nThis paper introduces Alita, a novel generalist agent designed for scalable reasoning with minimal predefined components and maximal self-evolution. Alita autonomously constructs, refines, and reuses external capabilities by generating task-related Model Context Protocols (MCPs) from open-source resources. This innovative approach allows Alita to achieve leading performance on complex benchmarks like GAIA, Mathvista, and PathVQA, outperforming more intricate systems. The research underscores Alita's ability to dynamically create and adapt tools, simplifying agent design while boosting adaptability.\nPaper URL: https://paperswithcode.com/paper/alita-generalist-agent-enabling-scalable\nGitHub: https://github.com/charlesq9/alita\n\nThe development of Alita signifies a potential shift in how generalist AI agents are built, moving away from extensive manual engineering towards systems that can learn and evolve more autonomously. This research highlights the power of simplicity and self-evolution, paving the way for more adaptable, creative, and capable AI agents in the future.\n#GeneralistAgent #AgenticAI #AutonomousAI #SelfEvolution #MachineLearning #AIResearch #Podcast #Alita #MinimalPredefinition",
@@ -106,7 +106,7 @@
 "Research"
 ],
 "title": "HunyuanVideo-Avatar: New Model for Audio Avatars",
-"views": 375
+"views": 378
 },
 {
 "description": "In this episode of the AI Research Roundup, host Alex explores a cutting-edge paper on novel attention mechanisms for sequential data:\n\nMulti-head Temporal Latent Attention\nPublished: 19 May 2025\nThis paper introduces Multi-head Temporal Latent Attention (MLTA), a novel architecture designed to enhance the processing of sequential data. MLTA leverages multiple attention heads to capture diverse temporal dependencies within latent representations. By focusing on these latent temporal patterns, the model aims to improve performance on tasks like time-series forecasting or video understanding. The authors present this new mechanism, highlighting its potential for various applications requiring sophisticated temporal modeling.\nPaper URL: https://paperswithcode.com/paper/multi-head-temporal-latent-attention\nGitHub: https://github.com/d-keqi/mlta\n\nThis advancement in temporal attention mechanisms could significantly enhance our ability to model and interpret complex time-dependent phenomena. Such innovations are crucial for driving progress in fields reliant on sequential data, potentially leading to more accurate predictions and deeper understanding in various applications.\n#AI #MachineLearning #DeepLearning #Research #Podcast #AttentionMechanisms #TemporalData #SequenceModeling #MLTA",
@@ -228,7 +228,7 @@
 "TechPodcast"
 ],
 "title": "R&D-Agent: New LLM Framework for ML Dev",
-"views": 185
+"views": 188
 },
 {
 "description": "This AI Research Roundup episode, with host Alex, delves into a significant new paper focused on subject-to-video generation:\n\nOpenS2V-Nexus: A Detailed Benchmark and Million-Scale Dataset for Subject-to-Video Generation\nPublished: 26 May 2025\nSubject-to-Video (S2V) generation, which aims to create videos faithfully incorporating reference content, has faced challenges due to a lack of objective benchmarks and large-scale datasets. This paper introduces OpenS2V-Nexus, which includes OpenS2V-Eval, a fine-grained S2V benchmark with novel metrics for subject consistency, naturalness, and text relevance. Alongside the benchmark, the paper presents OpenS2V-5M, the first million-scale S2V dataset, containing 5.1 million high-quality samples and special \"Nexus Data\" designed to address common S2V model issues like poor generalization and \"copy-paste\" effects. Through comprehensive evaluations of 16 S2V models, the work provides crucial insights into current model capabilities and shortcomings. Ultimately, OpenS2V-Nexus offers a robust infrastructure to significantly advance research and development in subject-to-video generation.\nPaper URL: https://paperswithcode.com/paper/opens2v-nexus-a-detailed-benchmark-and\nGitHub: https://github.com/PKU-YuanGroup/ConsisID\n\nOpenS2V-Nexus represents a major contribution to the field, providing essential tools for researchers to better evaluate, train, and improve subject-to-video generation models. This new benchmark and large-scale dataset are poised to accelerate progress towards creating more realistic, consistent, and controllable video content from subject inputs.\n#SubjectToVideo #S2V #VideoGeneration #MachineLearning #DeepLearning #Research #Podcast #Dataset #Benchmark #ComputerVision #GenerativeModels",
@@ -310,7 +310,7 @@
 "TimeSeriesForecasting"
 ],
 "title": "TOTO Model & BOOM Bench for Observability TS",
-"views": 117
+"views": 119
 },
 {
 "description": "In this episode of the AI Research Roundup, host Alex explores a cutting-edge paper on enhancing reliability and trustworthiness in large language models:\n\nUncertainty Quantification for Language Models: A Suite of Black-Box, White-Box, LLM Judge, and Ensemble Scorers\nPublished: 27 Apr 2025\nThis paper introduces `uqlm`, a novel framework and Python toolkit designed to detect hallucinations in Large Language Models (LLMs) without requiring specific training data. It standardizes various uncertainty quantification (UQ) techniques, including black-box, white-box, and LLM-as-a-Judge methods, into comparable confidence scores. The system also features a customizable ensemble scorer that combines these individual scores to enhance detection accuracy for different use cases. Experimental results indicate that black-box and white-box UQ approaches are generally more effective than LLM-as-a-Judge, with the ensemble method consistently delivering strong performance. This research aims to tackle the critical issue of LLM factual inaccuracies, especially in sensitive applications.\nPaper URL: https://paperswithcode.com/paper/uncertainty-quantification-for-language\nGitHub: https://github.com/cvs-health/uqlm\n\nThe development of such robust hallucination detection tools is a significant step towards building more reliable and trustworthy LLMs. This work provides practical methods for identifying potential fabrications, crucial for the safer deployment of language models in high-stakes fields like finance and healthcare, ultimately advancing responsible AI development.\n#LLM #HallucinationDetection #UncertaintyQuantification #AIethics #TrustworthyAI #MachineLearning #DeepLearning #Python #AIResearch #PapersWithCode #NLP",
@@ -332,7 +332,7 @@
 "UncertaintyQuantification"
 ],
 "title": "UQLM: LLM Hallucination Detection Toolkit",
-"views": 340
+"views": 341
 },
 {
 "description": "In this episode of the AI Research Roundup, host Alex delves into a significant new development in multimodal foundation models:\n\nEmerging Properties in Unified Multimodal Pretraining\nPublished: 20 May 2025\nThis paper introduces BAGEL, an open-source foundational model designed for unified multimodal understanding and generation, pretrained on trillions of tokens from large-scale interleaved text, image, video, and web data. The authors aim to bridge the gap between academic models and proprietary systems like GPT-4o, arguing that scaling with carefully structured multimodal data is key. BAGEL utilizes a Mixture-of-Transformers (MoT) architecture and demonstrates emerging capabilities in complex multimodal reasoning, outperforming existing open-source models. It showcases advanced abilities such as free-form image manipulation, future frame prediction, 3D manipulation, and world navigation, built upon a Qwen2.5 LLM backbone.\nPaper URL: https://paperswithcode.com/paper/emerging-properties-in-unified-multimodal\nGitHub: https://github.com/ByteDance-Seed/Bagel\n\nThe introduction of BAGEL represents a significant step forward in open-source multimodal research, offering a powerful tool that exhibits complex reasoning and world modeling capabilities. This work not only pushes the boundaries of what's possible with unified multimodal systems but also encourages further innovation and exploration in the field by making such advanced models accessible.\n#MultimodalAI #FoundationModels #DeepLearning #MachineLearning #Research #Podcast #BAGELmodel #OpenSourceAI #UnifiedModels #GenerativeModels",
@@ -353,7 +353,7 @@
 "UnifiedModels"
 ],
 "title": "BAGEL: New Unified Multimodal Model",
-"views": 159
+"views": 163
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'DeepSeek R1 0528 model card Hugging Face'\nThe DeepSeek-R1-0528 model is a significant upgrade, enhancing its reasoning and inference to rival top models like O3 and Gemini 2.5 Pro. This version tackles previous limitations in complex reasoning and hallucination by using more computational power and algorithmic optimizations during post-training. A key feature is its increased \"thinking depth,\" evidenced by significantly more tokens used per question on the AIME test set. Consequently, DeepSeek-R1-0528 shows major performance boosts in mathematics and programming benchmarks, alongside support for system prompts and structured interactions.\n\n#AI #MachineLearning #DeepLearning #LargeLanguageModels #LLMReasoning #DeepSeek #ModelUpgrade #AIBenchmarks",
@@ -405,7 +405,7 @@
 "Token Compression"
 ],
 "title": "Data-Centric LLM Token Compression",
-"views": 236
+"views": 241
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Mutarjim: Advancing Bidirectional Arabic-English Translation with a\n  Small Language Model'\nThe paper introduces Mutarjim, a compact 1.5 billion parameter language model designed for efficient bidirectional Arabic-English machine translation. It addresses the limitations of large language models (LLMs) for Arabic translation, which are often computationally demanding and may underperform on this specific, complex language. Mutarjim builds on the Arabic-centric Kuwain-1.5B model, using a two-phase training approach: large-scale translation-oriented pre-training followed by targeted fine-tuning on high-quality, human-curated parallel sentences. This method, which includes special tokens and an emphasis on Arabic fluency, aims to balance performance with efficiency. The research also introduces Tarjama-25, a new benchmark dataset for evaluating Arabic-English translation.\nPaper URL: https://huggingface.co/papers/2505.17894\n\n#AI #MachineLearning #DeepLearning #Mutarjim #ArabicTranslation #SmallLM #NLP #BidirectionalTranslation",
@@ -562,7 +562,7 @@
 "VisualPlanning"
 ],
 "title": "Visual Planning: Text-Free Task Planning",
-"views": 41
+"views": 43
 },
 {
 "description": "In this episode of the AI Research Roundup, host Alex explores a cutting-edge paper on advanced reinforcement learning for LLM agents:\n\nGroup-in-Group Policy Optimization for LLM Agent Training\nPublished: 16 May 2025\nLarge Language Models (LLMs) as agents struggle with long-horizon tasks due to challenges in assigning credit for actions, especially with sparse rewards. This paper introduces Group-in-Group Policy Optimization (GiGPO), a novel reinforcement learning algorithm to address this. GiGPO employs a unique two-level structure, combining episode-level advantages for overall task success with step-level advantages derived from anchor state grouping for fine-grained feedback. This method significantly boosts LLM agent performance on complex benchmarks like ALFWorld and WebShop, all while maintaining the efficiency and critic-free nature of group-based RL.\nPaper URL: https://paperswithcode.com/paper/2505-10978\n\nGiGPO represents a significant advance in training more capable LLM agents for tasks requiring extended planning and interaction. Its ability to provide detailed, per-step learning signals without extra computational burden could unlock new possibilities for deploying sophisticated LLM agents in complex, real-world scenarios.\n#LLMAgents #ReinforcementLearning #GiGPO #DeepLearning #AIResearch #MachineLearning #LongHorizonTasks #PapersWithCode",
@@ -782,7 +782,7 @@
 "Vision Language Models"
 ],
 "title": "BAGEL: Open Unified Multimodal Model",
-"views": 200
+"views": 202
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n\n'New tools and features in the Responses API'\nOpenAI has significantly enhanced its Responses API, a key tool for building agentic applications. A major addition is remote Model Context Protocol (MCP) server support, enabling models like GPT-4o to connect to external tools (e.g., Shopify, Twilio) via any MCP server, vastly expanding data access. The API also now includes direct image generation capabilities and the Code Interpreter tool for tasks like data analysis and complex problem-solving. These updates aim to make AI agents more useful, reliable, and efficient.\nPaper URL: https://openai.com/index/new-tools-and-features-in-the-responses-api/\n\n#AI #MachineLearning #DeepLearning #OpenAI #ResponsesAPI #MCP #LLMTools #ImageGeneration",
@@ -1064,7 +1064,7 @@
 "Reproducibility"
 ],
 "title": "PaperCoder: LLM Turns Papers into Code",
-"views": 584
+"views": 586
 },
 {
 "description": "In this episode of the AI Research Roundup, host Alex explores a cutting-edge paper on enhancing Large Vision-Language Models with interactive visual tools:\n\nOpenThinkIMG: Learning to Think with Images via Visual Tool Reinforcement Learning\nPublished: 13 May 2025\nThis paper introduces OpenThinkIMG, a pioneering open-source framework enabling Large Vision-Language Models (LVLMs) to 'think with images' by adaptively using visual tools like sketching and highlighting. Current LVLMs often struggle with complex visual reasoning; OpenThinkIMG provides the infrastructure and a novel reinforcement learning method, V-TOOLRL, to train these models to optimally select and use visual tools. This allows LVLMs to interact with visual content, much like humans, to solve complex tasks. The approach significantly boosts performance on challenging chart reasoning tasks, with a 2B parameter model outperforming larger models and even GPT-4.1.\nPaper URL: https://paperswithcode.com/paper/openthinkimg-learning-to-think-with-images\nGitHub: https://github.com/zhaochen0110/openthinkimg\n\nOpenThinkIMG and V-TOOLRL represent a significant advance, pushing LVLMs beyond text-centric reasoning towards more dynamic, human-like visual interaction. This work provides a foundational open-source toolkit that promises to accelerate research into more robust and versatile AI systems capable of complex visual understanding.\n#LVLM #VisualReasoning #ReinforcementLearning #ComputerVision #AIResearch #OpenSourceAI #MachineLearning #DeepLearning #PapersWithCode",
@@ -1163,7 +1163,7 @@
 "TextTo3D"
 ],
 "title": "LEGOGPT: Stable & Buildable LEGO from Text",
-"views": 203
+"views": 205
 },
 {
 "description": "In this episode of the AI Research Roundup, host Alex delves into a groundbreaking paper on enhancing image generation models:\n\nFlow-GRPO: Training Flow Matching Models via Online RL\nPublished: 8 May 2025\nFlow-GRPO introduces a novel method using online reinforcement learning to train flow matching models for text-to-image generation. This approach tackles challenges in generating complex compositions and rendering text accurately by converting deterministic processes to stochastic ones and optimizing sampling efficiency, leading to significant improvements in models like SD3.5-M.\nPaper URL: https://paperswithcode.com/paper/flow-grpo-training-flow-matching-models-via\nGitHub: https://github.com/yifan123/flow_grpo\n\nThis research marks a significant step in refining text-to-image generation, demonstrating how reinforcement learning can address specific limitations in powerful flow matching models. The ability to improve compositional understanding and text rendering without sacrificing overall image quality opens new avenues for creating more accurate and versatile generative systems.\n#ImageGeneration #ReinforcementLearning #FlowMatching #DeepLearning #AIResearch #TextToImage #GenerativeModels #MachineLearning #Podcast",
@@ -1416,7 +1416,7 @@
 "Text-to-Image"
 ],
 "title": "Flow-GRPO: Online RL for Text-to-Image",
-"views": 401
+"views": 406
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n\n'Introducing HealthBench'\nThis paper introduces HealthBench, a new benchmark evaluating AI in health with 5,000 realistic conversations and physician-designed rubrics. Initial results on HealthBench demonstrate significant progress in recent AI models and highlight improved performance-cost frontiers.\nPaper URL: https://openai.com/index/healthbench/\n\n#AI #MachineLearning #DeepLearning #HealthcareAI #AIBenchmark #MedicalAI #HealthTech",
@@ -1444,7 +1444,7 @@
 "Research"
 ],
 "title": "HealthBench: AI Health Benchmark",
-"views": 176
+"views": 179
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'On Path to Multimodal Generalist: General-Level and General-Bench'\nThis paper proposes a new framework for evaluating Multimodal Large Language Models (MLLMs), focusing on \"Synergy\" – the cross-modal and cross-task enhancement of capabilities. The authors introduce \"General-Level,\" a taxonomy to classify MLLMs by synergy, and \"General-Bench,\" a comprehensive benchmark to support this evaluation.\nPaper URL: https://huggingface.co/papers/2505.04620\n\n#AI #MachineLearning #DeepLearning #MLLM #AIEvaluation #Synergy #GeneralistAI #GeneralBench",
@@ -1602,7 +1602,7 @@
 "Truthfulness"
 ],
 "title": "RLHF: More Bias, Less Truth",
-"views": 101
+"views": 103
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'R&B: Domain Regrouping and Data Mixture Balancing for Efficient Foundation Model Training'\nThis paper introduces R&B (Regroup & Balance), a framework to make foundation model training more efficient. R&B first regroups data into semantically meaningful clusters and then dynamically balances their proportions during training using an innovative, computationally light method.\nPaper URL: https://huggingface.co/papers/2505.00358\n\n#AI #MachineLearning #DeepLearning #FoundationModels #DataMixing #EfficientTraining #SemanticClustering #DataBalancing",
@@ -1852,7 +1852,7 @@
 "VisionLanguageAction"
 ],
 "title": "OpenHelix: Dual AI for Robots",
-"views": 111
+"views": 114
 },
 {
 "description": "In this episode of the AI Research Roundup, host Alex delves into an innovative paper on Accessible AI Tools:\n\nTake the aTrain. Introducing an Interface for the Accessible Transcription of Interviews\nPublished: 18 Oct 2023\nThis paper introduces aTrain, a free, open-source, offline tool enabling easy and private transcription of interviews on local computers. It offers a user-friendly interface, multi-language support with speaker detection, and integration with qualitative data analysis software, enhancing accessibility for researchers.\nPaper URL: https://paperswithcode.com/paper/take-the-atrain-introducing-an-interface-for\nGitHub: https://github.com/bandas-center/atrain\n\nThe development of aTrain highlights a crucial trend in AI: making sophisticated tools usable and secure for a broader audience, especially in research contexts with sensitive information. Such advancements empower researchers by providing efficient, local solutions that respect data privacy and integrate seamlessly into existing workflows, ultimately accelerating the research process.\n#AI #MachineLearning #Transcription #OpenSource #Privacy #ResearchTools #QualitativeResearch #NLP",
@@ -1871,7 +1871,7 @@
 "Transcription"
 ],
 "title": "aTrain: Easy Offline AI Transcription",
-"views": 928
+"views": 929
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'The Hidden Cost of Waiting for Accurate Predictions'\nThis research explores the often-overlooked trade-off in AI systems: waiting for more accurate predictions versus intervening early. It reveals that delaying action for better data can paradoxically worsen outcomes, like resource allocation efficiency and ranking quality, because high-risk individuals may 'fail out' of the population before help arrives.\nPaper URL: https://openreview.net/forum?id=A3YUPeJTNR\n\n#AI #MachineLearning #DeepLearning #ResourceAllocation #PredictiveAccuracy #DecisionTheory #AIethics #TemporalDynamics\nAuthors: Ali Shirali, Ariel D. Procaccia, Rediet Abebe",
@@ -2022,7 +2022,7 @@
 "WindowsAutomation"
 ],
 "title": "UFO2: The Desktop AgentOS",
-"views": 843
+"views": 861
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'WizardMath: Empowering Mathematical Reasoning for Large Language Models via Reinforced Evol-Instruct'\nThis paper introduces WizardMath, a model designed to enhance the mathematical Chain-of-Thought reasoning abilities of Large Language Models (LLMs). It achieves this using a novel Reinforcement Learning from Evol-Instruct Feedback (RLEIF) method, improving multi-step math problem-solving without external tools.\nPaper URL: https://openreview.net/forum?id=mMPMHWOdOy\n\n#AI #MachineLearning #DeepLearning #WizardMath #LLMs #MathematicalReasoning #ReinforcementLearning\nAuthors: Haipeng Luo, Qingfeng Sun, Can Xu, Pu Zhao, Jian-Guang Lou, Chongyang Tao, Xiubo Geng, Qingwei Lin, Shifeng Chen, Yansong Tang, Dongmei Zhang",
@@ -2171,7 +2171,7 @@
 "OpenSource"
 ],
 "title": "Hunyuan3D 2.0: High-Res Textured 3D AI",
-"views": 71
+"views": 74
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Safety Alignment Should be Made More Than Just a Few Tokens Deep'\nThis paper identifies a core issue in LLM safety: alignment is often 'shallow,' focusing on just the first few output tokens to create refusal prefixes (e.g., \"I cannot\"). This superficial approach leaves models vulnerable to simple exploits and attacks, as true safety isn't deeply embedded.\nPaper URL: https://openreview.net/forum?id=6Mxhg9PtDE\n\n#AI #MachineLearning #DeepLearning #LLMSafety #AIAlignment #ResponsibleAI #ModelVulnerabilities #AdversarialAttacks\nAuthors: Xiangyu Qi, Ashwinee Panda, Kaifeng Lyu, Xiao Ma, Subhrajit Roy, Ahmad Beirami, Prateek Mittal, Peter Henderson",
@@ -2199,7 +2199,7 @@
 "Safety Alignment"
 ],
 "title": "LLM Safety: The Shallow Flaw",
-"views": 66
+"views": 67
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'PrimitiveAnything: Human-Crafted 3D Primitive Assembly Generation with\n  Auto-Regressive Transformer'\nPrimitiveAnything introduces a new method for breaking down complex 3D shapes into basic geometric components by generating these primitive assemblies. This framework uses an auto-regressive Transformer trained on human-annotated data to learn how humans decompose and assemble 3D objects.\nPaper URL: https://huggingface.co/papers/2505.04622\n\n#AI #MachineLearning #DeepLearning #3DModeling #Transformers #GenerativeAI #ComputerGraphics",
@@ -2273,7 +2273,7 @@
 "YOLO"
 ],
 "title": "Open-YOLO 3D: Segment Any 3D Object Fast",
-"views": 535
+"views": 538
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Unified Multimodal Understanding and Generation Models: Advances,\n  Challenges, and Opportunities'\nThis paper surveys new AI models that combine understanding (like visual reasoning) and generation (like image synthesis) into a single system. It explores how to bridge the gap between different architectures (autoregressive and diffusion) to achieve this unification.\nPaper URL: https://huggingface.co/papers/2505.02567\n\n#AI #MachineLearning #DeepLearning #MultimodalAI #VisionModels #GenerativeAI #ModelArchitecture #AIResearch",
@@ -2321,7 +2321,7 @@
 "ResponsibleAI"
 ],
 "title": "LRAGE: Legal RAG Eval Tool",
-"views": 179
+"views": 181
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models'\nCybench is a new framework for evaluating the cybersecurity capabilities and risks of Language Models. It uses a benchmark of Capture the Flag tasks to test how well AI agents can autonomously identify vulnerabilities and execute exploits.\nPaper URL: https://openreview.net/forum?id=tc90LV0yRL\n\n#AI #MachineLearning #DeepLearning #Cybersecurity #LanguageModels #AISafety #PenetrationTesting #LLM\nAuthors: Andy K Zhang, Neil Perry, Riya Dulepet, Joey Ji, Celeste Menders, Justin W Lin, Eliot Jones, Gashon Hussein, Samantha Liu, Donovan Julian Jasper, Pura Peetathawatchai, Ari Glenn, Vikram Sivashankar, Daniel Zamoshchin, Leo Glikbarg, Derek Askaryar, Haoxiang Yang, Aolin Zhang, Rishi Alluri, Nathan Tran, et al. (5 additional authors not shown)",
@@ -2349,7 +2349,7 @@
 "Vulnerability Assessment"
 ],
 "title": "Cybench: AI Hacking Benchmark",
-"views": 126
+"views": 127
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Benchmarking LLMs' Swarm intelligence'\nThis paper investigates the ability of Large Language Models (LLMs) to work together like a swarm, using only local perception and communication. The authors introduce SwarmBench, a new tool to measure this 'swarm intelligence' and coordination capabilities in LLMs acting as decentralized agents in tasks like foraging and flocking.\nPaper URL: https://huggingface.co/papers/2505.04364\n\n#AI #MachineLearning #DeepLearning #SwarmBench #LLMs #Coordination #SwarmIntelligence #MultiAgentSystems #DecentralizedAI",
@@ -2375,7 +2375,7 @@
 "SwarmBench"
 ],
 "title": "SwarmBench: LLM Coordination Test",
-"views": 199
+"views": 202
 },
 {
 "description": "In this episode of the AI Research Roundup, host Alex explores a cutting-edge paper on large language model efficiency:\n\nAn Empirical Study of Qwen3 Quantization\nPublished: 4 May 2025\nThis study systematically evaluates how the recently released Qwen3 large language model performs under various low-bit post-training quantization techniques, revealing its robustness at moderate bit-widths but significant degradation at ultra-low precisions compared to prior models.\nPaper URL: https://paperswithcode.com/paper/an-empirical-study-of-qwen3-quantization\nGitHub: https://github.com/efficient-ml/qwen3-quantization\n\nThis pioneering research offers the first systematic look at Qwen3's quantization limits, highlighting critical trade-offs between model compression and performance retention. The findings suggest that Qwen3's advanced pre-training makes it more sensitive to information loss from quantization, underscoring the need for new techniques to efficiently deploy state-of-the-art LLMs in resource-constrained environments.\n#AI #MachineLearning #DeepLearning #LLM #Quantization #Qwen3 #Research #Podcast #AIResearch #ModelCompression",
@@ -2478,7 +2478,7 @@
 "Robustness"
 ],
 "title": "Robust GNN Backdoor Defense",
-"views": 34
+"views": 36
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Alpha Excel Benchmark'\nThis study introduces the Alpha Excel Benchmark, a novel method for evaluating Large Language Models (LLMs) on practical business-oriented tasks using challenges from Financial Modeling World Cup Excel competitions. It addresses the lack of standardized benchmarks assessing LLM capabilities in realistic business contexts.\nPaper URL: https://huggingface.co/papers/2505.04110\n\n#AI #MachineLearning #DeepLearning #LLM #Benchmark #BusinessAI #Excel #FinancialModeling",
@@ -2606,7 +2606,7 @@
 "Shortcut Models"
 ],
 "title": "Shortcut Models: 1-Step AI Images",
-"views": 155
+"views": 157
 },
 {
 "description": "In this episode of the AI Research Roundup, host Alex explores a cutting-edge paper on AI alignment and reward modeling:\n\nRM-R1: Reward Modeling as Reasoning\nPublished: May 5, 2025\nThis paper introduces RM-R1, a new family of reward models that enhance LLM alignment by framing reward modeling as a reasoning task. By using a novel training pipeline and Chain-of-Rubrics prompting, RM-R1 achieves state-of-the-art performance and interpretability in evaluating AI responses.\nPaper URL: https://paperswithcode.com/paper/rm-r1-reward-modeling-as-reasoning\nGitHub: https://github.com/rm-r1-uiuc/rm-r1\n\nThis research on RM-R1 marks a significant step forward in developing more transparent and effective reward models for LLMs. By teaching AI to reason about human preferences, it paves the way for safer and more reliable AI systems, especially in complex reasoning tasks.\n#AI #MachineLearning #DeepLearning #LLM #AIAlignment #RewardModeling #Research #Podcast #RLHF",
@@ -2723,7 +2723,7 @@
 "Step1XEdit"
 ],
 "title": "Step1X-Edit: Open-Source Image Editor",
-"views": 173
+"views": 174
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Tractable Multi-Agent Reinforcement Learning through Behavioral Economics'\nThis paper addresses the challenge of computationally complex solutions in Multi-Agent Reinforcement Learning (MARL) by introducing behavioral economics concepts. By modeling agents with risk aversion and bounded rationality, it defines a new, tractable class of equilibria (RQE), making MARL problems more solvable.\nPaper URL: https://openreview.net/forum?id=stUKwWBuBm\n\n#AI #MachineLearning #DeepLearning #MARL #BehavioralEconomics #GameTheory #TractableAI #RQE\nAuthors: Eric Mazumdar, Kishan Panaganti, Laixi Shi",
@@ -2752,7 +2752,7 @@
 "Risk Aversion"
 ],
 "title": "Tractable MARL via Behavioral Econ",
-"views": 28
+"views": 29
 },
 {
 "description": "In this episode of the AI Research Roundup, host Alex explores a cutting-edge paper on AI image editing:\n\nSuperEdit: Rectifying and Facilitating Supervision for Instruction-Based Image Editing\nPublished: 5 May 2025\nThis paper introduces SuperEdit, a novel method that significantly improves instruction-based image editing by refining how models are trained. SuperEdit rectifies noisy instructions using VLMs and uses contrastive examples to help models learn better, achieving top results with much less data and smaller models.\nPaper URL: https://paperswithcode.com/paper/superedit-rectifying-and-facilitating\nGitHub: https://github.com/bytedance/superedit\n\nSuperEdit's success highlights how smarter training strategies, focusing on data quality and effective learning signals, can be more impactful than just using more data or bigger models. This approach is key for building more efficient and accurate AI systems, especially in creative fields like image editing.\n#AI #MachineLearning #DeepLearning #Research #Podcast #ImageEditing #GenerativeAI #ComputerVision #SuperEdit #AIResearch",
@@ -3152,7 +3152,7 @@
 "Research"
 ],
 "title": "D-FINE: More Accurate DETR Boxes",
-"views": 414
+"views": 421
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'A Theoretically-Principled Sparse, Connected, and Rigid Graph Representation of Molecules'\nThis paper presents Spherical Convex Hull (SCHull), a novel, hyperparameter-free method to generate sparse, connected, and rigid graph representations of molecules from 3D data. SCHull offers theoretical guarantees and empirical validation, addressing limitations of existing approaches for molecular modeling with Graph Neural Networks.\nPaper URL: https://openreview.net/forum?id=OIvg3MqWX2\n\n#AI #MachineLearning #DeepLearning #MolecularModeling #GraphNeuralNetworks #SCHull #ComputationalChemistry\nAuthors: Shih-Hsin Wang, Yuhao Huang, Justin M. Baker, Yuan-En Sun, Qi Tang, Bao Wang",
@@ -3288,7 +3288,7 @@
 "Research"
 ],
 "title": "Qwen3: Low-Bit Quantization & Performance",
-"views": 154
+"views": 155
 },
 {
 "description": "In this episode of the AI Research Roundup, host Alex explores a cutting-edge paper on AI video generation:\n\nSkyReels-V2: Infinite-length Film Generative Model\nPublished: 17 Apr 2025\nSkywork AI introduces SkyReels-V2, an innovative model aiming to generate films of potentially infinite length, addressing key limitations in current video generation like duration, prompt adherence, and motion quality. It achieves this through a novel synergy of Multi-modal Large Language Models, multi-stage pretraining, reinforcement learning, and a Diffusion Forcing Framework.\nPaper URL: https://paperswithcode.com/paper/skyreels-v2-infinite-length-film-generative\nGitHub: https://github.com/skyworkai/skyreels-v2\n\nThe development of SkyReels-V2 represents a substantial advancement in AI-driven video generation, particularly in overcoming duration limits and improving cinematic control. This work not only pushes the frontiers of what's possible in automated filmmaking but also highlights ongoing challenges and future research directions in maintaining quality over extremely long sequences.\n#AI #GenerativeAI #VideoGeneration #MachineLearning #DeepLearning #Research #Podcast #SkyReelsV2 #AIFilm #TechInnovation",
@@ -3384,7 +3384,7 @@
 "Science"
 ],
 "title": "BayesFlow: AI Speeds Up Bayesian Workflows",
-"views": 120
+"views": 121
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'SymmetricDiffusers: Learning Discrete Diffusion on Finite Symmetric Groups'\nSymmetricDiffusers introduces a novel discrete diffusion model for learning probability distributions over permutations (finite symmetric groups), a task challenged by their factorial size and discrete nature. The method uses riffle shuffles for forward diffusion and a new, more expressive generalized Plackett-Luce distribution for the reverse process, enabling efficient learning on these complex structures.\nPaper URL: https://openreview.net/forum?id=EO8xpnW7aX\n\n#AI #MachineLearning #DeepLearning #SymmetricDiffusers #DiscreteDiffusion #Permutations #GenerativeModels #AIResearch\nAuthors: Yongxing Zhang, Donglin Yang, Renjie Liao",
@@ -3438,7 +3438,7 @@
 "SportsAnalytics"
 ],
 "title": "SoccerAgent: AI for Full Game Analysis",
-"views": 90
+"views": 91
 },
 {
 "description": "In this episode of the AI Research Roundup, host Alex explores a cutting-edge paper on efficient on-device AI for video understanding:\n\nEdgeTAM: On-Device Track Anything Model\nPublished: 13 Jan 2025\nThis paper introduces EdgeTAM, a novel model designed for efficient on-device video segmentation and tracking, addressing the computational bottlenecks of previous models like SAM 2. By employing a 2D Spatial Perceiver and knowledge distillation, EdgeTAM achieves real-time performance (16 FPS) on mobile devices, enabling practical \"track anything\" capabilities.\nPaper URL: https://paperswithcode.com/paper/edgetam-on-device-track-anything-model\nGitHub: https://github.com/facebookresearch/edgetam\n\nEdgeTAM's development marks a significant advancement in deploying powerful AI vision models on edge devices, enhancing accessibility and enabling new real-time video interaction applications. This research not only makes sophisticated tracking feasible on everyday hardware but also offers valuable insights for optimizing other large models for resource-constrained environments.\n#AI #MachineLearning #DeepLearning #VideoSegmentation #ObjectTracking #EdgeAI #ComputerVision #Research #Podcast #EdgeTAM #SAM",
@@ -3460,7 +3460,7 @@
 "VideoSegmentation"
 ],
 "title": "EdgeTAM: Track Anything On-Device at 16FPS",
-"views": 255
+"views": 256
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Problem-Parameter-Free Federated Learning'\nThis paper introduces PAdaMFed, a Federated Learning algorithm designed to work without needing meticulous tuning of problem-specific hyperparameters like learning rates. PAdaMFed achieves robustness across diverse, heterogeneous data by using adaptive stepsizes and client-side momentum, making FL more practical.\nPaper URL: https://openreview.net/forum?id=ZuazHmXTns\n\n#AI #MachineLearning #DeepLearning #FederatedLearning #PAdaMFed #ParameterFree #AdaptiveOptimization #DataHeterogeneity\nAuthors: Wenjing Yan, Kai Zhang, Xiaolu Wang, Xuanyu Cao",
@@ -3535,7 +3535,7 @@
 "Research"
 ],
 "title": "PPTAgent: AI Beyond Text Slides",
-"views": 363
+"views": 365
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'KAN: Kolmogorov–Arnold Networks'\nThis paper introduces Kolmogorov-Arnold Networks (KANs), a novel neural network architecture inspired by the Kolmogorov-Arnold representation theorem, as an interpretable alternative to Multi-Layer Perceptrons (MLPs). KANs feature learnable activation functions on edges, aiming to overcome the black-box nature of MLPs and aid in scientific discovery.\nPaper URL: https://openreview.net/forum?id=Ozo7qJ5vZi\n\n#AI #MachineLearning #DeepLearning #KolmogorovArnoldNetworks #InterpretableAI #NeuralNetworks #ExplainableAI\nAuthors: Ziming Liu, Yixuan Wang, Sachin Vaidya, Fabian Ruehle, James Halverson, Marin Soljacic, Thomas Y. Hou, Max Tegmark",
@@ -3818,7 +3818,7 @@
 "VisualLocalization"
 ],
 "title": "LiftFeat: Robust 3D Feature Matching",
-"views": 76
+"views": 77
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'On the Hölder Stability of Multiset and Graph Neural Networks'\nThis paper introduces 'lower-Hölder in expectation,' a novel framework to analyze the *quality* of separation in Graph and Multiset Neural Networks, moving beyond simple injectivity. This approach helps quantify how distinct embeddings are, explaining why factors like network width affect separation quality in practice.\nPaper URL: https://openreview.net/forum?id=P7KIGdgW8S\n\n#AI #MachineLearning #DeepLearning #GraphNeuralNetworks #HolderStability #EmbeddingQuality #TheoreticalML\nAuthors: Yair Davidson, Nadav Dym",
@@ -4042,7 +4042,7 @@
 "Research"
 ],
 "title": "AI: One Model to See & Create",
-"views": 8
+"views": 9
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Data Scaling Laws in Imitation Learning for Robotic Manipulation'\nThis research investigates if robots improve with more data, similar to AI in language and vision, by studying 'data scaling laws' for robotic manipulation through imitation learning. The findings demonstrate that a robot's ability to generalize to new objects and environments scales predictably, following power laws, with increases in the diversity of training data.\nPaper URL: https://openreview.net/forum?id=pISLZG7ktL\n\n#AI #MachineLearning #DeepLearning #Robotics #ImitationLearning #DataScaling #Generalization\nAuthors: Fanqi Lin, Yingdong Hu, Pingyue Sheng, Chuan Wen, Jiacheng You, Yang Gao",
@@ -4119,7 +4119,7 @@
 "VoiceAI"
 ],
 "title": "Voila: Real-Time Autonomous Voice AI",
-"views": 110
+"views": 111
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Learning Randomized Algorithms with Transformers'\nThis paper investigates how Transformers can be trained to utilize random inputs (seeds) to learn randomized algorithms. This approach aims to make AI models more robust, particularly in adversarial scenarios, by optimizing an objective that encourages diverse behaviors based on randomness, unlike traditional training.\nPaper URL: https://openreview.net/forum?id=UV5p3JZMjC\n\n#AI #MachineLearning #DeepLearning #Transformers #RandomizedAlgorithms #AdversarialRobustness #AIModels\nAuthors: Johannes Von Oswald, Seijin Kobayashi, Yassir Akram, Angelika Steger",
@@ -4222,7 +4222,7 @@
 "Research"
 ],
 "title": "MLE-bench: AI Tackles ML Engineering",
-"views": 369
+"views": 372
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'ReplaceMe: Network Simplification via Layer Pruning and Linear\n  Transformations'\nReplaceMe introduces a novel, training-free approach to simplify large transformer models like LLMs by pruning layers. This method replaces sequences of transformer blocks with a single linear transformation, estimated without retraining using a small calibration dataset.\nPaper URL: https://huggingface.co/papers/2505.02819\n\n#AI #MachineLearning #DeepLearning #LLMs #ModelPruning #TransformerModels #TrainingFree #NetworkSimplification",
@@ -4325,7 +4325,7 @@
 "muP"
 ],
 "title": "Muon: Faster LLM Pretraining",
-"views": 650
+"views": 651
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Grokking in the Wild: Data Augmentation for Real-World Multi-Hop Reasoning with Transformers'\nThis research paper introduces a data augmentation strategy to help Transformers achieve 'grokking' – deep generalization – for complex multi-step reasoning on sparse real-world data. By enriching datasets with synthetic facts, even factually incorrect ones, models learn underlying logical patterns rather than just memorizing, significantly improving their reasoning capabilities on new information.\nPaper URL: https://huggingface.co/papers/2504.20752\n\n#AI #MachineLearning #DeepLearning #Grokking #DataAugmentation #MultiHopReasoning #Transformers",
@@ -4351,7 +4351,7 @@
 "Transformers"
 ],
 "title": "AI Grokking: Data-Boosted Reasoning",
-"views": 59
+"views": 62
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Gemini 2.5 Pro Preview'\nThis paper introduces Gemini 2.5 Pro, a powerful, natively multimodal reasoning model designed for complex tasks. It boasts a 1 million token context window and can process diverse inputs like text, audio, images, and video.\nPaper URL: https://storage.googleapis.com/model-cards/documents/gemini-2.5-pro-preview.pdf\n#AI #MachineLearning #DeepLearning #Gemini #AIReasoning #LongContext #MultimodalAI #LLM",
@@ -4530,7 +4530,7 @@
 "Research"
 ],
 "title": "LLM Inference Engines: Optimizing Performance",
-"views": 114
+"views": 116
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'PathGen-1.6M: 1.6 Million Pathology Image-text Pairs Generation through Multi-agent Collaboration'\nThis research introduces PathGen-1.6M, a massive dataset of 1.6 million high-quality pathology image-text pairs. Generated via a novel multi-agent collaboration pipeline, it aims to address the critical shortage of such data for training advanced Vision Language and Large Multimodal Models.\nPaper URL: https://openreview.net/forum?id=rFpZnn11gj\n\n#AI #MachineLearning #DeepLearning #PathologyAI #MedicalImaging #DatasetGeneration #PathGen #MultiAgentSystems\nAuthors: Yuxuan Sun, Yunlong Zhang, Yixuan Si, Chenglu Zhu, Kai Zhang, Zhongyi Shui, Jingxiong Li, Xuan Gong, XINHENG LYU, Tao Lin, Lin Yang",
@@ -4711,7 +4711,7 @@
 "SparseDemonstrations"
 ],
 "title": "SkillMimic-V2: Interaction Skills From Flawed Demos",
-"views": 84
+"views": 85
 },
 {
 "description": "In this episode of the AI Research Roundup, host Alex delves into a groundbreaking paper on novel architectures for AI image generation:\n\nDDT: Decoupled Diffusion Transformer\nPublished: 8 Apr 2025\nThis paper introduces the Decoupled Diffusion Transformer (DDT), a novel architecture that accelerates training and inference for AI image generation. DDT achieves this by separating semantic encoding from detail decoding into dedicated modules, leading to improved efficiency and state-of-the-art image quality.\nPaper URL: https://paperswithcode.com/paper/ddt-decoupled-diffusion-transformer-1\nGitHub: https://github.com/MCG-NJU/DDT\n\nThe DDT architecture marks a significant advance in diffusion model design, demonstrating how thoughtful decoupling of components can lead to substantial gains in both speed and performance. This research could inspire more efficient and powerful generative AI tools, impacting fields from digital art to scientific discovery.\n#AI #MachineLearning #DeepLearning #Research #Podcast #GenerativeAI #DiffusionModels #ImageGeneration #DDT #AIResearch",
@@ -4914,7 +4914,7 @@
 "WideNeuralNetworks"
 ],
 "title": "Neural Collapse: Proof, Wide Nets, Decay",
-"views": 128
+"views": 130
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'TEMPURA: Temporal Event Masked Prediction and Understanding for\n  Reasoning in Action'\nThis paper introduces TEMPURA, a novel framework designed to enhance AI's ability to understand causal event relationships and temporal sequences in videos. It employs a two-stage training approach involving masked event prediction and video segmentation with dense captioning to achieve fine-grained temporal grounding and causal reasoning.\nPaper URL: https://huggingface.co/papers/2505.01583\n\n#AI #MachineLearning #DeepLearning #VideoUnderstanding #TemporalReasoning #EventCausality #ActionRecognition #VisionLanguageModels",
@@ -5125,7 +5125,7 @@
 "Research"
 ],
 "title": "HyperGraphRAG: Smarter RAG with Hypergraphs",
-"views": 450
+"views": 454
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'The Complexity of Two-Team Polymatrix Games with Independent Adversaries'\nThis paper investigates the computational complexity of finding Nash equilibria in two-team polymatrix zero-sum games, specifically when one team consists of independent adversaries. The research establishes the problem's CLS-completeness, resolving a previously open question about the difficulty of solving these games.\nPaper URL: https://openreview.net/forum?id=9VGTk2NYjF\n\n#AI #MachineLearning #DeepLearning #GameTheory #ComputationalComplexity #NashEquilibrium #PolymatrixGames #AdversarialGames\nAuthors: Alexandros Hollender, Gilbert Maystre, Sai Ganesh Nagarajan",
@@ -5575,7 +5575,7 @@
 "Temporal Logic"
 ],
 "title": "TeLoGraF: AI Follows Any Logic",
-"views": 8
+"views": 9
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'miniCTX: Neural Theorem Proving with (Long-)Contexts'\nThis paper introduces miniCTX, a new benchmark designed to test how well AI theorem provers can use long, unseen context from real-world formal math projects. It emphasizes the crucial role of such context and explores methods for AI to better leverage it in proving theorems.\nPaper URL: https://openreview.net/forum?id=KIgaAqEFHW\n\n#AI #MachineLearning #DeepLearning #TheoremProving #FormalMethods #LeanProver #ContextAwareAI\nAuthors: Jiewen Hu, Thomas Zhu, Sean Welleck",
@@ -5627,7 +5627,7 @@
 "SFT"
 ],
 "title": "Llama-Nemotron: Efficient Reasoning",
-"views": 35
+"views": 39
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'LaMPlace: Learning to Optimize Cross-Stage Metrics in Macro Placement'\nLaMPlace addresses a critical gap in AI-driven chip design: optimizing for final performance metrics (like timing) instead of just intermediate ones. This novel method learns to predict these crucial cross-stage metrics, using this insight to guide component placement for significantly improved chip quality.\nPaper URL: https://openreview.net/forum?id=YLIsIzC74j\n\n#AI #MachineLearning #DeepLearning #ChipDesign #MacroPlacement #VLSI #AIoptimization\nAuthors: Zijie Geng, Jie Wang, Ziyan Liu, Siyuan Xu, Zhentao Tang, Shixiong Kai, Mingxuan Yuan, Jianye HAO, Feng Wu",
@@ -5708,7 +5708,7 @@
 "TrustworthyAI"
 ],
 "title": "BIRD: Trustworthy LLM Bayesian Inference",
-"views": 247
+"views": 248
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'PixelHacker: Image Inpainting with Structural and Semantic Consistency'\nThis paper introduces PixelHacker, a novel diffusion-based model for image inpainting that significantly improves structural and semantic consistency. It utilizes Latent Categories Guidance (LCG), leveraging foreground and background embeddings to guide the inpainting process for more accurate and contextually appropriate image completion.\nPaper URL: https://huggingface.co/papers/2504.20438\n\n#AI #MachineLearning #DeepLearning #ImageInpainting #DiffusionModels #PixelHacker #ComputerVision",
@@ -6283,7 +6283,7 @@
 "Research"
 ],
 "title": "AdaR1: Adaptive Reasoning for Efficient LLMs",
-"views": 74
+"views": 76
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'STAR: Synthesis of Tailored Architectures'\nThis paper introduces STAR, a method for evolving deep learning architectures. By combining a novel search space (Linear Input-Varying systems or LIVs) with a hierarchical genome and evolutionary algorithms, STAR aims to optimize models for quality, size, and inference efficiency.\nPaper URL: https://openreview.net/forum?id=HsHxSN23rM\n\n#AI #MachineLearning #DeepLearning #NeuralArchitectureSearch #EvolutionaryAlgorithms #AIArchitecture #ModelOptimization #STAR\nAuthors: Armin W Thomas, Rom Parnichkun, Alexander Amini, Stefano Massaroli, Michael Poli",
@@ -6352,7 +6352,7 @@
 "Unified Platform"
 ],
 "title": "RoboVerse: All-in-One Robot Learning",
-"views": 118
+"views": 119
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Feedback Favors the Generalization of Neural ODEs'\nThis paper tackles the generalization problem in Neural ODEs for continuous-time predictions, where they falter in new scenarios. The authors introduce 'feedback neural networks,' a novel architecture using a feedback loop to correct learned latent dynamics in real-time, inspired by biological and engineering systems.\nPaper URL: https://openreview.net/forum?id=cmfyMV45XO\n\n#AI #MachineLearning #DeepLearning #NeuralODEs #FeedbackNetworks #Generalization #ContinuousTimeModels\nAuthors: Jindou Jia, Zihan Yang, Meng Wang, Kexin Guo, Jianfei Yang, Xiang Yu, Lei Guo",
@@ -6827,7 +6827,7 @@
 "Weight Decay"
 ],
 "title": "Convex Duality Maps NN Loss Landscapes",
-"views": 40
+"views": 41
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'GeSubNet: Gene Interaction Inference for Disease Subtype Network Generation'\nGeSubNet tackles the challenge of creating gene networks specific to disease subtypes by combining general gene knowledge with patient-specific expression data. It uses a multi-step AI framework integrating deep generative models (VQ-VAE) and graph neural networks (GNN) to learn patient subtypes and infer corresponding gene interactions.\nPaper URL: https://openreview.net/forum?id=ja4rpheN2n\n\n#AI #MachineLearning #DeepLearning #Bioinformatics #Genomics #DiseaseSubtypes #ComputationalBiology\nAuthors: Ziwei Yang, Zheng Chen, Xin Liu, Rikuto Kotoge, Peng Chen, Yasuko Matsubara, Yasushi Sakurai, Jimeng Sun",
@@ -7067,7 +7067,7 @@
 "TPU"
 ],
 "title": "CAX: 2000x Faster Cellular Automata?",
-"views": 57
+"views": 59
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Reasoning Elicitation in Language Models via Counterfactual Feedback'\nThis research tackles the gap in LLM causal reasoning, particularly with 'what if' (counterfactual) questions, proposing new metrics and fine-tuning methods using counterfactual feedback to improve performance. The goal is to bridge the reasoning-recall gap and enhance causal consistency in language models.\nPaper URL: https://openreview.net/forum?id=VVixJ9QavY\n\n#AI #MachineLearning #DeepLearning #CausalReasoning #Counterfactuals #LanguageModels #LLMs\nAuthors: Alihan Hüyük, Xinnuo Xu, Jacqueline R. M. A. Maasch, Aditya V. Nori, Javier Gonzalez",
@@ -7094,7 +7094,7 @@
 "SFT"
 ],
 "title": "Fixing LLM Causal Reasoning",
-"views": 163
+"views": 166
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Energy-based Backdoor Defense Against Federated Graph Learning'\nThis paper presents FedTGE, a defense against backdoor attacks in Federated Graph Learning. It uses topological graph energy at both client and server levels to identify malicious participants, even with diverse attack triggers and non-IID data.\nPaper URL: https://openreview.net/forum?id=5Jc7r5aqHJ\n\n#AI #MachineLearning #DeepLearning #FederatedLearning #GraphNeuralNetworks #BackdoorAttacks #AISecurity\nAuthors: Guancheng Wan, Zitong Shi, Wenke Huang, Guibin Zhang, Dacheng Tao, Mang Ye",
@@ -7225,7 +7225,7 @@
 "Transformers"
 ],
 "title": "Attention = Hypernetwork?",
-"views": 166
+"views": 167
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues'\nLinear RNNs like Mamba often fail at state-tracking tasks where non-linear RNNs succeed, due to limitations on their state matrix eigenvalues. This paper demonstrates how allowing negative eigenvalues (specifically between -1 and 1) theoretically enables these efficient models to solve complex sequential tasks like parity and modular counting.\nPaper URL: https://openreview.net/forum?id=UvTo3tVBk2\n\n#AI #MachineLearning #DeepLearning #LinearRNN #StateTracking #Eigenvalues #Mamba #SequenceModels\nAuthors: Riccardo Grazzi, Julien Siems, Arber Zela, Jörg K.H. Franke, Frank Hutter, Massimiliano Pontil",
@@ -7304,7 +7304,7 @@
 "Research"
 ],
 "title": "Neurons Learning Locally via PID",
-"views": 63
+"views": 65
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Instant Policy: In-Context Imitation Learning via Graph Diffusion'\nThis paper introduces Instant Policy, a framework enabling robots to learn new tasks instantly from just one or two demonstrations using graph diffusion. It overcomes traditional data limitations by representing observations, context, and actions as a unified graph.\nPaper URL: https://openreview.net/forum?id=je3GZissZc\n\n#AI #MachineLearning #DeepLearning #Robotics #ImitationLearning #FewShotLearning #GraphDiffusion\nAuthors: Vitalis Vosylius, Edward Johns",
@@ -7761,7 +7761,7 @@
 "VirtualAgents"
 ],
 "title": "Video MAEs: Now Handling 128 Frames!",
-"views": 12
+"views": 13
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: \n\n'Bridging the gap in differentially private model training'\nGoogle researchers identify a critical gap in the privacy analysis of a common method for training private neural networks, highlighting its impact and proposing a solution to improve privacy protection in machine learning.\nPaper URL: https://research.google/blog/bridging-the-gap-in-differentially-private-model-training/\n\n#AI #MachineLearning #DifferentialPrivacy #DeepLearning #PrivacyPreservingML #NeuralNetworks #DP-SGD #StochasticGradientDescent #ModelTraining",
@@ -7867,7 +7867,7 @@
 "SpecialistCare"
 ],
 "title": "AMIE: AI for Specialist Medical Care",
-"views": 23
+"views": 24
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Limits to scalable evaluation at the frontier: LLM as judge won’t beat twice the data'\nDiscover the challenges of using LLMs as judges for AI evaluation. This research reveals how LLM judge bias can distort model rankings and explores the theoretical limits of reducing human annotation needs.\nPaper URL: https://openreview.net/forum?id=NO6Tv6QcDs\n\n#AI #MachineLearning #DeepLearning #LLMEvaluation #AIBias #ModelEvaluation #LLMJudges\nAuthors: Florian E. Dorner, Vivian Yvonne Nastl, Moritz Hardt",
@@ -8134,7 +8134,7 @@
 "ShEPhERD"
 ],
 "title": "ShEPhERD: AI Drug Design Beyond Similarity",
-"views": 23
+"views": 25
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: \n\n'Urban mobility solutions: Calibrating digital twins at scale'\nResearchers developed a scalable, high-resolution traffic simulator using path travel time data to model complex metropolitan traffic flow, addressing challenges posed by evolving transportation systems and diverse traveler behaviors. \nPaper URL: https://research.google/blog/urban-mobility-solutions-calibrating-digital-twins-at-scale/\n\n#AI #MachineLearning #UrbanPlanning #TrafficSimulation #DigitalTwins #SmartCities #Transportation #Mobility #DataAnalysis #PathTravelTime",
@@ -8296,7 +8296,7 @@
 "ScientificDiscovery"
 ],
 "title": "AI Co-Scientist: Revolutionizing Scientific Discovery",
-"views": 62
+"views": 69
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Iterative Nash Policy Optimization: Aligning LLMs with General Preferences via No-Regret Learning'\nThis paper introduces INPO, a novel method using game theory and no-regret learning (self-play) to align Large Language Models with complex human preferences, bypassing costly win-rate estimation.\nPaper URL: https://openreview.net/forum?id=Pujt3ADZgI\n\n#AI #MachineLearning #DeepLearning #LLMAlignment #GameTheory #PreferenceLearning #INPO\nAuthors: Yuheng Zhang, Dian Yu, Baolin Peng, Linfeng Song, Ye Tian, Mingyue Huo, Nan Jiang, Haitao Mi, Dong Yu",
@@ -8478,7 +8478,7 @@
 "Research"
 ],
 "title": "Decoding AI Political Bias",
-"views": 57
+"views": 60
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Data Shapley in One Training Run'\nThis paper introduces In-Run Data Shapley, a novel way to efficiently calculate the value of training data for a *specific* model training run, avoiding the prohibitive cost of traditional retraining methods. The approach cleverly approximates contributions during training using efficient gradient-based techniques.\nPaper URL: https://openreview.net/forum?id=HD6bWcj87Y\n\n#AI #MachineLearning #DeepLearning #DataShapley #DataValuation #EfficientAI #ModelTraining #GradientMethods\nAuthors: Jiachen T. Wang, Prateek Mittal, Dawn Song, Ruoxi Jia",
@@ -8900,7 +8900,7 @@
 "WearableTech"
 ],
 "title": "Pixel Watch 3: AI Detects Pulse Loss, Calls 911",
-"views": 68
+"views": 69
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'MAP: Multi-Human-Value Alignment Palette'\nThis paper introduces MAP (Multi-Human-Value Alignment Palette), a framework for aligning AI with multiple, potentially conflicting human values simultaneously. It allows users to specify desired trade-offs using a 'value palette', addressing limitations of single-reward optimization methods.\nPaper URL: https://openreview.net/forum?id=NN6QHwgRrQ\n\n#AI #MachineLearning #DeepLearning #AIAlignment #Ethics #ResponsibleAI #ValueAlignment\nAuthors: Xinran Wang, Qi Le, Ammar Ahmed, Enmao Diao, Yi Zhou, Nathalie Baracaldo, Jie Ding, Ali Anwar",
@@ -9007,7 +9007,7 @@
 "nuPlan"
 ],
 "title": "Diffusion Drives: Adaptive Self-Driving",
-"views": 342
+"views": 345
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Knowledge Entropy Decay during Language Model Pretraining Hinders New Knowledge Acquisition'\nThis paper investigates why language models struggle to learn new information later in pretraining, introducing 'knowledge entropy' to show how models rely on fewer internal memory sources over time, hindering new knowledge acquisition and retention.\nPaper URL: https://openreview.net/forum?id=eHehzSDUFp\n\n#AI #MachineLearning #DeepLearning #LanguageModels #LLM #Pretraining #KnowledgeEntropy #ContinualLearning\nAuthors: Jiyeon Kim, Hyunji Lee, Hyowon Cho, Joel Jang, Hyeonbin Hwang, Seungpil Won, Youbin Ahn, Dohaeng Lee, Minjoon Seo",
@@ -9033,7 +9033,7 @@
 "Research"
 ],
 "title": "LLMs Learn Less? Knowledge Entropy Decay",
-"views": 54
+"views": 56
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Spider 2.0: Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows'\nThis paper introduces Spider 2.0, a challenging new benchmark designed to test how well Large Language Models handle complex, real-world enterprise database queries (Text-to-SQL). Evaluations reveal that even state-of-the-art models perform poorly on these realistic tasks compared to simpler benchmarks.\nPaper URL: https://openreview.net/forum?id=XmProj9cPs\n\n#AI #MachineLearning #DeepLearning #TextToSQL #LLM #Benchmark #Database #NLP\nAuthors: Fangyu Lei, Jixuan Chen, Yuxiao Ye, Ruisheng Cao, Dongchan Shin, Hongjin SU, ZHAOQING SUO, Hongcheng Gao, Wenjing Hu, Pengcheng Yin, Victor Zhong, Caiming Xiong, Ruoxi Sun, Qian Liu, Sida Wang, Tao Yu",
@@ -9136,7 +9136,7 @@
 "TechEthics"
 ],
 "title": "LLMs & Dark Patterns: DarkBench Findings Revealed",
-"views": 56
+"views": 58
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: \n\n'The evolution of graph learning'\nThis episode traces the history of graph learning, from its origins in Euler's Seven Bridges problem to modern techniques like DeepWalk and Graph Convolutional Networks.  We explore key advancements and influential papers in this rapidly evolving field.\nPaper URL: https://research.google/blog/the-evolution-of-graph-learning/\n\n#AI #MachineLearning #GraphNeuralNetworks #GraphTheory #DeepWalk #PageRank #GraphConvolutionalNetworks #GoogleResearch",
