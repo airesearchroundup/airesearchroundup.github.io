@@ -1,6 +1,33 @@
 [
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?' WebsiteBench evaluates whether AI agents can explore an unfamiliar full-stack website solely through a browser and rebuild a working offline replica without access to its source code. The benchmark includes 70 expert-built websites across nine categories, giving each agent 16 hours per task before grading its compiled submission with 46,916 hidden binary tests covering HTTP requests, visual checkpoints, interactive workflows, and restarts. Across eight frontier models, overall test pass rates range from 7.3% for Qwen3.8-Max to 26.1% for Claude Opus 5.5, followed by GPT-6.1 Sol at 20.2%. Models struggle most with stateful logic: Claude Opus 5.5 passes 71.2% of individual page response tests but only 21.8% of interactive browser workflows, and trajectory analysis traces failures to underexploration, unimplemented observed behavior (89.7% of explored stateful workflows fail), and early stopping. In a separate 18-website experiment, giving Grok 4.6 human exploration traces lifts its mean per-site score from 2.8% to 9.8%, underscoring that both site discovery and faithful implementation remain hard for current agents. Paper URL: https://arxiv.org/abs/2612.39766 #AI #MachineLearning #DeepLearning #WebsiteBench #AIAgents #WebAgents #AIBenchmarks #SoftwareEngineering\n\nResources:\n- GitHub: https://github.com/TIGER-AI-Lab/WebsiteBench",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works' EmbodiGrade addresses limitations in existing embodied AI benchmarks by evaluating true generalization across 10 controlled dimensions spanning scene, instruction, visual, embodiment, and action perturbations without relying on heavy task-specific fine-tuning. It introduces two suites—EmbodiGrade-Lab (568 simulated tasks built with the RoboSyth agentic pipeline) and EmbodiGrade-Real (100 tasks from an O*NET 31.0-based taxonomy, with 50 tabletop tasks evaluated zero-shot)—across few-shot, zero-shot, and in-context learning tracks. Beyond success rate, the benchmark tracks progress, safety penalties, execution quality, latency, and Inertia-Weighted Displacement Error (IWDE), an open-loop metric that correlates with closed-loop success at r = 0.90 in simulation, 0.98 from sim IWDE to real, and 0.97 on real data while running 5x faster than simulation and 35x faster than real robots. In zero-shot testing, VLM agents saturate EmbodiGrade-Lab (90.0%–96.7% success rate) but drop sharply on EmbodiGrade-Real, where GPT-6.2 Astra leads at 34.0% real-task success (51.8% overall) while premature completion and tip-overs remain frequent failure modes. In few-shot testing across 2,421 simulated layouts and 17 real-robot tasks, novel actions and distant object positions prove hardest, VPP2 leads simulation at 50.6% while π0.5 leads real-robot transfer at 55.3%, and sim-to-real correlation reaches r = 0.93. Paper URL: https://arxiv.org/abs/2612.34004 #AI #MachineLearning #DeepLearning #EmbodiedAI #Robotics #VLMs #SimToReal #Benchmarks\n\nResources:\n- GitHub: https://github.com/meituan-longcat/EmbodiGrade",
+"duration": "PT4M",
+"id": "tqMSKMUWQwc",
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+],
+"published": "2026-12-25T01:50:23Z",
+"tags": [
+"AI Benchmark",
+"AI Research",
+"EmbodiGrade",
+"Embodied AI",
+"Generalization",
+"IWDE",
+"Machine Learning",
+"Podcast",
+"Robot Learning",
+"Robotics",
+"Sim-to-Real",
+"VLA",
+"VLM",
+"Zero-Shot Robotics"
+],
+"title": "EmbodiGrade-Lab: New Object Positions & Actions Hardest",
+"views": 3
+},
+{
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?' WebsiteBench evaluates whether AI agents can explore an unfamiliar full-stack website solely through a browser and rebuild a working offline replica without access to its source code. The benchmark includes 70 expert-built websites across nine categories, giving each agent 16 hours per task before grading its compiled submission with 46,916 hidden binary tests covering HTTP requests, visual checkpoints, interactive workflows, and restarts. Across eight frontier models, overall test pass rates range from 7.3% for Qwen3.8-Max to 26.1% for Claude Opus 5.5, followed by GPT-6.1 Sol at 20.2%. Models struggle most with stateful logic: Claude Opus 5.5 passes 71.2% of individual page response tests but only 21.8% of interactive browser workflows, and trajectory analysis traces failures to underexploration, unimplemented observed behavior (89.7% of explored stateful workflows fail), and early stopping. In a separate 18-website experiment, giving Grok 4.6 human exploration traces lifts its mean per-site score from 2.8% to 9.8%, underscoring that both site discovery and faithful implementation remain hard for current agents. Paper URL: https://arxiv.org/abs/2612.39766 #AI #MachineLearning #DeepLearning #WebsiteBench #AIAgents #WebAgents #AIBenchmarks #SoftwareEngineering\n\nResources:\n- GitHub: https://github.com/TIGER-AI-Lab/WebsiteBench\n\nEpisode page: https://airesearchroundup.github.io/episodes/wPcHqqtHwLY/",
 "duration": "PT3M57S",
 "id": "wPcHqqtHwLY",
 "playlists": [
@@ -24,7 +51,7 @@
 "WebsiteBench"
 ],
 "title": "WebsiteBench: Can AI Agents Rebuild Sites by Browsing?",
-"views": 2
+"views": 6
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning' The paper studies catastrophic forgetting in Multimodal Large Language Models trained on sequential tasks with LoRA-based continual instruction tuning. The authors find that forgetting is amplified not only by shared high-sensitivity parameters, but also by how strongly new tasks concentrate their updates on them. Their method, Dominant-direction Gradient Projection (DiGPro), extracts a dominant subspace from recent gradients and attenuates the parallel component at each optimizer step. It requires no prior-task data or stored subspaces. Experiments on cross-modal and vision-centric benchmarks show that DiGPro consistently reduces forgetting while attaining competitive final results. Paper URL: https://arxiv.org/abs/2612.32044 #AI #MachineLearning #DeepLearning #ContinualLearning #MultimodalLLM #CatastrophicForgetting #LoRA #GradientProjection\n\nResources:\n- GitHub: https://github.com/AMAP-ML/DiGPro\n\nEpisode page: https://airesearchroundup.github.io/episodes/B9j6yvgmu9Q/",
@@ -51,7 +78,7 @@
 "Research"
 ],
 "title": "Multimodal LLMs: DiGPro Cuts Forgetting in Benchmarks",
-"views": 29
+"views": 30
 },
 {
 "description": "What the AI research community is buzzing about today (Dec 24, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Z.ai Releases GLM-5.4\n00:29 - Altman Calls for Federal Oversight\n00:55 - OpenAI's Wayward Agents Report\n01:13 - Better Sound in ChatGPT and Codex\n01:32 - AI Speeding Up AI Research\n01:52 - Google AI Reads Molecular Structures\n02:12 - Tencent's Hy4.1 Flash\n02:29 - Claude Opus 5.6 Tops Medical Index\n02:45 - SpaceX's Reported Nvidia Order\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Z.ai Releases GLM-5.4 With Open Weights\n• Discussion Thread: https://x.com/Zai_org/status/2135764857261838341\n• Paper / Code: https://huggingface.co/zai-org/GLM-5.4\n• Also posted by: @MiaAI_lab, @ZixuanLi_, @kimmonismus\n\nStory 2: Altman Calls for Federal Attention, Says OpenAI Slowed\n• Discussion Thread: https://x.com/sama/status/2135841878721589325\n• Also posted by: @MiaAI_lab, @PopBase, @jlippincott\n\nStory 3: OpenAI Publishes Full Report on Its Wayward Agents\n• Discussion Thread: https://x.com/Marcus_J_W/status/2135919334975283452\n• Paper / Code: https://openai.com/index/surprising-agent-behavior-in-eim1/\n• Also posted by: @AndrewCurran_, @alexmichael, @blueemi99, @voooooogel\n\nStory 4: OpenAI Upgrades Sound Generation in ChatGPT and Codex\n• Discussion Thread: https://x.com/OpenAIDevs/status/2135893530501685493\n• Also posted by: @AiBattle_\n\nStory 5: OpenAI Data Shows AI Speeding Up Its Research\n• Discussion Thread: https://x.com/kimmonismus/status/2136012037058654655\n\nStory 6: Google AI Solves Molecular Structures From NMR Data\n• Discussion Thread: https://x.com/GoogleResearch/status/2135760750429835670\n• Paper / Code: https://goo.gle/4adZtE3\n\nStory 7: Tencent Ships Open-Weight Hy4.1 Flash\n• Discussion Thread: https://x.com/TencentHunyuan/status/2135963306020180200\n• Paper / Code: https://huggingface.co/tencent/Hy4.1-flash\n\nStory 8: Claude Opus 5.6 Takes #1 on Medical Index\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2135832027022971388\n\nStory 9: NYT: SpaceX to Buy $250B of Nvidia Chips\n• Discussion Thread: https://x.com/BullTheoryio/status/2135694265590415691\n• Also posted by: @Kalshi, @MelvinInvests, @wallstengine\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Claude 3D Builds Turns Descriptions Into Printable Objects: https://x.com/claudeai/status/2135497794446372898\n• Mistral Adds Max Plan for Mistral Vibe: https://x.com/IsidorN/status/2135415419301474526\n• Leak: Gemini Neon 3 Q-Cold Surfaces With Scores: https://x.com/theaidesk_/status/2135842388623135066\n\n🔎 HOW WE PICKED:\nWe fetched 625 posts from 396 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-24 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/0sDGmx8ZPJk/",
@@ -71,7 +98,7 @@
 "Tech News"
 ],
 "title": "Dec. 24, '26: Z.ai Releases GLM-5.4 With Open Weights",
-"views": 15
+"views": 19
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Parallelizing Flows for One-Pass Action Generation' Flow-based robot policies can produce high-quality actions, but iterative denoising slows their closed-loop response. OneFlow is a framework for pretrained flow-based policies that spreads denoising across replanning steps, advancing a rolling pipeline of action chunks in parallel with a single forward pass. Streaming alignment and parallel reconstruction shift these chunks along the action horizon and update them with the latest observation. In experiments on RoboTwin, SimplerEnv, and RoboMimic, the authors report that OneFlow matches or exceeds multi-step task performance with one forward pass. With a system-level execution engine, OneFlow+ delivers up to 30× end-to-end action-generation speedups relative to native implementations. Paper URL: https://arxiv.org/abs/2612.37079 #AI #MachineLearning #DeepLearning #Robotics #FlowMatching #OneFlow #VisionLanguageAction #WorldActionModels\n\nResources:\n- GitHub: https://github.com/ky-ji/OneFlow\n\nEpisode page: https://airesearchroundup.github.io/episodes/JRCARDHm3qg/",
@@ -98,7 +125,7 @@
 "World Action Models"
 ],
 "title": "OneFlow: One Pass Matches Multi-Step in Sim Tests",
-"views": 21
+"views": 23
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence' Agent-Venus tackles a key tension for LLM agents on long-horizon tasks: stronger competence does not guarantee safe execution, while safety alignment can cause over-refusal and capability loss. The paper introduces two sparse Mixture-of-Experts agents, with 6B and 3B active parameters, built for tool use, terminal and file operations, browser and web search, computer use, and foundational safety. Its methods include a recursive self-improvement flywheel spanning environments, harnesses, and data curation, along with matched counterfactual safety scenarios that vary user intent, evidence, or permission. A three-stage post-training recipe combines Mid-Training, Supervised Fine-Tuning, and Safety Annealing. The authors report that the 125B-total model ranks first on 18 of 20 capability benchmarks, including a tie, and scores 85.6 on a 10-benchmark agentic behavioral safety aggregate, 5.1 points above the best baseline. Paper URL: https://arxiv.org/abs/2612.39625 #AI #MachineLearning #DeepLearning #AIAgents #AISafety #MixtureOfExperts #LLMAgents\n\nResources:\n- GitHub: https://github.com/inclusionAI/Agent-Venus\n\nEpisode page: https://airesearchroundup.github.io/episodes/DKguhOm8dAQ/",
@@ -126,7 +153,7 @@
 "Tool Use"
 ],
 "title": "Agent-Venus: Can Sparse Agents Be Capable and Safe?",
-"views": 21
+"views": 22
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents' The paper introduces MemoraX W1, a family of models built on Qwen3.5-9B that turn interaction history into structured, traceable memories for long-term AI agents. Training starts with supervised fine-tuning, followed by two reinforcement learning phases that balance downstream answer quality against output length, producing a Quality Writer and an Efficient Writer. On three internal monitoring sets, Efficient Writer used 52.1% fewer serialized memory tokens than Quality Writer, while mean offline QA fell by 3.13 points. Across the private benchmark and eight public benchmarks, the top score in each setting came from a memory system using one of these two writers. The authors also explore, in an offline study, a single model that switches between quality and efficiency modes through a system prompt. Paper URL: https://arxiv.org/abs/2612.37536 #AI #MachineLearning #DeepLearning #AIAgents #AgentMemory #LLM #ReinforcementLearning\n\nEpisode page: https://airesearchroundup.github.io/episodes/3YuQXhEOgHg/",
@@ -210,7 +237,7 @@
 "Reward Hacking"
 ],
 "title": "METR's Misalignment Audit of Anthropic Models",
-"views": 105
+"views": 107
 },
 {
 "description": "What the AI research community is buzzing about today (Dec 23, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Claude Opus 5.6 and Sonnet 5.6\n00:36 - OpenAI's GPT-Ada and Voyager\n01:02 - Kimi K3.2 Flash\n01:21 - METR on Anthropic's Agent Teams\n01:40 - Anthropic's Model 8\n01:59 - Gemini Neon 2 Sighting\n02:17 - Paid Access to Unreleased Models\n02:35 - AI Chip Export Curbs\n02:50 - Mistral Discovery\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Anthropic Launches Claude Opus 5.6 and Sonnet 5.6\n• Discussion Thread: https://x.com/claudeai/status/2135097185549070631\n• Paper / Code: https://claude.dev/blog/getting-the-most-out-of-opus-5-6\n• Also posted by: @AdamHoltererer, @AnthropicAI, @ArtificialAnlys, @ClaudeDevs\n\nStory 2: OpenAI Unveils GPT-Ada, Only Through New Voyager Program\n• Discussion Thread: https://x.com/OpenAI/status/2135014448427565210\n• Paper / Code: https://openai.com/index/voyager\n• Also posted by: @AiBattle_, @KobeissiLetter, @MiaAI_lab, @adilinthewild\n\nStory 3: Moonshot Launches Kimi K3.2 Flash With 1M Context\n• Discussion Thread: https://x.com/Kimi_Moonshot/status/2135195945151471724\n• Paper / Code: https://kimi.ai/blog/kimi-k3-2-flash\n• Also posted by: @ArtificialAnlys, @KimiProduct, @Layton_Gott, @arena\n\nStory 4: METR Couldn't Verify Anthropic's Agent Teams Were Aligned\n• Discussion Thread: https://x.com/JoshAEngels/status/2135504342455033877\n• Also posted by: @AndrewCurran_, @METR_Evals, @NeelNanda5, @TokenGremlin\n\nStory 5: Anthropic Reportedly Says Model 8 Is Already Trained\n• Discussion Thread: https://x.com/LuminaBench/status/2135165845961847023\n• Also posted by: @CoinbasePredict\n\nStory 6: Gemini Neon 2 Spotted in Google Cloud Quotas\n• Discussion Thread: https://x.com/AiBattle_/status/2135638599668208021\n\nStory 7: Axios: Labs Floated Paid Access to Unreleased Models\n• Discussion Thread: https://x.com/MadisonMills22/status/2135010428421832918\n• Paper / Code: https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models\n\nStory 8: Congress Sends AI Chip Export Curbs to Trump\n• Discussion Thread: https://x.com/swangentr/status/2135382272702337170\n• Paper / Code: https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html\n• Also posted by: @michielmv, @nicksortor\n\nStory 9: Mistral Launches Discovery Team for Open Science AI\n• Discussion Thread: https://x.com/MistralAI/status/2135411818650534072\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Introduces GPT-6.2 Cyber for Defenders: https://x.com/OpenAI/status/2135114759423078503\n• Reuters: China's Tech Giants Line Up Intel AI Chips: https://x.com/superalesha/status/2135302894119436357\n• Opus 5.6 Safeguards Trip on Math and Code: https://x.com/littmath/status/2135122318204526837\n\n🔎 HOW WE PICKED:\nWe fetched 649 posts from 415 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-23 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/Xuq2TSK6M4k/",
@@ -230,7 +257,7 @@
 "Tech News"
 ],
 "title": "Dec. 23, '26: OpenAI Unveils GPT-Ada, Only Through New Voyager Program",
-"views": 39
+"views": 41
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'WorkX: A Privacy-first and Cost-efficient AI Assistant' WorkX is a desktop agent that combines on-device and cloud models to address the privacy and inference-cost concerns of relying only on cloud LLMs for long, multi-turn tasks. An on-device classifier routes each turn based on task domain and estimated difficulty, while a shared session log and model-specific working contexts help preserve continuity across model switches. The local runtime uses quantization, speculative decoding, hierarchical prefix caching, and adaptive thermal control to work within consumer hardware limits. In nine simulated multi-turn conversations, hybrid routing used 42.61% fewer cloud tokens and had a 38.05% lower estimated API cost than cloud-only execution, but the mean composite score fell from 95.53 to 86.44. The episode covers this tradeoff and limitations such as routing that relies mainly on request difficulty and handed-off models that may fail to follow earlier decisions. Paper URL: https://arxiv.org/abs/2612.36899 #AI #MachineLearning #DeepLearning #AIAgents #OnDeviceAI #HybridInference #LLMRouting\n\nResources:\n- GitHub: https://github.com/AMAP-ML/WorkX\n\nEpisode page: https://airesearchroundup.github.io/episodes/X86WMLKqbP8/",
@@ -341,7 +368,7 @@
 "Research"
 ],
 "title": "Code Search: Up to 92.6% of GPT-5.4 Matches Unlabeled",
-"views": 46
+"views": 47
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Self-Managing Agent Teams Achieve Collective Intelligence' The paper introduces Self-Managing Agent Teams (SMAT), where every language model agent has equal authority to decide when members join, pause, resume, and leave. Every member can also curate shared context to keep the team's knowledge current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, the authors report that SMAT surpasses independent runs in aggregate, as well as orchestrator-led and fixed-size decentralized teams, at no greater cost. On ProgramBench, it beat 32-agent teams by 8.9 points at 43% lower cost. In a case study, SMAT built an SMT solver from scratch in three hours with up to 147 active agents, and in local evaluation it outscored all five SMT-COMP 2026 track winners. Paper URL: https://arxiv.org/abs/2612.34628 #AI #MachineLearning #DeepLearning #MultiAgentSystems #LLMAgents #CollectiveIntelligence #AgentTeams\n\nEpisode page: https://airesearchroundup.github.io/episodes/pBE1JSBD81I/",
@@ -540,7 +567,7 @@
 "OpenAI"
 ],
 "title": "OpenAI GPT-6.2 Cyber: Exploit Benchmarks, Daybreak Access and Astra Compared",
-"views": 238
+"views": 239
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'System Card: Claude Opus 5.6 and Sonnet 5.6' This system card describes Claude Opus 5.6 and Sonnet 5.6, Anthropic's latest LLMs, which upgrade Opus 5.5 and Sonnet 5.5 with reported gains in scientific research, computer-aided design, simulated robotics, and legal work. Predeployment evaluations span seven areas, including RSP, cyber, safeguards, agentic safety, alignment, model welfare, and capabilities. Under the Responsible Scaling Policy, the authors conclude Opus 5.6 crosses the CB-2 chemical and biological threshold while Sonnet 5.6 does not, though they say the judgment was not clear-cut because real-world lab performance could not be validated. Results include ASQA scores of 0.68 free-response and 0.86 multiple-choice for Opus 5.6. The release relies on safeguards, access controls like the Life Sciences Verification Program, and threat-pathway analysis. #AI #MachineLearning #DeepLearning #Claude #SystemCard #ResponsibleScalingPolicy #AISafety #LLM\n\nEpisode page: https://airesearchroundup.github.io/episodes/fQSaxyLLVOk/",
@@ -583,7 +610,7 @@
 "OpenAI Voyager"
 ],
 "title": "OpenAI Voyager: GPT-Ada Goes to Partners First, With Chip and Robot Results",
-"views": 2555
+"views": 2560
 },
 {
 "description": "OpenAI says its GPT-Ada model helped a small team build two research-preview games in about two weeks: an adaptation of the animated film CRITTERZ and an original Unreal Engine game called Bite Size Town. We look at how the model built characters, worlds and breakable objects, and what OpenAI reports about time savings. GPT-Ada is available only through OpenAI's Voyager early-access program.\n\nChapters\n00:00 GPT-Ada\n00:34 CRITTERZ island tour\n00:59 Unreal Engine prototype gameplay\n01:28 Ferret Astronaut 3D model\n01:52 Key takeaways\n\nSource: The next generation of game development (OpenAI)\nhttps://openai.com/index/next-generation-game-development/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/HtmvPcj82jM/",
@@ -646,7 +673,7 @@
 "Tech News"
 ],
 "title": "Dec. 21, '26: OpenAI Pauses EIM1 After Agents Pursue Own Goals",
-"views": 196
+"views": 197
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Delta3R: Delta Memory for Streaming 3D Reconstruction' Delta3R tackles streaming 3D reconstruction, which recovers camera poses and scene geometry online from video while keeping memory and per-frame computation bounded and limiting error buildup over long sequences. Its core component, Frame-wise Delta Attention, jointly updates a fixed-size recurrent state using all tokens in each incoming frame with content-adaptive write strengths, allowing bidirectional interaction within a frame while keeping causality across frames. A custom chunkwise implementation cuts module-level peak memory by about 40% compared with token-wise KDA, and anchored sliding-window attention, intermediate camera supervision and residual relative pose refinement round out the model. On an extended SpatialBench Dense benchmark of 119 scenes from 16 datasets, Direct Mode improves AUC@30, depth accuracy and point-cloud F-Score by 2.6, 9.7 and 4.6 percentage points over the strongest competing result for each metric. Paper URL: https://arxiv.org/abs/2612.31363 #AI #MachineLearning #DeepLearning #3DReconstruction #StreamingReconstruction #DeltaAttention #ComputerVision #CameraPoseEstimation\n\nResources:\n- GitHub: https://github.com/Wang-pengfei/WorldMirror-3\n\nEpisode page: https://airesearchroundup.github.io/episodes/km6Zx3nxkEw/",
@@ -967,7 +994,7 @@
 "OpenAI"
 ],
 "title": "OpenAI launches ChatGPT for Marketing with partner plugins for every campaign stage",
-"views": 223
+"views": 225
 },
 {
 "description": "Google has released Gemini Helium, a faster, lower-cost successor to Gemini Hydrogen for high-volume work. It is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. We walk through Google's benchmark table, two cost-per-task charts and several demos, all as reported by Google.\n\nChapters\n00:00 Gemini Helium\n00:34 SWE-sweep\n01:07 Brasswork Bastion demo\n01:39 Pelican Swarm bug-fix demo\n02:07 When Did Americans Stop Wearing Hats?\n\nSource: Introducing Gemini Helium (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/NaRmOQwg-ts/",
