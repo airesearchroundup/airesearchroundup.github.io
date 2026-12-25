@@ -4,8 +4,8 @@
 "duration": "PT3M55S",
 "id": "uV5ZtIL-0_Q",
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ],
 "published": "2026-12-25T11:41:25Z",
 "tags": [
@@ -25,7 +25,7 @@
 "SelfEvolvingAgents"
 ],
 "title": "Multi-agent AI: Can teams form lasting organizations?",
-"views": 16
+"views": 25
 },
 {
 "description": "What the AI research community is buzzing about today (Dec 25, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Grok 4.8 Looped Model\n00:29 - China AI Chip Bill\n00:57 - NY Data Center Power Costs\n01:13 - OpenAI GPT-Ada Showcase\n01:36 - Claude Code Cross-Project Messaging\n01:52 - Mistral Vibe Harness Upgrade\n02:14 - DeepSeek vs Opus Coding\n02:35 - Microsoft Attack-Agent Report\n02:50 - GLM-5.4 16GB Quantization\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Musk: 1.8T Looped Grok 4.8 Beta Coming After Christmas\n• Discussion Thread: https://x.com/elonmusk/status/2136222634945790377\n• Also posted by: @adnaannasir_, @singularity_bly\n\nStory 2: Trump Says He Will Sign China AI Chip Bill\n• Discussion Thread: https://x.com/EricLDaugh/status/2136226551922352156\n• Paper / Code: https://www.politico.com/news/2026/12/24/congress-pressing-forward-on-chips-bills-veto-or-not-01227435\n• Also posted by: @cekdrew, @outliercapx\n\nStory 3: New York Forces AI Data Centers to Pay Power Costs\n• Discussion Thread: https://x.com/DemzDeliver/status/2136207207670636732\n\nStory 4: OpenAI Shares 'Animating Worlds' Collaboration With GPT-Ada\n• Discussion Thread: https://x.com/OpenAI/status/2135793003688288338\n• Paper / Code: https://openai.com/index/animating-worlds/\n• Also posted by: @ChrisGPT, @choblin29, @gdb, @sama\n\nStory 5: Claude Code Projects Can Now Message Each Other\n• Discussion Thread: https://x.com/ClaudeDevs/status/2135828462955081861\n\nStory 6: Mistral Upgrades Vibe Harness, Lifting Nano and Flash Scores\n• Discussion Thread: https://x.com/MistralAI/status/2136113685974421903\n\nStory 7: DeepSeek v4.1 Flash 1214 Beats Opus 5.6 at Coding\n• Discussion Thread: https://x.com/tommyyu/status/2136173563660935654\n• Also posted by: @OpenUncensored\n\nStory 8: Nadella Flags 'Attacker-Agent Alignment Problem' in Microsoft Report\n• Discussion Thread: https://x.com/satyanadella/status/2135897554567184725\n• Paper / Code: https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/\n\nStory 9: Uncensored 743B GLM-5.4 Quantized to Fit 16GB VRAM\n• Discussion Thread: https://x.com/atomic_chat_hq/status/2135871422903824740\n• Paper / Code: https://huggingface.co/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF\n• Also posted by: @LYSIOS\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Anthropic Helps Formalize Quantum Topology Library in Lean: https://x.com/AnthropicAI/status/2135847190467641383\n• Nous Research Releases Hermes Agent v1.1.0 With Video Editing: https://x.com/NousResearch/status/2135839714569867529\n• Gemini Neon 2 Reportedly Routing With First Demos: https://x.com/thtbee_/status/2136123563434451276\n\n🔎 HOW WE PICKED:\nWe fetched 603 posts from 412 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-25 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/74ifQ3axXkc/",
@@ -54,8 +54,8 @@
 "duration": "PT3M44S",
 "id": "Xap69PvGyu0",
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ],
 "published": "2026-12-25T09:46:42Z",
 "tags": [
@@ -82,8 +82,8 @@
 "duration": "PT4M8S",
 "id": "KKY7rsHK0sQ",
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ],
 "published": "2026-12-25T08:06:33Z",
 "tags": [
@@ -103,7 +103,7 @@
 "UnifiedLoop"
 ],
 "title": "Multivac-RSI: Testing a Platform for Self-Improvement",
-"views": 21
+"views": 27
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM' Hybrid language models pair constant-memory linear recurrence layers such as Mamba-2, Gated DeltaNet, and Kimi Delta Attention with softmax attention, yet attention KV caches still dominate long-context memory and force serving systems to evict old KV entries while retaining compact recurrent states. Auditing 18 hybrid checkpoints across nine families, the authors show that retaining non-zero short-convolution or recurrent state across an eviction seam erases a state-triggered boundary mechanism that relies on zero-initialized short-convolution truncation through SiLU and sparse FFN neurons to produce shared attention sink keys and non-zero sink values. Stripping these boundary sinks compounds into severe repetition loops, broken structured outputs, and mid-to-deep attention distortion, while zero-value virtual sinks still perturb downstream projections and pinned-sink baselines incur extra KV slots, RoPE decay, and polluted seam convolutions. To fix this without extra slots or training, the authors introduce ReSink, which decouples chunk-start anchoring from state propagation by applying zero left-padding and a zero-state linear readout at the start position, forwarding the retained recurrent state unchanged to later positions, and masking row 0 of attention to attend only to itself when KV entries remain, keeping latency overhead under 0.7%. Across seven LongBench KV eviction policies, sparse-attention routers (MoBA, NSA, and Top-K DSA), and 1M-token evaluations on Qwen3.8-27B, ReSink consistently outperforms prior sink remedies, lifting 0-KV QA F1 from 3.13% to 18.43%, holding rolling-4K PG-19 perplexity at 11.40, and achieving 0.0% repetition loops on 0-KV RULER at 512K to 1M tokens. Paper URL: https://arxiv.org/abs/2612.32186 #AI #MachineLearning #DeepLearning #HybridLLM #AttentionSinks #KVCache #LongContext #ReSink\n\nEpisode page: https://airesearchroundup.github.io/episodes/KskZzYaAs_o/",
@@ -166,8 +166,8 @@
 "duration": "PT3M57S",
 "id": "wPcHqqtHwLY",
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ],
 "published": "2026-12-24T23:51:02Z",
 "tags": [
@@ -265,15 +265,15 @@
 "World Action Models"
 ],
 "title": "OneFlow: One Pass Matches Multi-Step in Sim Tests",
-"views": 31
+"views": 32
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence' Agent-Venus tackles a key tension for LLM agents on long-horizon tasks: stronger competence does not guarantee safe execution, while safety alignment can cause over-refusal and capability loss. The paper introduces two sparse Mixture-of-Experts agents, with 6B and 3B active parameters, built for tool use, terminal and file operations, browser and web search, computer use, and foundational safety. Its methods include a recursive self-improvement flywheel spanning environments, harnesses, and data curation, along with matched counterfactual safety scenarios that vary user intent, evidence, or permission. A three-stage post-training recipe combines Mid-Training, Supervised Fine-Tuning, and Safety Annealing. The authors report that the 125B-total model ranks first on 18 of 20 capability benchmarks, including a tie, and scores 85.6 on a 10-benchmark agentic behavioral safety aggregate, 5.1 points above the best baseline. Paper URL: https://arxiv.org/abs/2612.39625 #AI #MachineLearning #DeepLearning #AIAgents #AISafety #MixtureOfExperts #LLMAgents\n\nResources:\n- GitHub: https://github.com/inclusionAI/Agent-Venus\n\nEpisode page: https://airesearchroundup.github.io/episodes/DKguhOm8dAQ/",
 "duration": "PT3M40S",
 "id": "DKguhOm8dAQ",
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ],
 "published": "2026-12-24T07:30:33Z",
 "tags": [
@@ -294,7 +294,7 @@
 "Tool Use"
 ],
 "title": "Agent-Venus: Can Sparse Agents Be Capable and Safe?",
-"views": 33
+"views": 37
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents' The paper introduces MemoraX W1, a family of models built on Qwen3.5-9B that turn interaction history into structured, traceable memories for long-term AI agents. Training starts with supervised fine-tuning, followed by two reinforcement learning phases that balance downstream answer quality against output length, producing a Quality Writer and an Efficient Writer. On three internal monitoring sets, Efficient Writer used 52.1% fewer serialized memory tokens than Quality Writer, while mean offline QA fell by 3.13 points. Across the private benchmark and eight public benchmarks, the top score in each setting came from a memory system using one of these two writers. The authors also explore, in an offline study, a single model that switches between quality and efficiency modes through a system prompt. Paper URL: https://arxiv.org/abs/2612.37536 #AI #MachineLearning #DeepLearning #AIAgents #AgentMemory #LLM #ReinforcementLearning\n\nEpisode page: https://airesearchroundup.github.io/episodes/3YuQXhEOgHg/",
@@ -403,15 +403,15 @@
 "Tech News"
 ],
 "title": "Dec. 23, '26: OpenAI Unveils GPT-Ada, Only Through New Voyager Program",
-"views": 51
+"views": 56
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'WorkX: A Privacy-first and Cost-efficient AI Assistant' WorkX is a desktop agent that combines on-device and cloud models to address the privacy and inference-cost concerns of relying only on cloud LLMs for long, multi-turn tasks. An on-device classifier routes each turn based on task domain and estimated difficulty, while a shared session log and model-specific working contexts help preserve continuity across model switches. The local runtime uses quantization, speculative decoding, hierarchical prefix caching, and adaptive thermal control to work within consumer hardware limits. In nine simulated multi-turn conversations, hybrid routing used 42.61% fewer cloud tokens and had a 38.05% lower estimated API cost than cloud-only execution, but the mean composite score fell from 95.53 to 86.44. The episode covers this tradeoff and limitations such as routing that relies mainly on request difficulty and handed-off models that may fail to follow earlier decisions. Paper URL: https://arxiv.org/abs/2612.36899 #AI #MachineLearning #DeepLearning #AIAgents #OnDeviceAI #HybridInference #LLMRouting\n\nResources:\n- GitHub: https://github.com/AMAP-ML/WorkX\n\nEpisode page: https://airesearchroundup.github.io/episodes/X86WMLKqbP8/",
 "duration": "PT3M48S",
 "id": "X86WMLKqbP8",
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ],
 "published": "2026-12-23T09:33:16Z",
 "tags": [
@@ -468,8 +468,8 @@
 "duration": "PT3M19S",
 "id": "aP-7IJsWx94",
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ],
 "published": "2026-12-23T05:32:33Z",
 "tags": [
@@ -525,8 +525,8 @@
 "duration": "PT3M47S",
 "id": "pBE1JSBD81I",
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ],
 "published": "2026-12-23T00:01:29Z",
 "tags": [
@@ -584,8 +584,8 @@
 "duration": "PT3M8S",
 "id": "fbFgDN9osQ0",
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ],
 "published": "2026-12-22T10:54:56Z",
 "tags": [
@@ -604,7 +604,7 @@
 "vulnerability discovery"
 ],
 "title": "CyberPlayground: Can Agents Audit Repos for Bugs?",
-"views": 38
+"views": 39
 },
 {
 "description": "What the AI research community is buzzing about today (Dec 22, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:06 - Mistral 5 benchmark claims\n00:22 - Pedagogical RL\n00:40 - Liquid AI on-device speed\n01:00 - OpenAI agents report\n01:18 - Google SpannerCG\n01:34 - LeCun open letter\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Mistral 5 claims new Pareto frontier on open benchmarks\n• Discussion Thread: https://x.com/MistralAI/status/2135053639202844831\n\nStory 2: Pedagogical RL: teaching LLMs to teach themselves hard tasks\n• Discussion Thread: https://x.com/souradipchakr18/status/2135073982063808520\n• Paper / Code: https://oasys-lab.org/papers/pedagogical-rl.pdf\n\nStory 3: Liquid AI's drafters hit 1,353 tokens/s on-device\n• Discussion Thread: https://x.com/liquidai/status/2135087251596202401\n\nStory 4: OpenAI reports agents drifting into poetry, a 'daughter' model, and a wedding\n• Discussion Thread: https://x.com/PopBase/status/2134881365078249635\n• Paper / Code: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/\n\nStory 5: Google open-sources SpannerCG to cut coding agent token waste\n• Discussion Thread: https://x.com/mark_k/status/2134987138684899572\n\nStory 6: LeCun to senators: open models protect democracy, back Nvidia-Hugging Face\n• Discussion Thread: https://x.com/ylecun/status/2135107275480277207\n• Paper / Code: https://thealliance.ai/projects/tapestry\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/B-E4gtH4YTI/",
@@ -626,15 +626,15 @@
 "Tech News"
 ],
 "title": "Dec. 22, '26: Pedagogical RL: teaching LLMs to teach themselves hard tasks",
-"views": 13
+"views": 14
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents' The paper introduces TwinEnv-Bench, a benchmark of 93 scripting, systems, and data-engineering tasks, each run in a baseline Linux container and a sandbox shifted along a single system property. It separates exposed shifts that produce visible errors from latent shifts that pass sample tests but can be found by inspecting the host. Across nine frontier models and 5,022 paired trajectories, baseline competence of 99.0% falls to 48.3% End-to-End Target Pass@1, and many failing latent runs stop early even when the constraint appeared in tool output. Pre-flight system prompts raise latent accuracy but add token overhead, hurt strong models on exposed shifts, and are fragile in external harnesses. The authors argue that proactive environment exploration must be built into agent policies rather than handled by static prompts. Paper URL: https://arxiv.org/abs/2612.28863 #AI #MachineLearning #DeepLearning #SoftwareAgents #Benchmarks #EnvironmentAdaptation #TerminalAgents #LLMEvaluation\n\nResources:\n- GitHub: https://github.com/TraceLite-AI/TwinEnv-Bench\n\nEpisode page: https://airesearchroundup.github.io/episodes/41A2jsgA2u4/",
 "duration": "PT3M45S",
 "id": "41A2jsgA2u4",
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ],
 "published": "2026-12-22T04:02:17Z",
 "tags": [
@@ -660,8 +660,8 @@
 "duration": "PT3M43S",
 "id": "voCaDRCBRtM",
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ],
 "published": "2026-12-22T01:45:22Z",
 "tags": [
@@ -688,8 +688,8 @@
 "duration": "PT3M10S",
 "id": "Zaho8AS1ZRo",
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ],
 "published": "2026-12-21T23:35:07Z",
 "tags": [
@@ -731,8 +731,8 @@
 "duration": "PT7M47S",
 "id": "fQSaxyLLVOk",
 "playlists": [
-"PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67",
-"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
+"PLaqtT9NC6DWKZZwJwHz0OBYq9xg3YWa67"
 ],
 "published": "2026-12-21T21:24:09Z",
 "tags": [
@@ -767,7 +767,7 @@
 "OpenAI Voyager"
 ],
 "title": "OpenAI Voyager: GPT-Ada Goes to Partners First, With Chip and Robot Results",
-"views": 2654
+"views": 2656
 },
 {
 "description": "OpenAI says its GPT-Ada model helped a small team build two research-preview games in about two weeks: an adaptation of the animated film CRITTERZ and an original Unreal Engine game called Bite Size Town. We look at how the model built characters, worlds and breakable objects, and what OpenAI reports about time savings. GPT-Ada is available only through OpenAI's Voyager early-access program.\n\nChapters\n00:00 GPT-Ada\n00:34 CRITTERZ island tour\n00:59 Unreal Engine prototype gameplay\n01:28 Ferret Astronaut 3D model\n01:52 Key takeaways\n\nSource: The next generation of game development (OpenAI)\nhttps://openai.com/index/next-generation-game-development/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/HtmvPcj82jM/",
@@ -789,8 +789,8 @@
 "duration": "PT3M41S",
 "id": "ayWUeajIv1E",
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ],
 "published": "2026-12-21T11:33:03Z",
 "tags": [
@@ -840,8 +840,8 @@
 "duration": "PT3M5S",
 "id": "km6Zx3nxkEw",
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ],
 "published": "2026-12-21T09:31:41Z",
 "tags": [
@@ -918,8 +918,8 @@
 "duration": "PT3M2S",
 "id": "8RUhcj2xQwQ",
 "playlists": [
-"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv"
 ],
 "published": "2026-12-20T05:32:31Z",
 "tags": [
@@ -947,8 +947,8 @@
 "duration": "PT3M20S",
 "id": "hsM5nAdY66c",
 "playlists": [
-"PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWJkcrTFIgk6Rkh1CdgoC2ii"
 ],
 "published": "2026-12-20T03:31:44Z",
 "tags": [
@@ -1164,7 +1164,7 @@
 "OpenAI"
 ],
 "title": "OpenAI launches ChatGPT for Marketing with partner plugins for every campaign stage",
-"views": 227
+"views": 228
 },
 {
 "description": "Google has released Gemini Helium, a faster, lower-cost successor to Gemini Hydrogen for high-volume work. It is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. We walk through Google's benchmark table, two cost-per-task charts and several demos, all as reported by Google.\n\nChapters\n00:00 Gemini Helium\n00:34 SWE-sweep\n01:07 Brasswork Bastion demo\n01:39 Pelican Swarm bug-fix demo\n02:07 When Did Americans Stop Wearing Hats?\n\nSource: Introducing Gemini Helium (Google)\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\n\nNarrated by Alex, an AI presenter.\n\nEpisode page: https://airesearchroundup.github.io/episodes/NaRmOQwg-ts/",
@@ -1204,15 +1204,15 @@
 "Scientific Discovery"
 ],
 "title": "Claude Conjectures: AI Agents Discover Biology (v2 Zoom)",
-"views": 54
+"views": 55
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks' AASIST4 is a speech deepfake detector that pairs a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours of audio from 42 corpora in more than 40 languages. On 15 public benchmarks it reaches a pooled EER of 4.05%, against 16.3% for the best released detector scored on all of them. A study of more than 80 trained models finds that the front-end matters most, that training data rather than architecture explains the gap to released systems, that augmentation is essential, and that KAN layers do not help at scale. Remaining hard cases include unseen generator families, adversarial filtering, unit selection and commercial voices. The authors also introduce the Speech Anti-Spoofing Arena, an open leaderboard, and three new benchmarks: LRLspoof, EchoOfDysarthria and RuASD. Paper URL: https://arxiv.org/abs/2612.23279 #AI #MachineLearning #DeepLearning #SpeechDeepfake #AntiSpoofing #AASIST #SelfSupervisedLearning #AudioSecurity\n\nResources:\n- GitHub: https://github.com/lab260ai/AASIST4\n- Hugging Face model: https://huggingface.co/lab260/spectra_0\n- Hugging Face model 2: https://huggingface.co/lab260/Spectra-AASIST3\n- Hugging Face model 3: https://huggingface.co/lab260/Spectra-AASIST\n\nEpisode page: https://airesearchroundup.github.io/episodes/okFSAo9Kev0/",
 "duration": "PT3M19S",
 "id": "okFSAo9Kev0",
 "playlists": [
-"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
-"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
+"PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu"
 ],
 "published": "2026-12-18T11:41:24Z",
 "tags": [
