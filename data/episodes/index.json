@@ -28,7 +28,7 @@
 "title": "Safety, Privacy & Alignment"
 },
 {
-"count": 543,
+"count": 544,
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use"
@@ -64,7 +64,7 @@
 "title": "Architectures, Optimization & RL"
 },
 {
-"count": 905,
+"count": 906,
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation"
@@ -82,7 +82,7 @@
 "title": "Trending on X"
 },
 {
-"count": 2403,
+"count": 2405,
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers"
