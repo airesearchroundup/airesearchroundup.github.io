@@ -1,5 +1,38 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Omni-Agent: Harnessing Agents for Any Modality' Native omni-modal models ingest only 15 of the 126 modalities in the atlas compiled by Fei et al. (University of Oxford and National University of Singapore), while tools-only coding agents open over 90% of tasks yet often silently misread long-tail files due to wrong metadata or missing content perception. To solve this without training, the authors separate modality, form, and format, observing that modalities form an open set while their underlying data forms are closed at 11. Omni-Agent is an open-source harness wrapping any unmodified OpenAI-compatible LLM with a Sense layer (attaching verified decoding, a signal engine, coarse-to-fine perception, and perception experts to those 11 forms) and a Mind layer that runs parallel trajectories and uses a fresh-context judge to re-measure raw files whenever they disagree. Evaluated on OmniSense-Bench across ten backbones (three GPT models and seven open-weight models from 9B to 552B parameters), Omni-Agent improves every backbone over tools-only baselines, averaging +10.1 hard-tier perception points and +8.8 overall answer points. With GPT-6.2-sol, it reaches 98.1% perception accuracy and surpasses Claude Code with Claude Opus 5 on hard tasks by 12.5 perception points and 13.5 answer points using about one-third the input tokens. Paper URL: https://arxiv.org/abs/2612.35524 #AI #MachineLearning #DeepLearning #OmniAgent #MultimodalAI #AIAgents #LLM #OmniSenseBench\n\nResources:\n- GitHub: https://github.com/Omni-Verses/Omni-Agent",
+"duration": "",
+"id": "mI4Uvw6O-Rc",
+"playlists": [],
+"published": "2026-12-26T07:52:15Z",
+"source": "rss",
+"tags": [],
+"title": "Omni-Agent: Avg +10.1pt hard perception vs tools-only",
+"views": 4
+},
+{
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence' LLaVA-OneVision-2.5 (OV2.5) is a family of 4B and 9B multimodal models unifying offline video understanding and causal streaming at up to 30 fps with shared weights. To overcome the linear token scaling and low streaming frame rates of uniform sampling, its Adaptive Peak-Canvas (APC) design uses motion-vector and residual bit-costs from the video bitstream to allocate token budgets while keeping full spatial coverage and coordinate alignment via 3D RoPE and M-RoPE. For online streaming, APC operates causally every second with zero lookahead, while fork-and-commit duplex inference lets a weight-sharing child fork from a frozen KV-cache snapshot to answer on a trigger token while the parent keeps watching. Trained with a five-stage recipe up to 128K context using Segment-Balanced Focal Loss and accompanied by 391.5K streaming QA pairs, OV2.5-9B beats Qwen3.5-9B on 22 of 23 offline benchmarks, matches or exceeds it on 10 benchmarks with 2.3 to 24.1 times fewer tokens, and scores 72.0 on OVO-Bench and 30.7 on StreamArenaPro. The authors also note lower scores on OCRBench (83.1 vs. 88.3) and DocVQA (93.9 vs. 95.9), likely from 3x3 patch merging. Paper URL: https://arxiv.org/abs/2612.38897 #AI #MachineLearning #DeepLearning #VideoAI #StreamingVideo #MultimodalAI #VisionLanguageModels #LLaVAOneVision\n\nResources:\n- GitHub: https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5\n- Hugging Face model: https://huggingface.co/lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct\n- Hugging Face model 2: https://huggingface.co/lmms-lab-encoder/LLaVA-OneVision-2.5-9B-Instruct",
+"duration": "",
+"id": "chhStKJmG6M",
+"playlists": [],
+"published": "2026-12-26T05:54:01Z",
+"source": "rss",
+"tags": [],
+"title": "LLaVA-OneVision-2.5: Can video codecs guide streaming AI?",
+"views": 2
+},
+{
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents' RSI-Galaxy addresses the limits of static and benchmark-level LLM agent scaffolds through three coupled stages: Evolve, Scale, and Internalize. In Evolve, a bounded Generator-Analyst-Evolver loop runs up to five revisions per task atop a Fixed Main Loop supporting runtimes like ReAct, Codex, and Claude Code, optimizing Prompt, Plan, Tool, Memory, and Compact modules inside a five-stage sandbox that exposes only scalar rewards. Scale combines over 1,000 open-source Model Context Protocol (MCP) services across 12 domains into the RSI-Task Galaxy (10,000+ tasks) and builds the RSI-Harness Galaxy with 7,185 distinct five-module combinations across 7,245 classified harnesses. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play frozen harnesses lift macro-average performance across AutomationBench, MCPMark Verified, and SkillsBench by +5.55 pp on ReAct and +4.48 pp on Codex, with gains concentrated on non-Easy tasks and zero-shot transfer observed on GLM-5.3-Flash and Qwen4-35B-A3B. Finally, Internalize distills full-score passing trajectories—including hard cases where evolution raises training-pool coverage from 52.4% to 79.5% while cutting median turns from 40 to 24—into Qwen3.6-27B via supervised fine-tuning, where the Hybrid model lifts the three-benchmark average to 64.93 versus 56.55 for Static Pass@4 under native harnesses. Paper URL: https://arxiv.org/abs/2612.41368 #AI #MachineLearning #DeepLearning #LLMAgents #AgentHarness #ModelContextProtocol #SupervisedFineTuning #RSIGalaxy",
+"duration": "",
+"id": "ItrvTJ0wisM",
+"playlists": [],
+"published": "2026-12-26T03:51:41Z",
+"source": "rss",
+"tags": [],
+"title": "RSI-Galaxy: Distilled Qwen3.6-27B Beats Static Pass@4",
+"views": 6
+},
+{
 "description": "In this AI Research Roundup episode, Alex discusses the paper: '3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements' 3DGameAgentBench evaluates multi-turn coding agents as users iteratively add, revise, or remove requirements while building 65 playable Three.js 3D browser games across nine genres over 5 to 11 turns (529 user requests total). Instead of scoring only the final prompt or unfairly penalizing requested changes with outdated tests, it tracks requirement lifecycles and verifies live Chromium behavior using native input, runtime state, and rendered frames across 1,071 tests (580 final-turn and 491 earlier-turn). Across 25 model-harness configurations evaluated with a regularized 1PL-IRT Module Score fitted to adjudicated Step-5 verdicts (mean Overall Module Score 47.68%), adding earlier-turn tests swapped the top two leaders: GPT-6.3-Astra edged GPT-6.2-Astra overall (68.27% vs. 67.75%, 95% bootstrap interval [-4.62, +5.46]) despite trailing on final-turn tests (53.28% vs. 55.13%), reversing 14 of 300 pairwise orderings. Across 1,525 deliveries scored with both suites, 25 of 53 that passed every final-turn test failed at least one earlier test, though longitudinal replay of 20 failed pairs found 18 failed throughout, one passed throughout, and one remained unresolved, with zero confirmed regressions. In 19 tracked rule revisions (76 trajectories), all 72 runs that met the new rule sustained it through delivery, while an intermediate study caught failures between passing endpoints (196 of 2,417 traces) and blind playtests showed Elo correlated strongly with overall score (ρ = 0.891). Paper URL: https://arxiv.org/abs/2612.41291 #AI #MachineLearning #DeepLearning #CodingAgents #3DGameAgentBench #AIBenchmarks #ThreeJS #MultiTurnAgents\n\nResources:\n- GitHub: https://github.com/suyoumo/3DGameAgentBench",
 "duration": "",
 "id": "-HOrcum6Phc",
