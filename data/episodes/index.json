@@ -4,7 +4,7 @@
 "custom_url": "@airesearchroundup",
 "playlists": [
 {
-"count": 87,
+"count": 88,
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X"
@@ -58,7 +58,7 @@
 "title": "Science & Math"
 },
 {
-"count": 708,
+"count": 709,
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL"
@@ -76,13 +76,13 @@
 "title": "ICLR papers"
 },
 {
-"count": 1901,
+"count": 1902,
 "description": "ArXiv papers trending on X (Twitter).",
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X"
 },
 {
-"count": 2413,
+"count": 2414,
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers"
