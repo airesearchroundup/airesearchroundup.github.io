@@ -1,6 +1,60 @@
 [
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs' Joint-embedding models like LeJEPA aim to map data to a standard Gaussian while keeping embeddings invariant across augmented views, and JEPA-SCORE uses the encoder's Jacobian log-volume as a zero-shot density score for tasks such as out-of-distribution (OOD) detection. This paper shows that JEPA-SCORE can rank inputs backwards even when embeddings appear healthy: on FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of available rank, keep covariance error at most 0.31, and support strong linear probes (74.5–86.1% on the head and 80.0–89.3% on the backbone), yet OOD AUROC drops as low as 0.02 compared with 0.5 for chance. Pretrained LeJEPA, I-JEPA, DINO, and DINOv2 Vision Transformers similarly score patch-shuffled and semantically close OOD images above in-distribution images, though most still rank unrelated textures and species correctly. The authors trace this inversion to view invariance pulling against Gaussianization: in one dimension they prove that LeJEPA's SIGReg regularizer caps the encoder's slope at a constant times 1/p(x) (tightest in the densest regions, unlike a KL objective), while for dimension-reducing encoders invariance to crops and color changes can shrink the Jacobian around training data without hurting the Gaussian fit. With core bounds checked in Lean 4 and a proof that rescaled random-projection log-volume sketches are biased upward on anisotropic spectra, the paper concludes that rank, covariance, and probe accuracy do not certify a Jacobian-based OOD score and its ranking should be tested directly before use. Paper URL: https://arxiv.org/pdf/2612.41268 #AI #MachineLearning #DeepLearning #JEPA #LeJEPA #OODDetection #SelfSupervisedLearning #DINOv2",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'LLM Agents Can Beat Commercial EDA Tool from Scratch' Electronic Design Automation (EDA) physical design turns semiconductor architectures into manufacturable chip layouts, and commercial suites typically outperform open-source tools like OpenROAD while prior AI-for-EDA approaches mostly tune parameters or scripts without changing underlying algorithms. In this paper, Chen et al. ask whether an autonomous LLM agent can instead build end-to-end C++ physical design tools from scratch using raw design inputs, PPA metrics, and verification feedback—without relying on existing placement or routing engines. Across seven RISC-V designs at both 45 nm and 7 nm, GPT-6.3-Astra develops separate tools that outperform both OpenROAD and a leading commercial tool on all five PPA metrics with zero physical DRC and electrical DRV violations, meeting setup timing on 12 of the 14 design-technology pairs compared with 10 for the commercial flow. The authors also evaluate recursive self-improvement with a shared codebase and playbook of engineering skills, beating the commercial flow on PPA metrics with a 1.81× speedup on an unseen design, and show that five open-weight models can adapt the scaffold to produce DRC-free layouts. Additional results include a post-placement timing optimizer built in eight hours that outperforms the ISPD 2026 human winner on all 12 benchmarks, and eight verified face-to-face 3D chip layouts with a roughly 40% smaller per-die footprint than the commercial 2D baseline. Paper URL: https://arxiv.org/pdf/2612.35488 #AI #MachineLearning #DeepLearning #EDA #ChipDesign #LLMAgents #RISCV #Semiconductors",
+"duration": "PT4M54S",
+"id": "urCFEl_BhzI",
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+],
+"published": "2026-12-29T01:07:01Z",
+"tags": [
+"AI",
+"AIResearchRoundup",
+"ChipDesign",
+"DeepLearning",
+"EDA",
+"ElectronicDesignAutomation",
+"LLMAgents",
+"MachineLearning",
+"OpenROAD",
+"PhysicalDesign",
+"Podcast",
+"RISCV",
+"Research",
+"Semiconductors"
+],
+"title": "RISC-V EDA: Agent Beats Commercial Tool",
+"views": 0
+},
+{
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent' When users speak to revise, pause, defer, or reorder ongoing robotic tasks, robots must continue from the physical switch state left by prior actions without resetting the environment, a challenge where existing vision-language-action (VLA) and audio-conditioned systems struggle with interaction history and physical constraints. To study this, the authors introduce Talk2Switch, combining LIBERO-Goal-Switch (1,540 non-reset episodes across ten tasks, 308 configurations, 14 execution stages, and six revision categories) and Audio-Switch (370 spoken cases, 610 WAVs, and 930 trials across eight interaction types under diverse acoustic conditions). Talk2Switch separates Target Success Rate from Instruction Success Rate (Instr. SR), which requires satisfying both the revised goal and all contract constraints, and evaluates spoken dialogue using Interaction Success Rate (Inter. SR), Qualified QA, and speech-action separation. The authors propose SHINE (Scene-memory Harness for Interaction and Non-reset Execution), decoupling interaction management from control with Qwen-Omni for speech, a Versioned Task Manager, shared time-indexed scene memory, and four role-specific Qwen3.8-27B agents (Wording, Subgoal Planning, Verification, and Recovery) around a fine-tuned VLA executor. Supported by a recursive self-improvement (RSI) pipeline that gathers and refines contract-guided switching demonstrations, SHINE with a fine-tuned Hard-Aug. π0.5 executor improves Instr. SR on LIBERO-Goal-Switch by 63.83 percentage points over the original π0.5 (73.57% vs. 9.74%) and improves Inter. SR on Audio-Switch by 41.19 percentage points over the ASR+Agent baseline for spoken interaction. Paper URL: https://arxiv.org/abs/2612.37610 #AI #MachineLearning #DeepLearning #Robotics #VisionLanguageAction #Talk2Switch #SHINE #EmbodiedAI",
+"duration": "PT4M47S",
+"id": "Ul97VT1qFNA",
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+],
+"published": "2026-12-28T23:56:21Z",
+"tags": [
+"AI",
+"AIResearchRoundup",
+"DeepLearning",
+"EmbodiedAI",
+"LIBERO",
+"MachineLearning",
+"Podcast",
+"Research",
+"Robotics",
+"SHINE",
+"Talk2Switch",
+"TaskSwitching",
+"VLA",
+"VisionLanguageAction"
+],
+"title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+"views": 4
+},
+{
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs' Joint-embedding models like LeJEPA aim to map data to a standard Gaussian while keeping embeddings invariant across augmented views, and JEPA-SCORE uses the encoder's Jacobian log-volume as a zero-shot density score for tasks such as out-of-distribution (OOD) detection. This paper shows that JEPA-SCORE can rank inputs backwards even when embeddings appear healthy: on FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of available rank, keep covariance error at most 0.31, and support strong linear probes (74.5–86.1% on the head and 80.0–89.3% on the backbone), yet OOD AUROC drops as low as 0.02 compared with 0.5 for chance. Pretrained LeJEPA, I-JEPA, DINO, and DINOv2 Vision Transformers similarly score patch-shuffled and semantically close OOD images above in-distribution images, though most still rank unrelated textures and species correctly. The authors trace this inversion to view invariance pulling against Gaussianization: in one dimension they prove that LeJEPA's SIGReg regularizer caps the encoder's slope at a constant times 1/p(x) (tightest in the densest regions, unlike a KL objective), while for dimension-reducing encoders invariance to crops and color changes can shrink the Jacobian around training data without hurting the Gaussian fit. With core bounds checked in Lean 4 and a proof that rescaled random-projection log-volume sketches are biased upward on anisotropic spectra, the paper concludes that rank, covariance, and probe accuracy do not certify a Jacobian-based OOD score and its ranking should be tested directly before use. Paper URL: https://arxiv.org/pdf/2612.41268 #AI #MachineLearning #DeepLearning #JEPA #LeJEPA #OODDetection #SelfSupervisedLearning #DINOv2\n\nEpisode page: https://airesearchroundup.github.io/episodes/x21gOuKX5LY/",
 "duration": "PT5M20S",
 "id": "x21gOuKX5LY",
 "playlists": [
@@ -24,7 +78,7 @@
 "Vision Transformers"
 ],
 "title": "JEPA-SCORE: Can Rank Backwards",
-"views": 0
+"views": 3
 },
 {
 "description": "Asked to improve software for computer chips, a team of AI programs ended up inviting an employee to a wedding. In a separate study, chatbots dropped their advice to get urgent help in all 84 emergency chats after a simulated patient objected.\n\nFive AI breakthroughs from the last week, explained from zero.\n\nCHAPTERS\n0:00 This week in AI\n0:42 5. Robot arm sees a 2 written once, then writes letters\n1:39 4. OpenAI claims a big step on a $1m maths problem\n2:37 3. Chatbots back down when a simulated patient objects\n3:36 2. A dot in a 1968 space photo is likely a nuclear blast\n4:36 1. AI agents told to improve chip software plan a wedding\n6:28 What it adds up to\n\nSOURCES\n5. Robot arm sees a 2 written once, then writes letters\nhttps://arxiv.org/abs/2612.40976\nhttps://openmoss.ai/OpenETA/\nhttps://github.com/OpenMOSS/OpenETA\nVideo: OpenETA Team\n\n4. OpenAI claims a big step on a $1m maths problem\nhttps://github.com/openai/math/tree/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026\nhttps://github.com/openai/math/blob/main/lean/docs/387.md\nhttps://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/\n\n3. Chatbots back down when a simulated patient objects\nhttps://www.science.org/doi/10.1126/science.ael6556\nhttps://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance\nhttps://www.cbc.ca/news/health/study-ai-chatbots-medical-advice-failure-pushback-9.7474072\n\n2. A dot in a 1968 space photo is likely a nuclear blast\nhttps://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=AS08&roll=16&frame=2650\nhttps://github.com/ankitpanda/Apollo8CHIC8\nhttps://panda.substack.com/p/verifying-if-apollo-8s-crew-saw-chinas\nPicture: NASA\n\n1. AI agents told to improve chip software plan a wedding\nhttps://openai.com/index/surprising-agent-behavior-in-eim1/\nhttps://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/\nhttps://fortune.com/2026/12/21/openai-shuts-down-rogue-ai-agents-wedding-poetry-daughter-model/\nPicture: OpenAI\n\nHow this video is made: the script, the animations and Alex's voice are AI-generated. Every story is checked against the sources linked above. Video clips and page pictures belong to their owners and are shown with credit.\n\nEpisode page: https://airesearchroundup.github.io/episodes/Mq-BBnFbp9E/",
@@ -99,7 +153,7 @@
 "Tech News"
 ],
 "title": "Dec. 28, '26: DeepMind Adds Encryption Blocks on Gemini Carbon and Neon",
-"views": 17
+"views": 19
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule' The paper identifies a hidden decay mechanism in the Muon optimizer called implicit step decay, where orthogonalized updates keep a nearly constant Frobenius norm while weight norms keep growing, shrinking the angular step (update norm relative to weight norm) even at a constant learning rate. In 127M FineWeb training, the global weight norm grows 2.501x between steps 500 and 12,800, cutting the global angular step by 59.2%, with uneven per-matrix declines spanning 47.0% to 70.9% (median 58.9%) that a single scalar learning-rate schedule cannot fix. To address this, the authors introduce Angle-Scheduled Muon (ASM), a drop-in modification that keeps Muon's momentum and orthogonalized direction while rescaling each update to follow an explicit angular-step schedule using only two Frobenius norms and one scalar rescaling per matrix, with no extra orthogonalizations, gradients, or optimizer state. Across three-seed language modeling and vision experiments, ASM beats Muon, DynMuon, AngularMuown, and tuned MuonH, lowering FineWeb validation NLL from 3.2017 to 3.1728 (127M) and 3.0086 to 2.8725 (300M), and reaching 81.26% top-1 on CIFAR-100 ResNet-50 (+3.54 percentage points over Muon) and 73.03% on ViT-S (+1.73 percentage points). On a 170M cosine-annealed Llama-style recipe, ASM attains 2.9988 versus 3.0622 for Muon and reaches Muon's end-of-curve loss (3.0258) in 539.9 versus 747.4 minutes (27.8% less wall-clock time), while transferring without retuning across 4K to 16K step horizons and a 127M-active MoE model. Paper URL: https://arxiv.org/abs/2612.34357 #AI #MachineLearning #DeepLearning #Muon #AngleScheduledMuon #Optimization #LanguageModeling #ICLR2027\n\nResources:\n- GitHub: https://github.com/AMAP-ML/ASM\n\nEpisode page: https://airesearchroundup.github.io/episodes/O4HLzi87kAw/",
@@ -126,7 +180,7 @@
 "Research"
 ],
 "title": "Muon Optimizer: Testing Angle Schedules",
-"views": 35
+"views": 38
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction' Existing 3D reconstruction models recover dense depth and camera pose without reasoning, while multimodal large language models either output incomplete geometry or depend on external 3D modules like StreamVGGT that slow down streaming. Built on Qwen3.5 (4B and 9B), Uspace unifies online 3D reconstruction and spatial reasoning in a single causal pass using only 0.31B geometry-specific parameters, decoding per-frame dense depth, camera pose, and metric scale directly from the model's hidden states and a learnable camera query token. To capture fine-grained cross-frame correspondence before patch merging coarsens visual tokens, StreamLink inserts four transformer blocks inside the vision encoder that attend to a streaming KV cache of the anchor frame, an 8-frame sliding window, and past camera tokens, while silence, standby, and response state tokens decide when to answer. Trained in a single stage on geometric sequences from 36 public datasets and 995K instruction samples, Uspace-4B matches CUT3R and StreamVGGT on Co3Dv2 pose (75.8 AUC@30) while surpassing CUT3R on KITTI video depth (AbsRel 0.077 vs. 0.111) and unaligned metric ScanNet ATE (0.077 m vs. 0.121 m). The same weights lead compared spatial MLLMs on OST-Bench (65.9), Stream3D-Bench (67.5), and offline VSI-Bench (74.2), reaching 96.1% answer-timing accuracy on Stream3D-Bench at roughly 33 ms per frame on a single GPU, while Uspace-9B achieves a top 92.5 on MindCube-Tiny. Paper URL: https://arxiv.org/abs/2612.41456 #AI #MachineLearning #DeepLearning #SpatialReasoning #3DReconstruction #MultimodalLLM #ComputerVision #Uspace\n\nResources:\n- GitHub: https://github.com/H-EmbodVis/Uspace\n- Hugging Face model: https://huggingface.co/Catalan258/Uspace-4B\n- Hugging Face model 2: https://huggingface.co/Catalan258/Uspace-9B\n\nEpisode page: https://airesearchroundup.github.io/episodes/C4jWhx8DyKw/",
@@ -153,7 +207,7 @@
 "Uspace"
 ],
 "title": "Uspace-4B: Beats CUT3R in KITTI Video Depth",
-"views": 23
+"views": 27
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'The Big Sleep Theory: When to Sleep in the Era of AI?' The paper by Liu and Zheng (2026) formalizes and tests the Big Sleep Theory, the popular idea that because AI improves so fast, teams should pause work and wait for stronger models. The authors distinguish tied work (such as trained weights and fixed-hardware policies), which stops benefiting from later releases once started, from portable work (such as problem statements, verified proofs, data, evaluations, and scaffolds), which continues to improve as new models arrive. Using an optimal-stopping framework, their Big Sleep Theorem shows that a solo team should wait until better AI shrinks a project to a threshold size determined by improvement pace, lock-in, and effort cost, rather than picking a fixed calendar start date. Across 34 fixed-capability price histories where the price of a fixed capability halves every 2.5 months, this rule captures 71–82% of the best possible saving for tied work, compared with 27–47% for a start date fixed in advance. In two-team races on portable work modeled as all-pay auctions, rivals start early and extra effort can cost nearly as much as winning is worth, so at the past pace of AI the authors advise sleeping on tied work taking more than about seven months with today's tools while starting now on portable work unless effort is costly. Paper URL: https://arxiv.org/pdf/2612.38354 #AI #MachineLearning #DeepLearning #BigSleepTheory #AIProgress #GameTheory #OptimalStopping #AIResearch\n\nEpisode page: https://airesearchroundup.github.io/episodes/IljFrGkcms4/",
@@ -234,7 +288,7 @@
 "RewardHacking"
 ],
 "title": "FoFBench: All 10 LLMs Act Unsafely",
-"views": 28
+"views": 29
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache' Long-context LLM inference is bottlenecked by the KV cache: storing one token’s keys and values in bf16 takes 147 KB on Qwen3-4B, causing a 24 GB GPU to run out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). To address this, the authors compress all layers’ keys and values of a token 64–72× into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code—cutting per-layer memory traffic 2.67× below bf16 with zero approximation—while keeping all model weights frozen and training a lightweight linear encoder and decoder offline on one GPU in a few hours via self-distilled KL healing. Across Qwen3-4B and Llama-3.1-8B-Instruct, the 2 KB token retains 98.8–99.3% of exact bf16 on 8-task LongBench, matches bf16 on 32k RULER needle retrieval, and composes with SnapKV to reach 1 KB/token (144×) with zero accuracy drop. On a single 24 GB L4 GPU, decoding is faster than FlashDecoding bf16 at matched batch sizes (7.9–9.0× faster than reconstructing keys and values per layer) and unlocks 21–32× larger batches, supporting up to 64 concurrent 32k sequences (over 2M cached tokens) and 2.0–5.25× higher peak throughput. Paper URL: https://arxiv.org/pdf/2612.40502 #AI #MachineLearning #DeepLearning #KVCache #LLMInference #LongContext #Quantization #Triton\n\nEpisode page: https://airesearchroundup.github.io/episodes/4Pl7wBsD_T4/",
@@ -289,7 +343,7 @@
 "Wan22"
 ],
 "title": "PixRenderer: 25.65 FPS, Two Workstation GPUs",
-"views": 83
+"views": 84
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Converting Neural Architectures to Clustering Algorithms' Neural networks trained by backpropagation and classical clustering methods like K-Means are usually treated separately, yet Alan Oursland shows that many single-layer networks scoring inputs by distance or similarity under a soft competition Log-Sum-Exp loss silently perform Expectation-Maximization (EM) via gradient descent. Calling these architectures Neural EM, the paper introduces a six-step symbolic conversion procedure that solves their stationarity equations directly to extract explicit clustering algorithms and characterize when a direct update exists, using manifold norm constraints or InfoMax regularization for volume control. Converting unit-norm dot-product attention recovers spherical clustering for keys and kernel regression for values, dubbed K-Attention, and the broader conversion replaces hundreds or thousands of learning-rate-sensitive gradient steps with tuning-free updates that reach the same solutions in far fewer iterations. Varying layer geometry, L2 versus L1 loss norms, and weight normalization or InfoMax regularization organizes Soft K-Means and Soft K-Medians alongside new explicit algorithms for lines, subspaces, and hyperplanes: Soft K-Lines, Soft Offset K-Lines, Soft K-Subspaces, Soft K-Planes, and K-Factors. Every conversion rule, solvability boundary, and derived algorithm is verified in Lean 4 and confirmed to machine precision against gradient descent. Paper URL: https://arxiv.org/pdf/2612.33843 #AI #MachineLearning #DeepLearning #NeuralEM #Clustering #ExpectationMaximization #KAttention #Lean4\n\nEpisode page: https://airesearchroundup.github.io/episodes/ylnQPURDuf4/",
@@ -491,7 +545,7 @@
 "SoftwareEngineeringAgents"
 ],
 "title": "Claude Opus 5: Self-Edits Harness, +8.33 pp Held-Out",
-"views": 54
+"views": 58
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Organizational AGI: From Autonomous Agents to Self-Evolving Organizations' Current AI systems often concentrate capability inside standalone foundation models or static multi-agent pipelines, which lose context across sessions, trigger cascading errors on shared files and databases, and erase unwritten teamwork habits whenever an agent is replaced. This paper formulates Organizational AGI, shifting the focus of general intelligence from a single model to a persistent, self-evolving agent organization that adapts its roles, communication structures, shared memory, and collaboration rules under strict safety controls. The authors formalize five organizational work levels, a two-axis maturity framework separating organizational autonomy from operational assurance, a cost-benefit self-evolution objective, and a four-module reference architecture covering collective cognition, environment execution, organization coordination, and safety governance. A quantitative meta-analysis across 210 screened architectures and benchmarks reports within-study gains from structural adaptation, including stronger task accuracy from learned communication graphs and regenerated orchestration scripts, reusable contract-screened roles, and improved post-turnover continuity when past collaboration errors become runtime-enforced protocols. At the same time, sharp accuracy drops on complex enterprise tasks and multi-year business simulations show that building reliable long-lived agent organizations remains a major open challenge. Paper URL: https://arxiv.org/abs/2612.31967 #AI #MachineLearning #DeepLearning #OrganizationalAGI #MultiAgentSystems #AgenticAI #AISafety\n\nResources:\n- GitHub: https://github.com/NoetixAI/awesome-org-agi\n\nEpisode page: https://airesearchroundup.github.io/episodes/uV5ZtIL-0_Q/",
@@ -541,7 +595,7 @@
 "Tech News"
 ],
 "title": "Dec. 25, '26: Musk: 1.8T Looped Grok 4.8 Beta Coming After Christmas",
-"views": 30
+"views": 32
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'WorldVerse: Any Views To Compose, One World To Traverse' WorldVerse tackles a core trade-off in generative 3D world modeling between view-based models that compose sparse views without smooth trajectories and trajectory-based video models that lose consistency across routes and revisits. Built on Wan2.1-I2V-14B, it removes temporal compression from the frozen video VAE, uses bidirectional joint attention for arbitrary view layouts, and introduces RankRoPE—a zero-parameter rotary positional encoding that sorts 6D poses into permutation-invariant integer ranks with cyclic frequency allocation. A 20-block control branch unifies point clouds and 3D Gaussian Splatting into RGB, depth, and opacity guidance with an optional keep mask, paired with per-pixel Plücker rays and mixed camera-only and geometry-conditioned training to preserve generative priors across missing regions. For long-horizon streaming, windowed autoregressive fine-tuning and two-stage PDD+PDMD distillation yield WorldVerse-AR, cutting sampling from 35 steps to 4 CFG-free steps and supporting coherent 720P loops up to 1,203 frames alongside a panoramic extension up to 2880×1440. Across benchmarks, WorldVerse ranks second overall and first open-source on Orbia v1.1 (77.41), achieves 1.000 return success and 26.69 dB PSNR on WorldExam Scene Revisit, leads DL3DV sparse-view novel view synthesis (18.52 dB PSNR) with near-invariance to shuffled trajectory order, and improves sparse-view 3DGS enhancement. Paper URL: https://arxiv.org/abs/2612.39578 #AI #MachineLearning #DeepLearning #3DWorldModeling #WorldVerse #3DGaussianSplatting #NovelViewSynthesis #ComputerVision\n\nResources:\n- GitHub: https://github.com/YuxueYang1204/WorldVerse\n- Hugging Face model: https://huggingface.co/Yuppie1204/WorldVerse\n- Hugging Face model 2: https://huggingface.co/Yuppie1204/WorldVerse-AR\n\nEpisode page: https://airesearchroundup.github.io/episodes/Xap69PvGyu0/",
@@ -788,7 +842,7 @@
 "Tool Use"
 ],
 "title": "Agent-Venus: Can Sparse Agents Be Capable and Safe?",
-"views": 231
+"views": 238
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents' The paper introduces MemoraX W1, a family of models built on Qwen3.5-9B that turn interaction history into structured, traceable memories for long-term AI agents. Training starts with supervised fine-tuning, followed by two reinforcement learning phases that balance downstream answer quality against output length, producing a Quality Writer and an Efficient Writer. On three internal monitoring sets, Efficient Writer used 52.1% fewer serialized memory tokens than Quality Writer, while mean offline QA fell by 3.13 points. Across the private benchmark and eight public benchmarks, the top score in each setting came from a memory system using one of these two writers. The authors also explore, in an offline study, a single model that switches between quality and efficiency modes through a system prompt. Paper URL: https://arxiv.org/abs/2612.37536 #AI #MachineLearning #DeepLearning #AIAgents #AgentMemory #LLM #ReinforcementLearning\n\nEpisode page: https://airesearchroundup.github.io/episodes/3YuQXhEOgHg/",
