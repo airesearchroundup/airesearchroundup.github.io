@@ -4,7 +4,7 @@
 "custom_url": "@airesearchroundup",
 "playlists": [
 {
-"count": 88,
+"count": 89,
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X"
@@ -22,7 +22,7 @@
 "title": "Robotics & World Models"
 },
 {
-"count": 203,
+"count": 204,
 "description": "Auto-curated \"Safety, Privacy & Alignment\" playlist.",
 "id": "PLaqtT9NC6DWJ3wFOA9NuqyuKpya-CvA1x",
 "title": "Safety, Privacy & Alignment"
@@ -76,7 +76,7 @@
 "title": "ICLR papers"
 },
 {
-"count": 1908,
+"count": 1909,
 "description": "ArXiv papers trending on X (Twitter).",
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X"
