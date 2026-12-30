@@ -16,7 +16,7 @@
 "title": "Healthcare, Bio & Medical"
 },
 {
-"count": 447,
+"count": 448,
 "description": "Auto-curated \"Robotics & World Models\" playlist.",
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "title": "Robotics & World Models"
@@ -64,7 +64,7 @@
 "title": "Architectures, Optimization & RL"
 },
 {
-"count": 914,
+"count": 915,
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation"
@@ -76,13 +76,13 @@
 "title": "ICLR papers"
 },
 {
-"count": 1914,
+"count": 1915,
 "description": "ArXiv papers trending on X (Twitter).",
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X"
 },
 {
-"count": 2421,
+"count": 2422,
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers"
