@@ -16,7 +16,7 @@
 "title": "Healthcare, Bio & Medical"
 },
 {
-"count": 445,
+"count": 447,
 "description": "Auto-curated \"Robotics & World Models\" playlist.",
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "title": "Robotics & World Models"
@@ -76,13 +76,13 @@
 "title": "ICLR papers"
 },
 {
-"count": 1910,
+"count": 1911,
 "description": "ArXiv papers trending on X (Twitter).",
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X"
 },
 {
-"count": 2416,
+"count": 2417,
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers"
