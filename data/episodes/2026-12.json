@@ -1,17 +1,61 @@
 [
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'TerraWeld: Persistent 3D Worlds from Imperfect Generated Views' TerraWeld tackles the challenge of reconstructing persistent, explorable 3D Gaussian scenes from sparse generated panoramas with known camera poses, where cross-view geometric and appearance inconsistencies often cause duplicated surfaces, blurred textures, and washed-out details. It first uses TerraAlign to refine camera-Z depths from a frozen WorldMirror 2.0 model through patch-wise inverse-depth scale-and-shift optimization guided by dense RoMa v2 correspondences and ARAP-inspired regularization, reducing cross-view surface separation. Next, TerraInit, a feed-forward Gaussian splatting predictor adapted from SplatAnything, anchors Gaussian centers to depth back-projections and predicts local surface attributes to initialize a coherent scene scaffold at novel viewpoints. To refine local details, 3D Spot-Welding visits 12 input and 50 novel locations one at a time, rendering six cubemap faces per location, restoring them with TerraFix (a single-step, reference-conditioned FLUX2-4B diffusion transformer), and reusing those fixed targets across ten consecutive Gaussian updates before advancing. On a 50-scene panoramic benchmark, TerraWeld outperforms compared reconstruction baselines across reported visual-quality, aesthetic, tracking, and flow-cycle metrics, including 21.04 dB PSNR and 0.5921 SSIM on validation views, while running in 5.29 minutes per scene on 8x RTX 4090 GPUs. Paper URL: https://arxiv.org/abs/2612.42213 #AI #MachineLearning #DeepLearning #3DGaussianSplatting #WorldGeneration #3DReconstruction #DiffusionModels #ComputerVision",
-"duration": "",
-"id": "Va_VpRW-AkM",
-"playlists": [],
-"published": "2026-12-30T02:04:25Z",
-"source": "rss",
-"tags": [],
-"title": "TerraWeld: Mapping 3D Worlds",
-"views": 2
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Learning to Trade Efficiently with Financial World Models' The paper investigates whether, under a fixed compute budget, learning a task-agnostic predictive world model can outperform directly optimizing a trading policy in financial markets. Although quantitative finance provides a known downstream objective (portfolio Sharpe ratio) and abundant supervision where trades do not alter future market distributions, extremely low signal-to-noise ratios make end-to-end training of large models computationally expensive. The authors derive an optimal compute allocation between predictive learning and policy learning under a local gradient-estimation criterion, showing that separating the two stages can be computationally advantageous even without improving the task-specific objective's signal-to-noise ratio. They introduce LeJEPA-WM, a three-stage financial world model that trains a LeJEPA encoder on randomly time-warped 15-minute stock views, freezes it to train a causal transformer dynamics model predicting the next window's representation, and then freezes the dynamics model to train a lightweight policy head maximizing portfolio Sharpe ratio net of transaction costs. Across ten years of backtesting with a robust transaction cost model, their approach achieves higher out-of-sample Sharpe ratios than both direct supervision and a return-prediction baseline at a fraction of their training compute at their largest evaluated compute budgets, while the authors also note a decline over time discussed as most likely resulting from technological look-ahead bias. Paper URL: https://arxiv.org/pdf/2612.41421 #AI #MachineLearning #DeepLearning #WorldModels #QuantitativeFinance #AlgorithmicTrading #LeJEPA",
+"duration": "PT5M9S",
+"id": "WAElDqH9lZU",
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
+"PLaqtT9NC6DWL-3YOg5IXcD3LFi5cNpNV9"
+],
+"published": "2026-12-30T03:00:05Z",
+"tags": [
+"AI",
+"AIResearchRoundup",
+"AlgorithmicTrading",
+"DeepLearning",
+"FinancialWorldModels",
+"LeJEPA",
+"LeJEPA-WM",
+"MachineLearning",
+"Podcast",
+"PortfolioOptimization",
+"QuantitativeFinance",
+"Research",
+"SharpeRatio",
+"WorldModels"
+],
+"title": "World Model: Higher Backtest Sharpe Than Baselines",
+"views": 0
 },
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Terrain-Aware Whole-Body MPC for Agile Quadrupedal Locomotion' In this work, Nick Karydakis and Konstantinos Chatzilygeroudis at the University of Patras present a terrain-aware whole-body model predictive controller (MPC) that jointly optimizes whole-body motion, contact forces, and continuous foothold placement under explicit physical bounds. To run full rigid-body dynamics in real time, they formulate a reduced inverse-dynamics optimal control problem that eliminates unactuated inertial base accelerations, shrinking the control vector from 30 to 24 variables per stage while preserving exact base-joint coupling and applying explicit nonlinear bounds on recovered actuator torques. An online local elevation map provides soft foothold references, fitted contact planes, oriented friction cones, and edge-aware touchdown regions, integrated with contact-aided estimation, delay prediction, measured contact feedback, and asynchronous inverse-dynamics tracking. On 448 frozen test problems under a 12 ms solve budget, their sequential quadratic programming (SQP) solver matches acados in acceptance while reaching acceptable iterates 1.4-2.2x faster and outperforming ProxDDP, achieving 100% acceptance on stance, trot, and takeoff problems and 81-89% on flight and landing problems. In simulation the controller completes 108/120 obstacle-course runs, while on a physical Unitree Go2 it achieves 100/100 successive in-place jumps under 12 ms per solve and 22/30 operator-driven crossings of a 15 cm pallet on the online sensed map, alongside fully onboard 48 Hz trotting, push recovery, and uneven-terrain traversal. Paper URL: https://arxiv.org/pdf/2612.38079 #AI #MachineLearning #DeepLearning #Robotics #ModelPredictiveControl #QuadrupedRobots #LeggedLocomotion #UnitreeGo2",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'TerraWeld: Persistent 3D Worlds from Imperfect Generated Views' TerraWeld tackles the challenge of reconstructing persistent, explorable 3D Gaussian scenes from sparse generated panoramas with known camera poses, where cross-view geometric and appearance inconsistencies often cause duplicated surfaces, blurred textures, and washed-out details. It first uses TerraAlign to refine camera-Z depths from a frozen WorldMirror 2.0 model through patch-wise inverse-depth scale-and-shift optimization guided by dense RoMa v2 correspondences and ARAP-inspired regularization, reducing cross-view surface separation. Next, TerraInit, a feed-forward Gaussian splatting predictor adapted from SplatAnything, anchors Gaussian centers to depth back-projections and predicts local surface attributes to initialize a coherent scene scaffold at novel viewpoints. To refine local details, 3D Spot-Welding visits 12 input and 50 novel locations one at a time, rendering six cubemap faces per location, restoring them with TerraFix (a single-step, reference-conditioned FLUX2-4B diffusion transformer), and reusing those fixed targets across ten consecutive Gaussian updates before advancing. On a 50-scene panoramic benchmark, TerraWeld outperforms compared reconstruction baselines across reported visual-quality, aesthetic, tracking, and flow-cycle metrics, including 21.04 dB PSNR and 0.5921 SSIM on validation views, while running in 5.29 minutes per scene on 8x RTX 4090 GPUs. Paper URL: https://arxiv.org/abs/2612.42213 #AI #MachineLearning #DeepLearning #3DGaussianSplatting #WorldGeneration #3DReconstruction #DiffusionModels #ComputerVision",
+"duration": "PT5M18S",
+"id": "Va_VpRW-AkM",
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+],
+"published": "2026-12-30T02:04:25Z",
+"tags": [
+"3DGaussianSplatting",
+"3DReconstruction",
+"3DWorldGeneration",
+"AI",
+"AIResearchRoundup",
+"ComputerVision",
+"DeepLearning",
+"DiffusionTransformer",
+"MachineLearning",
+"NovelViewSynthesis",
+"Podcast",
+"Research",
+"TerraWeld",
+"WorldMirror"
+],
+"title": "TerraWeld: Mapping 3D Worlds",
+"views": 3
+},
+{
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Terrain-Aware Whole-Body MPC for Agile Quadrupedal Locomotion' In this work, Nick Karydakis and Konstantinos Chatzilygeroudis at the University of Patras present a terrain-aware whole-body model predictive controller (MPC) that jointly optimizes whole-body motion, contact forces, and continuous foothold placement under explicit physical bounds. To run full rigid-body dynamics in real time, they formulate a reduced inverse-dynamics optimal control problem that eliminates unactuated inertial base accelerations, shrinking the control vector from 30 to 24 variables per stage while preserving exact base-joint coupling and applying explicit nonlinear bounds on recovered actuator torques. An online local elevation map provides soft foothold references, fitted contact planes, oriented friction cones, and edge-aware touchdown regions, integrated with contact-aided estimation, delay prediction, measured contact feedback, and asynchronous inverse-dynamics tracking. On 448 frozen test problems under a 12 ms solve budget, their sequential quadratic programming (SQP) solver matches acados in acceptance while reaching acceptable iterates 1.4-2.2x faster and outperforming ProxDDP, achieving 100% acceptance on stance, trot, and takeoff problems and 81-89% on flight and landing problems. In simulation the controller completes 108/120 obstacle-course runs, while on a physical Unitree Go2 it achieves 100/100 successive in-place jumps under 12 ms per solve and 22/30 operator-driven crossings of a 15 cm pallet on the online sensed map, alongside fully onboard 48 Hz trotting, push recovery, and uneven-terrain traversal. Paper URL: https://arxiv.org/pdf/2612.38079 #AI #MachineLearning #DeepLearning #Robotics #ModelPredictiveControl #QuadrupedRobots #LeggedLocomotion #UnitreeGo2\n\nEpisode page: https://airesearchroundup.github.io/episodes/STY8VDQJk-A/",
 "duration": "PT5M14S",
 "id": "STY8VDQJk-A",
 "playlists": [
@@ -35,10 +79,10 @@
 "WholeBodyMPC"
 ],
 "title": "Quadruped MPC: Testing Uneven Terrain",
-"views": 0
+"views": 8
 },
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation' Multi-robot manipulation traditionally forces a trade-off between modular decentralized controllers with limited team awareness and centralized joint-action policies that tightly couple coordination with control. Look Ahead Together, Act Locally (ICLR 2027) separates those roles using a shared predictive Brain for centralized anticipation and individual Action Experts for decentralized execution. In Stage 1, a Qwen2.5-0.5B VLM Brain (with frozen DINOv2 and SigLIP encoders) processes all robots' current views and the language instruction, aligning multi-depth query representations via a QFormer-style projector to future multi-view 3D features (0.4 seconds ahead) from a frozen VGGT teacher that is removed after training. In Stage 2, the frozen Brain guides each robot's pretrained Diffusion Policy Action Expert through lightweight zero-initialized residual cross-attention adapters (3.65M parameters) to generate 16-step action chunks from local observations, proprioception, instructions, and shared guidance. Across six RoboFactory tasks, the method averages 86.8% ± 3.0% success—outperforming CLS-DP (37.7%), GauDP (19.7%), Centralized-DP (42.9%), and Decentralized-DP (62.0%)—while also reaching 73.5% on four bimanual RoboTwin 2.0 tasks, maintaining 599.15 ms replanning latency on an H200 GPU, and supporting modular upgrades of individual experts to GR00T N1.7 VLAs without retraining the Brain or other controllers. Paper URL: https://arxiv.org/abs/2612.45387 #AI #MachineLearning #DeepLearning #Robotics #MultiRobot #EmbodiedAI #DiffusionPolicy #VisionLanguageModels\n\nResources:\n- GitHub: https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally\n- Hugging Face model: https://huggingface.co/YuYangSheng/Look-Ahead-Together-Act-Locally",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation' Multi-robot manipulation traditionally forces a trade-off between modular decentralized controllers with limited team awareness and centralized joint-action policies that tightly couple coordination with control. Look Ahead Together, Act Locally (ICLR 2027) separates those roles using a shared predictive Brain for centralized anticipation and individual Action Experts for decentralized execution. In Stage 1, a Qwen2.5-0.5B VLM Brain (with frozen DINOv2 and SigLIP encoders) processes all robots' current views and the language instruction, aligning multi-depth query representations via a QFormer-style projector to future multi-view 3D features (0.4 seconds ahead) from a frozen VGGT teacher that is removed after training. In Stage 2, the frozen Brain guides each robot's pretrained Diffusion Policy Action Expert through lightweight zero-initialized residual cross-attention adapters (3.65M parameters) to generate 16-step action chunks from local observations, proprioception, instructions, and shared guidance. Across six RoboFactory tasks, the method averages 86.8% ± 3.0% success—outperforming CLS-DP (37.7%), GauDP (19.7%), Centralized-DP (42.9%), and Decentralized-DP (62.0%)—while also reaching 73.5% on four bimanual RoboTwin 2.0 tasks, maintaining 599.15 ms replanning latency on an H200 GPU, and supporting modular upgrades of individual experts to GR00T N1.7 VLAs without retraining the Brain or other controllers. Paper URL: https://arxiv.org/abs/2612.45387 #AI #MachineLearning #DeepLearning #Robotics #MultiRobot #EmbodiedAI #DiffusionPolicy #VisionLanguageModels\n\nResources:\n- GitHub: https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally\n- Hugging Face model: https://huggingface.co/YuYangSheng/Look-Ahead-Together-Act-Locally\n\nEpisode page: https://airesearchroundup.github.io/episodes/M6UMPMEszZg/",
 "duration": "PT4M53S",
 "id": "M6UMPMEszZg",
 "playlists": [
@@ -62,7 +106,7 @@
 "VLM"
 ],
 "title": "Shared Brain: Higher RoboFactory Success vs Baselines",
-"views": 2
+"views": 5
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue' SherryOmni 1.0 tests whether adapting 14.95 million speech interface parameters on a single 96 GB RTX PRO 6000 Blackwell GPU can turn a frozen Qwen4-35B-A3B backbone into a continuous spoken dialogue model without an intermediate transcript. Built with LoRA residuals on the Cohere Transcribe 2.0 encoder, a SwiGLU projector, and Qwen3-Omni-based speech synthesis in native vLLM-Omni, the system voices only the committed visible answer while excluding reasoning tokens and tool calls. In the first BF16 run at low reasoning effort, the shared transfer210 checkpoint answered 938/1,000 BBH, 418/455 OpenBookQA, and 234/300 MMSU development questions correctly, and it classified 262 of 273 additional Spanish banking requests correctly from speech versus 263 from text. Preserving text and audio order before fusion lifted BBH from 771 to 933 correct with the same weights, while a separate matched NVFP4 comparison cut storage by 54.4% at 920/1,000 BBH versus 937/1,000 for BF16. Short utterances remained difficult, low effort raised median text completion time from 183 to 580 ms alongside 1.39 to 2.41 seconds from speech end to playback in three scripted browser turns, and the authors note that these diagnostics do not establish broad gains. Paper URL: https://arxiv.org/pdf/2612.40932 #AI #MachineLearning #DeepLearning #SpokenDialogue #Qwen4 #SherryOmni #SpeechAI #vLLMOmni\n\nEpisode page: https://airesearchroundup.github.io/episodes/MN1rUFMFzXg/",
@@ -116,7 +160,7 @@
 "VoiceAgents"
 ],
 "title": "LLaDA3.0-Live: 600 ms Interruption Latency",
-"views": 81
+"views": 88
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work' The paper investigates whether general-purpose coding agents can replace specialized expertise in side-channel inference, recovering hidden information from incidental traces such as electricity meters, silent snack bag video, Wi-Fi readings, download volume, magnetic fields, and AI token timing. Xia et al. introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings: Office & workshop (15), Home & travel (15), Web & data (12), Devices & compute (11), and AI services (7). Given recorded observations, available reference examples, and a single prompt, agents must independently devise and implement an analysis method without seeing the original source papers. Across 15 agent configurations tested over 180 trials each (three attempts per task), GPT-6.3 Astra leads with a 77.2% full-task pass rate and solves 51 of 60 tasks at least once, followed by GPT-6.2 Sol at 73.3% and Opus 5.5 at 61.1%. The authors also note that rejected answers can still leak substantial information: on a household occupancy task, all seven audited submissions correctly identified at least 46 of 48 hours despite receiving zero credit. Paper URL: https://arxiv.org/pdf/2612.39025 #AI #MachineLearning #DeepLearning #SideChannel #CodingAgents #BenchImpossible #AISecurity #AIBenchmarks\n\nEpisode page: https://airesearchroundup.github.io/episodes/NzkA6xvmYQ8/",
@@ -163,7 +207,7 @@
 "Tech News"
 ],
 "title": "Dec. 29, '26: MiniMax M4 Previewed on vLLM Before Public Weights",
-"views": 9
+"views": 11
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Polyphase Looped Language Models' Looped language models repeatedly apply a single block of layers to a latent state so that it converges before predicting the next token, which yields only a single point estimate of that state. Inspired by theories that people reason using a distribution over explanations rather than just one, the authors aim to estimate the distribution of the latent state without the high cost of running separate loops for every sample. A polyphase looped language model uses a sinusoidal phase embedding to parameterize a neighborhood around the loop's reached state and computes K shifted states in parallel within a single forward pass. The model predicts using the average of those states' next-token distributions and is trained on the negative log-likelihood of that average, avoiding the collapse caused by averaging per-state cross-entropies. From 140M to 1.3B parameters, polyphase models reach lower validation loss and higher LAMBADA accuracy and CORE than Parcae with the same parameters and training tokens, generate tokens faster, score higher on ARC, HellaSwag, PIQA, and BBH directly after pretraining at every size, and solve more GSM8K and MATH-500 problems at 370M parameters and above after the same math post-training. Paper URL: https://arxiv.org/pdf/2612.39608 #AI #MachineLearning #DeepLearning #LoopedLanguageModels #PolyphaseModels #LatentState #Parcae #LLM\n\nEpisode page: https://airesearchroundup.github.io/episodes/_lJ73pXJjOw/",
@@ -508,7 +552,7 @@
 "Robotics"
 ],
 "title": "AI Projects: Can Teams Wait?",
-"views": 40
+"views": 41
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning' Elsayed et al. introduce looped weight-space programming to tackle a core gap in algorithmic reasoning: LLMs can explain algorithms far better than they can execute them reliably in text, while gradient-trained transformers struggle to generalize beyond training sizes. Instead of training with gradient descent, an LLM (Claude Opus 5.5 in Claude Code) writes closed-form weight formulas for a single normalization-free transformer block that loops as many times as the input requires to execute one deterministic step per iteration. To prevent error drift over long horizons, the block combines exact lookup scoring with two-ReLU snapping that restores binary flags to exact 0 or 1 on every loop. On Maze-Hard (30x30), a written transformer with roughly 20K weights (19,936 total, 922 nonzero) solves 100% of test mazes in about $19 of tokens and generalizes up to a 100,000 x 100,000 maze, whereas gradient descent on the same architecture solves 0% even with a 16x wider variant. The same recipe reaches 100% across eight additional benchmarks—including Sudoku-Extreme, Tower of Hanoi, GraphWalks, BBH, BBEH, CLRS-Text, SATLIB, and PlanBench—for $1 to $37 in tokens each, with code and weights released on GitHub as known solutions for studying optimization and interpretability. Paper URL: https://arxiv.org/pdf/2612.41432 #AI #MachineLearning #DeepLearning #LoopedTransformers #AlgorithmicReasoning #WeightSpaceProgramming #LLM #Interpretability\n\nResources:\n- GitHub: https://github.com/mbzuai-oryx/LoopedWSP\n\nEpisode page: https://airesearchroundup.github.io/episodes/uGfvt3s_Flw/",
@@ -590,7 +634,7 @@
 "Triton"
 ],
 "title": "2KB Token: Retains 98.8–99.3% of bf16 on LongBench",
-"views": 47
+"views": 48
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'PixRenderer: VAE-Free Streaming Generative Reference Rendering' Generative reference renderers turn rough game-engine, simulator, or agent outputs—such as depth maps, wireframes, semantic masks, and coarse 3D boxes—into photorealistic video, yet heavy 3D VAEs at both ends add latency, leak reference colours, and dominate decoding time and memory after few-step distillation. Built on Wan2.2-TI2V-5B, PixRenderer removes the 3D VAE entirely at inference to stream 12-frame 720p (1280×704) chunks at 24 fps in four causal denoising steps. On the input side, VAE-Free In-Context Structure Conditioning uses a 5.47M causal convolutional encoder trained with random RGB colour-channel rotation (fixed brightness), user-set adherence strength alpha from 0.25 to 1 via noise injection, EchoRoPE alignment, and a One-Pass KV Cache to preserve geometry without copying reference colours. On the output side, a 26.7M Feature-Coupled Streaming Decoder replaces the 555M Wan 3D-VAE decoder by reading the frozen DiT's final-step hidden states directly with 2D residual convolutions and temporal fusion using motion-flow warping and gating. At equal WorldDraft Overall quality (60.38) against an identical 3D-VAE counterpart, PixRenderer cuts single-GPU BF16 chunk latency from 4.30 s to 2.06 s (2.1× faster), response latency from 3.94 s to 1.71 s, and peak memory from 39.27 to 21.34 GiB, reaching real-time 25.65 FPS on two workstation GPUs while beating 5B streaming EdenLive on WorldDraft (60.38 vs. 49.27) and PROWBench Long-Horizon (58.56 vs. 48.64). Paper URL: https://arxiv.org/abs/2612.41443 #AI #MachineLearning #DeepLearning #PixRenderer #VideoGeneration #DiffusionModels #ComputerVision #StreamingVideo\n\nResources:\n- GitHub: https://github.com/Enderfga/PixRenderer\n- Hugging Face model: https://huggingface.co/Enderfga/PixRenderer\n- Hugging Face model 2: https://huggingface.co/vanch007/PixRenderer-MLX-Q8\n- Hugging Face model 3: https://huggingface.co/vanch007/PixRenderer-MLX-Q4\n\nEpisode page: https://airesearchroundup.github.io/episodes/DUxNgG7Hxrg/",
@@ -617,7 +661,7 @@
 "Wan22"
 ],
 "title": "PixRenderer: 25.65 FPS, Two Workstation GPUs",
-"views": 106
+"views": 116
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Converting Neural Architectures to Clustering Algorithms' Neural networks trained by backpropagation and classical clustering methods like K-Means are usually treated separately, yet Alan Oursland shows that many single-layer networks scoring inputs by distance or similarity under a soft competition Log-Sum-Exp loss silently perform Expectation-Maximization (EM) via gradient descent. Calling these architectures Neural EM, the paper introduces a six-step symbolic conversion procedure that solves their stationarity equations directly to extract explicit clustering algorithms and characterize when a direct update exists, using manifold norm constraints or InfoMax regularization for volume control. Converting unit-norm dot-product attention recovers spherical clustering for keys and kernel regression for values, dubbed K-Attention, and the broader conversion replaces hundreds or thousands of learning-rate-sensitive gradient steps with tuning-free updates that reach the same solutions in far fewer iterations. Varying layer geometry, L2 versus L1 loss norms, and weight normalization or InfoMax regularization organizes Soft K-Means and Soft K-Medians alongside new explicit algorithms for lines, subspaces, and hyperplanes: Soft K-Lines, Soft Offset K-Lines, Soft K-Subspaces, Soft K-Planes, and K-Factors. Every conversion rule, solvability boundary, and derived algorithm is verified in Lean 4 and confirmed to machine precision against gradient descent. Paper URL: https://arxiv.org/pdf/2612.33843 #AI #MachineLearning #DeepLearning #NeuralEM #Clustering #ExpectationMaximization #KAttention #Lean4\n\nEpisode page: https://airesearchroundup.github.io/episodes/ylnQPURDuf4/",
@@ -897,7 +941,7 @@
 "WorldVerse"
 ],
 "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-"views": 49
+"views": 50
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate' Multivac-RSI is a general-purpose platform for recursive self-improvement that evolves source code, agent harnesses, model weights, and improvement algorithms by decoupling those algorithms from operating environments through a Unified Loop and a Unified Gate. The Unified Loop arranges each round into a self-similar six-position cycle of Observe, Change, and Experiment stages interleaved with three programmable transitions, allowing nested child loops to support candidate rounds, online meta-layer revisions, and agent generations. Its Unified Gate, called Agent Gate, mediates external interactions across 41 standardized integrations and SCP-Lab logical devices with frozen permissions, resource budgets, multimodal channels, managed and leased modes, and an Evaluation Broker that isolates reserved test splits. Across six tasks—including ROADEF 2026 Segment Routing, AISLE Color Safety, AISLE Chemical pKa, OSWorld, RoboCasa365, and LABS—the authors evaluate how multi-layer loop revisions and target switching behave under different models and environments. Highlights include three-layer OpenAI Codex ranking 11/74 on ROADEF 2026 (0.343 mean maximum link utilization, 52 points), upper-layer edits cutting OPRO's reserved test error by 24.1% on AISLE Color Safety, and contrasting gains from harness edits versus weight updates across AISLE Chemical pKa and OSWorld. Paper URL: https://arxiv.org/abs/2612.39353 #AI #MachineLearning #DeepLearning #RecursiveSelfImprovement #MultivacRSI #AgentHarnesses #EvolutionaryAlgorithms #SelfImprovingAI\n\nResources:\n- GitHub: https://github.com/biuboomc/Multivac-RSI\n\nEpisode page: https://airesearchroundup.github.io/episodes/KKY7rsHK0sQ/",
@@ -1059,7 +1103,7 @@
 "Tech News"
 ],
 "title": "Dec. 24, '26: Z.ai Releases GLM-5.4 With Open Weights",
-"views": 52
+"views": 54
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Parallelizing Flows for One-Pass Action Generation' Flow-based robot policies can produce high-quality actions, but iterative denoising slows their closed-loop response. OneFlow is a framework for pretrained flow-based policies that spreads denoising across replanning steps, advancing a rolling pipeline of action chunks in parallel with a single forward pass. Streaming alignment and parallel reconstruction shift these chunks along the action horizon and update them with the latest observation. In experiments on RoboTwin, SimplerEnv, and RoboMimic, the authors report that OneFlow matches or exceeds multi-step task performance with one forward pass. With a system-level execution engine, OneFlow+ delivers up to 30× end-to-end action-generation speedups relative to native implementations. Paper URL: https://arxiv.org/abs/2612.37079 #AI #MachineLearning #DeepLearning #Robotics #FlowMatching #OneFlow #VisionLanguageAction #WorldActionModels\n\nResources:\n- GitHub: https://github.com/ky-ji/OneFlow\n\nEpisode page: https://airesearchroundup.github.io/episodes/JRCARDHm3qg/",
