@@ -1,6 +1,6 @@
 [
 {
-"description": "Robot Blasts Rust Off Ship Hulls\n\nFull breakdown: Stanford Researcher Says Claude Never Told His Team | Top 5 AI Stories This Week\nhttps://youtu.be/qCr8MycI3GE\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"description": "Robot Blasts Rust Off Ship Hulls\n\nFull breakdown: Stanford Researcher Says Claude Never Told His Team | Top 5 AI Stories This Week\nhttps://youtu.be/qCr8MycI3GE\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/uu_7OgPKs_k/",
 "duration": "PT42S",
 "id": "uu_7OgPKs_k",
 "playlists": [],
@@ -14,7 +14,7 @@
 "weekly"
 ],
 "title": "Robot Blasts Rust Off Ship Hulls #Shorts",
-"views": 71
+"views": 87
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'A fast, formally verified, and trustworthy Wasm compiler' The authors introduce Unute, the first formally verified WebAssembly (Wasm) 1.0 compiler built in Rocq to address security vulnerabilities in widely used Wasm sandboxing toolchains. While an initial fully agent-driven attempt produced a 100 KLOC mechanically checked proof with subtly flawed specifications, Unute separates human specification from automated proving. By building on trustworthy semantics from WasmCert-Coq and CompCert, the team hand-wrote a 2.4 KLOC specification and 4 KLOC compiler while using AI agents to generate a 50 KLOC proof in roughly 20 hours. This design also allows AI agents to optimize the compiler without compromising formal correctness guarantees. On SPEC 2006 benchmarks, Unute matches production wasm2c compiled with Clang and runs more than twice as fast as vWasm, even when using CompCert as its backend. Paper URL: https://arxiv.org/pdf/2612.42643 #AI #MachineLearning #DeepLearning #WebAssembly #FormalVerification #Compilers #Rocq #Cybersecurity\n\nEpisode page: https://airesearchroundup.github.io/episodes/teziwpoI9yY/",
@@ -40,7 +40,7 @@
 "WebAssembly"
 ],
 "title": "Unute: Matches wasm2c on SPEC 2006",
-"views": 2
+"views": 3
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos' Reconstructing 4D scenes from unposed casual videos typically forces a trade-off between slow per-scene optimization and fast feed-forward models that produce bulky files hard to store and stream. To bridge this gap, the authors introduce VAMANA4D, a feed-forward 4D Gaussian splatting method that converts an unposed casual video into a compact bitstream of triplanes, anchors, and MLPs averaging 4.3 MB (16 Mbps). By using a tracked bounding box to align dynamic triplanes so standard video codecs can compress them efficiently, the resulting bitstream can be decoded into Gaussians for interactive 4D playback on a phone. The paper also introduces Everyday4D, a 30-clip benchmark featuring diverse camera and object motion across indoor and outdoor scenes. Experiments show VAMANA4D matches or exceeds state-of-the-art feed-forward reconstruction quality with representations at least 113x smaller than the strongest baseline, and with test-time refinement achieves higher quality, smaller size, and faster optimization than all evaluated scene-specific baselines. Paper URL: https://arxiv.org/pdf/2612.45341 #AI #MachineLearning #DeepLearning #4DGaussianSplatting #ComputerVision #4DReconstruction #VideoCompression #VAMANA4D\n\nEpisode page: https://airesearchroundup.github.io/episodes/zqy0k2qLqdI/",
@@ -92,7 +92,7 @@
 "Research"
 ],
 "title": "OmniALE: Testing Media Agents",
-"views": 23
+"views": 24
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'CryoEmu: From Raw Cryo-EM Particles to All-Atom Biomolecular Ensembles via Pair-Representation Mixtures' Cryo-electron microscopy can capture molecular machines across many functional states, yet routine density-based pipelines often restrict atomic modeling to only a few well-populated conformations due to high compute and expert-time demands. CryoEmu addresses this bottleneck by modeling all-atom biomolecular ensembles directly from raw cryo-EM particle images without reconstructing intermediate density maps, precomputing poses, or requiring class labels. The method represents an ensemble as a weighted mixture in the pair-representation space of a pretrained biomolecular diffusion model, such as Boltz2 or BioEmu2, and trains via maximum a posteriori estimation while marginalizing over unknown particle poses. Using split-merge expectation maximization, CryoEmu automatically adapts the number of mixture components to capture distinct conformational states. In experiments, CryoEmu recovers both activated conformations of the bacterial DNA damage sensor UvrA, including one missed by both base models, and captures inward-open, outward-open, and a potential intermediate state for the ABC transporter MsbA. Paper URL: https://arxiv.org/pdf/2612.44996 #AI #MachineLearning #DeepLearning #CryoEM #StructuralBiology #BiomolecularModeling #DiffusionModels #CryoEmu\n\nEpisode page: https://airesearchroundup.github.io/episodes/LawIyzSzqTU/",
