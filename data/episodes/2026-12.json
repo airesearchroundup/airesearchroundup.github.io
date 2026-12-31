@@ -1,5 +1,16 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services' HyperCLOVA X OMNI is a multimodal AI agent family designed for real-world shared services that require live interface use, low multi-step inference cost, operator policy control, and multi-agent team orchestration. The flagship model pairs in-house vision and causal audio Transformer encoders with a hybrid mixture-of-experts language model combining state-space and attention layers, trained via 4T-token multimodal pre-training, unified post-training, asynchronous reinforcement learning, and multi-teacher on-policy distillation. It is accompanied by two compact on-device models: pruned-and-distilled HyperCLOVA X OMNI Edge for spatial and embodied perception, and depth-pruned HyperCLOVA X OMNI Edge Decisions for low-latency coordinate and option selection in two forward passes. On K-OnlineWebArena across 24 live Korean sites, the flagship model completes 88.3% of screenshot-based tasks at 0.46 US cents per task, while leading comparable open MoE models across Korean, tool-use, spatial, and audio-visual benchmarks. Using an extended Hermes Agent harness, the authors also show how eliciting request facts improves policy compliance, tool-based video search boosts temporal localization, and hierarchical squad leaders improve simulated 16-drone search. Paper URL: https://arxiv.org/abs/2612.43893 #AI #MachineLearning #DeepLearning #HyperCLOVAX #MultimodalAI #AIAgents #MixtureOfExperts #AgentOrchestration",
+"duration": "",
+"id": "RWVlJzjc1qg",
+"playlists": [],
+"published": "2026-12-31T00:18:45Z",
+"source": "rss",
+"tags": [],
+"title": "HyperCLOVA X OMNI: Testing AI Agents",
+"views": 4
+},
+{
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention' Standard retrieval-augmented generation (RAG) grounds language models in external documents by appending retrieved text into the prompt, which creates heavy prefill overhead, enlarges the key-value cache, and prevents end-to-end training of the retriever and model. To address these issues, the authors introduce Retrieval Layers, end-to-end learnable sparse cross-attention layers that perform fast per-token lookup over a pre-computed latent key-value bank instead of prefilling retrieved text into the context. They integrate a single Retrieval Layer into an off-the-shelf Qwen3-4B model and post-train it with supervised fine-tuning and reinforcement learning to create ReLay-LM. On multi-hop QA benchmarks, ReLay-LM achieves higher accuracy than vanilla and post-trained RAG while cutting per-query time to first token by more than a factor of 3. The authors also demonstrate strong long-conversation recall and show that Retrieval Layers can extend needle-in-a-haystack retrieval up to 32 million tokens. Paper URL: https://arxiv.org/pdf/2612.44477 #AI #MachineLearning #DeepLearning #RAG #SparseAttention #LLM #RetrievalLayers #NLP",
 "duration": "PT5M27S",
 "id": "SAWY1s_Glqg",
