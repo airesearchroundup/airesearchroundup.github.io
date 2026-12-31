@@ -23,7 +23,7 @@ Presenter Alex is an AI-generated voice and avatar.
 
 ## Paper briefs
 
-Starting December 5, 2026 (Oslo time), the local sync adds a paper brief below the video for eligible Emergent Mind, Hugging Face and PDF research-paper episodes. It uses the selected production narration and saved source material without a separate model call. `web_briefs_since` sets the publication cutoff. The source folder must match the public video ID, and the production receipt must match the paper. The page uses the standard summary if the brief is unavailable or its paper identity fails validation. Saved briefs survive a later sync when the production folder is unavailable.
+Starting December 5, 2026 (Oslo time), the local sync adds a paper brief below the video for eligible Emergent Mind, Hugging Face and PDF research-paper episodes. It uses the selected production narration and saved source material without a separate model call. Episodes with an animated opening (since December 28, 2026) use the two sentences in `infographic_narration_details.json` instead, because their spoken opening tells its own story. `web_briefs_since` sets the publication cutoff. The source folder must match the public video ID, and the production receipt must match the paper. The page uses the standard summary if the brief is unavailable or its paper identity fails validation. Saved briefs survive a later sync when the production folder is unavailable.
 
 ## Scheduled sync and verification
 
