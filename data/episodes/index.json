@@ -10,7 +10,7 @@
 "title": "The AI Pulse on X"
 },
 {
-"count": 62,
+"count": 63,
 "description": "Auto-curated \"Healthcare, Bio & Medical\" playlist.",
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
 "title": "Healthcare, Bio & Medical"
@@ -64,7 +64,7 @@
 "title": "Architectures, Optimization & RL"
 },
 {
-"count": 915,
+"count": 916,
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation"
@@ -76,13 +76,13 @@
 "title": "ICLR papers"
 },
 {
-"count": 1920,
+"count": 1921,
 "description": "ArXiv papers trending on X (Twitter).",
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X"
 },
 {
-"count": 2423,
+"count": 2424,
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers"
