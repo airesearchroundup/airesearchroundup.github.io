@@ -1,5 +1,16 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Learning the dynamics of clinical trajectories during hospitalization' Anticipating how a hospitalized patient's condition will evolve requires integrating irregular electronic health record (EHR) data, where existing text encoders lose temporal precision and structured sequence models omit free-text clinical reasoning. The authors introduce LYNIC, a self-supervised medical world model built on a joint-embedding predictive architecture (JEPA) and pretrained on 2.09 million inpatient stays from 1.49 million patients across multimodal events without fixed-interval binning. By estimating inter-event time intervals and autoregressively rolling out future latent states, LYNIC builds unified patient representations that capture both observed history and forecasted clinical evolution. Across 606 clinical tasks involving 37,074 patients, frozen LYNIC representations outperformed eight baselines on discharge diagnosis prediction, laboratory abnormality grading, acute kidney injury and sepsis prediction, and preoperative surgical grade classification while matching OpenAI embedding 3 on 24-hour mortality. The model delivered its largest gains on multi-day outcomes—including hospital stays longer than 7 days, continuous length of stay, 30-day readmission, and 1-year post-discharge events—as well as strong zero-shot retrieval of full-stay care pathways. Paper URL: https://arxiv.org/abs/2612.47620 #AI #MachineLearning #DeepLearning #ClinicalAI #ElectronicHealthRecords #WorldModels #JEPA #HealthcareAI",
+"duration": "",
+"id": "kW3DXoikvGc",
+"playlists": [],
+"published": "2026-12-31T07:57:20Z",
+"source": "rss",
+"tags": [],
+"title": "LYNIC Model: Tracking Patient Stays",
+"views": 1
+},
+{
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Public Key Encryption from Subexponential Worst-Case Hardness ofn1/2−εn^{1/2-\\varepsilon}n1/2−ε-GapSVP, which is NP-Complete' Isaac M. Hair and Amit Sahai tackle a longstanding foundational problem in cryptography by basing public-key encryption on the worst-case hardness of a natural NP-complete promise problem, n^(1/2-epsilon)-GapSVP in the Euclidean norm. Building on their recent deterministic polynomial-time NP-hardness proof for this problem, they use subexponential-time classical reductions to cross the square-root barrier that previously limited polynomial-time lattice reductions. Their construction uses the subset-sum variant of Regev's LWE-based encryption scheme with an exponential modulus and a bounded-time rounded-Gaussian error sampler, achieving polynomial-time algorithms and perfect decryption correctness. They prove security against polynomial-time adversaries assuming no classical randomized subexponential-time algorithm solves the underlying GapSVP problem with bounded error at infinitely many lattice ranks. Notably, the authors report that the paper's main results were discovered by Codex and ChatGPT 6.3 Astra (Max Persistent) across a long series of conversations, and they have released this preliminary draft early to share the result with the community. Paper URL: https://arxiv.org/pdf/2612.40922 #AI #MachineLearning #DeepLearning #Cryptography #PublicKeyEncryption #LatticeCryptography #NPComplete",
 "duration": "PT2M26S",
 "id": "JmQ3Zx4ojO4",
