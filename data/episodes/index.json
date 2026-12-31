@@ -4,19 +4,19 @@
 "custom_url": "@airesearchroundup",
 "playlists": [
 {
-"count": 90,
+"count": 91,
 "description": "Daily technical briefings on the most important AI breakthroughs, model releases, benchmark evals, and engineering discussions trending on X/Twitter. Hosted by Alex for AI Research Roundup.",
 "id": "PLHnqMyh87C9Y",
 "title": "The AI Pulse on X"
 },
 {
-"count": 63,
+"count": 64,
 "description": "Auto-curated \"Healthcare, Bio & Medical\" playlist.",
 "id": "PLaqtT9NC6DWKwpCtiIlMOKm5FXnD6IR3y",
 "title": "Healthcare, Bio & Medical"
 },
 {
-"count": 448,
+"count": 449,
 "description": "Auto-curated \"Robotics & World Models\" playlist.",
 "id": "PLaqtT9NC6DWIj7vjqY-fkPtJBfohY6Umk",
 "title": "Robotics & World Models"
@@ -76,13 +76,13 @@
 "title": "ICLR papers"
 },
 {
-"count": 1921,
+"count": 1922,
 "description": "ArXiv papers trending on X (Twitter).",
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X"
 },
 {
-"count": 2424,
+"count": 2425,
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers"

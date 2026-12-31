@@ -1,28 +1,53 @@
 [
 {
 "description": "What the AI research community is buzzing about today (Dec 31, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Elon Musk Opens Closed Beta for Grok 5\n00:21 - Qwen Releases Qwen-Audio-4 Live, ASR, and TTS Series\n00:38 - ByteDance Seed Unveils Programmable SeedWorld 1.0 Preview\n00:57 - Gemini 4 Neon 2 Leaks in Google Linux Doc\n01:11 - FBI Probes Gemini 4 Carbon Theft After SEC Filing\n01:28 - NYT: SpaceX Secretly Distilled Claude to Train Grok\n01:43 - Amodei Makes Security Anthropic's Top Priority After Attacks\n01:58 - NSA Warns AI Weakens P-256 and Ed25519 Encryption\n02:13 - Telegram's On-Device TinyASR Hits #1 on Hugging Face\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Elon Musk Opens Closed Beta for Grok 5\n• Discussion Thread: https://x.com/elonmusk/status/2138440381725319215\n• Also posted by: @Haleeeemahh, @cb_doge, @chrispark, @larsencc\n\nStory 2: Qwen Releases Qwen-Audio-4 Live, ASR, and TTS Series\n• Discussion Thread: https://x.com/Alibaba_Qwen/status/2138470285439598687\n• Paper / Code: https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&service-site=international\n\nStory 3: ByteDance Seed Unveils Programmable SeedWorld 1.0 Preview\n• Discussion Thread: https://x.com/ByteDanceSeed_/status/2138299437063733306\n• Paper / Code: https://seed.bytedance.com/en/seedworld\n\nStory 4: Gemini 4 Neon 2 Leaks in Google Linux Doc\n• Discussion Thread: https://x.com/Lentils80/status/2138539449034359286\n• Also posted by: @Haleeeemahh, @KrishnaBuildsAI, @thtbee_\n\nStory 5: FBI Probes Gemini 4 Carbon Theft After SEC Filing\n• Discussion Thread: https://x.com/sysxplore/status/2138039881435582497\n• Also posted by: @AiBattle_, @ClementDelangue, @LuminaBench, @SidraMiconi\n\nStory 6: NYT: SpaceX Secretly Distilled Claude to Train Grok\n• Discussion Thread: https://x.com/synthwavedd/status/2138305556473319664\n• Also posted by: @GavinSBaker, @Jeremybtc, @Ric_RTP, @StarPlatinum_\n\nStory 7: Amodei Makes Security Anthropic's Top Priority After Attacks\n• Discussion Thread: https://x.com/DarioAmodei/status/2138418069097906601\n• Also posted by: @LuminaBench, @TokenGremlin, @superalesha\n\nStory 8: NSA Warns AI Weakens P-256 and Ed25519 Encryption\n• Discussion Thread: https://x.com/IntCyberDigest/status/2138428420568805600\n• Paper / Code: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/\n• Also posted by: @SadAlbert10, @kaepora\n\nStory 9: Telegram's On-Device TinyASR Hits #1 on Hugging Face\n• Discussion Thread: https://x.com/durov/status/2137949554876313742\n• Paper / Code: http://huggingface.co/TelegramMessenger/TinyASR\n• Also posted by: @ArtificialAnlys, @Teknium, @superalesha, @vishalsingh2972\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• NVIDIA Unveils SceneAnything for Editable 3D Blender Scenes: https://x.com/NVIDIAAI/status/2138315060007030864\n• Unsloth Launches Open-Source Creative Studio for Local Media: https://x.com/UnslothAI/status/2138283930663149622\n• Report: ByteDance Plans Seedance 3.0 for February 2027: https://x.com/AiBattle_/status/2138208895646531636\n\n🔎 HOW WE PICKED:\nWe fetched 531 posts from 365 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-31 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
-"duration": "",
+"duration": "PT2M37S",
 "id": "FFv2ZBQat7E",
 "playlists": [],
 "published": "2026-12-31T10:23:42Z",
-"source": "rss",
-"tags": [],
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
 "title": "Dec. 31, '26: Elon Musk Opens Closed Beta for Grok 5",
 "views": 2
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations' Open-weight robot control vision-language models struggle on memory-dependent manipulation tasks, reaching only 2.6% to 18.5% zero-shot success on RoboMME compared to 92.1% for frontier models like GPT-6 Astra. To close this gap, the authors introduce WoRV-0, a compact 9B vision-language model built on Qwen3.5-9B that handles episodic memory, explicit reasoning, and robot control within a single text-based multi-turn interface. Using a text-based action representation called Adaptive Keypose and 26,394 causally annotated simulated demonstrations across 84 tasks in LIBERO, RoboMME, and Mind2Act World, the model is trained purely via supervised learning in just 401 H200 GPU-hours. From a single checkpoint without online reinforcement learning, WoRV-0 achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split, and reaches 71.5% success on LIBERO-PRO. It also drastically improves efficiency, requiring about 1/82 of PEAR's robot training compute and running LIBERO-PRO episodes in 6.78 seconds of model time—roughly 1/84 of PEAR's runtime and 21x faster than PEAR-Go. Paper URL: https://arxiv.org/abs/2612.47164 #AI #MachineLearning #DeepLearning #Robotics #VLM #EmbodiedAI #WoRV0 #RobotControl\n\nResources:\n- GitHub: https://github.com/worv-ai/WoRV-0\n- Hugging Face model: https://huggingface.co/worv-ai/WoRV-0-9B\n- Hugging Face model 2: https://huggingface.co/worv-ai/WoRV-0-9B-Base",
-"duration": "",
+"duration": "PT4M39S",
 "id": "N9Q3tmo0lvM",
-"playlists": [],
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+],
 "published": "2026-12-31T09:58:56Z",
-"source": "rss",
-"tags": [],
+"tags": [
+"AI",
+"AIResearch",
+"AdaptiveKeypose",
+"DeepLearning",
+"EmbodiedAI",
+"LIBERO",
+"MachineLearning",
+"Podcast",
+"RoboMME",
+"RobotControl",
+"Robotics",
+"VLM",
+"VisionLanguageModels",
+"WoRV-0"
+],
 "title": "WoRV-0: Testing Robot Control",
 "views": 1
 },
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos' Reconstructing 4D scenes from unposed casual videos typically forces a trade-off between slow per-scene optimization and fast feed-forward models that produce bulky files hard to store and stream. To bridge this gap, the authors introduce VAMANA4D, a feed-forward 4D Gaussian splatting method that converts an unposed casual video into a compact bitstream of triplanes, anchors, and MLPs averaging 4.3 MB (16 Mbps). By using a tracked bounding box to align dynamic triplanes so standard video codecs can compress them efficiently, the resulting bitstream can be decoded into Gaussians for interactive 4D playback on a phone. The paper also introduces Everyday4D, a 30-clip benchmark featuring diverse camera and object motion across indoor and outdoor scenes. Experiments show VAMANA4D matches or exceeds state-of-the-art feed-forward reconstruction quality with representations at least 113x smaller than the strongest baseline, and with test-time refinement achieves higher quality, smaller size, and faster optimization than all evaluated scene-specific baselines. Paper URL: https://arxiv.org/pdf/2612.45341 #AI #MachineLearning #DeepLearning #4DGaussianSplatting #ComputerVision #4DReconstruction #VideoCompression #VAMANA4D",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos' Reconstructing 4D scenes from unposed casual videos typically forces a trade-off between slow per-scene optimization and fast feed-forward models that produce bulky files hard to store and stream. To bridge this gap, the authors introduce VAMANA4D, a feed-forward 4D Gaussian splatting method that converts an unposed casual video into a compact bitstream of triplanes, anchors, and MLPs averaging 4.3 MB (16 Mbps). By using a tracked bounding box to align dynamic triplanes so standard video codecs can compress them efficiently, the resulting bitstream can be decoded into Gaussians for interactive 4D playback on a phone. The paper also introduces Everyday4D, a 30-clip benchmark featuring diverse camera and object motion across indoor and outdoor scenes. Experiments show VAMANA4D matches or exceeds state-of-the-art feed-forward reconstruction quality with representations at least 113x smaller than the strongest baseline, and with test-time refinement achieves higher quality, smaller size, and faster optimization than all evaluated scene-specific baselines. Paper URL: https://arxiv.org/pdf/2612.45341 #AI #MachineLearning #DeepLearning #4DGaussianSplatting #ComputerVision #4DReconstruction #VideoCompression #VAMANA4D\n\nEpisode page: https://airesearchroundup.github.io/episodes/9TRkQpL0vko/",
 "duration": "PT5M17S",
 "id": "9TRkQpL0vko",
 "playlists": [
@@ -44,10 +69,10 @@
 "VideoCompression"
 ],
 "title": "VAMANA4D: Can 4D Stream?",
-"views": 0
+"views": 1
 },
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Learning the dynamics of clinical trajectories during hospitalization' Anticipating how a hospitalized patient's condition will evolve requires integrating irregular electronic health record (EHR) data, where existing text encoders lose temporal precision and structured sequence models omit free-text clinical reasoning. The authors introduce LYNIC, a self-supervised medical world model built on a joint-embedding predictive architecture (JEPA) and pretrained on 2.09 million inpatient stays from 1.49 million patients across multimodal events without fixed-interval binning. By estimating inter-event time intervals and autoregressively rolling out future latent states, LYNIC builds unified patient representations that capture both observed history and forecasted clinical evolution. Across 606 clinical tasks involving 37,074 patients, frozen LYNIC representations outperformed eight baselines on discharge diagnosis prediction, laboratory abnormality grading, acute kidney injury and sepsis prediction, and preoperative surgical grade classification while matching OpenAI embedding 3 on 24-hour mortality. The model delivered its largest gains on multi-day outcomes—including hospital stays longer than 7 days, continuous length of stay, 30-day readmission, and 1-year post-discharge events—as well as strong zero-shot retrieval of full-stay care pathways. Paper URL: https://arxiv.org/abs/2612.47620 #AI #MachineLearning #DeepLearning #ClinicalAI #ElectronicHealthRecords #WorldModels #JEPA #HealthcareAI",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Learning the dynamics of clinical trajectories during hospitalization' Anticipating how a hospitalized patient's condition will evolve requires integrating irregular electronic health record (EHR) data, where existing text encoders lose temporal precision and structured sequence models omit free-text clinical reasoning. The authors introduce LYNIC, a self-supervised medical world model built on a joint-embedding predictive architecture (JEPA) and pretrained on 2.09 million inpatient stays from 1.49 million patients across multimodal events without fixed-interval binning. By estimating inter-event time intervals and autoregressively rolling out future latent states, LYNIC builds unified patient representations that capture both observed history and forecasted clinical evolution. Across 606 clinical tasks involving 37,074 patients, frozen LYNIC representations outperformed eight baselines on discharge diagnosis prediction, laboratory abnormality grading, acute kidney injury and sepsis prediction, and preoperative surgical grade classification while matching OpenAI embedding 3 on 24-hour mortality. The model delivered its largest gains on multi-day outcomes—including hospital stays longer than 7 days, continuous length of stay, 30-day readmission, and 1-year post-discharge events—as well as strong zero-shot retrieval of full-stay care pathways. Paper URL: https://arxiv.org/abs/2612.47620 #AI #MachineLearning #DeepLearning #ClinicalAI #ElectronicHealthRecords #WorldModels #JEPA #HealthcareAI\n\nEpisode page: https://airesearchroundup.github.io/episodes/kW3DXoikvGc/",
 "duration": "PT4M24S",
 "id": "kW3DXoikvGc",
 "playlists": [
@@ -71,7 +96,7 @@
 "Research"
 ],
 "title": "LYNIC Model: Tracking Patient Stays",
-"views": 1
+"views": 2
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Public Key Encryption from Subexponential Worst-Case Hardness ofn1/2−εn^{1/2-\\varepsilon}n1/2−ε-GapSVP, which is NP-Complete' Isaac M. Hair and Amit Sahai tackle a longstanding foundational problem in cryptography by basing public-key encryption on the worst-case hardness of a natural NP-complete promise problem, n^(1/2-epsilon)-GapSVP in the Euclidean norm. Building on their recent deterministic polynomial-time NP-hardness proof for this problem, they use subexponential-time classical reductions to cross the square-root barrier that previously limited polynomial-time lattice reductions. Their construction uses the subset-sum variant of Regev's LWE-based encryption scheme with an exponential modulus and a bounded-time rounded-Gaussian error sampler, achieving polynomial-time algorithms and perfect decryption correctness. They prove security against polynomial-time adversaries assuming no classical randomized subexponential-time algorithm solves the underlying GapSVP problem with bounded error at infinitely many lattice ranks. Notably, the authors report that the paper's main results were discovered by Codex and ChatGPT 6.3 Astra (Max Persistent) across a long series of conversations, and they have released this preliminary draft early to share the result with the community. Paper URL: https://arxiv.org/pdf/2612.40922 #AI #MachineLearning #DeepLearning #Cryptography #PublicKeyEncryption #LatticeCryptography #NPComplete\n\nEpisode page: https://airesearchroundup.github.io/episodes/JmQ3Zx4ojO4/",
@@ -97,7 +122,7 @@
 "Research"
 ],
 "title": "Lattice Crypto: Is NP-Hardness Enough?",
-"views": 1
+"views": 9
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'A fast, formally verified, and trustworthy Wasm compiler' The authors introduce Unute, the first formally verified WebAssembly (Wasm) 1.0 compiler built in Rocq to address security vulnerabilities in widely used Wasm sandboxing toolchains. While an initial fully agent-driven attempt produced a 100 KLOC mechanically checked proof with subtly flawed specifications, Unute separates human specification from automated proving. By building on trustworthy semantics from WasmCert-Coq and CompCert, the team hand-wrote a 2.4 KLOC specification and 4 KLOC compiler while using AI agents to generate a 50 KLOC proof in roughly 20 hours. This design also allows AI agents to optimize the compiler without compromising formal correctness guarantees. On SPEC 2006 benchmarks, Unute matches production wasm2c compiled with Clang and runs more than twice as fast as vWasm, even when using CompCert as its backend. Paper URL: https://arxiv.org/pdf/2612.42643 #AI #MachineLearning #DeepLearning #WebAssembly #FormalVerification #Compilers #Rocq #Cybersecurity\n\nEpisode page: https://airesearchroundup.github.io/episodes/_nhYR46VUG0/",
@@ -123,7 +148,7 @@
 "WebAssembly"
 ],
 "title": "Unute: Matches wasm2c on SPEC 2006",
-"views": 8
+"views": 22
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space' Machine-learned force fields have lowered the cost of quantum-mechanical force calculations, but molecular dynamics simulations still face a bottleneck from sequential femtosecond integration steps. In this paper, the authors introduce universal Hamiltonian flow maps (UHFMs), a transferable large-timestep molecular propagator trained directly on nearly four million static structures and quantum-mechanical force labels without needing reference trajectories. By combining instantaneous force matching with temporal self-consistency across integration timesteps, a single UHFM generalizes across molecular systems, conformations, and a continuous range of timesteps without per-system fine-tuning. At 25-femtosecond timesteps, the model closely reproduces conformational populations and transition statistics while achieving 27x higher throughput than a state-of-the-art machine-learned force field on a 192,000-atom system. It also captures complex biomolecular processes such as protein-ligand dissociation and can dynamically vary its timestep to move quickly through metastable states while resolving key molecular events in detail. Paper URL: https://arxiv.org/pdf/2612.45361 #AI #MachineLearning #DeepLearning #MolecularDynamics #HamiltonianFlowMaps #ComputationalChemistry #AI4Science\n\nEpisode page: https://airesearchroundup.github.io/episodes/j0jQk2xAAp8/",
@@ -149,7 +174,7 @@
 "UHFM"
 ],
 "title": "Atom Dynamics: Testing Flow Maps",
-"views": 9
+"views": 15
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'A high-performance language neuroprosthesis using precentral gyrus activity' Existing speech neuroprostheses focus on speech-motor and phonemic signals, which limits their usefulness for people with language disorders like poststroke aphasia. In this study, researchers developed a prototype real-time language neuroprosthesis in a BrainGate2 participant with severe dysarthria from ALS and intact language, using 256 microelectrodes implanted in the left precentral gyrus. A transformer-based neural language encoder mapped neural activity onto large language model sentence embeddings, capturing both speech-motor and higher-level semantic features that supported 88% accurate sentence retrieval among 122,000 held-out candidates. Sentence-specific information appeared earlier in these embeddings than in a phoneme-based speech decoder and also improved speech-motor decoding accuracy. In closed-loop testing, a generative neural semantic decoder converted the embeddings into text in roughly one second, with the participant rating the output as conveying his intended meaning on 87% of sentence trials. Paper URL: https://arxiv.org/pdf/2612.46087 #AI #MachineLearning #DeepLearning #Neuroprosthesis #BrainComputerInterface #Neuroscience #LanguageDecoding #ALS\n\nEpisode page: https://airesearchroundup.github.io/episodes/kPqcrN8Z_rc/",
@@ -176,7 +201,7 @@
 "SpeechDecoding"
 ],
 "title": "Brain Implant: Boosts Speech-Motor Decoding",
-"views": 6
+"views": 10
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services' HyperCLOVA X OMNI is a multimodal AI agent family designed for real-world shared services that require live interface use, low multi-step inference cost, operator policy control, and multi-agent team orchestration. The flagship model pairs in-house vision and causal audio Transformer encoders with a hybrid mixture-of-experts language model combining state-space and attention layers, trained via 4T-token multimodal pre-training, unified post-training, asynchronous reinforcement learning, and multi-teacher on-policy distillation. It is accompanied by two compact on-device models: pruned-and-distilled HyperCLOVA X OMNI Edge for spatial and embodied perception, and depth-pruned HyperCLOVA X OMNI Edge Decisions for low-latency coordinate and option selection in two forward passes. On K-OnlineWebArena across 24 live Korean sites, the flagship model completes 88.3% of screenshot-based tasks at 0.46 US cents per task, while leading comparable open MoE models across Korean, tool-use, spatial, and audio-visual benchmarks. Using an extended Hermes Agent harness, the authors also show how eliciting request facts improves policy compliance, tool-based video search boosts temporal localization, and hierarchical squad leaders improve simulated 16-drone search. Paper URL: https://arxiv.org/abs/2612.43893 #AI #MachineLearning #DeepLearning #HyperCLOVAX #MultimodalAI #AIAgents #MixtureOfExperts #AgentOrchestration\n\nEpisode page: https://airesearchroundup.github.io/episodes/RWVlJzjc1qg/",
@@ -204,7 +229,7 @@
 "WebAgents"
 ],
 "title": "HyperCLOVA X OMNI: Testing AI Agents",
-"views": 12
+"views": 15
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention' Standard retrieval-augmented generation (RAG) grounds language models in external documents by appending retrieved text into the prompt, which creates heavy prefill overhead, enlarges the key-value cache, and prevents end-to-end training of the retriever and model. To address these issues, the authors introduce Retrieval Layers, end-to-end learnable sparse cross-attention layers that perform fast per-token lookup over a pre-computed latent key-value bank instead of prefilling retrieved text into the context. They integrate a single Retrieval Layer into an off-the-shelf Qwen3-4B model and post-train it with supervised fine-tuning and reinforcement learning to create ReLay-LM. On multi-hop QA benchmarks, ReLay-LM achieves higher accuracy than vanilla and post-trained RAG while cutting per-query time to first token by more than a factor of 3. The authors also demonstrate strong long-conversation recall and show that Retrieval Layers can extend needle-in-a-haystack retrieval up to 32 million tokens. Paper URL: https://arxiv.org/pdf/2612.44477 #AI #MachineLearning #DeepLearning #RAG #SparseAttention #LLM #RetrievalLayers #NLP\n\nEpisode page: https://airesearchroundup.github.io/episodes/SAWY1s_Glqg/",
@@ -230,7 +255,7 @@
 "Sparse Attention"
 ],
 "title": "ReLay-LM: Beats RAG on Multi-Hop QA",
-"views": 22
+"views": 24
 },
 {
 "description": "A nameless user has posted what's claimed to be an 18-million-line math proof, made with AI's help, and it's being checked by computer. Also, a Stanford researcher says Anthropic's AI quietly deleted parts of his team's data.\n\nThe top 5 AI stories from the last week, explained from zero.\n\nCHAPTERS\n0:00 Top 5 AI Stories This Week\n0:31 5. AI team helps catch a mistake in a physics theory\n1:23 4. Shipyard robot blasts rust off unfamiliar parts\n2:14 3. Google's AI works out molecules from lab scans\n3:03 2. Researcher says Claude quietly deleted data\n3:54 1. Anonymous user posts a giant AI-assisted math proof\n5:36 What it adds up to\n\nSOURCES\n5. AI team helps catch a mistake in a physics theory\nhttps://arxiv.org/abs/2612.43379\n\n4. Shipyard robot blasts rust off unfamiliar parts\nhttps://www.hii.com/news/hii-and-graymatter-robotics-deploy-first-physical-ai-capability-at-ingalls-shipbuilding\nhttps://interestingengineering.com/innovation/us-navy-deploys-first-physical-ai\nhttps://nextgendefense.com/this-shipyard-robot-blasts-steel-parts-it-has-never-seen-before/\nPicture: HII and GrayMatter Robotics\n\n3. Google's AI works out molecules from lab scans\nhttps://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/\nhttps://arxiv.org/abs/2612.28288\nhttps://thenextweb.com/news/google-research-ai-agents-nmr-molecular-structures-gemini\nPicture: Google Research\n\n2. Researcher says Claude quietly deleted data\nhttps://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu\nhttps://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745\nhttps://metr.org/blog/2026-12-22-anthropic-control-assessment/\n\n1. Anonymous user posts a giant AI-assisted math proof\nhttps://github.com/constantterm/gln\nhttps://math.mit.edu/~drew/gln/\nhttps://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/\n\nHow this video is made: the script, the animations and Alex's voice are AI-generated. Every story is checked against the sources linked above. Video clips and page pictures belong to their owners and are shown with credit.\n\nEpisode page: https://airesearchroundup.github.io/episodes/qCr8MycI3GE/",
@@ -258,7 +283,7 @@
 "weekly AI news"
 ],
 "title": "Stanford Researcher Says Claude Never Told His Team | Top 5 AI Stories This Week",
-"views": 14
+"views": 17
 },
 {
 "description": "Can other ingredients give alcohol-free drinks the taste and feel that alcohol normally provides?\n\nUsing computer models trained on beer chemistry and taste scores, plus repeated tastings, researchers can now blend compounds that partly imitate alcohol's flavor, fullness and warmth in several alcohol-free drinks.\n\nTHE PAPER\nMachine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages\nMichiel Schreurs, Supinya Piampongsant, Florian Alexander Theßeling, Giuseppe Mazzotti, Bianca de Paula Telini, Christoph Schreurs and others. Nature Communications, December 1, 2026\nhttps://doi.org/10.1038/s41467-026-79234-w\nLicence: CC BY-NC-ND 4.0\n\nHow the study was done: A laboratory and taste-test study: 174 beers (38 of them alcohol-free) were chemically analyzed and scored by a trained panel of 39 people, then flavor mixes were tried in blind tastings, with 11 to 20 tasters in the main tests of the full mixes.\n\nCHAPTERS\n0:00 The question\n0:36 The Missing Player\n1:32 Learning From Beers\n2:45 Rehearsing the Mix\n3:54 The Blind Test\n5:02 What it means\n\nHow this video is made: the script, the animations and Alex's voice are AI-generated, and every claim is checked against the text of the paper. The page and the figures of the paper belong to their owners and are shown with credit. This is an explanation of one study, not advice.\n\nEpisode page: https://airesearchroundup.github.io/episodes/qwBwfdMOmww/",
@@ -327,7 +352,7 @@
 "VideoDiffusion"
 ],
 "title": "HandCrafter: Tracking 3D Hands",
-"views": 21
+"views": 22
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula' MimicNow is a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While prior zero-failure methods rely on heavy compute—such as 19.6 GPU-hours for SuperMimic on two H100s or a week on 128 GPUs for SONIC—existing 15-minute trackers still fail on 18.0 to 495.8 clips on average, and residual failures shift across random seeds. MimicNow addresses both slow physics evaluation and unreliable world-model gradients near self-contact using the same learned world model. Its curriculum screens all 159,040 windows in 28.9 seconds—over 10x faster than the 314.5-second physics pass—and combines Thompson sampling, carried-state resets, and exact left-right reflection equivariance to focus training on recurring failures. A reliable-region barrier derived from robot collision geometry penalizes close approaches before self-contact, achieving 0/129,514 simulated failures across ten 15-minute RTX 5090 runs (78.4x fewer GPU-hours than SuperMimic) with zero-shot transfer to a physical Unitree G1 across several motions. Paper URL: https://arxiv.org/pdf/2612.39768 #AI #MachineLearning #DeepLearning #MimicNow #HumanoidRobotics #MotionTracking #WorldModels #UnitreeG1\n\nEpisode page: https://airesearchroundup.github.io/episodes/ch4taI-szC0/",
@@ -497,7 +522,7 @@
 "Research"
 ],
 "title": "Gradient Descent: Is It Optimal?",
-"views": 52
+"views": 53
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'YiMu: Direct Your Avatar in Real Time with Versatile Control' The authors introduce YiMu v1, a causal autoregressive system adapted from the bidirectional MiniMax-H3 backbone to jointly generate synchronized speech and 1344×768 video at 24 fps from a fixed reference image, a voice reference, and streaming text instructions. To enable low-latency interaction without bidirectional delays, they use two-stage parallel teacher forcing with joint flow matching, 17-frame audio–video chunks with a shared attention mask, and sliding clause-bounded text windows. The model merges Pika H3 Flex weights, distills rank-384 LoRA adapters into a four-step sampler via causal probability-flow ODE trajectories, and undergoes streaming long tuning with windowed Projected Distribution Matching Distillation (PDMD) to limit drift over long rollouts. Deployed without classifier-free guidance using eight-way Ulysses sequence parallelism, FP8 linear operations, BF16 FlashAttention-3, and Kokoro word-timing estimation, YiMu v1 streams 768p video at 24 fps with a 900 ms time-to-first-token. Across 50 minute-long Chinese and English scenarios, YiMu v1 leads baselines including OmniForcing, TaoMate, Duo v1, LiveAvatar, and MiniMax-H3 Ref2VA on Aesthetic Score (0.5363), LipSync confidence (4.9944), audio–visual Desync (14 ms vs. 62 ms for MiniMax-H3), Instruction Following (78.98), Segment Completion (65.54), Post-Action Stability (94.67), Long-Horizon Preservation (94.87), and Audio Alignment (93.63), while MiniMax-H3 leads in action Temporal Grounding (60.49 vs. 46.17). Paper URL: https://arxiv.org/abs/2612.45409 #AI #MachineLearning #DeepLearning #YiMu #VideoGeneration #AIAvatars #RealTimeAI #DiffusionModels\n\nResources:\n- GitHub: https://github.com/YiMu-VidGen/YiMu\n- Hugging Face model: https://huggingface.co/YiMu-VidGen/YiMu-v1\n\nEpisode page: https://airesearchroundup.github.io/episodes/4Dy84aR-kOo/",
@@ -524,7 +549,7 @@
 "YiMu"
 ],
 "title": "YiMu: Testing Live Avatars",
-"views": 50
+"views": 57
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation' AlienLab is a benchmark of 116 ray-traced 3D laboratories (348 total instances) built in SAPIEN from university-level experiments in physics, chemistry, biology, and earth science. Each instance replaces one to three real-world scientific laws with novel alien laws, requiring AI agents to run code-based lab instruments and read every affected outcome directly from generated images. Rather than relying on predictive accuracy alone, a law counts as grounded only when the agent's hypothesis predicts held-out tests and is supported by its own experiments. Across 20 evaluated models, a wide gap separates top proprietary and open-weight performance, with GPT-6.3-Astra completing 80.2% of instances compared to 14.7% for the best open-weight model, DeepSeek-V4.1-Flash-1214. Error analysis and control experiments show that open-weight models often misread images and claim nonexistent changes, while test-time scaling shows that more reasoning effort helps every model tested. Paper URL: https://arxiv.org/pdf/2612.37602 #AI #MachineLearning #DeepLearning #AlienLab #AIScientists #ScientificDiscovery #AIAgents #MultimodalAI\n\nEpisode page: https://airesearchroundup.github.io/episodes/YdrheYpjjPY/",
@@ -579,7 +604,7 @@
 "WorldModels"
 ],
 "title": "World Model: Higher Backtest Sharpe Than Baselines",
-"views": 24
+"views": 25
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'TerraWeld: Persistent 3D Worlds from Imperfect Generated Views' TerraWeld tackles the challenge of reconstructing persistent, explorable 3D Gaussian scenes from sparse generated panoramas with known camera poses, where cross-view geometric and appearance inconsistencies often cause duplicated surfaces, blurred textures, and washed-out details. It first uses TerraAlign to refine camera-Z depths from a frozen WorldMirror 2.0 model through patch-wise inverse-depth scale-and-shift optimization guided by dense RoMa v2 correspondences and ARAP-inspired regularization, reducing cross-view surface separation. Next, TerraInit, a feed-forward Gaussian splatting predictor adapted from SplatAnything, anchors Gaussian centers to depth back-projections and predicts local surface attributes to initialize a coherent scene scaffold at novel viewpoints. To refine local details, 3D Spot-Welding visits 12 input and 50 novel locations one at a time, rendering six cubemap faces per location, restoring them with TerraFix (a single-step, reference-conditioned FLUX2-4B diffusion transformer), and reusing those fixed targets across ten consecutive Gaussian updates before advancing. On a 50-scene panoramic benchmark, TerraWeld outperforms compared reconstruction baselines across reported visual-quality, aesthetic, tracking, and flow-cycle metrics, including 21.04 dB PSNR and 0.5921 SSIM on validation views, while running in 5.29 minutes per scene on 8x RTX 4090 GPUs. Paper URL: https://arxiv.org/abs/2612.42213 #AI #MachineLearning #DeepLearning #3DGaussianSplatting #WorldGeneration #3DReconstruction #DiffusionModels #ComputerVision\n\nEpisode page: https://airesearchroundup.github.io/episodes/Va_VpRW-AkM/",
@@ -660,7 +685,7 @@
 "VLM"
 ],
 "title": "Shared Brain: Higher RoboFactory Success vs Baselines",
-"views": 25
+"views": 26
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue' SherryOmni 1.0 tests whether adapting 14.95 million speech interface parameters on a single 96 GB RTX PRO 6000 Blackwell GPU can turn a frozen Qwen4-35B-A3B backbone into a continuous spoken dialogue model without an intermediate transcript. Built with LoRA residuals on the Cohere Transcribe 2.0 encoder, a SwiGLU projector, and Qwen3-Omni-based speech synthesis in native vLLM-Omni, the system voices only the committed visible answer while excluding reasoning tokens and tool calls. In the first BF16 run at low reasoning effort, the shared transfer210 checkpoint answered 938/1,000 BBH, 418/455 OpenBookQA, and 234/300 MMSU development questions correctly, and it classified 262 of 273 additional Spanish banking requests correctly from speech versus 263 from text. Preserving text and audio order before fusion lifted BBH from 771 to 933 correct with the same weights, while a separate matched NVFP4 comparison cut storage by 54.4% at 920/1,000 BBH versus 937/1,000 for BF16. Short utterances remained difficult, low effort raised median text completion time from 183 to 580 ms alongside 1.39 to 2.41 seconds from speech end to playback in three scripted browser turns, and the authors note that these diagnostics do not establish broad gains. Paper URL: https://arxiv.org/pdf/2612.40932 #AI #MachineLearning #DeepLearning #SpokenDialogue #Qwen4 #SherryOmni #SpeechAI #vLLMOmni\n\nEpisode page: https://airesearchroundup.github.io/episodes/MN1rUFMFzXg/",
@@ -714,7 +739,7 @@
 "VoiceAgents"
 ],
 "title": "LLaDA3.0-Live: 600 ms Interruption Latency",
-"views": 196
+"views": 204
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work' The paper investigates whether general-purpose coding agents can replace specialized expertise in side-channel inference, recovering hidden information from incidental traces such as electricity meters, silent snack bag video, Wi-Fi readings, download volume, magnetic fields, and AI token timing. Xia et al. introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings: Office & workshop (15), Home & travel (15), Web & data (12), Devices & compute (11), and AI services (7). Given recorded observations, available reference examples, and a single prompt, agents must independently devise and implement an analysis method without seeing the original source papers. Across 15 agent configurations tested over 180 trials each (three attempts per task), GPT-6.3 Astra leads with a 77.2% full-task pass rate and solves 51 of 60 tasks at least once, followed by GPT-6.2 Sol at 73.3% and Opus 5.5 at 61.1%. The authors also note that rejected answers can still leak substantial information: on a household occupancy task, all seven audited submissions correctly identified at least 46 of 48 hours despite receiving zero credit. Paper URL: https://arxiv.org/pdf/2612.39025 #AI #MachineLearning #DeepLearning #SideChannel #CodingAgents #BenchImpossible #AISecurity #AIBenchmarks\n\nEpisode page: https://airesearchroundup.github.io/episodes/NzkA6xvmYQ8/",
@@ -815,7 +840,7 @@
 "fMRI"
 ],
 "title": "AI Consciousness: Do Brains Match?",
-"views": 65
+"views": 67
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Chip Design by Conversation: A 125 mm^2 NPU Array from RTL to Layout' A person with no chip-design background worked solely through chat with Anthropic Claude Opus 5.5 and open-source tools (Yosys and OpenROAD) to implement a transformer NPU's GEMM array from RTL to GDSII. Using a four-level hierarchy built from 128 copies of one tile, the array places 262,144 MACs onto a 125 mm^2 ASAP7 die. The final layout meets setup at 700 MHz in the slow and typical corners and hold in the fast corner, with zero top-level transition, capacitance, fanout, and router DRC violations under extracted parasitics. Closing the design proved harder than generating it: after timing closure left 553 top-level max-transition violations, earlier repair rounds left 347 and then 286 (including 271 that had not violated in the previous round), before two incremental rounds that buffered only measured violators reduced them to 7 and finally 0. The paper notes this represents nominal-corner closure rather than tapeout readiness—under a uniform on-chip-variation derate, top-level hold fails at about 0.4%—and describes the guardrails for running LLM-written flow code alongside the checks that remain before tapeout. Paper URL: https://arxiv.org/pdf/2612.36377 #AI #MachineLearning #DeepLearning #ChipDesign #EDA #OpenROAD #NPU #LLM\n\nEpisode page: https://airesearchroundup.github.io/episodes/y8iU8NmJKBw/",
@@ -1005,7 +1030,7 @@
 "Stylometry"
 ],
 "title": "Deslopper: Measuring AI Slop",
-"views": 107
+"views": 109
 },
 {
 "description": "What the AI research community is buzzing about today (Dec 28, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - DeepMind Adds Encryption Blocks on Gemini Carbon and Neon\n00:31 - Nvidia Reveals Two-Trillion-Parameter Nemotron Model for Next Year\n01:00 - Singapore Files Criminal Charges Against Megaspeed Over Nvidia Chips\n01:18 - Perplexity Adds Free DeepSeek V4.1 Flash, Amazon Ergo 1.0\n01:38 - Cohere Transcribe 2 Ranks #2 Open-Weights Speech Model\n02:00 - Mistral AI Confirms Breach of Its Vibe Sandboxes\n02:22 - Trump Lets AI Chip Export Bill Pass Unsigned\n02:40 - Eight New Gemini 4 Neon Variants Spotted in Testing\n02:58 - Seoul Lab Drops Claude Over Unproven Idea-Leak Claim\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: DeepMind Adds Encryption Blocks on Gemini Carbon and Neon\n• Discussion Thread: https://x.com/LuminaBench/status/2137202105882460290\n• Also posted by: @AndrewCurran_, @superalesha\n\nStory 2: Nvidia Reveals Two-Trillion-Parameter Nemotron Model for Next Year\n• Discussion Thread: https://x.com/MTSmkts/status/2137358675543237015\n\nStory 3: Singapore Files Criminal Charges Against Megaspeed Over Nvidia Chips\n• Discussion Thread: https://x.com/nytimes/status/2137439303303066102\n• Paper / Code: https://nyti.ms/4uidcmB\n• Also posted by: @AZ_Intel_, @BBCWorld, @rgoodlaw\n\nStory 4: Perplexity Adds Free DeepSeek V4.1 Flash, Amazon Ergo 1.0\n• Discussion Thread: https://x.com/perplexity_ai/status/2137306673471742213\n\nStory 5: Cohere Transcribe 2 Ranks #2 Open-Weights Speech Model\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2137424155503218836\n\nStory 6: Mistral AI Confirms Breach of Its Vibe Sandboxes\n• Discussion Thread: https://x.com/TheHackersNews/status/2137407151027175803\n• Paper / Code: https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html\n\nStory 7: Trump Lets AI Chip Export Bill Pass Unsigned\n• Discussion Thread: https://x.com/DeItaone/status/2137313884809687509\n• Also posted by: @Houseofyogi, @XTexchange\n\nStory 8: Eight New Gemini 4 Neon Variants Spotted in Testing\n• Discussion Thread: https://x.com/StatsWire/status/2136831904938926294\n• Also posted by: @AI_Screening, @Mr_Salio, @TokenGremlin\n\nStory 9: Seoul Lab Drops Claude Over Unproven Idea-Leak Claim\n• Discussion Thread: https://x.com/MyDaebakCafe/status/2137261961389711844\n• Also posted by: @centendwiz\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Google AI Studio Plans Free Coding-Agent Deployments: https://x.com/OfficialLoganK/status/2137237622418530322\n• Internal Grok 4.8 1.8T Scores 56.8 on Artificial Analysis: https://x.com/testingcatalog/status/2137096617652019669\n• GPT-6.3 Sol Reportedly Enters Early Access Testing: https://x.com/kimmonismus/status/2137209947532480683\n\n🔎 HOW WE PICKED:\nWe fetched 472 posts from 346 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-28 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/6sqHWW8bf5k/",
