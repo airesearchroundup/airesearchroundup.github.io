@@ -1,6 +1,68 @@
 [
 {
-"description": "Grok 5 Frontier LLM for Coding &\n\nFull breakdown: Grok 5: Frontier LLM for Coding & Engineering\nhttps://youtu.be/ik9xyI822lY\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"description": "SPARSE Training-Free Splat Pruning And Merging\n\nFull breakdown: SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds\nhttps://youtu.be/t9Eh6kAvjrc\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"duration": "PT1M",
+"id": "bhLQUfP1V70",
+"playlists": [],
+"published": "2027-01-01T11:40:41Z",
+"tags": [
+"AI Research Roundup",
+"AI explained",
+"AI news",
+"Shorts",
+"artificial intelligence",
+"em"
+],
+"title": "SPARSE Training-Free Splat Pruning And Merging #Shorts",
+"views": 1
+},
+{
+"description": "Can AI Recreate Beer's Missing Flavor?\n\nFull breakdown: AI Helped Alcohol-Free Beer Taste More Alcoholic | AI Study Explained\nhttps://youtu.be/qwBwfdMOmww\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"duration": "PT1M17S",
+"id": "Woth7tpe3Gg",
+"playlists": [],
+"published": "2027-01-01T11:25:24Z",
+"tags": [
+"AI Research Roundup",
+"AI explained",
+"AI news",
+"Shorts",
+"artificial intelligence",
+"journal"
+],
+"title": "Can AI Recreate Beer's Missing Flavor? #Shorts",
+"views": 0
+},
+{
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds' The paper tackles how to shrink a trained 3D Gaussian Splatting scene to a fixed primitive budget without training images or fine-tuning. The authors derive rendering-error bounds along rays and across space to guide which splats to remove or merge. Their method, SPARSE, first prunes splats using visibility weights computed over target cameras, then merges neighboring survivors into moment-matched Gaussians without needing cameras. At 10 percent retention on 3DGS-MCMC scenes, it reports PSNR gains of 1.1 to 1.6 dB over the strongest training-free baseline for each of the Mip-NeRF 360, Tanks&Temples and Deep Blending datasets. Ablations also show that pruning before merging outperforms the reverse order by 2.50 dB. Paper URL: https://arxiv.org/pdf/2612.45159 #AI #MachineLearning #DeepLearning #GaussianSplatting #3DGS #ComputerVision #NeuralRendering #ModelCompression\n\nResources:\n- GitHub: https://github.com/LDenninger/sparse-gs",
+"duration": "PT5M23S",
+"id": "t9Eh6kAvjrc",
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+],
+"published": "2027-01-01T11:25:14Z",
+"tags": [
+"3D Compression",
+"3D Reconstruction",
+"3DGS",
+"AI",
+"Computer Vision",
+"DeepLearning",
+"Gaussian Splatting",
+"MachineLearning",
+"Neural Rendering",
+"Novel View Synthesis",
+"Podcast",
+"Research",
+"SPARSE",
+"Splat Merging",
+"Splat Pruning"
+],
+"title": "SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds",
+"views": 2
+},
+{
+"description": "Grok 5 Frontier LLM for Coding &\n\nFull breakdown: Grok 5: Frontier LLM for Coding & Engineering\nhttps://youtu.be/ik9xyI822lY\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/-XsLFG-3Txc/",
 "duration": "PT1M17S",
 "id": "-XsLFG-3Txc",
 "playlists": [],
@@ -14,10 +76,10 @@
 "pdf"
 ],
 "title": "Grok 5 Frontier LLM for Coding & #Shorts",
-"views": 0
+"views": 8
 },
 {
-"description": "In this AI Research Roundup episode, Alex discusses the publication: 'Introducing Grok 5' SpaceX Super Intelligence announces Grok 5 in beta, a frontier model for coding, engineering, and knowledge work. It is described as a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens. According to the announcement, it is the first model built on a new C++ training stack and was trained in 11 days on 220,000 NVIDIA GB300 NVL72 GPUs. The publisher claims it exceeds all publicly available models on real-world SpaceX and Tesla engineering benchmarks and ranks among the strongest on benchmarks such as Artificial Analysis. As this is a promotional launch announcement, its performance and safety claims are the publisher's own rather than independent findings. #AI #MachineLearning #DeepLearning #Grok5 #LLM #AICoding #EngineeringAI #LoopedTransformer",
+"description": "In this AI Research Roundup episode, Alex discusses the publication: 'Introducing Grok 5' SpaceX Super Intelligence announces Grok 5 in beta, a frontier model for coding, engineering, and knowledge work. It is described as a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens. According to the announcement, it is the first model built on a new C++ training stack and was trained in 11 days on 220,000 NVIDIA GB300 NVL72 GPUs. The publisher claims it exceeds all publicly available models on real-world SpaceX and Tesla engineering benchmarks and ranks among the strongest on benchmarks such as Artificial Analysis. As this is a promotional launch announcement, its performance and safety claims are the publisher's own rather than independent findings. #AI #MachineLearning #DeepLearning #Grok5 #LLM #AICoding #EngineeringAI #LoopedTransformer\n\nEpisode page: https://airesearchroundup.github.io/episodes/ik9xyI822lY/",
 "duration": "PT6M10S",
 "id": "ik9xyI822lY",
 "playlists": [
@@ -43,10 +105,10 @@
 "SpaceX Super Intelligence"
 ],
 "title": "Grok 5: Frontier LLM for Coding & Engineering",
-"views": 2
+"views": 11
 },
 {
-"description": "What the AI research community is buzzing about today (Jan 01, 2027).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Codex Privacy Bug\n00:22 - Grok 5 Arrives\n00:42 - Anthropic Apologizes\n01:02 - Musk on Claude Training\n01:18 - River AI's Open Model\n01:33 - MiniMax M4 Weights\n01:47 - Microsoft's Cyber Model\n02:00 - Qwen Speech-to-Text\n02:13 - Alibaba's SkyCUA Agent\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI Admits Codex Bug Sent Local Code Changes\n• Discussion Thread: https://x.com/thsottiaux/status/2138705110570336332\n• Paper / Code: https://github.com/openai/codex/issues/71902\n• Also posted by: @LuminaBench, @code_kartik, @ns123abc, @stephendayai\n\nStory 2: Grok 5 Arrives, Claiming a Top-Three Frontier Spot\n• Discussion Thread: https://x.com/SpaceXSI/status/2138737888007487986\n• Paper / Code: https://spacexsi.com/news/grok-5\n• Also posted by: @AiBattle_, @AlexFinn, @ArtificialAnlys, @ChrisGPT\n\nStory 3: Anthropic's Engineering Chief Apologizes for Privacy Incidents\n• Discussion Thread: https://x.com/AnthropicAI/status/2138823724597948788\n• Also posted by: @DavidRBellamy, @PokeBenchTV, @bindureddy, @kimmonismus\n\nStory 4: Musk Fires Back Over Claude Training Allegations\n• Discussion Thread: https://x.com/elonmusk/status/2138338069463912780\n• Also posted by: @AdamHoltererer, @GavinSBaker, @Houseofyogi, @StarPlatinum_\n\nStory 5: River AI Drops 2.66-Trillion-Parameter Open-Weight Model\n• Discussion Thread: https://x.com/river_ai_inc/status/2138699333369495631\n• Paper / Code: https://huggingface.co/riverai-org/River-1-Base\n• Also posted by: @NVIDIAAI, @eliebakouch, @kimmonismus, @natolambert\n\nStory 6: MiniMax Says M4 Open Weights Are Coming\n• Discussion Thread: https://x.com/RyanLeeMiniMax/status/2138649205132628437\n• Paper / Code: https://huggingface.co/MiniMaxAI/MiniMax-M4\n\nStory 7: Microsoft Puts New MAI Cyber 2 Flash to Work\n• Discussion Thread: https://x.com/satyanadella/status/2138738489374245137\n• Paper / Code: https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/\n• Also posted by: @mustafasuleyman\n\nStory 8: Qwen-Audio-4-ASR Takes #1 in Speech-to-Text\n• Discussion Thread: https://x.com/Alibaba_Qwen/status/2138511056800755952\n\nStory 9: Alibaba Shows SkyCUA, a Faster Computer-Use Agent\n• Discussion Thread: https://x.com/minchoi/status/2138662479706370154\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Model Reportedly Disproves Cosmic Censorship Conjecture: https://x.com/singularity_bly/status/2138785455105540318\n• Small Kimi K3.2 Flash Outscores Far Bigger Models: https://x.com/AiBattle_/status/2138374283051044914\n• Gemini 4 Reportedly Tops 10 of 12 Medical Benchmarks: https://x.com/thesupermannx/status/2138648635827196391\n\n🔎 HOW WE PICKED:\nWe fetched 570 posts from 381 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2027-01-01 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"description": "What the AI research community is buzzing about today (Jan 01, 2027).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Codex Privacy Bug\n00:22 - Grok 5 Arrives\n00:42 - Anthropic Apologizes\n01:02 - Musk on Claude Training\n01:18 - River AI's Open Model\n01:33 - MiniMax M4 Weights\n01:47 - Microsoft's Cyber Model\n02:00 - Qwen Speech-to-Text\n02:13 - Alibaba's SkyCUA Agent\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI Admits Codex Bug Sent Local Code Changes\n• Discussion Thread: https://x.com/thsottiaux/status/2138705110570336332\n• Paper / Code: https://github.com/openai/codex/issues/71902\n• Also posted by: @LuminaBench, @code_kartik, @ns123abc, @stephendayai\n\nStory 2: Grok 5 Arrives, Claiming a Top-Three Frontier Spot\n• Discussion Thread: https://x.com/SpaceXSI/status/2138737888007487986\n• Paper / Code: https://spacexsi.com/news/grok-5\n• Also posted by: @AiBattle_, @AlexFinn, @ArtificialAnlys, @ChrisGPT\n\nStory 3: Anthropic's Engineering Chief Apologizes for Privacy Incidents\n• Discussion Thread: https://x.com/AnthropicAI/status/2138823724597948788\n• Also posted by: @DavidRBellamy, @PokeBenchTV, @bindureddy, @kimmonismus\n\nStory 4: Musk Fires Back Over Claude Training Allegations\n• Discussion Thread: https://x.com/elonmusk/status/2138338069463912780\n• Also posted by: @AdamHoltererer, @GavinSBaker, @Houseofyogi, @StarPlatinum_\n\nStory 5: River AI Drops 2.66-Trillion-Parameter Open-Weight Model\n• Discussion Thread: https://x.com/river_ai_inc/status/2138699333369495631\n• Paper / Code: https://huggingface.co/riverai-org/River-1-Base\n• Also posted by: @NVIDIAAI, @eliebakouch, @kimmonismus, @natolambert\n\nStory 6: MiniMax Says M4 Open Weights Are Coming\n• Discussion Thread: https://x.com/RyanLeeMiniMax/status/2138649205132628437\n• Paper / Code: https://huggingface.co/MiniMaxAI/MiniMax-M4\n\nStory 7: Microsoft Puts New MAI Cyber 2 Flash to Work\n• Discussion Thread: https://x.com/satyanadella/status/2138738489374245137\n• Paper / Code: https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/\n• Also posted by: @mustafasuleyman\n\nStory 8: Qwen-Audio-4-ASR Takes #1 in Speech-to-Text\n• Discussion Thread: https://x.com/Alibaba_Qwen/status/2138511056800755952\n\nStory 9: Alibaba Shows SkyCUA, a Faster Computer-Use Agent\n• Discussion Thread: https://x.com/minchoi/status/2138662479706370154\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Model Reportedly Disproves Cosmic Censorship Conjecture: https://x.com/singularity_bly/status/2138785455105540318\n• Small Kimi K3.2 Flash Outscores Far Bigger Models: https://x.com/AiBattle_/status/2138374283051044914\n• Gemini 4 Reportedly Tops 10 of 12 Medical Benchmarks: https://x.com/thesupermannx/status/2138648635827196391\n\n🔎 HOW WE PICKED:\nWe fetched 570 posts from 381 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2027-01-01 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/TvVharLmULQ/",
 "duration": "PT2M36S",
 "id": "TvVharLmULQ",
 "playlists": [],
@@ -63,10 +125,10 @@
 "Tech News"
 ],
 "title": "Jan. 1, '27: OpenAI Admits Codex Bug Sent Local Code Changes",
-"views": 5
+"views": 7
 },
 {
-"description": "PointmapVLA: Beats Compared Real-World Baselines\n\nFull breakdown: PointmapVLA: Beats Compared Real-World Baselines\nhttps://youtu.be/CK1h71pmBdM\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"description": "PointmapVLA: Beats Compared Real-World Baselines\n\nFull breakdown: PointmapVLA: Beats Compared Real-World Baselines\nhttps://youtu.be/CK1h71pmBdM\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/OE95PPqAkmE/",
 "duration": "PT57S",
 "id": "OE95PPqAkmE",
 "playlists": [],
@@ -80,7 +142,7 @@
 "em"
 ],
 "title": "PointmapVLA: Beats Compared Real-World Baselines #Shorts",
-"views": 0
+"views": 20
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps' Vision-language-action models often struggle with precise manipulation because images do not directly provide the metric 3D geometry of the physical world. PointmapVLA is pretrained at scale with robot-centric pointmaps, jointly learning from robot demonstrations and 3D spatial visual question answering. To support this, the authors build a pointmap-paired corpus of 210.3K robot demonstrations and 10.7M 3D spatial VQA examples. The paper reports 99.0% on LIBERO, 92.4% on LIBERO-Plus, and 78.2% on RoboCasa, outperforming recent state-of-the-art methods on the latter two. In real-world manipulation, it outperforms all compared baselines on every task, including under unseen target heights, lighting, and camera viewpoints. Paper URL: https://arxiv.org/pdf/2612.43639 #AI #MachineLearning #DeepLearning #Robotics #VisionLanguageAction #Pointmaps #3DVision #RobotLearning\n\nResources:\n- GitHub: https://github.com/DAVIAN-Robotics/PointmapVLA\n\nEpisode page: https://airesearchroundup.github.io/episodes/CK1h71pmBdM/",
@@ -108,7 +170,7 @@
 "Vision-Language-Action Models"
 ],
 "title": "PointmapVLA: Beats Compared Real-World Baselines",
-"views": 4
+"views": 22
 },
 {
 "description": "AI Agents: Testing Chip Design\n\nFull breakdown: AI Agents: Testing Chip Design\nhttps://youtu.be/FtZSQzQje5M\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/wg-vQvZ-gCk/",
@@ -125,7 +187,7 @@
 "em"
 ],
 "title": "AI Agents: Testing Chip Design #Shorts",
-"views": 9
+"views": 17
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Vibe-Attention: A Silicon-Validated 28 nm Attention Chip Designed and Taped Out with AI Agents in Three Days' The paper presents Vibe-Attention, an accelerator that computes one complete INT8 attention head, a building block of large language models. AI coding agents led the design from specification to tape-out in three days, while two human designers defined the specifications, selected the architecture and reviewed each stage. The chip was fabricated in 28 nm CMOS, and its measured outputs match the agent-written reference model bit for bit on all 458,752 values from 14 input sets. A newer agent also produced a redesign that, in simulation, matches the silicon results and computes a head 13.91 times faster at equal clock frequency. The authors have made the RTL, reference model and recorded chip outputs public. Paper URL: https://arxiv.org/pdf/2612.43926 #AI #MachineLearning #DeepLearning #ChipDesign #AIAgents #AIAccelerator #RTL\n\nEpisode page: https://airesearchroundup.github.io/episodes/FtZSQzQje5M/",
@@ -153,7 +215,7 @@
 "Vibe-Attention"
 ],
 "title": "AI Agents: Testing Chip Design",
-"views": 17
+"views": 24
 },
 {
 "description": "ROLM: 3.3× Faster Huginn Decoding in vLLM\n\nFull breakdown: ROLM: 3.3× Faster Huginn Decoding in vLLM\nhttps://youtu.be/l5loVA67LZ8\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/qJmh8UYiaZc/",
@@ -170,7 +232,7 @@
 "em"
 ],
 "title": "ROLM: 3.3× Faster Huginn Decoding in vLLM #Shorts",
-"views": 36
+"views": 62
 },
 {
 "description": "Lean Proofs: Preliminary Agent Feasibility\n\nFull breakdown: Lean Proofs: Preliminary Agent Feasibility\nhttps://youtu.be/ageQuTfYS-0\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/VQhJ6Z0MyN8/",
@@ -187,7 +249,7 @@
 "em"
 ],
 "title": "Lean Proofs: Preliminary Agent Feasibility #Shorts",
-"views": 3
+"views": 17
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'LeanDB: Verifying Synthesized Query Engines With Lean' LLMs can synthesize query engines that substantially speed up SQL workloads compared with general-purpose systems like DuckDB and Umbra, but their formal correctness has been less explored. This ongoing work uses a relational calculus over finite domains, formalized in Lean, as a declarative specification of SQL query behavior. The generated Rust code is extracted into monadic Lean programs with Aeneas, then proved to refine the specification through an abstraction relation between the two database representations. Preliminary results indicate that agentic tools make automating these proofs feasible. For the targeted SQL fragment, the proofs establish functional correctness of the Rust code, which also implies termination and panic freedom. Paper URL: https://arxiv.org/pdf/2612.44661 #AI #MachineLearning #DeepLearning #FormalVerification #LeanProver #RustLang #SQL #Databases\n\nEpisode page: https://airesearchroundup.github.io/episodes/ageQuTfYS-0/",
@@ -215,7 +277,7 @@
 "SQL"
 ],
 "title": "Lean Proofs: Preliminary Agent Feasibility",
-"views": 9
+"views": 16
 },
 {
 "description": "Reelvolve: Outscores Its Initial Agent\n\nFull breakdown: Reelvolve: Outscores Its Initial Agent\nhttps://youtu.be/GgfLBg_ubSQ\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/IrZXvWonCic/",
@@ -232,7 +294,7 @@
 "hf"
 ],
 "title": "Reelvolve: Outscores Its Initial Agent #Shorts",
-"views": 24
+"views": 36
 },
 {
 "description": "ByteHand: Mapping Hand Joints\n\nFull breakdown: ByteHand: Mapping Hand Joints\nhttps://youtu.be/EWnGiP5SEc4\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/2rqH1FIoeJ4/",
@@ -249,7 +311,7 @@
 "em"
 ],
 "title": "ByteHand: Mapping Hand Joints #Shorts",
-"views": 22
+"views": 35
 },
 {
 "description": "Robot Arm Learns To Write\n\nFull breakdown: AI Agents Turned a Chip Task Into a Virtual Wedding\nhttps://youtu.be/Mq-BBnFbp9E\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/Hmy6U0gaWDI/",
@@ -266,7 +328,7 @@
 "weekly"
 ],
 "title": "Robot Arm Learns To Write #Shorts",
-"views": 33
+"views": 68
 },
 {
 "description": "Video Attention: Can Speedups Compound?\n\nFull breakdown: Video Attention: Can Speedups Compound?\nhttps://youtu.be/3Tvq1BTkcgc\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/FdVGp-YEZHk/",
@@ -283,7 +345,7 @@
 "em"
 ],
 "title": "Video Attention: Can Speedups Compound? #Shorts",
-"views": 11
+"views": 12
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation' The paper examines why combining attention sparsification with 4-bit quantization fails to compound speedups for video Diffusion Transformers on NVIDIA Blackwell GPUs, pointing to softmax overhead and I/O-heavy key smoothing. Sol-Attn2 co-designs the two by sending selected key blocks through 4-bit attention and approximating unselected blocks with centroids, reusing the same coarse scores for both. It also converts attention scores directly into NVFP4 probabilities to avoid slow special-function units. On NVIDIA B300, the authors report that for 10-second MiniMax H3 video generation at 80% sparsity, this training-free method speeds up attention by 8.3 times and end-to-end generation by 1.62 to 2.05 times. Paper URL: https://arxiv.org/pdf/2612.45446 #AI #MachineLearning #DeepLearning #VideoGeneration #DiffusionTransformers #Quantization #SparseAttention\n\nEpisode page: https://airesearchroundup.github.io/episodes/3Tvq1BTkcgc/",
@@ -310,7 +372,7 @@
 "Video Generation"
 ],
 "title": "Video Attention: Can Speedups Compound?",
-"views": 27
+"views": 34
 },
 {
 "description": "SkyCUA: Faster Game Responses\n\nFull breakdown: SkyCUA: Faster Game Responses\nhttps://youtu.be/WvUeVrJarsY\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/_uQ5rEUwJvs/",
@@ -327,7 +389,7 @@
 "hf"
 ],
 "title": "SkyCUA: Faster Game Responses #Shorts",
-"views": 20
+"views": 23
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'SkyCUA: Towards Real-Time Computer-Use Agents' Computer-use agents built on vision-language models often generate a reasoning trace before every click, which delays execution. SkyCUA is a dual-speed framework that pairs a fast policy, which predicts actions in one forward pass, with explicit reasoning on a shared frozen backbone. The fast policy learns from a slow teacher's pre-action hidden state, while difficult steps are routed to the frozen model, which acts and leaves a short plan for later fast steps. The authors report shorter response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, they also report lower inference time and better performance than native reasoning on most multi-step benchmarks, though not all. Paper URL: https://arxiv.org/abs/2612.48821 #AI #MachineLearning #DeepLearning #ComputerUseAgents #SkyCUA #VisionLanguageModels #GUIAgents #RealTimeAI\n\nResources:\n- GitHub: https://github.com/Accio-org/SkyCUA\n- Hugging Face model: https://huggingface.co/Accio-Lab/SkyCUA-27B\n\nEpisode page: https://airesearchroundup.github.io/episodes/WvUeVrJarsY/",
@@ -355,7 +417,7 @@
 "Web Agents"
 ],
 "title": "SkyCUA: Faster Game Responses",
-"views": 45
+"views": 49
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models' Looped language models reuse one block of layers many times per token, and every loop reads the whole key-value cache again, creating a costly memory bottleneck. The paper proposes ROLM (Read Once, Loop Many), which treats chunks of the context as experts in a mixture-of-experts layer so that their weights can follow the query across loops. All experts run in only a few loops, while the others run a lightweight router and the single most trusted expert, with no training or calibration required. In vLLM, the authors report that ROLM cuts attention memory traffic to 15% and makes decode steps 3.3× faster on Huginn, and 1.7× faster on Dory2.0-4B at 128K context. Across four model families and six benchmarks, it stays within one point of exact attention accuracy, with no significant differences. Paper URL: https://arxiv.org/pdf/2612.46794 #AI #MachineLearning #DeepLearning #LoopedLanguageModels #LongContext #LLMInference #KVCache\n\nEpisode page: https://airesearchroundup.github.io/episodes/l5loVA67LZ8/",
@@ -383,7 +445,7 @@
 "vLLM"
 ],
 "title": "ROLM: 3.3× Faster Huginn Decoding in vLLM",
-"views": 20
+"views": 21
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Reelvolve: Recursively Self-Evolving Code-Video Agents' Code-video agents use 3D programs to render proxy videos that guide video foundation models, but the results can stray from the code's timing or copy the proxy's crude appearance. Reelvolve is a framework that lets these agents run controlled experiments and revise their production strategies, including instructions, reusable tools and workflows. It passes on both validated programs and the knowledge gained during exploration, allowing the division of control between code and video model to evolve. The authors also introduce CVRSI-Bench to evaluate recursive self-improvement, and report overall score gains over the initial agent of 7.1% with MiniMax H3 and 6.0% with Seedance 2.5. Paper URL: https://arxiv.org/abs/2612.45391 #AI #MachineLearning #DeepLearning #VideoGeneration #AIAgents #SelfImprovingAI #Reelvolve\n\nResources:\n- GitHub: https://github.com/merrick-lei/reelvolve\n\nEpisode page: https://airesearchroundup.github.io/episodes/GgfLBg_ubSQ/",
@@ -411,6 +473,6 @@
 "Video Generation"
 ],
 "title": "Reelvolve: Outscores Its Initial Agent",
-"views": 20
+"views": 26
 }
 ]
