@@ -1,6 +1,6 @@
 [
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?' Wearable devices like smart glasses rely on local hand pose estimation for gesture interaction, yet tight storage limits mean both model weights and inference code must fit into a small footprint. Daniel Sungho Jung and Kyoung Mu Lee introduce ByteHand, a 2D hand pose estimator that predicts 21 joint locations from a single 64 x 64 RGB hand image under a unified byte budget covering Python source code, weights, constants, and decoding tables. To handle diverse hand orientations with minimal parameters, ByteHand reuses ternary appearance filters across rotations and reflections using Fourier-domain circular correlation. Its larger variant scores individual fingers and refines joint predictions iteratively in local parent-bone coordinates before fusing multi-view estimates via consensus voting. On the FreiHAND benchmark, ByteHand achieves 33.07% PCK@0.1 in 1,017 bytes and 55.44% PCK@0.1 in 16,374 bytes. Paper URL: https://arxiv.org/pdf/2612.47693 #AI #MachineLearning #DeepLearning #HandPoseEstimation #ComputerVision #WearableAI #EdgeAI #ByteHand",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?' Wearable devices like smart glasses rely on local hand pose estimation for gesture interaction, yet tight storage limits mean both model weights and inference code must fit into a small footprint. Daniel Sungho Jung and Kyoung Mu Lee introduce ByteHand, a 2D hand pose estimator that predicts 21 joint locations from a single 64 x 64 RGB hand image under a unified byte budget covering Python source code, weights, constants, and decoding tables. To handle diverse hand orientations with minimal parameters, ByteHand reuses ternary appearance filters across rotations and reflections using Fourier-domain circular correlation. Its larger variant scores individual fingers and refines joint predictions iteratively in local parent-bone coordinates before fusing multi-view estimates via consensus voting. On the FreiHAND benchmark, ByteHand achieves 33.07% PCK@0.1 in 1,017 bytes and 55.44% PCK@0.1 in 16,374 bytes. Paper URL: https://arxiv.org/pdf/2612.47693 #AI #MachineLearning #DeepLearning #HandPoseEstimation #ComputerVision #WearableAI #EdgeAI #ByteHand\n\nEpisode page: https://airesearchroundup.github.io/episodes/EWnGiP5SEc4/",
 "duration": "PT5M27S",
 "id": "EWnGiP5SEc4",
 "playlists": [
@@ -24,7 +24,7 @@
 "WearableAI"
 ],
 "title": "ByteHand: Mapping Hand Joints",
-"views": 3
+"views": 7
 },
 {
 "description": "Robot Blasts Rust Off Ship Hulls\n\nFull breakdown: Stanford Researcher Says Claude Never Told His Team | Top 5 AI Stories This Week\nhttps://youtu.be/qCr8MycI3GE\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/uu_7OgPKs_k/",
@@ -41,7 +41,7 @@
 "weekly"
 ],
 "title": "Robot Blasts Rust Off Ship Hulls #Shorts",
-"views": 87
+"views": 106
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'A fast, formally verified, and trustworthy Wasm compiler' The authors introduce Unute, the first formally verified WebAssembly (Wasm) 1.0 compiler built in Rocq to address security vulnerabilities in widely used Wasm sandboxing toolchains. While an initial fully agent-driven attempt produced a 100 KLOC mechanically checked proof with subtly flawed specifications, Unute separates human specification from automated proving. By building on trustworthy semantics from WasmCert-Coq and CompCert, the team hand-wrote a 2.4 KLOC specification and 4 KLOC compiler while using AI agents to generate a 50 KLOC proof in roughly 20 hours. This design also allows AI agents to optimize the compiler without compromising formal correctness guarantees. On SPEC 2006 benchmarks, Unute matches production wasm2c compiled with Clang and runs more than twice as fast as vWasm, even when using CompCert as its backend. Paper URL: https://arxiv.org/pdf/2612.42643 #AI #MachineLearning #DeepLearning #WebAssembly #FormalVerification #Compilers #Rocq #Cybersecurity\n\nEpisode page: https://airesearchroundup.github.io/episodes/teziwpoI9yY/",

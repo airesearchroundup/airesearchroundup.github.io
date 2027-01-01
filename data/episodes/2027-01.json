@@ -1,6 +1,78 @@
 [
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models' Looped language models reuse one block of layers many times per token, and every loop reads the whole key-value cache again, creating a costly memory bottleneck. The paper proposes ROLM (Read Once, Loop Many), which treats chunks of the context as experts in a mixture-of-experts layer so that their weights can follow the query across loops. All experts run in only a few loops, while the others run a lightweight router and the single most trusted expert, with no training or calibration required. In vLLM, the authors report that ROLM cuts attention memory traffic to 15% and makes decode steps 3.3× faster on Huginn, and 1.7× faster on Dory2.0-4B at 128K context. Across four model families and six benchmarks, it stays within one point of exact attention accuracy, with no significant differences. Paper URL: https://arxiv.org/pdf/2612.46794 #AI #MachineLearning #DeepLearning #LoopedLanguageModels #LongContext #LLMInference #KVCache",
+"description": "Video Attention: Can Speedups Compound?\n\nFull breakdown: Video Attention: Can Speedups Compound?\nhttps://youtu.be/3Tvq1BTkcgc\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"duration": "PT1M2S",
+"id": "FdVGp-YEZHk",
+"playlists": [],
+"published": "2027-01-01T03:01:19Z",
+"tags": [
+"AI Research Roundup",
+"AI explained",
+"AI news",
+"Shorts",
+"artificial intelligence",
+"em"
+],
+"title": "Video Attention: Can Speedups Compound? #Shorts",
+"views": 0
+},
+{
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation' The paper examines why combining attention sparsification with 4-bit quantization fails to compound speedups for video Diffusion Transformers on NVIDIA Blackwell GPUs, pointing to softmax overhead and I/O-heavy key smoothing. Sol-Attn2 co-designs the two by sending selected key blocks through 4-bit attention and approximating unselected blocks with centroids, reusing the same coarse scores for both. It also converts attention scores directly into NVFP4 probabilities to avoid slow special-function units. On NVIDIA B300, the authors report that for 10-second MiniMax H3 video generation at 80% sparsity, this training-free method speeds up attention by 8.3 times and end-to-end generation by 1.62 to 2.05 times. Paper URL: https://arxiv.org/pdf/2612.45446 #AI #MachineLearning #DeepLearning #VideoGeneration #DiffusionTransformers #Quantization #SparseAttention",
+"duration": "PT5M6S",
+"id": "3Tvq1BTkcgc",
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+],
+"published": "2027-01-01T02:46:06Z",
+"tags": [
+"4-bit Quantization",
+"AI",
+"Attention Mechanism",
+"DeepLearning",
+"Diffusion Transformers",
+"Efficient Inference",
+"MachineLearning",
+"NVFP4",
+"NVIDIA Blackwell",
+"Podcast",
+"Research",
+"Sol-Attn2",
+"Sparse Attention",
+"Video Generation"
+],
+"title": "Video Attention: Can Speedups Compound?",
+"views": 1
+},
+{
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'SkyCUA: Towards Real-Time Computer-Use Agents' Computer-use agents built on vision-language models often generate a reasoning trace before every click, which delays execution. SkyCUA is a dual-speed framework that pairs a fast policy, which predicts actions in one forward pass, with explicit reasoning on a shared frozen backbone. The fast policy learns from a slow teacher's pre-action hidden state, while difficult steps are routed to the frozen model, which acts and leaves a short plan for later fast steps. The authors report shorter response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, they also report lower inference time and better performance than native reasoning on most multi-step benchmarks, though not all. Paper URL: https://arxiv.org/abs/2612.48821 #AI #MachineLearning #DeepLearning #ComputerUseAgents #SkyCUA #VisionLanguageModels #GUIAgents #RealTimeAI\n\nResources:\n- GitHub: https://github.com/Accio-org/SkyCUA\n- Hugging Face model: https://huggingface.co/Accio-Lab/SkyCUA-27B",
+"duration": "PT5M46S",
+"id": "WvUeVrJarsY",
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+],
+"published": "2027-01-01T01:50:38Z",
+"tags": [
+"AI",
+"AI Research Roundup",
+"Computer Use Agents",
+"DeepLearning",
+"Fast and Slow Reasoning",
+"GUI Agents",
+"Knowledge Distillation",
+"LoRA",
+"MachineLearning",
+"Podcast",
+"Real Time AI",
+"Research",
+"SkyCUA",
+"Vision Language Models",
+"Web Agents"
+],
+"title": "SkyCUA: Faster Game Responses",
+"views": 7
+},
+{
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models' Looped language models reuse one block of layers many times per token, and every loop reads the whole key-value cache again, creating a costly memory bottleneck. The paper proposes ROLM (Read Once, Loop Many), which treats chunks of the context as experts in a mixture-of-experts layer so that their weights can follow the query across loops. All experts run in only a few loops, while the others run a lightweight router and the single most trusted expert, with no training or calibration required. In vLLM, the authors report that ROLM cuts attention memory traffic to 15% and makes decode steps 3.3× faster on Huginn, and 1.7× faster on Dory2.0-4B at 128K context. Across four model families and six benchmarks, it stays within one point of exact attention accuracy, with no significant differences. Paper URL: https://arxiv.org/pdf/2612.46794 #AI #MachineLearning #DeepLearning #LoopedLanguageModels #LongContext #LLMInference #KVCache\n\nEpisode page: https://airesearchroundup.github.io/episodes/l5loVA67LZ8/",
 "duration": "PT5M41S",
 "id": "l5loVA67LZ8",
 "playlists": [
@@ -25,10 +97,10 @@
 "vLLM"
 ],
 "title": "ROLM: 3.3× Faster Huginn Decoding in vLLM",
-"views": 0
+"views": 1
 },
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Reelvolve: Recursively Self-Evolving Code-Video Agents' Code-video agents use 3D programs to render proxy videos that guide video foundation models, but the results can stray from the code's timing or copy the proxy's crude appearance. Reelvolve is a framework that lets these agents run controlled experiments and revise their production strategies, including instructions, reusable tools and workflows. It passes on both validated programs and the knowledge gained during exploration, allowing the division of control between code and video model to evolve. The authors also introduce CVRSI-Bench to evaluate recursive self-improvement, and report overall score gains over the initial agent of 7.1% with MiniMax H3 and 6.0% with Seedance 2.5. Paper URL: https://arxiv.org/abs/2612.45391 #AI #MachineLearning #DeepLearning #VideoGeneration #AIAgents #SelfImprovingAI #Reelvolve\n\nResources:\n- GitHub: https://github.com/merrick-lei/reelvolve",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Reelvolve: Recursively Self-Evolving Code-Video Agents' Code-video agents use 3D programs to render proxy videos that guide video foundation models, but the results can stray from the code's timing or copy the proxy's crude appearance. Reelvolve is a framework that lets these agents run controlled experiments and revise their production strategies, including instructions, reusable tools and workflows. It passes on both validated programs and the knowledge gained during exploration, allowing the division of control between code and video model to evolve. The authors also introduce CVRSI-Bench to evaluate recursive self-improvement, and report overall score gains over the initial agent of 7.1% with MiniMax H3 and 6.0% with Seedance 2.5. Paper URL: https://arxiv.org/abs/2612.45391 #AI #MachineLearning #DeepLearning #VideoGeneration #AIAgents #SelfImprovingAI #Reelvolve\n\nResources:\n- GitHub: https://github.com/merrick-lei/reelvolve\n\nEpisode page: https://airesearchroundup.github.io/episodes/GgfLBg_ubSQ/",
 "duration": "PT5M43S",
 "id": "GgfLBg_ubSQ",
 "playlists": [
@@ -53,6 +125,6 @@
 "Video Generation"
 ],
 "title": "Reelvolve: Outscores Its Initial Agent",
-"views": 1
+"views": 2
 }
 ]
