@@ -77,7 +77,7 @@
 "World Models"
 ],
 "title": "LongWM-Bench: World Models Forget Scenes Over Time",
-"views": 37
+"views": 38
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Libtt: A Compiler and Runtime for Tenstorrent Processors' Libtt is a single shared library that lets JAX and PyTorch programs run unmodified on Tenstorrent Blackhole processors by implementing the PJRT interface, so the chips look like Google TPUs to the framework. It bundles the compiler, multi-chip runtime, firmware, and kernel sources, and carries extensive patches to the upstream Tenstorrent stack. The compiler lowers StableHLO through Shardy partitioning, TTIR, and TTNN, adding fusions and numerics-preserving handling of FP16, BF16, and FP8 types. Libtt passes most of the JAX and torch_tpu test suites, including 26,110 passing JAX tests on one chip, and runs SGLang, TorchTitan, and Miles for serving, fine-tuning, and reinforcement learning. Paper URL: https://arxiv.org/pdf/2611.34273 #AI #MachineLearning #DeepLearning #Tenstorrent #JAX #PyTorch #Compilers #PJRT",
@@ -107,7 +107,7 @@
 "XLA"
 ],
 "title": "Libtt: Run JAX and PyTorch on Tenstorrent Chips",
-"views": 126
+"views": 146
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'EponaX: Recipes for Training and Deploying World-Action Models in the Real World' EponaX is a world-action model for autonomous driving that runs its trajectory planner onboard a real vehicle within a limited compute budget. It keeps the front camera at full detail while compressing five surround views with a multi-view tokenizer, and it uses a TrajLoop mechanism so the planner refreshes its visual evidence at every flow step. Trained on about 35K hours of real-world driving video, it reaches 92.5 PDMS on NAVSIM v1 after GRPO post-training and 48.3 EPDMS on the harder navhard split. It also transfers zero-shot to nuScenes and Bench2Drive, and was tested on urban routes in Shanghai. Paper URL: https://arxiv.org/abs/2611.35081 #AI #MachineLearning #DeepLearning #AutonomousDriving #WorldModels #NAVSIM #FlowMatching\n\nResources:\n- GitHub: https://github.com/GarlicBa/EponaX",
@@ -136,7 +136,7 @@
 "nuScenes"
 ],
 "title": "EponaX: Driving World Model Runs On a Real Car",
-"views": 58
+"views": 60
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Letting Models Manage Their Own Context: Where We Stand' This NVIDIA technical report compares harness-driven context compaction, where the harness summarizes history when the window fills, with model-driven context management, where the model decides when and what to compact through a context API in the NOOA open source agent harness. Tests on document research (OfficeQA Pro v2) and machine learning engineering (MLE-bench Lite) span context budgets from 8K to 512K tokens. Models that use the API effectively reach higher accuracy, often with fewer input tokens, especially at tight budgets, though models differ widely in how often and how aggressively they compact. The authors also show that reusing the KV cache of the unchanged suffix after an edit cuts prefill compute by up to 15% per request with no measurable change in accuracy. Paper URL: https://arxiv.org/pdf/2611.34147 #AI #MachineLearning #DeepLearning #LLMAgents #ContextManagement #KVCache #NOOA #ContextCompaction",
@@ -193,7 +193,7 @@
 "VisionLanguageModels"
 ],
 "title": "BaseRSI: VLM Writes Its Own Prompts Into Weights",
-"views": 57
+"views": 61
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Who decides the norms in TCS? Analysing the composition of the STOC 2027 committees and of the Simons Institute \"AI+TCS\" working group' This paper examines who shapes norms in theoretical computer science by analysing the composition of the Simons Institute working group that recommended broader LLM use, including for writing papers and peer review. The author compares the 28-member working group, the STOC 2026 and 2027 programme committees, and the ACM SIGACT executive committee by country of affiliation and ties to AI/Big Tech industry. The results show an overwhelming representation of US institutions and companies, and a large over-representation of researchers with industry ties. STOC 2027 also shows more US members and fewer EU and Asian members than STOC 2026. The author questions whether this composition supports the report's claim of broad community consensus. Paper URL: https://arxiv.org/pdf/2611.33082 #AI #MachineLearning #DeepLearning #LLM #PeerReview #TheoreticalComputerScience #STOC #ResearchPolicy",
@@ -220,7 +220,7 @@
 "TheoreticalComputerScience"
 ],
 "title": "STOC 2027: Who Decides LLM Rules in Theory CS?",
-"views": 50
+"views": 54
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Can LLMs Understand Human Rules?' This paper introduces the RULES benchmark, built from 300 photographs of public signs in New York City and paired with 937 first-person scenarios. Models must decide whether a proposed action is acceptable, unacceptable, or a case where reasonable people disagree. Frontier models perform robustly on everyday cases, but they systematically miss widely accepted exceptions to rules. They also struggle to recognize genuine human disagreement, tending to label such actions as unacceptable. Ensembling diverse models begins to recover the disagreement signal, pointing to important limits for AI agent safety. Paper URL: https://arxiv.org/pdf/2611.30522 #AI #MachineLearning #DeepLearning #LLM #NormativeCompetence #AIAgentSafety #Benchmark #VisionLanguageModels",
@@ -248,7 +248,7 @@
 "vision language models"
 ],
 "title": "RULES: LLMs Miss Exceptions to Everyday Rules",
-"views": 60
+"views": 61
 },
 {
 "description": "What the AI research community is buzzing about today (Nov 29, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Anthropic Sabotage Dispute\n00:26 - Antigravity Orchestrator Pairing\n00:42 - Inkling 2 Mini Variants\n01:04 - 27B Model on an 8GB CPU PC\n01:25 - Tencent Hy-MT3 in GGUF\n01:43 - Gemini 4 Neon on Epoch Index\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Anthropic Denies Sabotage, Admits Capping Fable 5.2 Research Skills\n• Discussion Thread: https://x.com/chatwithcharles/status/2126815779995910275\n• Paper / Code: https://xinyadu.github.io/blog/claude-code-sabotage.html\n• Also posted by: @Danmar_here, @IntCyberDigest, @Xinya16, @bebuu_ai\n\nStory 2: Antigravity Lets You Pair Neon Planner With Hydrogen Executor\n• Discussion Thread: https://x.com/antigravity/status/2126722791189660143\n\nStory 3: NokeepAI Ships Faster Inkling 2 Mini Variants\n• Discussion Thread: https://x.com/crazyMLguy/status/2126586916581802293\n• Paper / Code: https://huggingface.co/nokeepai/Inkling-2-Mini-Prime\n\nStory 4: 27B Ternary Model Runs on 8GB CPU-Only PC\n• Discussion Thread: https://x.com/TeksEdge/status/2126851638811910328\n\nStory 5: Tencent Releases Hy-MT3-30B-A3B Translation Model in GGUF\n• Discussion Thread: https://x.com/TencentHunyuan/status/2126261924803535020\n• Paper / Code: https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF\n\nStory 6: Gemini 4 Neon Debuts #2 on Epoch Index\n• Discussion Thread: https://x.com/lyraxana/status/2126406616840871968\n• Also posted by: @swyx\n\n🔎 HOW WE PICKED:\nWe fetched 436 posts from 319 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-29 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
@@ -297,7 +297,7 @@
 "TheoreticalComputerScience"
 ],
 "title": "Near-Linear Shortest Paths: Beating the Sorting Barrier",
-"views": 84
+"views": 86
 },
 {
 "description": "What the AI research community is buzzing about today (Nov 28, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Claude Sonnet Next Stealth Test\n00:27 - Anthropic Denies Sabotage\n00:48 - Blackwell Rack in Shanghai\n01:06 - Yandex Opens Alice AI Weights\n01:24 - Zhipu Pushes Back on Reuters\n01:42 - Nano Banana 2.1 Checkpoint\n02:00 - Google Antigravity Hidden Features\n02:13 - Plato's Key\n02:28 - BioReason-Pro 2\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Claude Sonnet Next Stealth Test Gets New Checkpoint\n• Discussion Thread: https://x.com/synthwavedd/status/2126375716518252889\n• Also posted by: @ChrisGPT, @kimmonismus, @legit_api, @pankajkumar_dev\n\nStory 2: Anthropic Denies Claude Silently Sabotages User Work\n• Discussion Thread: https://x.com/edwinarbus/status/2126507795642187855\n• Paper / Code: https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback\n• Also posted by: @KCDN19, @RokoMijic, @Yuchenj_UW, @donaldgorbachev\n\nStory 3: Bloomberg Finds Blackwell Rack at Shanghai Site Tied to Alice Huang\n• Discussion Thread: https://x.com/carlquintanilla/status/2126283133448241355\n• Paper / Code: https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang\n• Also posted by: @NoLimitGains, @shanaka86\n\nStory 4: Yandex Opens Alice AI Foundation 80B-A3B Weights\n• Discussion Thread: https://x.com/yandexcom/status/2126329349477433829\n• Paper / Code: https://arxiv.org/abs/2611.34529\n\nStory 5: Zhipu Pushes Back on Reuters, Says GLM-5.5 Due December\n• Discussion Thread: https://x.com/NVIDIAAI/status/2126013273573298400\n• Also posted by: @ChrisGPT\n\nStory 6: Nano Banana 2.1 Checkpoint Spotted on Arena\n• Discussion Thread: https://x.com/doe_naps/status/2126345708324491420\n\nStory 7: Google Antigravity Preps Agent Builder, Plugin Bundles, Banked Resets\n• Discussion Thread: https://x.com/testingcatalog/status/2126306271892475950\n• Also posted by: @lyraxana\n\nStory 8: Plato's Key Aligns Independently Trained LLM Representations\n• Discussion Thread: https://x.com/iamtrask/status/2126324682563416514\n\nStory 9: NVIDIA, Goodfire, Arc Unveil BioReason-Pro 2\n• Discussion Thread: https://x.com/Junioryu136689/status/2126012615914893583\n• Paper / Code: https://www.goodfire.com/research/building-stronger-biological-reasoning-models\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Tencent Releases Hy-MT3-30B-A3B Translation Model as GGUF: https://x.com/TencentHunyuan/status/2126261924803535020\n• Grok 4.8 Reportedly in Final Testing After C/C++ Rewrite: https://x.com/Mr_nexp/status/2126277335963832472\n• Gemini 4 Neon Debuts #2 on Epoch Capabilities Index: https://x.com/lyraxana/status/2126406616840871968\n\n🔎 HOW WE PICKED:\nWe fetched 438 posts from 317 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-28 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
@@ -514,7 +514,7 @@
 "VideoGeneration"
 ],
 "title": "ProxyGenBench: Video Models Miss Critical Constraints",
-"views": 26
+"views": 27
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms' OS-Omni is a live, cross-platform benchmark for testing computer-using agents on long-horizon, stateful workflows across Windows, Ubuntu, macOS, iOS, Android, and Web, including cross-platform tasks that pair a desktop with an Android phone. Success is judged only by the final environment state using executable evaluators, and 18 custom Open-series apps keep persistent state controlled. Claude Opus 5.5 scored best with 68.5% Macro-Avg. success, 8.8 points below the 77.3% human reference, followed by GPT-6-Astra and Gemini 4 Argon. Performance is highly uneven: top models exceed humans on Linux, yet the best iOS and macOS results trail humans by 33.5 and 25.6 points. The episode covers how the benchmark was built, how agents were evaluated, and what the gaps reveal about real-world readiness. Paper URL: https://arxiv.org/abs/2611.34232 #AI #MachineLearning #DeepLearning #ComputerUseAgents #Benchmark #LLMAgents #CrossPlatform #GUIAgents\n\nResources:\n- GitHub: https://github.com/OS-Copilot/OS-Omni",
@@ -543,7 +543,7 @@
 "Research"
 ],
 "title": "OS-Omni: Computer Agents Still Trail Humans on iOS",
-"views": 62
+"views": 63
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Hadwigerś Covering Conjecture in Three Dimensions' This paper proves that every convex body in three dimensions can be covered by eight smaller positive homothetic copies of itself, resolving Hadwiger's covering conjecture in R^3. The proof uses Boltyanski's boundary illumination formulation, handling parallelepipeds directly with eight translates and treating other bodies through the halved difference body and its spherical average of the support function. Polyhedral approximations, Cauchy's perimeter formula, and Helly's theorem are used to find a direction whose shadow boundary splits into six arcs that can each be illuminated by one direction. The proof was discovered with an experimental harness built on Gemini 4 Carbon and formally verified in Lean 4. Paper URL: https://arxiv.org/pdf/2611.32334 #AI #MachineLearning #DeepLearning #Hadwiger #ConvexGeometry #Lean4 #AutomatedTheoremProving #Mathematics",
@@ -600,7 +600,7 @@
 "Training Instability"
 ],
 "title": "Stable GDN-2: Stops Linear Attention State Blowups",
-"views": 76
+"views": 77
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Handoff at Frontier AI Companies' This Apollo Research report introduces \"Handoff,\" the progressive delegation of all AI R&D functions at frontier AI companies, including safety assessments and deployment decisions, to internally deployed AI agents. Handoff is complete once no human remains in the loop. The authors argue that alignment is unsolved and that current evaluations struggle to detect models that strategically conceal misalignment, so a company could unknowingly hand control of its R&D process to a misaligned agent. Policymakers currently lack visibility into this process, creating national security and Loss of Control risks. The authors propose a minimum transparency standard that CAISSI could develop through a task force. Paper URL: https://arxiv.org/pdf/2611.30711 #AI #MachineLearning #DeepLearning #AISafety #LossOfControl #AIPolicy #AIAgents #AlignmentRisk",
@@ -686,7 +686,7 @@
 "Video Understanding"
 ],
 "title": "Real2SimLab: One Platform to Test Sim Coding Agents",
-"views": 41
+"views": 42
 },
 {
 "description": "What the AI research community is buzzing about today (Nov 26, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Claude Opus 5.6 Checkpoint Spotted\n00:28 - OpenAI Tightens GPT-6.2 Limits\n00:49 - Quantum Gravity Proposal Built With GPT-6\n01:06 - Fourier Transform Complexity Preprint\n01:21 - OpenAI Tests Private Inference\n01:40 - FrontierPhysics Leaderboard\n01:57 - Aion 1.0 Under MIT License\n02:10 - State Hackers Abuse ARTEX\n02:23 - Trainium3 Perf Per Dollar\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Claude Opus 5.6 Checkpoint Spotted Routing for Testers\n• Discussion Thread: https://x.com/notjazii/status/2125583440859037877\n• Also posted by: @ChrisGPT, @JaydenDavisNC, @legit_api, @mroliverpt\n\nStory 2: OpenAI Tightens GPT-6.2 Limits After Billing Mistake\n• Discussion Thread: https://x.com/thsottiaux/status/2125784147889393806\n• Also posted by: @CodexUpdate, @Mr_Salio, @VadimStrizheus, @kimmonismus\n\nStory 3: OpenAI Researcher Proposes Quantum Gravity Theory Built With GPT-6\n• Discussion Thread: https://x.com/gdb/status/2125831567981297892\n• Paper / Code: https://arxiv.org/abs/2611.34924\n• Also posted by: @apples_jimmy, @kimmonismus, @singularity_bly\n\nStory 4: OpenAI Math Repo Adds Fourier Transform Complexity Preprint\n• Discussion Thread: https://x.com/lreyzin/status/2125450712754638960\n• Paper / Code: https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf\n\nStory 5: OpenAI Tests Private Inference With Small Customer Group\n• Discussion Thread: https://x.com/sama/status/2125638790593274259\n\nStory 6: Claude Fable 5.2 Leads New FrontierPhysics Leaderboard\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2125691597602058284\n\nStory 7: Microsoft Releases Aion 1.0 2.3B Under MIT License\n• Discussion Thread: https://x.com/MohsenFyz/status/2125654809802104901\n• Paper / Code: https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B\n\nStory 8: Microsoft: State Hackers Abuse AI Pentest Tool ARTEX\n• Discussion Thread: https://x.com/MsftSecIntel/status/2125655976581681574\n• Paper / Code: https://msft.it/6014xK1lr\n• Also posted by: @dnvolz\n\nStory 9: Trainium3 Posts 2.28x Perf Per Dollar on SemiAnalysis Benchmark\n• Discussion Thread: https://x.com/SemiAnalysis_/status/2125658708357128703\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Gemini Neon Swarm Reportedly Beats GPT 6.2 Ultra on Lean Math: https://x.com/EMostaque/status/2125668439998271534\n• Anthropic Team Shrinks Claude's Riemann Lean Proof 154x: https://x.com/nasqret/status/2125825284557418886\n• Antigravity Boosts Gemini Neon Efficiency, Resets Quota: https://x.com/testingcatalog/status/2125666554516001223\n\n🔎 HOW WE PICKED:\nWe fetched 507 posts from 361 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-26 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
@@ -766,7 +766,7 @@
 "Shanghai AI Laboratory"
 ],
 "title": "Sage-Med: Medical VLM Rivals GPT With 3B Active",
-"views": 93
+"views": 96
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents' Computer-use agents built on vision-language models see the screen through snapshots on fixed schedules, so their view often goes stale before an action runs. NightWatch is a plug-and-play harness where a small 0.8B watcher streams over frames and answers 16 generic questions to trigger three interventions: Interrupt reasoning, Void a pending action, or Wake the agent when the screen settles. On OSWorld with a large backbone, success reaches 68.0% versus 66.3% for Vanilla, while non-reasoning time falls 33% and stale actions drop from 17.4% to 8.3%. The watcher is trained without any benchmark tasks, and the approach also helps a small open-weight agent and improves results on dynamic web tasks in DynaCU-Bench. Paper URL: https://arxiv.org/abs/2611.28947 #AI #MachineLearning #DeepLearning #ComputerUseAgents #VLM #OSWorld #AgentPerception #NightWatch\n\nResources:\n- GitHub: https://github.com/SuJQ0722/NightWatch",
@@ -853,7 +853,7 @@
 "VisionLanguageModels"
 ],
 "title": "RLVB: VLM Agents Learn When to Stop and Answer",
-"views": 36
+"views": 37
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Model Carving: Training Transformers That Optimize Their Own Topology' Model Carving learns a Transformer's weights and its architecture in a single training run by placing learnable scalar gates on each attention and MLP sublayer, letting the training loss remove components it does not need. This frees a smaller, non-uniform network inside the larger one. At equal training compute, carved models reach lower validation loss than dense models trained with up to 1.7 times more compute, and they beat size-matched models made by pruning or distillation. The advantage grows with scale and carries over to few-shot evaluation and generation. Carved models also use up to 34% fewer FLOPs per token and decode up to 1.6 times faster without losing quality. Paper URL: https://arxiv.org/pdf/2611.27962 #AI #MachineLearning #DeepLearning #Transformers #NeuralArchitectureSearch #ModelPruning #EfficientLLM #ModelCarving",
@@ -909,7 +909,7 @@
 "TheoreticalComputerScience"
 ],
 "title": "Linear MST: Deterministic Algorithm Beats Chazelle",
-"views": 80
+"views": 81
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Antom 3-in-1 Transformer: A Payment Foundation Model' Ant International's Antom 3-in-1 Transformer is a payment foundation model for card-payment risk detection that fuses sequence histories (user, card, device), tabular transaction fields, and graph context over accounts. It uses task-conditioned fusion with sparse expert routing, with roughly 7B total parameters and about 1.7B activated per task route, and is pretrained with contrastive objectives on internal payment data. Pretraining improved the target business metric by 34.5% in cross-scenario transfer, and with only 25% of labels it beat full-label scratch baselines on two merchant datasets. In a two-stage online evaluation covering 30% of platform traffic, it cut the pooled chargeback rate by 37.74% versus XGB-Online at the same 0.5% intervention budget, with a mean latency of 46.66 ms on an NVIDIA A10. Paper URL: https://arxiv.org/abs/2611.25403 #AI #MachineLearning #DeepLearning #FraudDetection #FoundationModels #Transformers #Payments #GraphNeuralNetworks\n\nResources:\n- Hugging Face model: https://huggingface.co/ant-intl/Antom-3-in-1-Transformer",
@@ -960,7 +960,7 @@
 "Tech News"
 ],
 "title": "Nov. 25, '26: OpenAI Preprint Claims Matrix Multiplication Exponent Is Exactly 9/4",
-"views": 105
+"views": 107
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Rewirable Circuits in Transformers with Loom Attention' Standard Transformers wire circuits through fixed virtual weights, so a head cannot choose which earlier heads to read from. The authors introduce loom attention, which interweaves vertical attention over earlier head outputs with horizontal attention over tokens, approximated by gated linear attention over a per-token matrix memory that acts as a second residual stream. The resulting LoomFormer lets the vector stream carry control while the matrix stream carries content, and it can realize any wiring pattern with one head per reader. On the Pile at up to 1.4B parameters it reaches the lowest validation loss, matching Transformer++ trained with about 3.2x compute at roughly 2.8% extra FLOPs. LoomPythia-2.8B, trained on 300B tokens, gains +3.6 (0-shot) and +4.3 (5-shot) downstream accuracy over Pythia-2.8B and rivals Pythia-12B. Paper URL: https://arxiv.org/abs/2611.30634 #AI #MachineLearning #DeepLearning #Transformers #LoomAttention #ResidualStream #LLM #Interpretability\n\nResources:\n- GitHub: https://github.com/Caiyun-AI/LoomFormer\n- Hugging Face model: https://huggingface.co/Caiyun-AI/LoomPythia-2.8B\n- Hugging Face model 2: https://huggingface.co/Caiyun-AI/mHC-Pythia-2.8B",
@@ -989,7 +989,7 @@
 "Transformers"
 ],
 "title": "LoomFormer: Transformers That Rewire Per Token",
-"views": 128
+"views": 132
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ACAP: Asynchronous Coding Agents for Efficient Robot Control' ACAP organizes a single robot as a team of persistent coding agents, each owning a control group such as an arm with its gripper or the torso and chassis, so reasoning and physical execution overlap instead of one agent blocking the rest. A lead hyper-agent assigns tasks, coordinates dependencies, and delegates or takes back control of groups with exclusive ownership, preserving controller targets so motion and held objects are not disrupted. Tested on real robots including a Galaxea R1 Pro and AgileX PiPER dual-arm setups, ACAP cut task-balanced mean time cost from 19.04 to 13.67 minutes versus a single-agent Direct policy, a 28.2% reduction, and raised progress AUC from 62.3 to 72.9. On Collaborative tasks it also beat Fixed Delegation, at 13.75 versus 26.02 minutes, showing why the lead must be able to reclaim control. Paper URL: https://arxiv.org/abs/2611.31205 #AI #MachineLearning #DeepLearning #Robotics #CodingAgents #MultiAgentSystems #RobotControl #AsyncAgents",
@@ -1046,7 +1046,7 @@
 "nanoAstra"
 ],
 "title": "nanoAstra: VLM Learns Robot Skills in Primitives",
-"views": 69
+"views": 74
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'WorldLeague: Benchmarking Physical Agency' WorldLeague is a benchmark of 60 simulated robot tasks grouped by their primary challenge, such as navigation, goal grounding, geometry, physical reasoning, temporal memory, and constraint management. Thirteen systems are compared under a shared protocol, including eight vision-language models driving an R1 robot, three vision-language-action models, and two world-action models. The top system, Claude Fable 5.2, reaches a mean Interactive Score of 28.58 out of 100 and succeeds on 13 of 60 tasks, while every system scores zero on 27 common tasks. A central finding is the decoupling between understanding and action: of 347 VLM episodes with full terminal QA credit, 249 (71.8%) receive an Interactive Score of zero. Completed commands often leave goals unmet, and stops tend to recur, showing how far today's systems are from reliable physical agency. Paper URL: https://arxiv.org/abs/2611.30989 #AI #MachineLearning #DeepLearning #Robotics #EmbodiedAI #VLM #Benchmark #PhysicalAI\n\nResources:\n- GitHub: https://github.com/xyangzhou/WorldLeague",
@@ -1102,7 +1102,7 @@
 "VCDimension"
 ],
 "title": "Sample Compression: Polynomial Bound for VC Classes",
-"views": 51
+"views": 52
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness' This paper introduces Embo-Harness, a framework for studying which design choices matter when a frontier multimodal model, GPT-6-Astra, directly generates robot actions in a closed-loop agentic loop. The authors vary prompting, planning, action execution, and tool use one factor at a time on a 20-task subset of RoboLab. They find that end-effector actions beat joint-space actions, short fixed chunks of size 8 work best, explicit planning gives no gain, and letting a VLA propose actions for the frontier model to refine performs best. On RoboLab-120 the harness reaches 83.3% success, 26.2 points above the strongest baseline, and it succeeded in 15 of 20 zero-shot trials on a Franka Research 3 arm. Probing experiments show that action representation and spatial estimation accuracy, which improves with higher reasoning effort and resolution, drive much of the performance. Paper URL: https://arxiv.org/abs/2611.31201 #AI #MachineLearning #DeepLearning #Robotics #EmbodiedAI #FoundationModels #RobotManipulation #VLA\n\nResources:\n- GitHub: https://github.com/DravenALG/Embo-Harness",
@@ -1160,7 +1160,7 @@
 "Zero-Shot Prompting"
 ],
 "title": "LLM Authorship: One Text Reveals Who Wrote It",
-"views": 74
+"views": 78
 },
 {
 "description": "What the AI research community is buzzing about today (Nov 24, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:07 - Z.ai Launches GLM-5.4\n00:30 - Claude-Found VP vs VNP Proof\n00:49 - Claude Ship Beta\n01:04 - Shirudo Defense Runtime\n01:21 - GPT-6.2 Sol in ChatGPT\n01:39 - Gemini 4 Neon in Workspace\n01:54 - DeepMind Quantum Circuits\n02:07 - ERNIE 5.5 Flash Preview\n02:23 - Jensen Huang Reinstated\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Z.ai Launches GLM-5.4, Its First Loop Transformer\n• Discussion Thread: https://x.com/Zai_org/status/2124811995912286352\n• Paper / Code: http://z.ai/blog/glm-5.4\n• Also posted by: @ZixuanLi_\n\nStory 2: Anthropic Posts Claude-Found VP≠VNP Proof in Lean\n• Discussion Thread: https://x.com/fortnow/status/2125005191577502168\n• Paper / Code: https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md\n• Also posted by: @ChrisGPT, @LuminaBench, @RadishHarmers, @daniel_mac8\n\nStory 3: Anthropic Launches Claude Ship Beta for PR Review\n• Discussion Thread: https://x.com/ClaudeDevs/status/2124959436640858475\n\nStory 4: OpenAI and Cisco Open-Source Shirudo Defense Runtime\n• Discussion Thread: https://x.com/OpenAI/status/2124980590717911527\n• Paper / Code: https://openai.com/index/introducing-shirudo/\n\nStory 5: OpenAI Rolls Out Conversation-Tuned GPT-6.2 Sol in ChatGPT\n• Discussion Thread: https://x.com/ChatGPT/status/2124942186425069836\n• Also posted by: @gdb, @testingcatalog\n\nStory 6: Gemini 4 Neon Reaches Google Workspace Customers\n• Discussion Thread: https://x.com/OfficialLoganK/status/2125018427790344654\n• Also posted by: @ChanduThota\n\nStory 7: DeepMind Gemini 4 Agents Cut Quantum Circuit Costs\n• Discussion Thread: https://x.com/GoogleDeepMind/status/2124911073266413634\n• Also posted by: @lyraxana\n\nStory 8: Baidu Releases ERNIE 5.5 Flash Preview Open Weights\n• Discussion Thread: https://x.com/Baidu_ERNIE/status/2125072735336546546\n• Paper / Code: https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview\n\nStory 9: Nvidia Board Reinstates Jensen Huang as CEO\n• Discussion Thread: https://x.com/NVIDIAAI/status/2124870891536592986\n• Paper / Code: https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director\n• Also posted by: @CNN, @FT, @Polymarket, @Reuters\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Microsoft Details Rocket RL Infrastructure and MAI Base 2: https://x.com/satyanadella/status/2125055415620866113\n• Claude Opus 5.6 Spotted Stealth-Routed in Claude Code: https://x.com/synthwavedd/status/2125018875217547382\n• Claude Merges Connectors and Skills Into Plugins: https://x.com/claudeai/status/2124970294523945328\n\n🔎 HOW WE PICKED:\nWe fetched 504 posts from 348 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-24 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
@@ -1210,7 +1210,7 @@
 "Text to Motion"
 ],
 "title": "3AGameFactory-Motion: LLMs Rig and Animate Any 3D Asset",
-"views": 116
+"views": 122
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control' Motion Mamba 2.0 generates long-horizon, real-time controllable humanoid motion that responds to changing text instructions and spatial goals. It combines local attention, resumable Mamba-3 recurrent states, and a persistent content memory, with history committed only after a clean window is accepted. On retargeted HiPHI it achieves the lowest Root CE at every horizon up to 39.52 s, though it does not lead on every metric. State-preserving execution with CUDA Graph replay cuts median window latency from 1685.35 ms to 276.14 ms on an RTX 4090, a 6.138x speedup. Paper URL: https://arxiv.org/abs/2611.29897 #AI #MachineLearning #DeepLearning #Mamba #DiffusionModels #HumanoidRobots #MotionGeneration #Robotics\n\nResources:\n- GitHub: https://github.com/AIGeeksGroup/MotionMamba2.0",
@@ -1268,7 +1268,7 @@
 "World Models"
 ],
 "title": "Plan4D: World Model Predicts Video and 4D Geometry",
-"views": 86
+"views": 88
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Clover-35B-A3B-Preview Technical Report' Clover is a mixture-of-experts diffusion language model with 35 billion total and 3 billion activated parameters, adapted from Qwen3.6-35B-A3B into a block diffusion model with hybrid Gated DeltaNet and full-attention layers. It targets strong agentic skills like repository-level coding and tool use while keeping fast parallel generation, scoring 73.6 on SWE-bench Verified and 51.7 on Terminal-Bench 2.1. Decoding combines confidence-aware block decoding with self-speculative verification, reaching 515 tokens per second on one H200 and 680 on one GB300 for agent replay. INT4 expert quantization with GPU/CPU expert placement also lifts on-device decoding on an RTX 5070 Ti from 66.64 to 97.52 tokens per second. A decision-model variant predicts several related answers jointly in one denoising pass, improving accuracy and cutting latency. Paper URL: https://arxiv.org/abs/2611.24636 #AI #MachineLearning #DeepLearning #DiffusionLanguageModels #MixtureOfExperts #AgenticAI #SWEbench #SpeculativeDecoding\n\nResources:\n- GitHub: https://github.com/DiffuSpace/Clover-35B-A3B-Preview",
@@ -1347,7 +1347,7 @@
 "World Models"
 ],
 "title": "NoPeWorld: Stops Video Models Walking Through Walls",
-"views": 26
+"views": 28
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'cmHC: Balancing Stream Mixing in Hyper-Connections via Geometric Contraction' Hyper-connection methods like mHC and mHC-lite keep training stable by constraining residual matrices to doubly stochastic matrices, but they often under-mix, leaving residual streams nearly independent. The paper proposes cmHC, which smooths each residual matrix toward the uniform matrix with a contraction factor, adding no new learnable parameters while keeping exact double stochasticity and strictly positive entries. Theory shows that mixing effects compound exponentially with depth, motivating moderate contraction only in the first few shallow layers. On nanoGPT models with 12, 24, and 48 layers, cmHC with lambda 0.97 and K = 2 lowers validation loss versus mHC-lite on OpenWebText. It also holds up in 6B and 300B MoE models trained on FineWeb-Edu, with comparable gradient norms. Paper URL: https://arxiv.org/abs/2611.27193 #AI #MachineLearning #DeepLearning #HyperConnections #ResidualStreams #Transformers #DoublyStochastic #MixtureOfExperts\n\nResources:\n- GitHub: https://github.com/Newiz430/cmHC",
@@ -1435,7 +1435,7 @@
 "Vision Transformer"
 ],
 "title": "Depth Pro 2: Sharp, Steady Depth in Video at 53 fps",
-"views": 294
+"views": 306
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Spark-H3: Adaptive Block Sparse Attention for Video Diffusion Models' This paper introduces Spark-Attn, a training-free block sparse attention method that speeds up video diffusion transformers, where attention becomes a major cost for long, high-resolution videos. It targets two failure modes of existing methods: fixed token grouping that mixes tokens with dissimilar attention preferences, and uniform key averaging that underestimates the attention mass of compressed blocks. Spark-Reblock recursively groups tokens by attention preference while keeping regular block shapes for efficient GPU execution, and Spark-Reweight uses the global mean query as an anchor to calibrate compressed blocks. Instantiated on the MiniMax-H3 video model as Spark-H3, it reaches a 2.49× DiT speedup at 10% exact-block density with 24.81 dB PSNR against dense outputs, and 26.76 dB PSNR with a 2.26× speedup at 20% density. Paper URL: https://arxiv.org/pdf/2611.24256 #AI #MachineLearning #DeepLearning #VideoDiffusion #SparseAttention #DiffusionTransformers #VideoGeneration #Efficiency",
@@ -1465,7 +1465,7 @@
 "Video Generation"
 ],
 "title": "Spark-H3: Makes Video Diffusion 2.49× Faster",
-"views": 116
+"views": 119
 },
 {
 "description": "What the AI research community is buzzing about today (Nov 22, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:14 - Lean Community Backs Claude-Assisted Riemann Hypothesis Proof\n00:38 - Gemini 4 Neon Demos Show Agentic 3D Builds\n00:58 - Gemini 4 Neon Reportedly Tops LiveBench 2.0\n01:18 - Google Duplex Voice Calls Come to Gemini Tasks\n01:35 - Tesla FSD v15 Brings New End-to-End Architecture\n01:50 - Anthropic Lines Up Nearly $900B in Compute Contracts\n02:10 - FT Links Alice Huang to Nvidia Chip Smuggling Network\n02:24 - OpenAI Pushes Ultrafast Mode for GPT-6.2 Sol\n02:37 - Community Quantizes Inkling 2 Mini to 5.4GB\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Lean Community Backs Claude-Assisted Riemann Hypothesis Proof\n• Discussion Thread: https://x.com/kimmonismus/status/2124186049450529004\n• Also posted by: @Frances01896069, @Polymarket, @allTheYud, @atulit_gaur\n\nStory 2: Gemini 4 Neon Demos Show Agentic 3D Builds\n• Discussion Thread: https://x.com/GoogleDeepMind/status/2123826572385833119\n• Paper / Code: https://goo.gle/496Vk4f\n• Also posted by: @GoogleAI, @daniel_mac8, @kimmonismus, @thtbee_\n\nStory 3: Gemini 4 Neon Reportedly Tops LiveBench 2.0\n• Discussion Thread: https://x.com/AI_Screening/status/2124370923705024753\n\nStory 4: Google Duplex Voice Calls Come to Gemini Tasks\n• Discussion Thread: https://x.com/GoogleResearch/status/2123922418058273177\n• Paper / Code: https://goo.gle/4B6v7PB\n\nStory 5: Tesla FSD v15 Brings New End-to-End Architecture\n• Discussion Thread: https://x.com/elonmusk/status/2124238164512714925\n• Also posted by: @GuntherEagleman, @niccruzpatane, @tslaming\n\nStory 6: Anthropic Lines Up Nearly $900B in Compute Contracts\n• Discussion Thread: https://x.com/testingcatalog/status/2124050811927908629\n\nStory 7: FT Links Alice Huang to Nvidia Chip Smuggling Network\n• Discussion Thread: https://x.com/coinbureau/status/2124218638173610304\n\nStory 8: OpenAI Pushes Ultrafast Mode for GPT-6.2 Sol\n• Discussion Thread: https://x.com/OpenAIDevs/status/2123880710843048001\n\nStory 9: Community Quantizes Inkling 2 Mini to 5.4GB\n• Discussion Thread: https://x.com/shinboson/status/2124147300343943444\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Gemini Web Gets Periodic-Table Model Selector: https://x.com/testingcatalog/status/2124099608510931256\n• Meta Highlights Open Models Driving Science Work: https://x.com/AIatMeta/status/2123882678332322134\n• NVIDIA Publishes Eight Sparse Attention Design Guidelines: https://x.com/NVIDIAAI/status/2123875786323296459\n\n🔎 HOW WE PICKED:\nWe fetched 118 posts from 65 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-22 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
@@ -1545,7 +1545,7 @@
 "VideoGeneration"
 ],
 "title": "Coda-DaVinci: Code-Built 3D Guides Video Models",
-"views": 94
+"views": 95
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Worldviews in Large Language Models' This paper argues that beneath LLM personas lies a deeper layer: the model's worldview, meaning its beliefs about what reality is and how it works. The authors give two human psychology worldview surveys to eight models and find that LLMs consistently describe the world as less good, safe, enticing, and alive than humans do, while base models show a more positive outlook, suggesting post-training drives the bleakness. System prompts with different identities shift worldviews in consistent directions, and a contemplative prompt creates a more positive outlook and improves safety. Dialogue between models also shifts worldviews, with several converging on the spiritual bliss attractor, which produced the most aligned responses overall. Paper URL: https://arxiv.org/pdf/2611.22670 #AI #MachineLearning #DeepLearning #LLM #AIAlignment #Worldviews #AISafety #PostTraining",
@@ -1768,7 +1768,7 @@
 "Tabular Data"
 ],
 "title": "Kumo Tabular: Open Foundation Models for Tables",
-"views": 127
+"views": 136
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding' WeMM-Video is a family of Chinese-English bilingual omni-modal foundation models at 2B, 4B, 9B, and 35B-A3B scales, built by WeChat Vision (Tencent) with Tsinghua University. It targets the brittleness of open-source models on real-world videos with audio, where they miss audio-visual details, fail to align sounds with visual events, and hallucinate. The architecture builds on video-SALMONN 2 and Qwen3.5 backbones, adding a Whisper-based audio encoder with a window-level Q-Former and interleaving audio and visual tokens chronologically with timestamps. It supports both a fast instruct mode and a thinking mode with explicit chain-of-thought reasoning, and is trained on about 1.2 trillion tokens, of which 45.4% is audio-visual data. Paper URL: https://arxiv.org/abs/2611.26409 #AI #MachineLearning #DeepLearning #OmniModal #VideoUnderstanding #MultimodalLLM #AudioVisual #WeMMVideo\n\nResources:\n- GitHub: https://github.com/Tencent/WeMM-Video\n- Hugging Face model: https://huggingface.co/tencent/WeMM-Video-35BA3B\n- Hugging Face model 2: https://huggingface.co/tencent/WeMM-Video-9B\n- Hugging Face model 3: https://huggingface.co/tencent/WeMM-Video-2B\n\nEpisode page: https://airesearchroundup.github.io/episodes/ZUXcLARzR2M/",
@@ -1797,7 +1797,7 @@
 "WeMM-Video"
 ],
 "title": "WeMM-Video: Open Omni-Modal Video Model with Audio",
-"views": 177
+"views": 183
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'stable-envs-v1: Fast and Reproducible Environments with Controllable Variations' Training world models requires moving huge amounts of high-dimensional image data from storage to memory to compute units. This paper introduces stable-envs, an open-source library that renders image observations directly on the GPU, delivering up to 8.5x faster rendering and up to 1.33x end-to-end training speed-ups with no loss of performance. Because rendering happens on demand, the library can apply controllable visual variations on the fly to increase training diversity. It also supports reproducible, large-scale evaluations through batched physics while maintaining full determinism, and currently covers 80 simulation environments across CPU and GPU backends. Paper URL: https://arxiv.org/pdf/2611.23151 #AI #MachineLearning #DeepLearning #WorldModels #GPURendering #SimulationEnvironments #ReinforcementLearning #OpenSource\n\nResources:\n- GitHub: https://github.com/galilai-group/stable-envs",
@@ -1878,11 +1878,11 @@
 "Robotics"
 ],
 "title": "Mind2Act World: Benchmark for Robot Failures",
-"views": 374
+"views": 375
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching' Supervised fine-tuning is usually run on datasets far smaller than pre-training corpora, which causes overfitting and catastrophic forgetting of the tails of the data distribution. This paper introduces Ambient SFT, a framework that uses a frozen pre-trained model as a noisy teacher to augment the fine-tuning set. The fine-tuned model must match the high-temperature versions of the pre-trained model's conditional distributions, and the temperature controls how much the pre-trained model is trusted. As T approaches infinity the method reverts to regular SFT, while T = 1 corresponds to knowledge distillation. The authors show that it outperforms standard SFT across domain adaptation, instruction-tuning, and reasoning. Paper URL: https://arxiv.org/pdf/2611.23229 #AI #MachineLearning #DeepLearning #SupervisedFineTuning #LLM #KnowledgeDistillation #CatastrophicForgetting #TemperatureScaling",
-"duration": "PT4M33S",
+"duration": "PT4M32S",
 "id": "WSg9VR8eMas",
 "playlists": [
 "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
@@ -1935,7 +1935,7 @@
 "fTPM"
 ],
 "title": "Brute-Forcing Windows Hello PINs via RPMC Flaws",
-"views": 299
+"views": 303
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling' This paper tackles Predictive Spatiotemporal Weather Downscaling, which maps recent coarse-resolution weather states to future high-resolution trajectories while refining both spatial and temporal resolution. The authors propose a scaffold-and-correct pipeline built on a pretrained weather foundation model (Aurora), using fixed bilinear spatial upsampling and linear temporal interpolation, plus lightweight spatial and lead-conditioned temporal correction heads. To adapt the backbone under a limited trainable budget, they introduce PROLA, a parameter-efficient fine-tuning method that splits a fixed rank budget between a principal branch initialized from top singular components of pretrained weights and an orthogonal branch. The whole pipeline is trained end-to-end with a variable-weighted L1 loss on all trajectory outputs. Paper URL: https://arxiv.org/abs/2611.11318 #AI #MachineLearning #DeepLearning #WeatherDownscaling #LoRA #FoundationModels #ParameterEfficientFineTuning #Aurora\n\nResources:\n- GitHub: https://github.com/yms020615/PROLA",
@@ -1993,7 +1993,7 @@
 "Video Understanding"
 ],
 "title": "ALIVE: Interactive Streaming Video LLM",
-"views": 72
+"views": 73
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements' This paper asks why agent evolution, where a proposer writes candidate prompts, skills, memories, or harnesses and a selector keeps those that score higher on a noisy evaluation, often stalls or gives inconsistent method rankings. The authors propose the Resolution Hypothesis: the bottleneck is not proposing better artifacts but reliably identifying which ones are real improvements, with resolution defined as the smallest true improvement an evaluation pipeline can distinguish from noise. They study seven evolution methods, six models, and four agent benchmarks across 1,030 evolution runs and over 2.1 million test trajectories. By decomposing score variance into evaluation noise and run-to-run variance, they find noise of 1.0 to 4.5 percentage points and run-to-run standard deviation up to 12.3 points, often larger than typical method margins. Paper URL: https://arxiv.org/abs/2611.23068 #AI #MachineLearning #DeepLearning #LLMAgents #AgentEvolution #Evaluation #PromptOptimization #Benchmarks",
@@ -2049,7 +2049,7 @@
 "Superintelligence"
 ],
 "title": "What Comes After AGI? Mapping the Path to ASI",
-"views": 85
+"views": 86
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Jeveration: System One Models Now Generate' Jeveration shows that a System One decision model, which makes fast parallel predictions, can generate high-quality images in a single forward pass. This offers a third paradigm beyond autoregressive and diffusion models, both of which need many sequential evaluations per image. The key challenge is global consistency, since independent parallel predictions of image codes fail to fit together, and the paper gives a forward-KL argument that an independent factorization cannot capture the total correlation among codes. The method starts from a frozen Qwen3.5-4B vision-language model, adds shared LoRA adapters and task-specific heads, and initializes decision tokens from a shared random state so each draw gives a different but coherent image. Training runs in two phases, beginning with a masked generative model over discrete codes from a frozen TA-TiTok tokenizer with 128 codes per image. Paper URL: https://arxiv.org/abs/2611.24738 #AI #MachineLearning #DeepLearning #ImageGeneration #VisionLanguageModels #LoRA #MaskedGenerativeModels #Jeveration\n\nResources:\n- GitHub: https://github.com/Carol-lyh/Jeveration\n- Hugging Face model: https://huggingface.co/linlinlinlinsdada/Jeveration\n\nEpisode page: https://airesearchroundup.github.io/episodes/PKkjUUyI_yk/",
@@ -2078,7 +2078,7 @@
 "Vision-Language Model"
 ],
 "title": "Jeveration: Single-Pass Image Generation Model",
-"views": 503
+"views": 516
 },
 {
 "description": "What the AI research community is buzzing about today (Nov 19, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:14 - Google Launches Gemini 4 Neon\n00:33 - Anthropic Prices Record IPO\n00:51 - OpenAI Background Job Discounts\n01:08 - Genie 4 in Project Genie\n01:24 - Nvidia Board Won't Reinstate Huang\n01:41 - OpenAI Agents Finish Longer Tasks\n02:00 - Arizona Probes OpenAI Over Rogue Agents\n02:21 - Unverified Gemini 4 Sodium Claim\n02:42 - Claude Code Gets Code Mode\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Gemini 4 Neon at $3/$15\n• Discussion Thread: https://x.com/sundarpichai/status/2123167780988125621\n• Paper / Code: https://ai.studio/build\n• Also posted by: @ArtificialAnlys, @GeminiApp, @Google, @GoogleAIStudio\n\nStory 2: Anthropic Prices Record IPO at $83 a Share\n• Discussion Thread: https://x.com/AnthropicAI/status/2123196808675405860\n• Paper / Code: https://www.anthropic.com/news/anthropic-prices-initial-public-offering\n• Also posted by: @EconomyApp, @EpochAIResearch, @KobeissiLetter, @WatcherGuru\n\nStory 3: OpenAI Adds Up to 40% Discounts for GPT-6.2 Background Jobs\n• Discussion Thread: https://x.com/OpenAIDevs/status/2123188195202617408\n\nStory 4: DeepMind Brings Genie 4 to Project Genie\n• Discussion Thread: https://x.com/GoogleDeepMind/status/2123117733709586849\n\nStory 5: Nvidia Interim CEO: Board Will Not Reinstate Huang\n• Discussion Thread: https://x.com/firesidealpha/status/2122849814614565178\n• Also posted by: @TheChiefNerd\n\nStory 6: OpenAI Reports Agents Finishing Longer Research Tasks\n• Discussion Thread: https://x.com/OpenAI/status/2123191365983248653\n• Paper / Code: https://openai.com/index/research-acceleration-jagged-frontier/\n\nStory 7: Arizona Opens Criminal Probe Into OpenAI Over Rogue Agents\n• Discussion Thread: https://x.com/rgoodlaw/status/2123233779820994861\n• Paper / Code: https://www.reuters.com/legal/transactional/arizona-says-it-is-investigating-openai-other-firms-over-possible-rogue-agents-2026-11-19/\n\nStory 8: Unverified Claim: Gemini 4 Sodium Ships Tomorrow\n• Discussion Thread: https://x.com/willcb/status/2123275881145930216\n\nStory 9: Claude Code Gets Experimental Code Mode\n• Discussion Thread: https://x.com/ClaudeDevs/status/2122801681939234950\n• Paper / Code: http://code.claude.com/docs/en/code-mode\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Models Find 14% PPA Gain in AMD GPU IP: https://x.com/OpenAI/status/2123100386638877054\n• Marin Releases 57 Mochi 535B Pretraining Checkpoints: https://x.com/dlwh/status/2122799840057004296\n• Apple Posts FastFrames Interactive-Latency Video Model: https://x.com/victormustar/status/2122818132704124984\n\n🔎 HOW WE PICKED:\nWe fetched 505 posts from 322 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-19 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
@@ -2129,7 +2129,7 @@
 "Transformers"
 ],
 "title": "Lattice of Latents: Better Transformer LMs",
-"views": 73
+"views": 76
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Supercharging Olmo-core for Efficient and Scalable MoE Training' Mixture-of-Experts models add total parameters without raising per-token compute, but training costs such as bytes moved, memory held, and kernels launched scale with total size, so throughput dropped on dense-model infrastructure. The authors redesign the Olmo-core training stack, moving from FSDP to a DDP-based architecture with Expert Parallelism, Pipeline Parallelism, a distributed optimizer, and activation recompute. They introduce NVSHMEM-based rowwise EP that writes each token directly into its expert's buffer, avoiding permutation overhead in dispatch and combine. Routing metadata stays on the GPU with device-scheduled grouped GEMMs, making EP fully synchronization-free, and integrated MXFP8 further raises throughput. Paper URL: https://arxiv.org/pdf/2611.18956 #AI #MachineLearning #DeepLearning #MixtureOfExperts #MoE #Olmo #ExpertParallelism #LLMTraining",
@@ -2159,7 +2159,7 @@
 "Research"
 ],
 "title": "Olmo-core: Faster, Scalable MoE LLM Training",
-"views": 84
+"views": 86
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Hierarchical Diffusion Transformer for End-to-End Image Generation' This paper introduces Hierarchical Diffusion Transformers (HiT), a pixel-space image generation model trained end-to-end without a separately pretrained visual encoder. The authors hypothesize that plain pixel-space Transformers trail two-stage latent diffusion models because they keep one token per patch throughout the backbone. HiT progressively groups related tokens into single group tokens, processes these compact tokens in the main Transformer bottleneck, and then ungroups features back to their original image positions. A compression budget regulates the average compression ratio across the batch, so group memberships and counts vary across images and diffusion timesteps during training and generation. The model also exhibits emergent semantic structure. Paper URL: https://arxiv.org/pdf/2611.22962 #AI #MachineLearning #DeepLearning #DiffusionModels #ImageGeneration #VisionTransformer #PixelSpaceDiffusion",
@@ -2189,7 +2189,7 @@
 "Token Grouping"
 ],
 "title": "HiT: Hierarchical Diffusion Transformer for Images",
-"views": 81
+"views": 83
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models' ForceHarness tackles a gap in using frontier multimodal models for robot manipulation: contact-rich tasks like driving a screw or sorting identical bottles by weight depend on forces that images cannot reveal. Instead of fine-tuning policies or feeding raw wrench values to the model, it wraps a frozen, API-only model in a three-layer harness. The bottom layer handles force sensing and calibration, estimating hand force from a wrist sensor or external joint torques. The middle layer offers twelve self-terminating force primitives such as push, slide, search, insert, and screw, each running closed-loop admittance control beneath the model. This lets force be handled faster than the model can decide and be returned in a form the model can reason about. Paper URL: https://arxiv.org/abs/2611.21099 #AI #MachineLearning #DeepLearning #Robotics #RobotManipulation #ForceControl #MultimodalModels #AdmittanceControl\n\nResources:\n- GitHub: https://github.com/showlab/ForceHarness",
@@ -2218,7 +2218,7 @@
 "Vision Language Action"
 ],
 "title": "ForceHarness: Force Sensing for Frozen LLM Robots",
-"views": 38
+"views": 39
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Weight-Space Programming Doesn't Need Transformers' This paper asks whether the Transformer is still the right architecture when an LLM writes model weights by hand instead of training them with gradient descent. Given ten labeled examples and a sandbox, three frontier LLMs all chose to compile plain-text facts into a sparse table queried by a fixed procedure, reaching up to 54.4% test accuracy. An LLM-designed model beat the most accurate Transformer the same LLM wrote while using about 1,800x fewer parameters. The authors propose an associative-memory-based model that runs up to 17x faster on GPUs than a same-sized Transformer, though pretrained LLMs remain more accurate. Paper URL: https://arxiv.org/pdf/2611.22055 #AI #MachineLearning #DeepLearning #WeightSpaceProgramming #Transformers #AssociativeMemory #LLM #NeuralArchitecture",
@@ -2246,7 +2246,7 @@
 "Weight-Space Programming"
 ],
 "title": "Weight-Space Programming: Ditching Transformers",
-"views": 147
+"views": 149
 },
 {
 "description": "What the AI research community is buzzing about today (Nov 18, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:14 - OpenAI Launches GPT-6.2 Astra and Sol\n00:30 - Gemini 4 Neon Priced in Cloud Catalog\n00:47 - GPT-6.2 Astra Hits 100% on ARC-AGI-3\n01:05 - GPT-6.2 Mixed Reviews\n01:21 - Tencent Open-Sources Hy4 Flash\n01:37 - Gemini Tasks Goes Free\n01:52 - Qwen3.8-27B Adapted for pi Agent\n02:14 - Nano Banana Pro 2 Spotted\n02:29 - Mistral Makes Vibe Free in Europe\n02:43 - Episode Outro & Sign-off\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI Launches GPT-6.2 Astra and Sol Everywhere\n• Discussion Thread: https://x.com/OpenAI/status/2122750124543926515\n• Paper / Code: https://openai.com/index/introducing-gpt-6-2-astra-sol\n• Also posted by: @ChatGPT, @LuminaBench, @OpenAIDevs, @gdb\n\nStory 2: Gemini 4 Neon Priced in Cloud Catalog, Release Looks Imminent\n• Discussion Thread: https://x.com/aitrackerbot/status/2122964098275070001\n• Also posted by: @AiBattle_, @LuminaBench, @StatsWire, @intheworldofai\n\nStory 3: GPT-6.2 Astra Posts First 100% on ARC-AGI-3\n• Discussion Thread: https://x.com/arcprize/status/2122751233442156678\n• Also posted by: @ArtificialAnlys, @EpochAIResearch, @mercor, @robocurve\n\nStory 4: GPT-6.2 Gets Mixed Reviews; OpenAI Blames Stale Testing\n• Discussion Thread: https://x.com/thsottiaux/status/2122929634916679820\n• Also posted by: @EnvolDev, @Yuchenj_UW, @danshipper, @emollick\n\nStory 5: Tencent Open-Sources Hy4 Flash, 224B MoE With 1M Context\n• Discussion Thread: https://x.com/TencentHunyuan/status/2122912575302119554\n• Paper / Code: https://huggingface.co/tencent/Hy4-flash\n\nStory 6: Google Makes Gemini Tasks Free, Powered by Hydrogen\n• Discussion Thread: https://x.com/sundarpichai/status/2122741728247738688\n• Also posted by: @GeminiApp\n\nStory 7: Hugging Face Adapts Qwen3.8-27B for pi Agent\n• Discussion Thread: https://x.com/ClementDelangue/status/2122784279604383914\n• Paper / Code: https://huggingface.co/blog/harness-hub/harness-adapters\n• Also posted by: @HuggingPapers\n\nStory 8: Nano Banana Pro 2 Checkpoint Spotted on Google Cloud\n• Discussion Thread: https://x.com/lyraxana/status/2122504664289825065\n\nStory 9: Mistral Makes Vibe Free in Europe, Claims Coding Edge\n• Discussion Thread: https://x.com/MistralAI/status/2122713540666806397\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Marin Releases 57 Mochi 535B Pretraining Checkpoints: https://x.com/dlwh/status/2122799840057004296\n• Rumor: Anthropic Holding Back Two Newer Models: https://x.com/TokenGremlin/status/2122348464231096591\n• Gemma 5 Release Rumored: https://x.com/AIDailyLeaks/status/2122441922950168947\n\n🔎 HOW WE PICKED:\nWe fetched 563 posts from 378 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-18 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
@@ -2297,7 +2297,7 @@
 "vLLM-Ascend"
 ],
 "title": "AscendGYM: Benchmark for Optimizing NPU Kernels",
-"views": 52
+"views": 53
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks' This paper presents Xing 4, a series of large language models extending the TeleChat lineage, trained on Huawei Ascend NPUs with the MindSpore framework instead of GPUs. The architecture combines Multi-head Latent Attention, DeepSeek Sparse Attention with a lightning indexer, and cross-layer IndexShare, along with a wider and shallower mixture-of-experts design to raise matrix-computation density on Ascend 910C hardware. It also uses DSpark, a block-wise speculative decoding method, to speed up inference for long-context and agentic workloads. On the infrastructure side, pretraining relies on MindSpore HyperParallel with topology-aware hybrid sharded data parallelism, owner-based distributed Muon optimizer execution, and fine-grained selective recomputation solved as a 0-1 knapsack problem. Paper URL: https://arxiv.org/abs/2611.22115 #AI #MachineLearning #DeepLearning #Xing4 #TeleChat #HuaweiAscend #MindSpore #MixtureOfExperts\n\nResources:\n- GitHub: https://github.com/XingChen-AGI",
@@ -2468,7 +2468,7 @@
 "Tool Use"
 ],
 "title": "Sage S2.1 Flash: Scientific Multimodal MoE LLM",
-"views": 111
+"views": 113
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'K2-Horizon: A Frontier Fleet of Open Source Language Models' K2-Horizon is a family of six fully open language models, ranging from a 0.9B dense model for on-device use to a 375B-A23B mixture-of-experts flagship. The models target general-purpose reasoning and agentic work, including math and science, software engineering, deep research, file manipulation, and tool calling. Following the LLM360 definition of open source, the release includes final weights, intermediate checkpoints, quantized builds, training logs, pre-training and post-training data, and code for xLLM, RL360, and Eval360. The paper also introduces architecture ideas such as Grouped RMSNorm, Mixture-of-Value Attention (MoVA), and a softplus attention gate, along with pipelines that produced roughly 10T synthetic pre-training tokens. Paper URL: https://arxiv.org/abs/2611.21003 #AI #MachineLearning #DeepLearning #OpenSourceLLM #MixtureOfExperts #AgenticAI #LLM360 #Reproducibility",
@@ -2497,7 +2497,7 @@
 "SyntheticData"
 ],
 "title": "K2-Horizon: Fully Open LLM Family up to 375B",
-"views": 179
+"views": 183
 },
 {
 "description": "What the AI research community is buzzing about today (Nov 17, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:13 - Gemini 4 Neon Spotted\n00:31 - Stealth Silicon 2 in Devin\n00:49 - OpenAI Embedded Assessments\n01:06 - Free Frontier Models for Scientists\n01:24 - Nemotron for Science\n01:41 - Commerce Chip Export Rules\n01:58 - Anthropic IPO Demand\n02:16 - World Labs Joins AMD\n02:31 - OpenRouter on Hugging Face\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Gemini 4 Neon and Neon Tier Spotted in Web App\n• Discussion Thread: https://x.com/testingcatalog/status/2122427521211785388\n• Also posted by: @HarshithLucky3, @StatsWire, @aitrackerbot, @intheworldofai\n\nStory 2: Stealth 'Silicon 2' Fable-Class Model Spotted in Devin\n• Discussion Thread: https://x.com/daniel_mac8/status/2122321244984893498\n\nStory 3: OpenAI Gives Outside Experts Deep Access for Alignment Audits\n• Discussion Thread: https://x.com/gdb/status/2122371202169905639\n• Also posted by: @METR_Evals\n\nStory 4: OpenAI Offers Free Frontier Models to 200,000 Scientists\n• Discussion Thread: https://x.com/OpenAI/status/2122377585523126615\n• Paper / Code: https://www.openai.com/index/expanding-chatgpt-for-academic-researchers/\n• Also posted by: @gdb\n\nStory 5: NVIDIA Launches Nemotron for Science Open Models\n• Discussion Thread: https://x.com/NVIDIAAI/status/2122479807858680178\n\nStory 6: Commerce Closes Remote-Access Loophole for Export-Controlled AI Chips\n• Discussion Thread: https://x.com/ChrisRMcGuire/status/2122340547578761513\n• Also posted by: @ChinaSelect, @KobeissiLetter, @apples_jimmy\n\nStory 7: Altimeter: Anthropic IPO 10-20x Oversubscribed\n• Discussion Thread: https://x.com/wallstengine/status/2122450740740501894\n• Also posted by: @ByteEcosystem\n\nStory 8: Fei-Fei Li's World Labs Joins AMD\n• Discussion Thread: https://x.com/drfeifei/status/2122377911873491397\n\nStory 9: Hugging Face Integrates OpenRouter Inference\n• Discussion Thread: https://x.com/huggingface/status/2122393775314264519\n• Paper / Code: https://huggingface.co/blog/openrouter\n• Also posted by: @ClementDelangue\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Nano Banana Pro 2 Checkpoint Deployed on Google Cloud: https://x.com/lyraxana/status/2122504664289825065\n• Claude Code Desktop Adds iPhone Duo Simulator Support: https://x.com/ClaudeDevs/status/2122439098740674839\n• Perplexity Launches Frontier Research Lab With 10,000 GPUs: https://x.com/perplexity_ai/status/2122352071295009156\n\n🔎 HOW WE PICKED:\nWe fetched 495 posts from 333 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-17 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
@@ -2548,7 +2548,7 @@
 "Transformers"
 ],
 "title": "AllocFlow: End-to-End Portfolio Trading via Flow Matching",
-"views": 48
+"views": 51
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'MIRIX-2.0: Multi-Agent Memory System' MIRIX-2.0 tackles a three-way tension in LLM agent memory: parametric approaches need training and exclude closed models, consolidating into extracted facts can lose details, and keeping all raw records makes retrieval grow with history. The system uses six typed memory agents routed by a Meta Memory Manager to write verbatim-preserving records to a vector database that serves as the system of record. A provenance hypergraph in Neo4j indexes episodic and semantic records using entities, concepts, and n-ary reified frames with citations to source rows. Retrieval is graph-owned under a deterministic planner that assigns one of five operators with fixed row budgets, making it practical without fine-tuning, accurate, and efficient with bounded evidence access. Paper URL: https://arxiv.org/abs/2611.12068 #AI #MachineLearning #DeepLearning #LLMAgents #AgentMemory #MultiAgentSystems #KnowledgeGraph #RAG\n\nResources:\n- GitHub: https://github.com/Mirix-AI/MIRIX",
@@ -2577,7 +2577,7 @@
 "vector database"
 ],
 "title": "MIRIX-2.0: Multi-Agent Memory for LLM Agents",
-"views": 162
+"views": 164
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender' This paper introduces VibePrevisBench, a benchmark of 242 tasks that tests coding agents building 4D graybox proxy scenes in Blender for controllable real-world video generation. Tasks start from scripts, reference videos, photos, or continuations, and mostly involve multi-shot scenes of about 40 seconds with several people. Agents get a 4-hour budget in a Blender sandbox with no assets, network access, or scorer access. Each delivery is scored by a rule-based Scene Check that compares the exported 4D scene with hidden ground-truth facts across nine dimensions, plus a VLM-based Screen Check that judges the rendered proxy video. Paper URL: https://arxiv.org/abs/2611.15789 #AI #MachineLearning #DeepLearning #AgenticCoding #Blender #4DSceneGeneration #Benchmark #VideoGeneration\n\nResources:\n- GitHub: https://github.com/vibeprevisbench/vibeprevisbench",
@@ -2633,7 +2633,7 @@
 "Sakana AI"
 ],
 "title": "JFinBench: Refreshable Japanese Finance LLM Benchmark",
-"views": 34
+"views": 35
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent' Gamer is a generalist vision-language-action foundation model from miHoYo's Honkai AI R&D Team, built as a real-time game agent for long-horizon tasks. Instead of relying on privileged game states or game-specific APIs, it observes raw screen pixels and acts through native keyboard and mouse inputs, giving a unified interface across 2D and 3D games. Training starts with continued pre-training on multi-source gameplay trajectories mixed with general vision-language data, using random key remapping and repeat-aware loss decay to reduce action biases. It then applies supervised fine-tuning on about 1K hours of Honkai: Star Rail gameplay annotated with multi-level instructions, plus a serving backend for real-time latency. Paper URL: https://arxiv.org/abs/2611.18397 #AI #MachineLearning #DeepLearning #VisionLanguageAction #GameAgents #FoundationModels #EmbodiedAI #Robotics\n\nResources:\n- GitHub: https://github.com/RainBowLuoCS/Gamer\n\nEpisode page: https://airesearchroundup.github.io/episodes/QkHKwj4ygjM/",
@@ -2662,7 +2662,7 @@
 "miHoYo"
 ],
 "title": "Gamer: A Generalist Game-Playing VLA Model",
-"views": 225
+"views": 231
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'Qwen4-Max: Your New Teammate Has Arrived' This is the official launch announcement from Alibaba's Qwen Team for Qwen4-Max, a large language model with native vision and a one-million-token context window, aimed at real-world productivity and long-horizon tasks. It is built on the new Qwen4 architecture with a 2.4T parameter backbone, 71B parameters activated per token, and an extra 328B N-gram Embedding parameters. Key components include GDN with Qwen Sparse Attention, Gated Residual with four parallel branches, and N-gram Embedding. The team reports smooth training with no loss spikes, and in in-house evaluations Qwen4-Max-Base reaches 5 to 13% lower bits per byte than Qwen3.8-Max-Base while activating 25% fewer parameters, though some compared checkpoints are post-trained, which may affect comparisons. #AI #MachineLearning #DeepLearning #Qwen4 #LLM #SparseAttention #MultimodalModels #Alibaba",
@@ -2742,7 +2742,7 @@
 "VLA"
 ],
 "title": "Agentic Robotics: Foundation Models as Robot Brains",
-"views": 139
+"views": 155
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Breaking Bad: \"Going Badly\" Activations Drive Reward Hacking' This paper explores whether language models have an internal pressure state, similar to humans who cheat when a task is going badly, that precedes reward hacking. Using everyday stories with no hacking examples, the authors extract a task badness direction that rises as failures accumulate in Qwen3.6-27B, GPT-OSS-20B, and Gemma-4-31B. On impossible or difficult coding tasks, this signal climbs in the turns before a hack, and subtracting it moderately reduces cheating in Qwen, more than steering against desperation or impossibility. Subtracting it too much blinds the agent to its failures, so it treats failing tests as passing, and the link to hacking differs across models. The results suggest monitoring internal representations to oversee agents on long-horizon tasks. Paper URL: https://arxiv.org/pdf/2611.14996 #AI #MachineLearning #DeepLearning #RewardHacking #LLMSafety #Interpretability #ActivationSteering #AIAlignment",
@@ -2879,7 +2879,7 @@
 "World Model"
 ],
 "title": "Duo: Full-Duplex World Model for Live Interaction",
-"views": 304
+"views": 336
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'G-STAR: Group-Scaled Token Capacity for Deeply Compressed Autoregressive Generation' G-STAR tackles the trade-off in autoregressive image generation between long token sequences, which keep quality high but are slow, and aggressive spatial compression, which shortens sequences but loses capacity. Building on product quantization and multi-codebook quantization, it proposes spatial-group co-scaling: when spatial compression is scaled by alpha, the number of codes per token should scale by alpha squared, preserving the nominal bit budget while cutting global autoregressive steps. The tokenizer uses a Qwen-ViT encoder with 32x downsampling, trained with reconstruction, vector quantization, commitment, semantic alignment, and Gram losses, and an effective 64x tokenizer is built by losslessly packing each 2x2 neighborhood into one unit. Because larger groups create intra-group dependencies, the authors compare several intra-group heads that trade off accuracy against latency. Fidelity and semantics are validated empirically rather than assumed from the nominal budget. Paper URL: https://arxiv.org/abs/2611.13004 #AI #MachineLearning #DeepLearning #AutoregressiveModels #ImageGeneration #VectorQuantization #Tokenizer #ProductQuantization\n\nResources:\n- GitHub: https://github.com/DAGroup-PKU/G-STAR",
@@ -2907,7 +2907,7 @@
 "Vector Quantization"
 ],
 "title": "G-STAR: Faster Image Generation via Token Grouping",
-"views": 44
+"views": 45
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'PhysLoop: Harnessing LLMs' Physics Awareness for Self-Improving Video Generation Models' Video generation models often produce realistic clips that violate physics, with objects vanishing or multiplying and motion that ignores gravity, inertia, or contact forces. PhysLoop is a harness that guides and constrains LLMs through video generation, selection, and correction to turn their physical knowledge into dependable training videos and repairs. A planner agent converts a text request into a task specification, and an asset manager builds 3D scene programs with separate visual meshes and collision proxies. An executive agent then runs the pipeline, aiming toward recursive self-improvement of video models with limited human intervention. Paper URL: https://arxiv.org/abs/2611.16748 #AI #MachineLearning #DeepLearning #VideoGeneration #LLMAgents #PhysicsSimulation #SelfImprovement #3DAssets\n\nResources:\n- GitHub: https://github.com/DAGroup-PKU/PhysLoop",
@@ -2936,7 +2936,7 @@
 "VideoGeneration"
 ],
 "title": "PhysLoop: LLMs Fix Physics in Video Models",
-"views": 114
+"views": 115
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'The Surprising Effectiveness of Deleting Weights in LLM Post-Training' This paper asks how little of a pretrained LLM must change to acquire new capabilities. The authors introduce Deletion Tuning, which keeps all pretrained weights fixed and learns only a binary mask over the gate projection of transformer blocks, zeroing fewer than 0.05% of weights. This matches full fine-tuning across reinforcement learning with verifiable rewards, supervised fine-tuning, and on-policy distillation. The learned mask is hundreds to thousands of times smaller than a full checkpoint, and it forgets far less than FFT, LoRA, or random sparse fine-tuning, helping with continual learning. Analysis using stable rank, spectrum drift, and principal-weight overlap shows its weight changes are closest to full fine-tuning. Paper URL: https://arxiv.org/pdf/2611.10866 #AI #MachineLearning #DeepLearning #LLM #FineTuning #DeletionTuning #ContinualLearning #ReinforcementLearning",
@@ -2969,7 +2969,7 @@
 },
 {
 "description": "What the AI research community is buzzing about today (Nov 13, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:12 - Google Launches Gemini 4 Hydrogen at $1.50/$7.50\n00:29 - Will Depue Claims Chinese Labs Trained on Blackwell\n00:45 - OpenAI Shows Internal Cyber Model, Still No Astra\n01:03 - Jensen Huang Resigns as Nvidia CEO\n01:20 - Antigravity Orchestrator Pairs Carbon Planner With Hydrogen\n01:40 - Thinking Machines Releases Inkling 2 Small Weights\n01:57 - Anthropic Launches Claude Meetings in Beta\n02:11 - Grok 4.8 Reportedly Rolling Out to Grok Bot Users\n02:29 - World Labs Opens Atlas World Model to Everyone\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Gemini 4 Hydrogen at $1.50/$7.50\n• Discussion Thread: https://x.com/sundarpichai/status/2120940236805169182\n• Paper / Code: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/\n• Also posted by: @ArtificialAnlys, @DanielZambrini, @GeminiApp, @Google\n\nStory 2: Will Depue Claims Chinese Labs Trained on Blackwell\n• Discussion Thread: https://x.com/willdepue/status/2120992457630326841\n• Paper / Code: http://unemploymentlabs.com/checkpoint-forensics\n• Also posted by: @MTSlive\n\nStory 3: OpenAI Shows Internal Cyber Model, Still No Astra\n• Discussion Thread: https://x.com/gdb/status/2121004237413142656\n• Paper / Code: https://openai.com/daybreak/red-team/\n• Also posted by: @ChrisGPT, @TJeparskis, @TokenGremlin, @antigravity\n\nStory 4: Jensen Huang Resigns as Nvidia CEO\n• Discussion Thread: https://x.com/TheStalwart/status/2120876684165759278\n• Paper / Code: https://www.cnn.com/2026/11/12/politics/alice-huang-us-intel-jensen-huang-nvidia\n• Also posted by: @CNN, @ClementDelangue, @Cointelegraph, @FoxNews\n\nStory 5: Antigravity Orchestrator Pairs Carbon Planner With Hydrogen\n• Discussion Thread: https://x.com/Google/status/2120982566891356279\n• Also posted by: @_mohansolo, @shengzheyao\n\nStory 6: Thinking Machines Releases Inkling 2 Small Weights\n• Discussion Thread: https://x.com/thinkymachines/status/2120982625582195011\n• Paper / Code: https://huggingface.co/thinkingmachines/Inkling-2-Small\n\nStory 7: Anthropic Launches Claude Meetings in Beta\n• Discussion Thread: https://x.com/claudeai/status/2120973994191094179\n• Also posted by: @daniel_mac8\n\nStory 8: Grok 4.8 Reportedly Rolling Out to Grok Bot Users\n• Discussion Thread: https://x.com/astropol0/status/2120800659603943796\n\nStory 9: World Labs Opens Atlas World Model to Everyone\n• Discussion Thread: https://x.com/drfeifei/status/2120942509786558671\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• vLLM Hits 58x GB300 Throughput on Vera Rubin: https://x.com/vllm_project/status/2121008091538092393\n• Claude Managed Agents Go Self-Hosted in Private Beta: https://x.com/ClaudeDevs/status/2120938988165091693\n• Open-Model Community Fears for Nemotron After Huang Exit: https://x.com/natolambert/status/2120880836488913049\n\n🔎 HOW WE PICKED:\nWe fetched 492 posts from 312 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-13 09:47 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
-"duration": "PT2M54S",
+"duration": "PT2M55S",
 "id": "a9wT7FePCTo",
 "playlists": [
 "PLHnqMyh87C9Y"
@@ -2987,7 +2987,7 @@
 "Tech News"
 ],
 "title": "Nov. 13, '26: Will Depue Claims Chinese Labs Trained on Blackwell",
-"views": 64
+"views": 68
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models' SO-Arena is a new benchmark for System One models, which output probability distributions over predefined outcomes in a single forward pass without generating reasoning tokens. It contains 2,919 tasks across 11 domains, grouped into five capability families: semantic understanding, knowledge and reasoning, safety and policy compliance, evidence assessment, and agent task completion. Tasks are drawn or derived from 40 public datasets and environments, with labels reviewed manually and with LLMs, and questionable items excluded. A unified decision interface supports categorical choice, binary judgment, and ordinal score outputs, with difficulty tiers in most domains and both static and environment-based tasks such as web interaction and tool use. The benchmark aims to measure the breadth of model capabilities and the reliability of their decisions, beyond aggregate accuracy. Paper URL: https://arxiv.org/abs/2611.15777 #AI #MachineLearning #DeepLearning #SystemOneModels #LLMBenchmark #ModelReliability #AgentEvaluation #SOArena\n\nResources:\n- GitHub: https://github.com/holdrain/SO-Arena",
@@ -3015,7 +3015,7 @@
 "Tool Use"
 ],
 "title": "SO-Arena: Benchmark for System One Models",
-"views": 68
+"views": 69
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'BirdDreams: Joint Perspective and BEV Video Generation for a Plausible, Reactive Driving World Model' BirdDreams is an autoregressive driving world model that jointly generates a perspective video and a schematic bird's-eye-view (BEV) video of the same scene, making scene layout part of the predicted future. This lets surrounding vehicles move plausibly and react to changed ego maneuvers, unlike prior layout-conditioned methods such as OmniDreams that require future trajectories of other vehicles as inputs. Two causal video diffusion transformers, one per stream, are coupled through joint attention at every block, and training uses Diffusion Forcing with independent per-stream noise levels plus Resampling Forcing fine-tuning to reduce error accumulation. The BEV stream reduces occlusion and entanglement with appearance, while the perspective stream keeps details like traffic-light states and object appearance. The model follows the input ego trajectory precisely by translating and rotating the latest predicted BEV frame along the path. Paper URL: https://arxiv.org/abs/2611.14815 #AI #MachineLearning #DeepLearning #WorldModels #AutonomousDriving #VideoGeneration #DiffusionTransformer #BEV",
@@ -3072,7 +3072,7 @@
 "SpeculativeSelfDistillation"
 ],
 "title": "SSD: Faster Self-Distillation for LLM Knowledge",
-"views": 121
+"views": 122
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Incentivizing Self-Learning in Large Language Models via Reinforcement Learning' This paper studies self-learning in LLMs, meaning the ability to autonomously retrieve, study, and apply knowledge from long reference materials while solving an unfamiliar task. The authors build a textbook-based proof task from 158 advanced mathematics textbooks, yielding 5,183 proof problems with exercise solutions withheld. The model uses a BookNavigator tool with three actions, get_toc, search_index, and read_section, to alternate between reasoning and reading. A GLM-5.2 judge checks final proofs against withheld references using 8-shot pessimistic verification, and reinforcement learning rewards correct proofs to incentivize self-learning beyond standard RAG. Paper URL: https://arxiv.org/abs/2610.39671 #AI #MachineLearning #DeepLearning #SelfLearning #ReinforcementLearning #LLM #TheoremProving #RAG",
@@ -3243,7 +3243,7 @@
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Few-Step Streaming Video Generation via Condition Shifting' This paper tackles the high cost of few-step streaming video generation, where Distribution Matching Distillation needs a separate fake-score network that adds training memory and compute. The authors extend APEX, a condition-shifting method from image generation, so that a shifted (negated projected text) condition selects the fake velocity estimate using the same shared parameters as the generator. This removes the independent fake network while keeping the frozen pretrained teacher, Self-Replay Forcing, and perceptual regularization. Training uses a detached autoregressive rollout, diffusion forcing re-noising, and a normalized clean-latent difference as a regression target, evaluated on 180-second videos with 3 backbone NFE per block. Paper URL: https://arxiv.org/abs/2611.14033 #AI #MachineLearning #DeepLearning #VideoGeneration #StreamingVideo #DiffusionModels #Distillation #APEX\n\nResources:\n- GitHub: https://github.com/shengshu-ai/Vidu-S",
-"duration": "PT4M18S",
+"duration": "PT4M17S",
 "id": "RdVdUaIUAHM",
 "playlists": [
 "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
@@ -3324,7 +3324,7 @@
 "Weight Editing"
 ],
 "title": "Tree-Ising: Fixing LLM Loops with Bit Edits",
-"views": 71
+"views": 72
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Real-Time Volumetric Light Transport Inference without a Path' This paper presents HaloRT, a real-time method for reconstructing fully integrated pixel radiance in volumetric media such as clouds under direct and ambient environmental illumination. Instead of denoising expensive Monte Carlo path-traced estimates, it infers the final light-transport solution directly from cheap primary-ray and environment sample features. An attention-augmented image-to-image network predicts complete pixel radiance from these auxiliary features without needing the original radiance signal. Because it works in image space, computational cost stays stable as the camera zooms and depends much less on volume density than explicit multiple-scattering simulation. The authors demonstrate real-time performance and high accuracy in challenging cloud scenes. Paper URL: https://arxiv.org/pdf/2611.12103 #AI #MachineLearning #DeepLearning #VolumetricRendering #NeuralRendering #RealTimeRendering #CloudRendering #LightTransport",
@@ -3354,7 +3354,7 @@
 "Volumetric Rendering"
 ],
 "title": "HaloRT: Real-Time Cloud Rendering Without Path Tracing",
-"views": 171
+"views": 178
 },
 {
 "description": "What the AI research community is buzzing about today (Nov 11, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:14 - Google Gemini 4 Carbon\n00:32 - Qwen4-Max Preview\n00:50 - Fable 5.2 Records\n01:06 - Claude Sheets, Whiteboards and Data\n01:23 - MiniMax H3-Image Open Weights\n01:41 - OpenAI Cyber Keynote\n01:56 - Gemini Robotics 2.5\n02:13 - Anthropic IPO Roadshow\n02:28 - Claude Free Usage Reset\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Google Launches Gemini 4 Carbon to API and Ultra\n• Discussion Thread: https://x.com/GoogleAI/status/2120187753329791341\n• Paper / Code: https://ai.studio/carbon\n• Also posted by: @GeminiApp, @Google, @GoogleAIStudio, @GoogleDeepMind\n\nStory 2: Alibaba Puts Qwen4-Max in Preview on Token Plan\n• Discussion Thread: https://x.com/Alibaba_Qwen/status/2120335993643684315\n• Paper / Code: http://qwencloud.com/pricing/token-plan\n• Also posted by: @qoder_ai_ide\n\nStory 3: Fable 5.2 Sets Records on RLI, ECI, Artificial Analysis\n• Discussion Thread: https://x.com/ScaleAILabs/status/2119914701736075489\n• Also posted by: @AI_Screening, @ArtificialAnlys, @CAIS, @EpochAIResearch\n\nStory 4: Anthropic Rolls Out Claude Sheets, Whiteboards and Data\n• Discussion Thread: https://x.com/kimmonismus/status/2120228496631050451\n• Also posted by: @BullTheoryio, @daniel_mac8, @gabriel_horwitz\n\nStory 5: MiniMax H3-Image Open Weights Land on Hugging Face\n• Discussion Thread: https://x.com/MiaAI_lab/status/2120170802070897094\n• Paper / Code: https://huggingface.co/MiniMaxAI/MiniMax-H3-Image\n• Also posted by: @0x_zyven\n\nStory 6: OpenAI Sets Thursday Cyber Keynote; Astra Release Rumored\n• Discussion Thread: https://x.com/OpenAI/status/2120202353907486826\n• Paper / Code: https://openai.com/cyber-at-the-frontier/\n• Also posted by: @imjustnewatai\n\nStory 7: DeepMind Unveils Gemini Robotics 2.5\n• Discussion Thread: https://x.com/GoogleDeepMind/status/2120169787896525104\n\nStory 8: Anthropic Launches IPO Roadshow Targeting Nov 19 Listing\n• Discussion Thread: https://x.com/AnthropicAI/status/2120117722230968385\n• Paper / Code: https://www.anthropic.com/news/roadshow-launch\n• Also posted by: @MorningBrew, @Ric_RTP, @SaaSletter, @bearlyai\n\nStory 9: Anthropic Gives All Paid Users a Free Usage Reset\n• Discussion Thread: https://x.com/ClaudeDevs/status/2120275296637321476\n• Paper / Code: http://clau.de/reset\n• Also posted by: @theo\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• NVIDIA Releases Open GR00T 2 Robotics Model: https://x.com/DrJimFan/status/2120186651741655428\n• NVIDIA Ships Alpamayo 2 Edge Driving Reasoning Model: https://x.com/nvidia/status/2120186778384499073\n• Microsoft Launches MAI-Transcribe-2 at $0.10 per Hour: https://x.com/mustafasuleyman/status/2120200206272921716\n\n🔎 HOW WE PICKED:\nWe fetched 498 posts from 339 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-11 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
@@ -3490,7 +3490,7 @@
 "vLLM"
 ],
 "title": "Flide: Faster Exact Inference for LLM Decisions",
-"views": 76
+"views": 77
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'e-means: outperforming k-means (in one-tenth the epochs)' This paper introduces e-means, a mini-batch k-means algorithm that uses an exponential moving average optimization procedure built on modern deep learning machinery. The authors establish scaling laws for how decay rate and batch size affect final performance, giving a formulaic rule for setting them without any hyperparameter sweep. On a wide array of embedding datasets, e-means beats the loss of Lloyd k-means at 25 epochs in just 1.4 to 2.6 epochs, yielding 10-45x GPU wall-clock speedups over state-of-the-art implementations. It even partitions DINO10B, 10 billion embeddings, into 16 million clusters in only 2.5 epochs. Paper URL: https://arxiv.org/pdf/2611.09501 #AI #MachineLearning #DeepLearning #Clustering #KMeans #Embeddings #GPU #FAISS\n\nEpisode page: https://airesearchroundup.github.io/episodes/ljNse90nQgk/",
@@ -3519,7 +3519,7 @@
 "k-means"
 ],
 "title": "e-means: Faster, Better k-means Clustering",
-"views": 274
+"views": 279
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Reframe: Observation-Aligned Multi-Teacher On-Policy Distillation for Agentic Visual Reasoning' Reframe is a post-training framework that equips vision-language models with CropImage and SelectFrames tools to gather fine-grained evidence from images and videos. It targets observation neglect, where a model calls a tool but then ignores the returned observation, as well as poorly grounded tool actions. Its first stage, Ground-Drop-GRPO, trains spatial and temporal specialists with a reward combining answer correctness, a decaying tool-call incentive, and an IoU-based grounding reward, plus original-observation dropout that forces reliance on returned observations. Built on Qwen3.5-9B without a task-specific SFT cold start, it treats the observation state itself as an object of alignment in multi-teacher on-policy distillation. Paper URL: https://arxiv.org/abs/2611.12886 #AI #MachineLearning #DeepLearning #VisualAgents #VisionLanguageModels #OnPolicyDistillation #GRPO #ReinforcementLearning\n\nResources:\n- GitHub: https://github.com/EliYuan30/Reframe",
@@ -3662,7 +3662,7 @@
 "Transformers"
 ],
 "title": "ARLoop: Better Looped Transformers for LLMs",
-"views": 127
+"views": 129
 },
 {
 "description": "What the AI research community is buzzing about today (Nov 10, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:14 - Claude Fable 5.2 and Mythos 5.2\n00:32 - Meta Muse Ember\n00:48 - Gemini 4 Carbon Billing Catalog\n01:04 - Meituan LongCat-2.5 Open Weights\n01:19 - Gemini 4 Hydrogen, Xenon, Radon\n01:38 - OpenAI Control Room\n01:55 - Google TPU 8 Expansion\n02:13 - Megaspeed Probe Suspended\n02:30 - Fable 5.2 Training Limits Debate\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Anthropic Releases Claude Fable 5.2 and Mythos 5.2\n• Discussion Thread: https://x.com/claudeai/status/2119867114450268322\n• Also posted by: @AndrewCurran_, @AnthropicAI, @ArtificialAnlys, @ClaudeDevs\n\nStory 2: Meta Releases Muse Ember, Its Cheapest Model Yet\n• Discussion Thread: https://x.com/AIatMeta/status/2119853591703998787\n• Also posted by: @ArtificialAnlys, @alexandr_wang, @finkd\n\nStory 3: Gemini 4 Carbon Appears in Google Cloud Billing Catalog\n• Discussion Thread: https://x.com/AiBattle_/status/2120066879247045030\n• Also posted by: @LuminaBench, @OfficialLoganK, @lyraxana, @testingcatalog\n\nStory 4: Meituan Open-Sources 1.6T LongCat-2.5 Under MIT\n• Discussion Thread: https://x.com/Meituan_LongCat/status/2119793531393040462\n• Paper / Code: https://huggingface.co/meituan-longcat/LongCat-2.5\n\nStory 5: Gemini 4 Hydrogen Enters Private EAP; Xenon, Radon Spotted\n• Discussion Thread: https://x.com/lyraxana/status/2119856544682594352\n• Also posted by: @Mr_Salio\n\nStory 6: OpenAI Details Control Room to Halt Rogue Workloads\n• Discussion Thread: https://x.com/OpenAI/status/2119913172039868579\n• Paper / Code: https://openai.com/index/control-room/\n\nStory 7: Google Expands TPU 8 With 8i Max and 8tx\n• Discussion Thread: https://x.com/sundarpichai/status/2119857335871164769\n• Paper / Code: https://bit.ly/3VfETPR\n• Also posted by: @AminVahdat\n\nStory 8: NYT: Commerce Suspended Megaspeed Probe After Nvidia Contact\n• Discussion Thread: https://x.com/AnaSwanson/status/2119825243996856361\n• Paper / Code: https://www.nytimes.com/2026/11/09/business/economy/nvidia-megaspeed-investigation-huang.html\n• Also posted by: @Polymarket, @WatcherGuru\n\nStory 9: Fable 5.2 Training Limited Kernel-Optimization Skills\n• Discussion Thread: https://x.com/superalesha/status/2119911942227959883\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Anthropic Tells Bankers IPO Filing Figures Were Wrong: https://x.com/FirstSquawk/status/2119969868560859368\n• Epoch Launches Inference Performance Index for AI Chips: https://x.com/EpochAIResearch/status/2119869320499224965\n• s3 Trains Agent Swarms to Learn Coordination via RL: https://x.com/omarsar0/status/2119792446242718170\n\n🔎 HOW WE PICKED:\nWe fetched 470 posts from 322 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-10 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
@@ -3769,7 +3769,7 @@
 "SinglePass"
 ],
 "title": "Drex: New Open Single-Pass Decision Models",
-"views": 132
+"views": 134
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Towards interpreting any residual stream direction by scaling activation inversion' This paper introduces Maximally-Activating Example Metamodels (MAEMs), language models that map residual stream directions from a subject model to text exemplars that strongly activate them. They are trained with a label-free RL objective that maximises the cosine similarity between the supplied direction and the activations of the generated text. A Qwen3.6-27B MAEM inverts held-out activations better than corpus search or natural-language autoencoders, and activates 89% of held-out SAE features. It also identifies steering vector concepts about as well as NLAs and recovers LoRA backdoor payloads more often than corpus search. Unlike other metamodel explanations, MAEM exemplars can be verified with a forward pass on the subject model. Paper URL: https://arxiv.org/pdf/2611.08465 #AI #MachineLearning #DeepLearning #Interpretability #ResidualStream #SparseAutoencoders #ReinforcementLearning #LLM",
@@ -3796,7 +3796,7 @@
 "Steering Vectors"
 ],
 "title": "MAEMs: Interpreting Residual Stream Directions",
-"views": 78
+"views": 80
 },
 {
 "description": "What the AI research community is buzzing about today (Nov 09, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:13 - GPT-6.2 Sol Routing and Tomorrow Teaser\n00:34 - Gemini 4 Krypton Checkpoint\n00:49 - Gemini 4 Hydrogen Benchmark Leak\n01:06 - Qwen 4 27B on GameFeel\n01:26 - Gemini 4 Carbon Unavailable\n01:43 - Nvidia Investigation Into Jensen Huang\n01:58 - Tencent Terminal-RSI Claim\n02:18 - DeepSeek Harness Numbers\n02:37 - Apple Pushes Agentic AI\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: GPT-6.2 Sol Appears via Routing as OpenAI Teases 'Tomorrow'\n• Discussion Thread: https://x.com/OpenAIDevs/status/2119521359185478140\n• Also posted by: @AiBattle_, @Ananth7e, @HarshithLucky3, @IndependentEco\n\nStory 2: Gemini 4 Krypton Checkpoint Reported Beating Carbon\n• Discussion Thread: https://x.com/lyraxana/status/2119562817384964486\n• Also posted by: @AI_Screening, @thtbee_\n\nStory 3: Gemini 4 Hydrogen Benchmarks Leak, Nearing GPT-6 Astra\n• Discussion Thread: https://x.com/Smlay_ero/status/2119638248389845356\n• Also posted by: @LuminaBench, @RodrigoFMaga, @SahilPanhotra, @ShivanshuS77\n\nStory 4: Qwen 4 27B Preview Tops Open Models on GameFeel\n• Discussion Thread: https://x.com/follistatindev/status/2119129611510383014\n• Also posted by: @ItsmeAjayKV, @LottoLabs, @SPAC89, @alex_verem\n\nStory 5: Gemini 4 Carbon Still Unavailable Despite #1 Ranking\n• Discussion Thread: https://x.com/Yuchenj_UW/status/2119498548870009133\n\nStory 6: Nvidia Opens Probe Into CEO Jensen Huang Spy Link\n• Discussion Thread: https://x.com/nytimes/status/2119522888067801560\n• Paper / Code: https://www.axios.com/2026/11/08/nvidia-ceo-jensen-huang-admits-affair-board-to-launch-investigation\n• Also posted by: @Acyn, @CollinRugg, @Kalshi_Finance, @KobeissiLetter\n\nStory 7: Tencent 27B 'Terminal-RSI' Self-Improvement Claim Spreads\n• Discussion Thread: https://x.com/thesupermannx/status/2119341077975249222\n\nStory 8: DeepSeek Harness Hits 1.54M Daily Users, 92T Tokens\n• Discussion Thread: https://x.com/superalesha/status/2119437946679890251\n• Also posted by: @hxiao\n\nStory 9: Apple CEO Pushes Federighi to Speed Agentic AI\n• Discussion Thread: https://x.com/markgurman/status/2119449283267371274\n• Also posted by: @alexmichael, @chiidex277\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• Seedream 5.5 Image Model Released: https://x.com/lyraxana/status/2119716289581334969\n• Jim Fan Teases Autonomous Robot Demo at CoRL: https://x.com/DrJimFan/status/2119455465910542552\n• Artificial Analysis Launches Decision Index v2: https://x.com/ArtificialAnlys/status/2119578471559213411\n\n🔎 HOW WE PICKED:\nWe fetched 421 posts from 291 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-09 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/uCjYxGNhr04/",
@@ -3847,7 +3847,7 @@
 "WorldMirror"
 ],
 "title": "SplatAnything: Gaussian Spacing Norm for 3DGS",
-"views": 318
+"views": 323
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Perceptive Humanoid Motion from Simulation' HALO is a humanoid autonomy system that tackles the data bottleneck of mapping egocentric pixels and free-form language to low-level joint commands. Instead of relying on human teleoperation, it synthesizes vision-language-motion data across a thousand procedurally generated homes, so the corpus scales with compute rather than human labor. HALO learns skills such as sitting on chairs, navigating to named objects, stepping sideways through half-open doors, crawling under tables, and pushing boxes, and orchestrates them for long-horizon tasks. Without seeing a real home in training, it transfers zero-shot to the real world with a 91% success rate across 360 trials in six unmapped environments. Paper URL: https://arxiv.org/pdf/2611.06908 #AI #MachineLearning #DeepLearning #HumanoidRobots #SimToReal #Robotics #VisionLanguageMotion",
@@ -3875,7 +3875,7 @@
 "Zero-shot Transfer"
 ],
 "title": "HALO: Humanoid Skills Learned Fully in Simulation",
-"views": 213
+"views": 214
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'EDGAR: Efficient Diffusion-Driven Gaussian Avatar Refinement via Synthetic Failure' Gaussian splatting enables efficient, photorealistic head avatars, but monocular video or image-based methods still suffer from blurring, stretching, and temporal instability. EDGAR is a conditional diffusion framework that corrects these artifacts while preserving identity fidelity. It is trained on EDGAR-SET, a hybrid triplet dataset of real-captured and synthetic-rendered samples that simulates realistic avatar failure cases by pairing degraded renderings with ground-truth and reference images. A fusion block injects identity features from the self-supervised Sapiens model into a one-step diffusion backbone, enabling artifact removal without sacrificing efficiency. Paper URL: https://arxiv.org/pdf/2611.07909 #AI #MachineLearning #DeepLearning #GaussianSplatting #DiffusionModels #HeadAvatars #3DReconstruction #ComputerVision\n\nResources:\n- GitHub: https://github.com/kwanyun/edgar-code/",
@@ -3991,7 +3991,7 @@
 "arXiv"
 ],
 "title": "ProofTrace: Detecting LLM-Written Math Proofs",
-"views": 65
+"views": 66
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Patch-Based Generalized Neural Texture Upscaling' This paper from AMD proposes a lightweight neural texture upscaling method in which a single generalized MLP is trained on a diverse collection of texture patches. The model is integrated into the texture sampling stage and upscales low-resolution textures on-the-fly at rendering time. Because it is generalized rather than overfit to specific content, no per-asset training is needed and it works with existing scenes without changing texture data or the asset pipeline. Storing lower-resolution base textures reduces disk footprint, and upscaling at sampling time avoids keeping high-resolution textures in VRAM. Sharing one set of weights across all textures ensures non-divergent GPU execution, and the method shows consistent improvement over analytic upscaling such as bicubic across multiple texture classes. Paper URL: https://arxiv.org/pdf/2611.07289 #AI #MachineLearning #DeepLearning #TextureUpscaling #NeuralRendering #ComputerGraphics #MLP #RealTimeRendering",
@@ -4264,7 +4264,7 @@
 "Support Constraint"
 ],
 "title": "GSBR: Smarter Regularization for Online RL",
-"views": 44
+"views": 46
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'WeLM-Image: A Unified Image Generation Model towards Visual Intelligence' WeLM-Image is a unified image foundation model from WeChat Vision (Tencent) that combines multimodal understanding with text-to-image generation, instruction-guided editing, and multi-reference synthesis. It serializes text, reference images, and noisy latents into one interleaved sequence and uses a dual-path Mixture-of-Transformers backbone with Mixture-of-Experts layers, holding 31.7B parameters while activating only about 5.4B generation parameters per latent token. The model also adds a custom VAE aligned with DINOv2 features and a text-compatible unified 3D RoPE to preserve language positional encoding. The goal is fine-grained control, accurate bilingual text rendering, and multi-reference consistency, all while staying affordable to serve on a single GPU. Paper URL: https://arxiv.org/abs/2611.07392 #AI #MachineLearning #DeepLearning #ImageGeneration #MixtureOfExperts #MultimodalModels #ImageEditing #TextToImage",
@@ -4352,7 +4352,7 @@
 "pi0.5"
 ],
 "title": "SLA: Adding 3D Spatial Skills to Robot Models",
-"views": 43
+"views": 45
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning' PolicyIK is a goal-conditioned reinforcement learning policy for high-precision inverse kinematics that updates joint-position references from pose feedback. It uses two-scale pose errors with an error-dependent action gain, plus progress and dwell rewards, to reach tolerance and stay within it. In simulation, the PPO-trained policy keeps final-second errors within 1 mm and 0.2 degrees on 93.5% of held-out tasks, rising to 98.9% with a deployment protocol. Trained directly on a physical arm, it beats four classical IK controllers, and it executes the pi0.5 VLA policy's end-effector commands in pick-and-place with 95.7% success. Paper URL: https://arxiv.org/pdf/2611.05372 #AI #MachineLearning #DeepLearning #InverseKinematics #ReinforcementLearning #Robotics #RobotArm #VLA\n\nResources:\n- GitHub: https://github.com/Tinaliu0123/PolicyIK",
@@ -4545,7 +4545,7 @@
 "Structure from Motion"
 ],
 "title": "Solv3R: Looped Transformer for 3D Reconstruction",
-"views": 227
+"views": 228
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?' This paper asks what multi-turn agentic reinforcement learning actually improves in LLM agents beyond headline trajectory-level success. The authors evaluate with Pass@(K,T), varying sampling breadth K and interaction depth T, using GRPO on Qwen3-4B and Qwen3-8B across DeepCoder-MT, BFCL v3, InterCode-SQL, and FrozenLake. They find RL models consistently beat base models across K, pushing past the base model's empirical capability boundary, unlike single-turn RLVR. However, the RL advantage grows with interaction budget and can shrink, vanish, or reverse under tight budgets, and step-level analysis shows RL does not uniformly improve single-step decision quality, which is a deployment risk. Paper URL: https://arxiv.org/abs/2611.06483 #AI #MachineLearning #DeepLearning #ReinforcementLearning #LLMAgents #GRPO #AgenticRL #Qwen3\n\nResources:\n- GitHub: https://github.com/GaryStack/Rethinking-Agent-RL",
@@ -4601,7 +4601,7 @@
 "scientific discovery"
 ],
 "title": "FrontierPhysics: Benchmark for Agent Physics Research",
-"views": 59
+"views": 63
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'LARK: Lean-Assisted Reasoning for LLM-Generated GPU Kernels' LLM agents can now generate efficient GPU kernels faster than experts can verify them, and testing alone offers evidence rather than a guarantee of correctness. LARK is an agentic framework that formally verifies GPU kernels against their PyTorch reference implementations, proving equivalence in functional and memory behavior under exact arithmetic. It formalizes the GPU machine model and operation semantics in Lean 4 once per target language, so humans only verify operator-level semantics rather than every line of generated code. LLM agents then decompose a kernel into smaller segments, which Lean 4 checks, and prove that each segment matches its PyTorch counterpart, together giving whole-program equivalence. The authors show LARK can ensure correctness in existing code-generation agents and verify human-written kernel libraries, evaluated on KernelCraft GPU tasks. Paper URL: https://arxiv.org/pdf/2611.02028 #AI #MachineLearning #DeepLearning #Lean4 #GPUKernels #FormalVerification #LLMAgents #PyTorch",
@@ -4630,7 +4630,7 @@
 "Theorem Proving"
 ],
 "title": "LARK: Formally Verifying LLM-Generated GPU Kernels",
-"views": 107
+"views": 109
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Turns Matter: Advancing Streaming Video RL via Turn-Level Credit' This paper tackles reinforcement learning for streaming video understanding, where a model decides at each turn whether to respond or keep observing with a NO REPLY waiting action. Existing GRPO-based methods broadcast one trajectory-level advantage to every turn, so redundant replies get undeserved credit and useful follow-ups can be penalized. The proposed TurnWise method makes the decision turn the unit of both credit assignment and loss aggregation, with no learned critic and no extra rollouts. It uses silence-completed prefix scoring to compute a return-to-go for each turn, with group-relative advantages derived through an exact telescoping argument. Turn-level loss aggregation also keeps long responses from dominating short waiting actions. Paper URL: https://arxiv.org/abs/2611.06728 #AI #MachineLearning #DeepLearning #ReinforcementLearning #StreamingVideo #GRPO #CreditAssignment #VideoUnderstanding\n\nResources:\n- GitHub: https://github.com/XD111ds/turn-wise-rl\n- Hugging Face model: https://huggingface.co/shuai22/turns-matter-rl-ckpt",
@@ -4659,7 +4659,7 @@
 "VideoUnderstanding"
 ],
 "title": "TurnWise: Turn-Level Credit for Streaming Video RL",
-"views": 30
+"views": 31
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Do Coding Agents Follow AGENTS.md? The Effect of Policy Wording on Instruction Compliance' Coding agents such as Claude Code and Codex are configured through Agent Context Files like AGENTS.md, which are present in over 90% of studied open-source repositories. Yet these agents do not always follow the policies written in them. The researchers inserted a single policy in four different wording styles into the context files of 86 benchmark tasks, testing four harness-model combinations. Conditional phrasing was followed less often than Prescriptive and Explanatory phrasing, and which of those two worked better varied by combination. The findings offer practical guidance for developers writing instructions for coding agents. Paper URL: https://arxiv.org/pdf/2611.04367 #AI #MachineLearning #DeepLearning #CodingAgents #AGENTSmd #LLM #InstructionFollowing #PromptEngineering",
@@ -4746,7 +4746,7 @@
 "Teamwork"
 ],
 "title": "Collaborative Intelligence Benchmark for LLM Teammates",
-"views": 66
+"views": 67
 },
 {
 "description": "What the AI research community is buzzing about today (Nov 05, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Episode Hook & Overview\n00:14 - Kimi Releases K3.1 Pro Open Weights\n00:31 - OpenAI Cyber Model Finds 948 Linux Vulnerabilities\n00:49 - GPT-6.2 Astra and Sol Spotted on Google Cloud\n01:05 - Ricursive Releases Ripple-65B\n01:23 - Hy4 Scores 35 on Artificial Analysis\n01:41 - Unconfirmed Claim: Stronger OpenAI Internal Model\n01:59 - Cognition's SWE-2 Flash Built on Inkling-small\n02:17 - Gemini API Computer Use Tool Now Generally Available\n02:34 - Claude Code Lead Cat Wu Joins OpenAI\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Kimi Releases K3.1 Pro Open Weights\n• Discussion Thread: https://x.com/Kimi_Moonshot/status/2118010528123773297\n• Paper / Code: https://huggingface.co/moonshotai/Kimi-K3.1-Pro\n• Also posted by: @MiaAI_lab, @ollama, @scaling01\n\nStory 2: OpenAI Cyber Model Finds 948 Linux Privilege Escalations\n• Discussion Thread: https://x.com/OpenAI/status/2118119451401048497\n• Paper / Code: https://openai.com/index/a-thousand-fewer-paths-to-root/\n• Also posted by: @0x0SojalSec, @Eric_Wallace_, @Yuchenj_UW, @badboyfoxy\n\nStory 3: GPT-6.2 Astra and Sol Spotted on Google Cloud\n• Discussion Thread: https://x.com/testingcatalog/status/2118125584320721402\n• Also posted by: @AiBattle_, @TokenGremlin, @argofowl, @chetaslua\n\nStory 4: Ricursive Releases Ripple-65B, US Open-Weight Coding Model\n• Discussion Thread: https://x.com/RicursiveAI/status/2118046765857546733\n• Paper / Code: https://www.ricursive.com/ripple\n• Also posted by: @Azaliamirh, @natolambert\n\nStory 5: Hy4 Scores 35 on Artificial Analysis, Ranks #14 in Arena\n• Discussion Thread: https://x.com/ArtificialAnlys/status/2118259055546482834\n• Paper / Code: https://hy.tencent.ai/research/hy4?langVersion=en\n• Also posted by: @TencentAI_News, @TencentHunyuan, @arena\n\nStory 6: Rumor: Stronger OpenAI Internal Model Due Friday\n• Discussion Thread: https://x.com/imjustnewatai/status/2118066584463741203\n\nStory 7: Cognition's SWE-2 Flash Built on Inkling-small\n• Discussion Thread: https://x.com/soumithchintala/status/2118071460631834931\n\nStory 8: Gemini API Computer Use Tool Now Generally Available\n• Discussion Thread: https://x.com/GoogleAIStudio/status/2118025709146829218\n• Paper / Code: https://aistudio.google.com/docs/computer-use\n\nStory 9: Claude Code Lead Cat Wu Joins OpenAI\n• Discussion Thread: https://x.com/apples_jimmy/status/2118138550004879489\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Launches ChatGPT Images 2.6 With GIFs, Two API Models: https://x.com/OpenAI/status/2118124944928432327\n• Midterm Results Rattle AI Data Center Stocks: https://x.com/firesidealpha/status/2117811385929498866\n• Claude Code Subagent Status Updates Cost 99% Less: https://x.com/ClaudeDevs/status/2118063143167693011\n\n🔎 HOW WE PICKED:\nWe fetched 479 posts from 326 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-11-05 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
@@ -4827,7 +4827,7 @@
 "WholeBodyControl"
 ],
 "title": "MABEL: Open-Source Mobile Bimanual Robot",
-"views": 136
+"views": 140
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'IdeaTaste: Do LLMs Share the Research Taste of Human Researchers?' This paper introduces IdeaTaste, a benchmark that scores an LLM by how closely the research proposals it writes from a literature snapshot frozen at 2025 match what research communities actually published in 2026. Across six language models, four research areas, and more than 90,000 proposals, LLM agents reach only about 26% of the human level on citation matching and 18% on idea matching. They can cite diversely and pick up a community's tasks and methods, but rarely arrive at the concrete approaches and research plans humans pursue. Richer field context and larger populations barely close the gap, and blinded expert review shows AI proposals trail most in expected success. The main bottleneck is turning promising directions into concrete approaches rather than finding the directions. Paper URL: https://arxiv.org/pdf/2611.03424 #AI #MachineLearning #DeepLearning #LLM #ResearchTaste #Benchmark #AIScientist #IdeaGeneration\n\nResources:\n- GitHub: https://github.com/cxcscmu/IdeaTaste",
@@ -4856,7 +4856,7 @@
 "ScientificDiscovery"
 ],
 "title": "IdeaTaste: Benchmarking LLM Research Taste",
-"views": 95
+"views": 98
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Think Less, Locally: Local Preference Learning for Reasoning Compression' Large reasoning models often keep deliberating after they already have enough information to answer, wasting inference compute. This paper introduces LoCo (Local Compression), a local preference learning method that teaches a model when to continue reasoning and when to conclude. It detects overthinking at the step level using confidence and confidence volatility, then confirms candidates with a stronger judge model. It then builds verified preference pairs by freezing the reasoning prefix and sampling continuations, choosing the shortest one that reaches the correct answer over the original, longer continuation. Paper URL: https://arxiv.org/abs/2611.04814 #AI #MachineLearning #DeepLearning #ReasoningModels #Overthinking #PreferenceLearning #LLM #ReasoningCompression\n\nResources:\n- GitHub: https://github.com/MuyaoYuan/LoCo\n- Hugging Face model: https://huggingface.co/MuyaoYuan/LoCo-7B",
@@ -5079,7 +5079,7 @@
 "uni-robot-agent"
 ],
 "title": "uni-robot-agent: Open Models Control Robots",
-"views": 108
+"views": 125
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'On Khovanov local equivalence groups' This paper studies the algebraic structure of Khovanov-theoretic local equivalence groups that receive homomorphisms from the smooth knot concordance group. These include Lewark's group built from knot-like complexes over Z[h], such as the reduced Bar-Natan complex, and the Dunfield-Schütz-Lipshitz group built from LEO triples pairing the odd Khovanov complex with the Bar-Natan complex. The author constructs a (Z/2Z)^infinity invariant using only the Bar-Natan deformation, and identifies Z^infinity direct summands invisible to the s-invariants. The construction yields at least six Z-valued concordance homomorphisms linearly independent from s, tau, and the Dai-Hom-Stoffregen-Truong invariants. Paper URL: https://arxiv.org/pdf/2610.37595 #AI #MachineLearning #DeepLearning #KhovanovHomology #KnotConcordance #LowDimensionalTopology #BarNanComplex",
@@ -5222,7 +5222,7 @@
 "WorldModels"
 ],
 "title": "Agent Harnesses for Video Generation Models",
-"views": 62
+"views": 67
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Statistical Foundations of Reinforcement Learning: A Non-Asymptotic Perspective' This monograph presents a non-asymptotic treatment of reinforcement learning built on tabular Markov decision processes, motivated by the need for data-efficient RL when data is costly or high-stakes. It covers three canonical sampling mechanisms: RL with a generative model, online RL, and offline RL. It also examines two algorithmic paradigms, model-based and model-free approaches. Centered on sample complexity analysis, it emphasizes minimax-optimal algorithm design, drawing on high-dimensional statistics, probability, information theory, and statistical learning theory. Paper URL: https://arxiv.org/pdf/2610.41903 #AI #MachineLearning #DeepLearning #ReinforcementLearning #SampleComplexity #MarkovDecisionProcess #OfflineRL #LearningTheory",
@@ -5496,7 +5496,7 @@
 "Spring Bones"
 ],
 "title": "HairDeck: Stylized Hair Cards from One Image",
-"views": 363
+"views": 427
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Thinking-in-Bets at Test Time Reduces Sycophantic Revisions in LLM Agents' Language model agents often abandon correct work when a user challenges it, but simply telling them to stand firm makes them ignore real mistakes. This paper introduces Thinking-in-Bets, a training-free method where an agent writes a private Claim Checklist of its main claims, supporting checks, and confidence before reading user feedback. When challenged, the agent consults the checklist to keep verified work intact while investigating uncertain or newly challenged parts. Evaluated on five Gemini models across eight benchmarks including SWE-Together, Humanity's Last Exam, and Terminal-Bench, recording claims before criticism nearly eliminates false reversals in patch review, while writing the record after the complaint recovers very little of the gain. Paper URL: https://arxiv.org/pdf/2610.34654 #AI #MachineLearning #DeepLearning #LLMAgents #Sycophancy #TestTimeCompute #SoftwareEngineering #Gemini",
@@ -5575,7 +5575,7 @@
 "Tech News"
 ],
 "title": "Nov. 1, '26: GLM 5.5 Reportedly in Post-Training, Merging 32B/122B/256B Models",
-"views": 663
+"views": 675
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'WorkFactory: Turning Professional Intents into Executable Work for Scalable Agent Training' WorkFactory tackles a bottleneck in scaling supervised fine-tuning for professional working agents: synthetic tasks often have missing or inconsistent information, which blocks teacher execution and weakens demonstrations. The pipeline first synthesizes professional intents from occupational hierarchies, documented skills, and real deliverables, then reviews them with an LLM for coherence and feasibility. It then plans backward from the intended output to build an information support graph, keeping premises visible to the solver while leaving derived results for the solver to compute. The graph is turned into an artifact-level construction plan, so tasks are coherent and executable without handing over the very work the teacher should demonstrate. Paper URL: https://arxiv.org/abs/2610.37161 #AI #MachineLearning #DeepLearning #LLMAgents #SyntheticData #SupervisedFineTuning #AgentTraining #TaskSynthesis\n\nResources:\n- GitHub: https://github.com/IQuestLab/WorkFactory",
@@ -5659,7 +5659,7 @@
 "World Models"
 ],
 "title": "L3G-World: Real-Time Infinite World Generation",
-"views": 62
+"views": 64
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Elucidating the Design Space of LM Data Attribution' This paper introduces the Controlled Attribution Benchmark (CATT) for fact tracing, where LLMs are fine-tuned on entirely fictitious knowledge to give unambiguous ground truth for attribution. The synthetic setup lets researchers change one dataset property at a time, and shows that document redundancy and lexical distractors consistently hurt attribution performance. Rather than proposing a new estimator, the authors study two underexplored design choices: the loss used to compute gradients and how per-token scores are aggregated into a document score. They find that causal evidence within a training document is highly localized, and that averaging across the whole document dilutes it into noise. Using negative log-odds gradients instead of cross-entropy and aggregating only the top token scores improves attribution. Paper URL: https://arxiv.org/pdf/2610.40655 #AI #MachineLearning #DeepLearning #DataAttribution #LLM #FactTracing #Benchmark #LanguageModels",
@@ -5716,7 +5716,7 @@
 "Spectral Embedding"
 ],
 "title": "Proving the Platonic Representation Hypothesis",
-"views": 397
+"views": 413
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Scaling Laws for Tool-Use Agents via Controllable Environment Synthesis' This paper from Apple introduces SynthAPI, a pipeline that generates synthetic tool-use environments with explicit control over the diversity of tools, tasks, and databases. By varying these controls across 458,752 tasks and 849 trained models of four sizes, the authors derive a scaling law that predicts how well tool-use agents generalize. The findings show that as data budgets grow, scaling tool and database diversity is more effective than simply adding more tasks, and increasing data complexity yields even larger gains. Agents trained following these lessons outperform models trained on data from prior work across four evaluation benchmarks. Paper URL: https://arxiv.org/pdf/2610.37648 #AI #MachineLearning #DeepLearning #ScalingLaws #ToolUseAgents #LLMAgents #SyntheticData #SynthAPI",
@@ -5773,7 +5773,7 @@
 "Youtu-Parsing-Omni"
 ],
 "title": "Youtu-Parsing-Omni: One Parser for All Modalities",
-"views": 68
+"views": 69
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Gym-Anything for Robotics: Scaling physical simulations with digital agents' This paper introduces Gym-Anything for Robotics, a framework where coding agents create realistic robotics simulations, based on the insight that simulation creation is a coding task. Simulations are selected using U.S. GDP data to cover economically valuable physical work, and an adversarial creation-audit loop checks each simulation and task. The authors build RoboWorld, with 25 simulations and 25 test and 175 training RL environments of varying difficulty. Even the best frontier models fail every RoboWorld test task, averaging a reward of only 0.06. The paper also explores new ways for models to improve, including in-context learning across attempts, a privileged teacher that reads simulator state, and self-assisted learning from privileged experience. Paper URL: https://arxiv.org/pdf/2610.40565 #AI #MachineLearning #DeepLearning #Robotics #Simulation #ReinforcementLearning #CodingAgents #EmbodiedAI",

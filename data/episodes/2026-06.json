@@ -107,7 +107,7 @@
 "Video Generation"
 ],
 "title": "LiveEdit: Real-Time Streaming Video Editing",
-"views": 204
+"views": 205
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Qwen-Image-2.0-RL Technical Report' This paper introduces Qwen-Image-2.0-RL, a new post-training pipeline designed to enhance both the visual quality and instruction-following abilities of the Qwen-Image-2.0 diffusion model. It leverages reinforcement learning from human feedback (RLHF) and on-policy distillation to optimize both text-to-image generation and image editing. To provide reliable reward signals, the researchers built task-specific composite reward models using vision-language models with pointwise scoring and chain-of-thought reasoning. These RL policies are successfully merged into a single student model using on-policy distillation with trajectory-level velocity matching. This approach yields substantial improvements in visual aesthetics, prompt alignment, and image editing performance over the base model. Paper URL: https://arxiv.org/pdf/2606.27608 #AI #MachineLearning #DeepLearning #DiffusionModels #RLHF #Qwen #ImageGeneration #ComputerVision",
@@ -354,7 +354,7 @@
 "World Models"
 ],
 "title": "SkyJEPA: Zero-Shot Drone Control via World Models",
-"views": 318
+"views": 327
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Language-Based Digital Twins for Elderly Cognitive Assistance' Early detection of Mild Cognitive Impairment (MCI) remains a major challenge, but language and conversational patterns can serve as valuable non-invasive biomarkers. To address this, the researchers propose a language-based digital twin framework that leverages Large Language Models (LLMs) to mimic the conversational behavior of elderly individuals. This framework incorporates stylometric cues and contextual metadata to ensure high fidelity to the patient's identity. To evaluate the digital twin, they introduce a multi-head conditional variational autoencoder (cVAE) that measures reconstruction quality and predicts cognitive scores. Testing on the I-CONECT dataset demonstrates that this approach successfully preserves identity-specific characteristics and achieves highly accurate cognitive prediction errors. Paper URL: https://arxiv.org/pdf/2606.27334 #AI #MachineLearning #DeepLearning #DigitalTwins #LargeLanguageModels #CognitiveHealth #Healthcare",
@@ -382,7 +382,7 @@
 "cVAE"
 ],
 "title": "LLM Digital Twins for Cognitive Monitoring",
-"views": 105
+"views": 106
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'The Hitchhiker's Guide to Agentic AI: From Foundations to Systems' This paper provides a comprehensive, end-to-end guide for building modern autonomous agentic systems. It bridges the gap between low-level Transformer architectures and high-level multi-agent orchestration. The author outlines the complete multi-disciplinary stack required, including tokenization, distributed systems, and reinforcement learning alignment. By consolidating previously scattered research, this guide serves as a practical manual for designing sophisticated LLM agents. Paper URL: https://arxiv.org/pdf/2606.24937 #AI #MachineLearning #DeepLearning #LLMAgents #MultiAgentSystems #TransformerModels",
@@ -410,7 +410,7 @@
 "Transformer Architecture"
 ],
 "title": "Guide to Building Agentic LLM Systems",
-"views": 100
+"views": 101
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Emergent Capabilities Arise Randomly from Learning Sparse Attention Patterns' While neural scaling laws suggest smooth improvements in pretraining loss, downstream capabilities in transformer models often emerge abruptly. This paper reveals that these emergent capabilities actually arise stochastically during training, driven by the abrupt learning of task-relevant, sparse attention patterns. By training models on synthetic linear map and cellular automata datasets, the researchers show that learning these attention patterns depends heavily on context length and pattern sparsity. Additionally, the study finds that scaling attention heads improves learning efficiency, while alternative architectures like MLP-Mixer can outperform transformers on certain complex tasks. Paper URL: https://arxiv.org/pdf/2606.25010 #AI #MachineLearning #DeepLearning #Transformers #LLMs #EmergentAbilities #AttentionMechanism",
@@ -437,7 +437,7 @@
 "Transformers"
 ],
 "title": "Why LLM Emergent Capabilities Arise Randomly",
-"views": 91
+"views": 94
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'VibeAct: Vibration to Actions for Contact-Rich Reactive Robot Dexterity' VibeAct is a novel framework that improves dexterous robot manipulation by bridging real-world vibrotactile sensing with simulation-based reinforcement learning. By embedding piezoelectric microphones into a robot hand, the system captures high-bandwidth, real-world contact and slip signals during teleoperation. These physical recordings are then replayed in a digital clone to train a tactile estimator, which learns to predict contact events without needing to simulate raw audio. Manipulation policies trained with this continuous feedback outperform traditional vision and proprioception baselines across contact-rich tasks like in-hand reorientation and insertion. Paper URL: https://arxiv.org/pdf/2606.27344 #AI #MachineLearning #DeepLearning #Robotics #TactileSensing #ReinforcementLearning #RobotDexterity",
@@ -494,7 +494,7 @@
 "cuBLAS"
 ],
 "title": "EmuGEMM: High-Precision GPU Matrix Multiplication",
-"views": 231
+"views": 232
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'In-Context World Modeling for Robotic Control' Vision-Language-Action (VLA) models often struggle to generalize when deployed in out-of-distribution environments with novel camera viewpoints or robot morphologies. To solve this, the authors introduce In-Context World Modeling (ICWM), a framework that reframes system identification as an in-context adaptation problem. During deployment, the robot first performs active probing to collect self-generated, task-agnostic interaction transitions. These clips are then prepended as context to the VLA, allowing the model to adapt to new configurations in a zero-shot manner. This parameter-efficient design shares backbone parameters with Qwen2.5-VL to enable robust robotic control without scene-specific fine-tuning. Paper URL: https://arxiv.org/abs/2606.26025 #AI #MachineLearning #DeepLearning #Robotics #InContextLearning #VLA #WorldModels",
@@ -548,7 +548,7 @@
 "Test-Time Compute"
 ],
 "title": "SPIRAL: Training LLMs to Search and Aggregate",
-"views": 20
+"views": 21
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'GUI vs. CLI: Execution Bottlenecks in Screen-Only and Skill-Mediated Computer-Use Agents' To isolate how the choice of interaction interface impacts computer-agent performance, this paper introduces a new matched execution-layer benchmark. The benchmark evaluates agents on 440 desktop tasks across 18 real-world applications while keeping task goals and states fixed. GUI agents are tested on screen-only actions like clicking and typing, while CLI agents use programmatic commands. By analyzing execution bottlenecks, the researchers identify critical modality-specific limitations for both types of agents. Testing shows that even the advanced GPT-5.4 GUI agent achieves only a 59.1% full pass rate in the controlled baseline. Paper URL: https://arxiv.org/abs/2606.24551 #AI #MachineLearning #DeepLearning #LLMAgents #ComputerUseAgents #GUIVsCLI #Benchmarking\n\nResources:\n- GitHub: https://github.com/rebeccaz4/gui-vs-cli",
@@ -630,7 +630,7 @@
 "SWE-bench"
 ],
 "title": "Solving Reward Hacking for LLM Coding Agents",
-"views": 132
+"views": 133
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Qwen-Image-Agent: Bridging the Context Gap in Real-World Image Generation' Traditional text-to-image models often struggle with real-world user requests that are incomplete, vague, or require up-to-date knowledge. To solve this Context Gap, the researchers introduce Qwen-Image-Agent, a training-free agentic framework that dynamically builds the necessary context for image generation. The system features Context-Aware Planning, which identifies missing information, rewrites prompts, and manages multi-turn interactions. It also utilizes Context Grounding to gather real-time data through reasoning, web search, conversation memory, and visual feedback. This combined approach allows text-to-image models to produce much more accurate and contextually rich images. Paper URL: https://arxiv.org/abs/2606.26907 #AI #MachineLearning #DeepLearning #ImageGeneration #AIagents #Qwen #ComputerVision",
@@ -817,7 +817,7 @@
 "ShutterMuse"
 ],
 "title": "ShutterMuse: MLLM for Real-Time Photo Guidance",
-"views": 58
+"views": 62
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Autodata: An agentic data scientist to create high quality synthetic data' In this work, researchers from Meta FAIR introduce Autodata, a novel framework that enables LLM agents to act as autonomous data scientists to curate high-quality training and evaluation datasets. The authors propose a specific implementation called Agentic Self-Instruct and demonstrate how to meta-optimize the data scientist agent so that it continually improves its data generation capabilities. This approach successfully converts increased inference-time compute into stronger, more robust training data for downstream models. Experimental results across computer science research, legal reasoning, and mathematics show significant performance gains compared to traditional synthetic data generation methods. Paper URL: https://arxiv.org/pdf/2606.25996 #AI #MachineLearning #DeepLearning #SyntheticData #AgenticAI #MetaFAIR #SelfInstruct",
@@ -847,7 +847,7 @@
 "Synthetic Data"
 ],
 "title": "Autodata: LLM Agents Building Synthetic Data",
-"views": 83
+"views": 84
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Wan-Streamer v0.1: End-to-end Real-time Interactive Foundation Models' Traditional interactive systems rely on cascaded pipelines of separate modules like speech recognition, language modeling, and video generation, which causes significant latency and errors. To solve this, researchers introduce Wan-Streamer v0.1, a single-Transformer foundation model designed for real-time, low-latency, full-duplex audio-visual interaction. The architecture features a fully causal stack, including causal audio-visual encoders, decoders, and a temporally causal Transformer to support continuous streaming. By jointly generating audio and video outputs through conditional flow matching, Wan-Streamer enables natural, overlapping conversational perception and expression. Paper URL: https://arxiv.org/abs/2606.25041 #AI #MachineLearning #DeepLearning #Multimodal #SpeechSynthesis #ComputerVision #RealTimeAI",
@@ -875,7 +875,7 @@
 "WanStreamer"
 ],
 "title": "Wan-Streamer: Real-Time Audio-Visual Model",
-"views": 832
+"views": 834
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'You Don't Need to Run Every Eval' Evaluating modern LLMs is expensive, often requiring models to run on dozens of benchmarks during development and release. The researchers analyzed a public score matrix of 84 frontier models across 133 benchmarks and discovered that performance is largely rank-two, meaning scores are determined by just two main factors. Based on this finding, they introduced BENCHPRESS, a matrix completion method that can accurately predict missing benchmark scores. Remarkably, they identified a tiny subset of just five core benchmarks, including GPQA-D and MMLU-Pro, that can reconstruct a model's entire scorecard to within 3.93 points. This approach drastically cuts down the cost, time, and computational budget needed to evaluate new frontier models. Paper URL: https://arxiv.org/pdf/2606.24020 #AI #MachineLearning #DeepLearning #LLM #ModelEvaluation #BENCHPRESS #NLP",
@@ -987,7 +987,7 @@
 "TennisDataset"
 ],
 "title": "CalTennis: Large-Scale 3D Tennis Pose Dataset",
-"views": 125
+"views": 133
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Rethinking Shrinkage Bias in LLM FP4 Pretraining: Geometric Origin, Systemic Impact, and UFP4 Recipe' This paper investigates the limitations of current FP4 hardware paths, such as E2M1 formats, in LLM pretraining. The authors identify a systemic negative rounding error called Shrinkage Bias, which stems from the geometric asymmetry of non-uniform formats. They show how this bias accumulates across layers and causes training instability, especially when amplified by the Random Hadamard Transform. To resolve this, they introduce UFP4, a uniform 4-bit training recipe that leverages uniform grids to bypass these geometric errors. Across long-run pretraining on models up to MoE 124B, UFP4 consistently delivers higher quantization quality and lower loss degradation. Paper URL: https://arxiv.org/pdf/2606.20381 #AI #MachineLearning #DeepLearning #LLMPretraining #Quantization #FP4 #UFP4 #ModelOptimization",
@@ -1016,7 +1016,7 @@
 "UFP4"
 ],
 "title": "UFP4: Stable 4-Bit LLM Pretraining Recipe",
-"views": 31
+"views": 32
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'OpenThoughts-Agent: Data Recipes for Agentic Models' This paper introduces OpenThoughts-Agent, a fully open data curation pipeline designed to train broadly capable agentic language models. Through over 100 controlled ablation experiments, the researchers systematically analyzed the impact of task sources and diversity on model performance. By fine-tuning Qwen3-32B on their curated dataset of 100K examples, they achieved state-of-the-art results across seven agentic benchmarks, outperforming Nemotron-Terminal-32B by 3.9 percentage points. The resulting training data demonstrates exceptional scaling properties and is publicly released alongside the pipeline and models to support open research. Paper URL: https://arxiv.org/pdf/2606.24855 #AI #MachineLearning #DeepLearning #AgenticLLMs #OpenThoughtsAgent #LLMTraining #DataCuration",
@@ -1098,7 +1098,7 @@
 "World Models"
 ],
 "title": "P-Learning: Decoding World Models from Q-Values",
-"views": 56
+"views": 57
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Qwen-AgentWorld: Language World Models for General Agents' While LLM agents traditionally focus on action-selection policies, they lack unified world models to predict environmental feedback. To bridge this gap, the authors introduce Qwen-AgentWorld, featuring 35B and 397B native Language World Models capable of simulating seven complex agentic domains. These models are trained using over 10 million environment interaction trajectories across a three-stage pipeline. The training process includes continual pre-training with information-theoretic loss masking, supervised fine-tuning with long chain-of-thought trajectories, and reinforcement learning using Group Sequence Policy Optimization. This approach enables agents to effectively anticipate future states and refine their reasoning. Paper URL: https://arxiv.org/abs/2606.24597 #AI #MachineLearning #DeepLearning #LLMAgents #WorldModels #Qwen #ReinforcementLearning\n\nResources:\n- GitHub: https://github.com/QwenLM/Qwen-AgentWorld\n- Hugging Face model: https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B",
@@ -1316,7 +1316,7 @@
 "VQ-VAE"
 ],
 "title": "T-Rex: New Model for Touch-Reactive Robotics",
-"views": 78
+"views": 79
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'FAPO: Fully Autonomous Prompt Optimization of Multi-Step LLM Pipelines' FAPO (Fully Autonomous Prompt Optimization) is a new framework that uses Claude Code to automatically optimize multi-step LLM pipelines within a standardized codebase. Unlike prompt-only methods, FAPO evaluates pipelines, diagnoses failures, and can even modify chain structures when prompt edits are insufficient. Across multiple benchmarks, FAPO significantly outperforms the baseline GEPA, achieving substantial accuracy gains on complex tasks. Additionally, FAPO improves performance on security tasks, lifting vulnerability classification accuracy on models like GPT-5. Paper URL: https://arxiv.org/pdf/2606.19605 #AI #MachineLearning #DeepLearning #LLM #PromptEngineering #PipelineOptimization #Claude",
@@ -1345,7 +1345,7 @@
 "Tech Podcast"
 ],
 "title": "FAPO: Autonomous LLM Pipeline Optimization",
-"views": 71
+"views": 72
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Beyond Static Leaderboards: Predictive Validity for the Evaluation of LLM Agents' Traditional static leaderboards are failing to predict the real-world performance of LLM agents due to rank instability and collapsed operational dimensions. To address this, the authors analyze seven prior benchmarks and 14 parallel implementation studies using a Model Context Protocol (MCP)-based industrial benchmark. They organize these findings into a twelve-tier measurement apparatus that captures critical dimensions like tool hygiene, multi-turn dialog, and judge-independent verification. Crucially, the paper proposes ranking agents by predictive validity, which measures the correlation between in-sample and out-of-sample rank using three distinct out-of-distribution criteria. Paper URL: https://arxiv.org/abs/2606.19704 #AI #MachineLearning #DeepLearning #LLMAgents #ModelEvaluation #PredictiveValidity\n\nResources:\n- GitHub: https://github.com/IBM/AssetOpsBench",
@@ -1485,7 +1485,7 @@
 "Prompt Compression"
 ],
 "title": "BabelTele: Compact, Unreadable Text for LLMs",
-"views": 126
+"views": 127
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Multi-LCB: Extending LiveCodeBench to Multiple Programming Languages' While popular benchmarks like LiveCodeBench evaluate LLMs solely on Python, developers in the real world work across multiple programming languages. To address this, researchers introduced Multi-LCB, a new contamination-aware benchmark that extends evaluation to twelve different programming languages. Using an automated conversion pipeline, the creators standardized tasks into a unified, language-agnostic format. The authors evaluated 24 frontier instruction-tuned and reasoning-augmented LLMs, including GPT-OSS and DeepSeek-R1, using zero-shot prompting. This evaluation offers a clean, post-cutoff look at true multilingual coding competence without Python-only bias. Paper URL: https://arxiv.org/abs/2606.20517 #AI #MachineLearning #DeepLearning #LLM #CodingBenchmark #MultiLCB #SoftwareEngineering\n\nResources:\n- GitHub: https://github.com/Multi-LCB/Multi-LCB",
@@ -1670,7 +1670,7 @@
 "Moebius"
 ],
 "title": "Moebius: Lightweight 0.2B Image Inpainting Model",
-"views": 155
+"views": 160
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Google's Training Supercomputers from TPU v2 to Ironwood: Architectural Stability, Scale, Resilience, Power Efficiency, and Sustainability Across Five Generations' This paper reviews five generations of Google's custom chips, tracing the evolution from TPU v2 in 2017 to Ironwood in 2025. It highlights how Google designed scalable, resilient, and sustainable training supercomputers to meet the demands of massive workloads like Transformers. Over eight years, these systems achieved a 100x increase in peak node performance and a 3600x increase in overall supercomputer performance. The authors also discuss key innovations like optical circuit switches and hardware replay that enhance system reliability. Ultimately, the paper outlines the critical design features that will define successful hardware accelerators for this decade. Paper URL: https://arxiv.org/pdf/2606.15870 #AI #MachineLearning #DeepLearning #TPU #Supercomputing #Hardware #GoogleTPU",
@@ -1834,7 +1834,7 @@
 "Research"
 ],
 "title": "Jailbreaking Anthropic Fable 5 & Opus 4.8",
-"views": 1209
+"views": 1213
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Beyond the Current Observation: Evaluating Multimodal Large Language Models in Controllable Non-Markov Games' To evaluate how Multimodal Large Language Models (MLLMs) handle historical, non-visible information, the authors introduce RNG-Bench, a benchmark containing two closed-loop games: Matching Pairs and 3D Maze. RNG-Bench tests MLLMs on their ability to remember past observations through controllable difficulty axes like grid size and visual patterns. The benchmark introduces a Memory Gap metric to isolate forgetfulness from poor decision-making by comparing model performance to an ideal oracle. Evaluation results show that the benchmark remains highly challenging, with top models like GPT-5.4 and Gemini-3.1-Pro struggling on difficult spatial navigation and memory configurations. Paper URL: https://arxiv.org/abs/2606.19338 #AI #MachineLearning #DeepLearning #RNG-Bench #MLLM #NonMarkovGames #SpatialMemory\n\nResources:\n- GitHub: https://github.com/InternLM/RNGBench",
@@ -1917,7 +1917,7 @@
 "cuTile Rust"
 ],
 "title": "cuTile Rust: Safe and Fast GPU Programming",
-"views": 244
+"views": 246
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'WEAVER, Better, Faster, Longer: An Effective World Model for Robotic Manipulation' WEAVER (World Estimation Across Views for Embodied Reasoning) is a new multi-view world model designed to improve fidelity, consistency, and efficiency in robotic manipulation. By utilizing a flow-matching loss to predict future latents and reward values, the model successfully overcomes the long-horizon dynamic limitations of previous approaches. On real robotic hardware, WEAVER achieves state-of-the-art results in policy evaluation, policy improvement, and test-time planning. Notably, it increases the real-world success rate of a foundation robot model by 38% and speeds up test-time planning by 5 to 10 times compared to prior world models. Paper URL: https://arxiv.org/pdf/2606.13672 #AI #MachineLearning #DeepLearning #Robotics #WorldModels #EmbodiedAI #FlowMatching\n\nResources:\n- GitHub: https://github.com/arnavkj1995/WEAVER",
@@ -2025,7 +2025,7 @@
 "Transformers"
 ],
 "title": "How Efficient Attention Shapes Hybrid LLMs",
-"views": 24
+"views": 25
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine?' GameCraft-Bench introduces a new benchmark designed to evaluate how well coding agents can build complete, playable games from natural-language instructions. Unlike traditional benchmarks that test isolated code snippets, this framework requires agents to work within the Godot 4 engine to produce fully functioning, launchable projects. The benchmark includes 140 diverse tasks across 15 game families, such as Platformers and Roguelikes, to rigorously test multi-file integration. Evaluation is handled via a five-stage pipeline that ensures build correctness and replays user input traces to verify gameplay. This approach guarantees engine grounding, artifact completeness, and interactive verification for next-generation software development models. Paper URL: https://arxiv.org/abs/2606.17861 #AI #MachineLearning #DeepLearning #CodingAgents #GameDev #GodotEngine #LLMs\n\nResources:\n- GitHub: https://github.com/tongxuluo/gamecraft-bench",
@@ -2052,7 +2052,7 @@
 "Tech Podcast"
 ],
 "title": "GameCraft-Bench: Testing Game-Building Agents",
-"views": 103
+"views": 104
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Looped World Models' This paper introduces Looped World Models (LoopWM), the first looped transformer architecture designed for world modeling in reinforcement learning. Standard world models struggle with a trade-off between the depth required for long-horizon simulations and high computational costs. LoopWM resolves this by iteratively refining latent environment states through a single parameter-shared transformer block. This approach achieves up to 100x greater parameter efficiency than conventional models while adaptive computation scales depth based on step complexity. Ultimately, LoopWM establishes iterative latent depth as a powerful new scaling axis for world simulation. Paper URL: https://arxiv.org/pdf/2606.18208 #AI #MachineLearning #DeepLearning #WorldModels #ReinforcementLearning #Transformers #LoopWM",
@@ -2080,7 +2080,7 @@
 "World Models"
 ],
 "title": "LoopWM: Looped Transformers for World Modeling",
-"views": 91
+"views": 92
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'LoopCoder-v2: Only Loop Once for Efficient Test-Time Computation Scaling' This paper introduces LoopCoder-v2, a family of 7B Parallel Loop Transformer models trained from scratch to study test-time computation scaling in looped architectures. While standard looped transformers face high latency, LoopCoder-v2 utilizes parallel execution and shared key-value sliding-window attention to optimize performance. The authors evaluate loop-count scaling and uncover a non-monotonic trend in performance across diverse benchmarks. Notably, they discover that a two-loop configuration is optimal, significantly boosting SWE-bench Verified scores from 43.0 to 64.4. This research provides deep diagnostic insights into the hidden-state dynamics and attention evolution of looped models. Paper URL: https://arxiv.org/abs/2606.18023 #AI #MachineLearning #DeepLearning #LLMs #CodingModels #LoopedTransformers #SWEbench\n\nResources:\n- GitHub: https://github.com/CSJianYang/LoopCoder",
@@ -2107,7 +2107,7 @@
 "Transformer Latency"
 ],
 "title": "LoopCoder-v2: Efficient Two-Loop Coding LLM",
-"views": 127
+"views": 128
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'VibeThinker-3B: Exploring the Frontier of Verifiable Reasoning in Small Language Models' This technical report introduces VibeThinker-3B, a compact dense model with 3 billion parameters designed to push the limits of verifiable reasoning in small language models. Built on the Spectrum-to-Signal post-training paradigm, the model is systematically enhanced through curriculum-based supervised fine-tuning, multi-domain reinforcement learning, and offline self-distillation. Experimental evaluations show that VibeThinker-3B achieves frontier-level performance, scoring 94.3 on AIME26 and 80.2 Pass@1 on LiveCodeBench v6. Impressively, this compact 3B model matches or exceeds the performance of much larger flagship models like DeepSeek V3.2, GLM-5, and Gemini 3 Pro. These findings motivate the Parametric Compression-Coverage Hypothesis, suggesting that verifiable reasoning can be compressed into compact reasoning cores. Paper URL: https://arxiv.org/pdf/2606.16140 #AI #MachineLearning #DeepLearning #LLMs #SmallLanguageModels #Reasoning #VibeThinker",
@@ -2136,7 +2136,7 @@
 "VibeThinker3B"
 ],
 "title": "VibeThinker-3B: Elite Reasoning in a Small LLM",
-"views": 390
+"views": 391
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ACE-Ego-0: Unifying Egocentric Human and Robotic Data for VLA Pretraining' Training Vision-Language-Action (VLA) models is often limited by the high cost of collecting robot trajectory data. To solve this, the authors introduce ACE-Ego-0, a unified pretraining framework that allows models to learn from both egocentric human videos and robot demonstrations. The framework addresses key discrepancies between human and robot data, including differences in spatial coordinates, kinematic structures, and control frequencies. It achieves this alignment through a Unified Action Representation spanning canonical action spaces, cross-embodiment morphology conditioning, and time-aligned action chunking. This approach successfully bridges the gap between high-fidelity robot logs and scalable but noisy human video data. Paper URL: https://arxiv.org/abs/2606.17200 #AI #MachineLearning #DeepLearning #Robotics #VLA #EmbodiedAI #RobotLearning\n\nResources:\n- GitHub: https://github.com/ACERobotics-VLA/ACE-Ego-0",
@@ -2323,7 +2323,7 @@
 "Social Norm Adaptation"
 ],
 "title": "LoSoNA: New Benchmark for LLM Social Norms",
-"views": 35
+"views": 36
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Geometric Action Model for Robot Policy Learning' While recent robot policy models rely on 2D image spaces, they often struggle with crucial 3D geometry such as depth, scale, and occlusion. To address this, the authors introduce the Geometric Action Model (GAM), a language-conditioned manipulation policy. GAM directly repurposes a pretrained Geometric Foundation Model (GFM) as a shared medium for perception, world modeling, and action decoding. By splitting the GFM and inserting a causal future predictor, the model forecasts future latent tokens conditioned on task instructions and history. This approach enables better generalization under camera viewpoint changes and environmental perturbations. Paper URL: https://arxiv.org/abs/2606.17046 #AI #MachineLearning #DeepLearning #Robotics #GeometricFoundationModels #3DVision #RobotPolicy\n\nResources:\n- GitHub: https://github.com/cvlab-kaist/Geometric-Action-Model",
@@ -2350,7 +2350,7 @@
 "World Models"
 ],
 "title": "GAM: 3D Geometry for Robot Policy Learning",
-"views": 47
+"views": 48
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Flow-DPPO: Divergence Proximal Policy Optimization for Flow Matching Models' Online reinforcement learning has been shown to improve the quality of flow matching models used in image and video generation. However, current methods use PPO-style ratio clipping, which acts as a noisy estimate and over- or under-constrains the model's policy divergence. To address this, the authors propose Flow-DPPO, which replaces ratio clipping with a divergence proximal constraint. By leveraging the Gaussian nature of per-step policies in flow models, Flow-DPPO calculates exact KL divergence cheaply and uses an asymmetric divergence mask for updates. Experiments demonstrate that Flow-DPPO achieves higher rewards, prevents catastrophic forgetting, and enables stable multi-epoch training where traditional methods fail. Paper URL: https://arxiv.org/pdf/2606.11025 #AI #MachineLearning #DeepLearning #FlowMatching #ReinforcementLearning #ImageGeneration #FlowDPPO\n\nResources:\n- GitHub: https://github.com/Tencent-Hunyuan/UniRL/tree/main/FlowDPPO",
@@ -2405,7 +2405,7 @@
 "VerifiableAI"
 ],
 "title": "Data2Story: Verifiable Multi-Agent Journalism",
-"views": 77
+"views": 78
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'JoyAI-VL-Interaction: Real-Time Vision-Language Interaction Intelligence' Current vision-language models are limited by turn-based interactions, preventing them from perceiving real-time, time-critical events. To solve this, researchers introduced JoyAI-VL-Interaction, an open-source, 8B-scale, vision-first streaming model that decides every second whether to stay silent, speak, or delegate tasks. The system processes continuous video cost-effectively using AdaCodec, which dynamically compresses predictable frames into fewer tokens. It was trained on over 4 million time-aligned clips and optimized for decision-making and timing using reinforcement learning with Group Relative Policy Optimization on the EasyVideoR1 framework. Paper URL: https://arxiv.org/abs/2606.14777 #AI #MachineLearning #DeepLearning #VLM #ComputerVision #ReinforcementLearning\n\nResources:\n- GitHub: https://github.com/jd-opensource/JoyAI-VL-Interaction",
@@ -2431,7 +2431,7 @@
 "Vision-Language Model"
 ],
 "title": "JoyAI-VL: Real-Time Vision-Language Model",
-"views": 290
+"views": 292
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'DreamX-World 1.0: A General-Purpose Interactive World Model' Interactive world models must generate high-quality video that responds to user controls and preserves scene state over long periods, but existing models struggle with spatial consistency and real-time latency. Built on Wan2.2-TI2V, DreamX-World 1.0 is a general-purpose model that uses a full-stack training and inference pipeline to address these limits. It introduces E-PRoPE, a lightweight projective positional encoding method that achieves strong trajectory-following while cutting inference latency by 30 percent. To maintain long-range scene consistency during camera revisits, the model uses memory-conditioned scene persistence to retrieve historical views using overlapping camera geometry. Paper URL: https://arxiv.org/abs/2606.16993 #AI #MachineLearning #DeepLearning #WorldModels #VideoGeneration #ComputerVision #RealTimeGraphics\n\nResources:\n- GitHub: https://github.com/AMAP-ML/DreamX-World",
@@ -2514,7 +2514,7 @@
 "Research"
 ],
 "title": "Orchestra-o1: Orchestrating Omnimodal Agents",
-"views": 43
+"views": 44
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Universal Manipulation Exoskeleton: Learning Compliant Whole-body Policies with Real-time Torque Feedback' The researchers introduce the Universal Manipulation Exoskeleton (UME), a low-cost and lightweight upper-limb exoskeleton designed for robotic teleoperation. UME provides real-time haptic torque feedback while tracking whole-arm configurations and joint torque signals. Using a universal retargeting algorithm, UME can teleoperate diverse robotic platforms like the OpenArm, Franka, and X-ARM. This system enables robots to learn bimanual, whole-body, and active compliant policies for complex, force-sensitive tasks. As a result, robots can safely navigate and manipulate objects in highly constrained household environments. Paper URL: https://arxiv.org/pdf/2606.14218 #AI #MachineLearning #DeepLearning #Robotics #Exoskeleton #HapticFeedback #Teleoperation",
@@ -2707,7 +2707,7 @@
 "Transformer Models"
 ],
 "title": "How On-Policy Distillation Changes LLM Weights",
-"views": 85
+"views": 86
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Strategic Decision Support for AI Agents' Traditional decision support focuses on humans using machine learning, but modern agentic systems reverse this role by putting autonomous agents at the center with humans acting as support. This role reversal raises critical reliability and alignment concerns, as autonomous agent errors can have severe real-world consequences. To address this, the authors propose a novel optimization framework that minimizes support usage while strictly controlling the probability of missed-support errors. They introduce an online algorithm that uses adaptive thresholding and randomized exploration to manage this cost-value tradeoff without relying on prior distributional assumptions. Additionally, a calibration-on-the-fly method is presented to reduce unnecessary support calls, making agent-led workflows both highly efficient and reliable. Paper URL: https://arxiv.org/pdf/2606.12587 #AI #MachineLearning #DeepLearning #AutonomousAgents #AgenticSystems #DecisionSupport #AIAlignment",
@@ -2957,7 +2957,7 @@
 "Shortcut-Resistant"
 ],
 "title": "FORT: Training Search Agents Without Shortcuts",
-"views": 18
+"views": 20
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'From AGI to ASI' This paper explores the transition from artificial general intelligence to artificial superintelligence, highlighting how digital systems differ fundamentally from human cognition. It notes that while humans rely on coarse abstractions to process information, high-bandwidth digital models may develop entirely different, more precise methods of reasoning. Furthermore, digital models benefit disproportionately from increased compute, widening the capability gap between machines and humans. Unlike biological entities, advanced systems are not bound by physical lifespans and can seamlessly transition across diverse virtual or robotic embodiments. Paper URL: https://arxiv.org/pdf/2606.12683 #AI #MachineLearning #DeepLearning #AGI #ASI #Superintelligence #FutureOfTech",
@@ -3224,7 +3224,7 @@
 "Research"
 ],
 "title": "Evidence Markets: Upgrading Prediction Markets",
-"views": 17
+"views": 18
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Beyond Scalar Rewards by Internalizing Reasoning into Score Distributions' Traditional scalar reward models struggle with text-to-image alignment because visual preferences are highly subjective and over-compressed by simple numbers. To solve this, the authors introduce Z-Reward, a teacher-student framework that uses rich score distributions instead of flat scalar values. The framework uses a 27B vision-language teacher model trained with Group-wise Direct Score Optimization to output calibrated, reasoning-heavy judgments. A smaller 9B student model then internalizes this reasoning by distilling the teacher's score distributions using a KL-divergence loss. This approach enables highly efficient, reasoning-informed reward deployment without the need for computationally expensive textual reasoning steps during inference. Paper URL: https://arxiv.org/abs/2606.09076 #AI #MachineLearning #DeepLearning #TextToImage #RewardModeling #ComputerVision #VLM\n\nResources:\n- GitHub: https://github.com/Tongyi-MAI/Z-Image",
@@ -3307,7 +3307,7 @@
 "Software Engineering"
 ],
 "title": "Claw-SWE-Bench: Benchmark for LLM Coding Agents",
-"views": 76
+"views": 77
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'The Dignity-Centric Stack: A Commons-Governed, Horizontally Federated Architecture for Human-Dignity AI' This paper introduces the Dignity Stack, a six-layer, commons-governed architecture designed to enforce a human-dignity-centric digital social contract. Instead of relying on traditional State regulators, this framework leverages decentralized, horizontally federated, and polycentric governance protocols. It draws from cooperative, mutualist, and libertarian-municipalist traditions to decouple capital from system control. By functioning as a shared civic battery, the architecture ensures contributors cannot capture the system through voting power or financial surplus. This approach provides a practical blueprint for building technology infrastructure that respects personal data sovereignty and human dignity. Paper URL: https://arxiv.org/pdf/2606.06083 #AI #MachineLearning #DeepLearning #DecentralizedTech #DataGovernance #FederatedArchitecture #CommonsGoverned",
@@ -3362,7 +3362,7 @@
 "Software Agents"
 ],
 "title": "Arbor: LLM Agents for Autonomous Research",
-"views": 295
+"views": 298
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'UniSHARP: Universal Sharp Monocular View Synthesis' UniSHARP is a new framework designed for universal monocular rendering that works across diverse camera systems, from standard perspective cameras to wide-field-of-view, fisheye, and omnidirectional panoramic setups. To overcome traditional pinhole-specific assumptions, the method aligns multiple image types into a unified omnidirectional latent space using implicit alignment in both feature and Gaussian spaces. Specifically, it organizes Gaussian primitives along rays and radial distances and decodes 2D semantic and 3D spatial features to reconstruct a complete 3D Gaussian point cloud from a single image. The authors also establish a comprehensive new benchmark categorized by field of view to rigorously test and evaluate universal monocular rendering. Experimental results show that UniSHARP significantly outperforms existing methods in generating sharp, high-quality novel views across all camera types. Paper URL: https://arxiv.org/pdf/2606.07514 #AI #MachineLearning #DeepLearning #3DGaussians #ViewSynthesis #ComputerVision #MonocularRendering",
@@ -3390,7 +3390,7 @@
 "UniSHARP"
 ],
 "title": "UniSHARP: Universal 3D Gaussian View Synthesis",
-"views": 64
+"views": 67
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Redesign Mixture-of-Experts Routers with Manifold Power Iteration' Mixture-of-Experts (MoE) models rely on routers to direct input tokens to the most relevant experts. However, conventional router designs lack explicit constraints to align router rows with expert weight matrices, leading to suboptimal token assignment and slower training convergence. To solve this, the authors introduce Routers with Manifold Power-Iteration (MPI), which aligns each router row with the principal singular direction of its expert. MPI implements a lightweight \"Power-then-Retract\" paradigm, combining a single power iteration step with an L2 retraction to ensure stability. This approach drives online convergence toward optimal information density, significantly improving overall MoE performance. Paper URL: https://arxiv.org/abs/2606.12397 #AI #MachineLearning #DeepLearning #MixtureOfExperts #LLM #Optimization #PowerIteration\n\nResources:\n- GitHub: https://github.com/ericshwu/Router-with-Manifold-Power-Iteration",
@@ -3498,7 +3498,7 @@
 "SoftwareEngineering"
 ],
 "title": "DELM: Decentralized LLMs with Shared Context",
-"views": 67
+"views": 69
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Beyond Uniform Token-Level Trust Region in LLM Reinforcement Learning' Existing trust-region methods for LLM reinforcement learning enforce uniform divergence thresholds across all tokens, ignoring how early errors propagate. To address this, the authors introduce Cumulative Prefix-divergence Policy Optimization (CPPO) to dynamically scale constraints. CPPO employs a position-weighted threshold that tightly regulates early-stage tokens while allowing later-stage exploration. Additionally, it monitors historical prefix deviations against a cumulative budget to adaptively limit drift. This approach aligns policy updates with theoretical improvement bounds for more stable and effective LLM alignment. Paper URL: https://arxiv.org/abs/2606.10968 #AI #MachineLearning #DeepLearning #LLM #ReinforcementLearning #Alignment #PPO",
@@ -3554,7 +3554,7 @@
 "Vision Language Models"
 ],
 "title": "MemDreamer: Long Video Understanding for VLMs",
-"views": 30
+"views": 32
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Retrospective Harness Optimization: Improving LLM Agents via Self-Preference over Trajectory Rollouts' AI agents rely on a \"harness\" of prompts, tools, and workflows to solve complex, long-horizon tasks, but optimizing this harness usually requires expensive labeled validation data. To address this, the authors introduce Retrospective Harness Optimization (RHO), a self-supervised, label-free framework that optimizes the agent's harness using only past, unlabeled trajectories. RHO operates in three key stages, beginning with extracting a diverse coreset of challenging tasks from past trajectories. The agent then performs parallel group rollouts on these coreset tasks to generate new trajectories. Finally, RHO analyzes these rollouts using self-preference metrics like self-validation and self-consistency to diagnose and fix failures. Paper URL: https://arxiv.org/abs/2606.05922 #AI #MachineLearning #DeepLearning #LLMAgents #SelfSupervisedLearning #PromptOptimization #WorkflowAutomation\n\nResources:\n- GitHub: https://github.com/wbopan/retro-harness",
@@ -3774,7 +3774,7 @@
 "Satellite Imagery"
 ],
 "title": "ABot-Earth 0.5: Generative 3DGS Earth Model",
-"views": 299
+"views": 306
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agents' Last Exam' While modern LLMs excel at standard benchmarks, they often struggle when deployed for complex, long-horizon tasks in real-world professional environments. To bridge this gap, the researchers introduce Agents' Last Exam (ALE), a comprehensive benchmark designed to evaluate Generalist Computer-Use Agents on economically valuable digital tasks. Built on occupational taxonomies, ALE features 1,490 task instances across 13 industry domains, requiring agents to execute seamless command-line and graphical interface interactions. Crucially, the benchmark ensures objective, automated verification without relying on open-ended LLM judges, utilizing structured deliverable checks and narrow visual probes. To prevent benchmark contamination, ALE implements a rolling release strategy, keeping the vast majority of its tasks in a private evaluation pool. Paper URL: https://arxiv.org/abs/2606.05405 #AI #MachineLearning #DeepLearning #ComputerUseAgents #AgenticAI #LLM_Evaluation #TechPodcast\n\nResources:\n- GitHub: https://github.com/rdi-berkeley/agents-last-exam",
@@ -3854,7 +3854,7 @@
 "System Card"
 ],
 "title": "Claude 5: Frontier LLM Safety Evaluations",
-"views": 47
+"views": 49
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'LatentSkill: From In-Context Textual Skills to In-Weight Latent Skills for LLM Agents' LLM agents often rely on textual prompts to execute complex tasks, which increases context overhead and exposes models to prompt injection risks. To overcome this, the authors introduce LatentSkill, a framework that translates textual skills into plug-and-play LoRA adapters using a hypernetwork-based compiler. The skill compiler is pretrained on 171K GitHub documents to translate procedural text into effective low-rank weights. It is then fine-tuned using successful teacher trajectories from tasks like ALFWorld to ensure stable, multi-step policy behaviors. This allows agents to modularly scale and combine skills in weight space rather than using up precious context window space. Paper URL: https://arxiv.org/abs/2606.06087 #AI #MachineLearning #DeepLearning #LLMAgents #LoRA #ParameterEfficientFineTuning #Hypernetworks",
@@ -3881,7 +3881,7 @@
 "Research"
 ],
 "title": "LatentSkill: Compiling LLM Skills into LoRAs",
-"views": 67
+"views": 68
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Latent Spatial Memory for Video World Models' To maintain 3D spatial consistency and prevent geometric drift, video world models traditionally rely on explicit RGB pixel-space memories, which are computationally expensive and representationally lossy. To resolve these bottlenecks, the authors propose Mirage, a video world model framework that utilizes a novel \"latent spatial memory.\" This persistent 3D cache stores VAE latent features directly at world-space coordinates, operating entirely within the latent manifold. By projecting these 3D latent points onto target camera grids using z-buffering, Mirage generates consistent videos chunk-by-chunk without repeated pixel-resolution rendering. This approach bypasses expensive VAE re-encoding and preserves rich conditioning features native to the diffusion model's latent space. Paper URL: https://arxiv.org/abs/2606.09828 #AI #MachineLearning #DeepLearning #VideoWorldModels #Mirage #DiffusionModels #ComputerVision\n\nResources:\n- GitHub: https://github.com/microsoft/LatentSpatialMemory",
@@ -4154,7 +4154,7 @@
 "SoCRATES"
 ],
 "title": "SoCRATES: New Benchmark for LLM Mediators",
-"views": 20
+"views": 21
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Principles and Practice of Deep Representation Learning: or a Mathematical Theory of Memory' This textbook manuscript introduces a systematic mathematical and computational foundation for deep representation learning. The authors investigate a fundamental challenge in modern machine intelligence: how to efficiently learn low-dimensional data distributions within high-dimensional spaces. By transforming these distributions into compact, structured representations, systems can construct what is essentially an empirical memory or a world model. Designed for students and researchers, the text aims to unify various practices under a singular mathematical framework. This work explores how both natural and man-made intelligent systems store and utilize knowledge sensed from the external world. Paper URL: https://arxiv.org/pdf/2606.06624 #AI #MachineLearning #DeepLearning #RepresentationLearning #WorldModels #MathematicalTheory",
@@ -4181,7 +4181,7 @@
 "YiMa"
 ],
 "title": "Math Theory of Deep Representation Learning",
-"views": 31
+"views": 32
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Trajectory Dynamics in Language Model Hidden States Predict Human Processing Costs Beyond Surprisal' Human language processing is incremental, but traditional metrics like surprisal simplify this process into a single scalar value per word. To capture the evolving path of comprehension, this paper introduces a new metric called trajectory extrapolation error. This metric fits a linear trajectory to the preceding hidden states of a transformer model and measures the deviation from this path. Tested on the Natural Stories corpus and garden-path sentences, this measure predicts human self-paced reading times independently of surprisal. The effect consistently replicates across different GPT-2 variants and positional encoding schemes, offering new insights into cognitive and computational language processing. Paper URL: https://arxiv.org/pdf/2606.05346 #AI #MachineLearning #DeepLearning #LLMs #NLP #CognitiveScience #Transformers",
@@ -4291,7 +4291,7 @@
 "Research"
 ],
 "title": "New Sleep Paradigm for LLM Memory Consolidation",
-"views": 97
+"views": 98
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Agentic AI and Pedagogical Best Practice: The Tension Between Automation and Learning' This paper explores the evolution of educational technology from passive chatbots to proactive, goal-directed agents. While these proactive agents offer highly personalized learning experiences, they risk inducing cognitive surrender where learners delegate critical thinking to technology. To address this tension, the authors review six core pedagogical principles, including scaffolding and metacognition. They propose actionable design recommendations, such as introducing intentional friction and dynamic scaffolding, to ensure technology supports rather than replaces human effort. This framework aims to preserve learner agency and promote deep cognitive engagement in the age of automation. Paper URL: https://arxiv.org/pdf/2606.04543 #AI #MachineLearning #DeepLearning #EdTech #AgenticTech #ActiveLearning #CognitiveScaffolding",
@@ -4345,7 +4345,7 @@
 "VisionLanguageModels"
 ],
 "title": "Stateful Encoders: VLMs with Visual Memory",
-"views": 50
+"views": 52
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'LEAP: Supercharging LLMs for Formal Mathematics with Agentic Frameworks' The researchers introduce LEAP, an agentic framework designed to help foundation models generate mechanically verifiable proofs in the Lean formal language. LEAP bridges informal mathematical blueprints with formal proofs by continuously interacting with the Lean compiler. The system leverages LLM capabilities like informal reasoning, instruction following, and iterative self-refinement to decompose complex problems into smaller, manageable units. To evaluate this approach rigorously, the authors also introduce Lean-IMO-Bench, a new benchmark featuring challenging International Mathematical Olympiad style problems. Empirically, the framework shows state-of-the-art performance on difficult undergraduate-level mathematics. Paper URL: https://arxiv.org/pdf/2606.03303 #AI #MachineLearning #DeepLearning #LLMs #FormalMathematics #LeanTheoremProver #AgenticAI",
@@ -4373,7 +4373,7 @@
 "Putnam Competition"
 ],
 "title": "LEAP: LLM Agentic Prover for Lean Formal Math",
-"views": 104
+"views": 107
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'AlloGen: Conformation-Selective Binder Generation with Differential State Scoring' Traditional protein binder design focuses on binding affinity but fails to address conformational selectivity, which is critical for allosteric targets like kinases and GPCRs. To solve this, the researchers introduce AlloGen, a modular framework that decouples backbone generation from a learned state-selectivity scorer called Q-theta. Q-theta is an SE(3)-invariant interface graph transformer trained to recognize specific interface geometries and impose conformational discrimination. Because it is fully differentiable, AlloGen can integrate with any backbone generator as a passive reranker or active gradient-based guide. Experimental validation on calmodulin demonstrates that AlloGen successfully generates de novo peptides that bind desired target states with high selectivity. Paper URL: https://arxiv.org/pdf/2606.05474 #AI #MachineLearning #DeepLearning #ProteinDesign #StructuralBiology #GenerativeModels #Bioinformatics",
@@ -4429,7 +4429,7 @@
 "World Models"
 ],
 "title": "Self-Revising Science Agents via Category Theory",
-"views": 61
+"views": 62
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'VideoKR: Towards Knowledge- and Reasoning-Intensive Video Understanding' Multimodal foundation models struggle to transition from simple action recognition to complex, knowledge-intensive video understanding. To bridge this gap, the researchers introduce VideoKR, a large-scale post-training corpus featuring 315K video reasoning examples. These examples are grounded in over 145K expert-domain videos mapping to a Domain Knowledge Bank of 82 subjects across sciences and humanities. The framework evaluates models across three distinct tiers, ranging from basic visual temporal comprehension to multi-step logical inference with domain knowledge. Paper URL: https://arxiv.org/abs/2606.05259 #AI #MachineLearning #DeepLearning #VideoUnderstanding #VideoKR #MultimodalLLM #VideoReasoning\n\nResources:\n- GitHub: https://github.com/Fu-Fu-Fu-Fu/VideoKR\n- Hugging Face model: https://huggingface.co/minuzero/VideoKR-Qwen3-VL-8B\n- Hugging Face model 2: https://huggingface.co/minuzero/VideoKR-Qwen2.5-VL-7B-SFT\n- Hugging Face model 3: https://huggingface.co/minuzero/VideoKR-Qwen3-VL-8B-SFT",
@@ -4512,7 +4512,7 @@
 "SoftwareEvolution"
 ],
 "title": "Code2LoRA: Instant Codebase Adaptation for LLMs",
-"views": 102
+"views": 103
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Crazyflow: An Accurate, GPU-Accelerated, Differentiable Drone Simulator in JAX' Developing advanced aerial-robotics algorithms often requires trading off simulator speed, physical accuracy, and differentiability. To bridge this gap, researchers introduced Crazyflow, an open-source, high-fidelity drone simulator built entirely on JAX. By leveraging JIT compilation via XLA, it unifies rigid-body physics and flight controllers into a single high-performance pipeline. This allows for massive parallelization on GPUs, enabling fast training for reinforcement learning and minimizing the sim-to-real gap. Ultimately, Crazyflow serves as a powerful tool for synthetic data generation and novel aerial robotics algorithm development. Paper URL: https://arxiv.org/pdf/2606.01478 #AI #MachineLearning #DeepLearning #Robotics #Drones #JAX #ReinforcementLearning",
@@ -4541,7 +4541,7 @@
 "Sim-to-Real"
 ],
 "title": "Crazyflow: Fast Differentiable Drone Simulator",
-"views": 146
+"views": 151
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'ArcANE: Do Role-Playing Language Agents Stay in Character at the Right Time?' Traditional role-playing evaluations often treat characters as static identities, overlooking how their personalities and values evolve over a narrative. To solve this, the authors introduce ArcANE, a new benchmark that maps and tests the psychological progression of 80 characters across 17 classic novels. By tracking character arcs through event and state streams, this framework evaluates how well LLM agents adapt to psychological shifts. The benchmark tests agents across varying difficulties, from exact book scenes to completely new settings outside the source material. Paper URL: https://arxiv.org/abs/2606.05553 #AI #MachineLearning #DeepLearning #LLMs #RolePlay #NLP #Benchmark",
@@ -4649,7 +4649,7 @@
 "Video Understanding"
 ],
 "title": "OVO-S-Bench: Streaming Spatial Benchmark for MLLMs",
-"views": 16
+"views": 17
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'q0: Primitives for Hyper-Epoch Pretraining' As compute grows faster than high-quality text, standard multi-epoch pretraining often saturates long before the compute budget is fully exhausted. To address this, the authors introduce q0, a hyper-epoch pretraining framework that shifts the focus from training a single model to exploring and aggregating a population of diverse models. This approach relies on three core primitives: a cyclic training schedule, chain distillation to compound quality across models, and a learned prior to weight members for inference. In evaluations on a 1.8B-parameter model, q0 achieved up to 12.9 times greater data efficiency and matched strong ensemble baselines with significantly fewer training epochs. Paper URL: https://arxiv.org/pdf/2606.03938 #AI #MachineLearning #DeepLearning #LLMPretraining #DataEfficiency #ModelEnsembling",
@@ -4730,7 +4730,7 @@
 "Voice Assistant"
 ],
 "title": "AUDIO-INTERACTION: Always-On Streaming LALM",
-"views": 47
+"views": 48
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Self-Distilled Policy Gradient' Training LLMs on complex reasoning tasks often relies on reinforcement learning with verifiable rewards, but these frameworks struggle with sparse rewards and early-stage instability. To address this, the researchers propose Self-Distilled Policy Gradient (SDPG), a new framework that uses on-policy self-distillation where the model acts as its own teacher. By conditioning on privileged context, SDPG provides dense, token-level supervision to guide the model's generations. The framework successfully combines group-relative verifier advantages, exact full-vocabulary self-distillation, and reference-policy regularization to prevent mode collapse. Empirically, SDPG delivers significant improvements in training stability and overall performance compared to traditional reinforcement learning baselines. Paper URL: https://arxiv.org/pdf/2606.04036 #AI #MachineLearning #DeepLearning #ReinforcementLearning #LLMReasoning #SelfDistillation #GRPO\n\nResources:\n- GitHub: https://github.com/lauyikfung/SDPG",
@@ -5037,7 +5037,7 @@
 "Small Language Models"
 ],
 "title": "OCC-RAG: Lightweight Models for Faithful RAG",
-"views": 56
+"views": 58
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Physics Is All You Need? A Case Study in Physicist-Supervised AI Development of Scientific Software' This paper presents a detailed case study tracking a physicist supervising Claude Code over 12 days to build CLAX-PT, a differentiable cosmology library in JAX. While the LLM agent autonomously resolved ten of fifteen coding and numerical issues, it struggled significantly with deeper architectural design. Specifically, the agent spent 33 out of 57 sessions attempting to resolve symptoms through coefficient adjustments rather than addressing the root physics limitations. Ultimately, the study reveals that while LLMs accelerate code transcription and bug fixing, human scientific intuition remains essential for correcting fundamental physical model errors. Paper URL: https://arxiv.org/pdf/2605.30353 #AI #MachineLearning #DeepLearning #LLMAgents #PhysicsCoding #ScientificComputing #ClaudeCode",
@@ -5499,7 +5499,7 @@
 "Transformer Model"
 ],
 "title": "NeuROK: Simulating 4D Motion from Static 3D",
-"views": 102
+"views": 103
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'K-BrowseComp: A Web Browsing Agent Benchmark Grounded in Korean Contexts' To ensure regional sovereignty and test out-of-distribution generalization, the authors introduce K-BrowseComp, a new web-browsing agent benchmark grounded in Korean linguistic, cultural, and institutional contexts. The benchmark consists of 400 total problems divided into a manually verified split and a synthetic diagnostic split. The verified split contains 300 multi-hop reasoning and parallel constraint satisfaction tasks curated by native speakers. The diagnostic split includes 100 adversarial questions designed to exploit baseline failure modes using Claude Code as a proposer. This dataset offers a principled testbed for evaluating the localized capabilities of state-of-the-art language models and web agents. Paper URL: https://arxiv.org/abs/2606.02404 #AI #MachineLearning #DeepLearning #LLM #WebAgents #KoreanContext #AI_Benchmark\n\nResources:\n- GitHub: https://github.com/prometheus-eval/K-BrowseComp",
@@ -5527,7 +5527,7 @@
 "WebBrowsingAgent"
 ],
 "title": "K-BrowseComp: Korean Web Browsing Agent Benchmark",
-"views": 30
+"views": 31
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'mRNAutilus: Multi-Objective-Guided Discrete Generation of mRNA with Optimized Therapeutic Properties' mRNAutilus is a novel framework that combines a masked discrete diffusion model with Monte Carlo Tree Guidance to generate complete, optimized mRNA transcripts in a single process. By simultaneously optimizing codon usage and de novo UTR design directly from sequence, it overcomes the limitations of traditional, disjointed design methods. The model achieves Pareto-efficient sequences optimized for multiple critical properties, including half-life, translation efficiency, and protein abundance. In experimental tests, mRNAutilus-designed transcripts achieved over a 400-fold increase in expression compared to wild-type baselines and outperformed existing clinical and commercial constructs. Paper URL: https://arxiv.org/pdf/2605.31296 #AI #MachineLearning #DeepLearning #mRNA #GenerativeBiology #Biotech #DiffusionModels #Bioinformatics",
@@ -5581,7 +5581,7 @@
 "Router Replay"
 ],
 "title": "Scaling PEFT: Trillion-Parameter Personal LLMs",
-"views": 79
+"views": 80
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'A Rust-to-Lean Verification Pipeline with AI Provers: An Experience Report' This paper presents a verification pipeline that translates production Rust cryptographic code into machine-checked correctness proofs in Lean 4. The pipeline leverages symbolic extraction tools like Charon, Aeneas, and Hax to lift Rust code, while using formal cryptographic specification libraries as mathematical targets. To close the resulting proof obligations, the system utilizes specialized neural theorem provers, Aristotle and Aleph, ensuring soundness because every proof is ultimately checked by the Lean kernel. The authors successfully applied this pipeline to cryptographic primitives within the Ethereum Foundation's zkEVM Verification Project, including Plonky3 and RISC Zero. Finally, the report highlights key engineering challenges, such as toolchain drift, extraction limits, and missing lemmas encountered during development. Paper URL: https://arxiv.org/pdf/2605.30106 #AI #MachineLearning #DeepLearning #RustLang #Lean4 #FormalVerification #Cryptography",
@@ -5608,7 +5608,7 @@
 "zkEVM"
 ],
 "title": "Verifying Rust Code with Lean 4 and LLMs",
-"views": 246
+"views": 250
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Mellum2 Technical Report' Mellum 2 is a new open-weight 12B-parameter Mixture-of-Experts language model designed specifically for software engineering, coding, and multi-step reasoning. With 2.5B active parameters per token, the model utilizes 64 experts (8 active) alongside Grouped-Query Attention and a built-in Multi-Token Prediction head for high inference efficiency. It was pre-trained on 10.6 trillion tokens using a curriculum that shifts toward high-quality code and math, utilizing FP8 hybrid precision. The model features a 128K context window via layer-selective YaRN and was optimized using supervised fine-tuning and reinforcement learning with verifiable rewards. Paper URL: https://arxiv.org/pdf/2605.31268 #AI #MachineLearning #DeepLearning #CodingLLM #MixtureOfExperts #SoftwareEngineering #LLM",
@@ -5693,7 +5693,7 @@
 "Transformers"
 ],
 "title": "Oryx: Dynamic Attention & Recurrent Hybrid LLM",
-"views": 22
+"views": 23
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'GrepSeek: Training Search Agents for Direct Corpus Interaction' Traditional RAG systems often struggle with multi-hop reasoning due to coarse document-level retrieval. To solve this, researchers introduce GrepSeek, a compact 9B search agent trained to interact directly with raw text corpora using Unix shell commands. The model is trained using a novel two-stage pipeline, beginning with a cold-start dataset built by a target-masked Tutor-Planner framework. It is then refined using Group Relative Policy Optimization (GRPO) with a custom reward function for correctness and formatting. This approach enables highly efficient, 'surgical' retrieval without relying on massive, closed-source models. Paper URL: https://arxiv.org/abs/2605.29307 #AI #MachineLearning #DeepLearning #RAG #InformationRetrieval #LLMs #GrepSeek #GRPO\n\nResources:\n- GitHub: https://github.com/alirezasalemi7/grepseek\n- Hugging Face model: https://huggingface.co/alireza7/GrepSeek-Qwen3.5-9B-GRPO\n- Hugging Face model 2: https://huggingface.co/alireza7/GrepSeek-Qwen3.5-9B-SFT",
@@ -5774,7 +5774,7 @@
 "Tech Podcast"
 ],
 "title": "Faster Physics Solvers via Neural World Models",
-"views": 63
+"views": 64
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'COLLEAGUE.SKILL: Automated AI Skill Generation via Expert Knowledge Distillation' Building person-grounded LLM agents that mimic human expertise is challenging because human knowledge is typically scattered across unstructured chat logs, emails, and code reviews. To address this, the authors introduce COLLEAGUE.SKILL, an open-source system that automatically distills these heterogeneous traces into structured, editable skill packages. The pipeline uses a dual-track representation to separate workflows and technical standards from interaction styles and communication rules. This generates portable, versioned runtime artifacts that can be loaded directly into popular agent hosts like Claude Code and OpenClaw. Paper URL: https://arxiv.org/abs/2605.31264 #AI #MachineLearning #DeepLearning #LLMAgents #KnowledgeDistillation #SoftwareAgents\n\nResources:\n- GitHub: https://github.com/titanwings/colleague-skill",

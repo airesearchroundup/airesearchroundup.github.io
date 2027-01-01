@@ -26,7 +26,7 @@
 "World Models"
 ],
 "title": "Dreamer 4: Scalable World Model for Minecraft",
-"views": 1204
+"views": 1210
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'OpenGPT-4o-Image: A Comprehensive Dataset for Advanced Image Generation and Editing'\nThis work presents OpenGPT-4o-Image, an 80k instruction–image dataset to strengthen unified multimodal models for both generation and editing, targeting gaps in fine-grained tasks and real-world difficulty. The authors define 51 subtasks across 11 domains, spanning five generation modules (Style Control, Complex Instruction Following, In-Image Text Rendering, Spatial Reasoning, Scientific Imagery) and six editing categories (Subject Manipulation, Text Editing, Complex Instruction Editing, Multi-Turn Editing, Global Editing, Other Challenging Editing). A scalable pipeline uses precise task definitions, structured resource pools with template prompts, and GPT-4o-driven synthesis (including gpt-image-1), plus quality controls like inpainting and high-res sources. It specifically tackles challenges like multi-operation edits, scientific illustration, and accurate in-image text rendering.\nPaper URL: https://arxiv.org/abs/2509.24900\n\n#AI #MachineLearning #DeepLearning #ImageGeneration #ImageEditing #Multimodal #Dataset #ComputerVision",
@@ -84,7 +84,7 @@
 "ReinforcementLearning"
 ],
 "title": "Hidden-State ER/ERV/ERA for LLM RLVR Reasoning",
-"views": 77
+"views": 79
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'StableToken: A Noise-Robust Semantic Speech Tokenizer for Resilient SpeechLLMs'\nThe authors expose how current semantic speech tokenizers flip tokens under small, meaning-irrelevant noises, hurting downstream SpeechLLMs. They trace instability to brittle single-path VQ and ASR-only training that ignores token stability. StableToken introduces a multi-branch Voting-LFQ with bit-wise majority voting to correct sparse bit flips, plus Noise-Aware Consensus Training that perturbs a minority of branches to enforce robustness. Experiments use 5 branches, 13-bit tokens (8192 vocab) at 25 Hz, yielding more stable semantic tokens.\nPaper URL: https://arxiv.org/abs/2509.22220\n\n#AI #MachineLearning #DeepLearning #SpeechLLM #SpeechTokenization #Robustness #Quantization",
@@ -373,7 +373,7 @@
 "TrainingStability"
 ],
 "title": "QAE: Quantile Baseline for Stable RLVR in LLMs",
-"views": 27
+"views": 28
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'LongLive: Real-time Interactive Long Video Generation'\nLongLive introduces a causal, frame-level autoregressive model for real-time, interactive long video generation. It tackles diffusion’s slow inference and AR’s long-rollout degradation with KV-recache to cleanly switch prompts while preserving continuity. The training uses streaming long tuning (train-long–test-long) with teacher distillation and detached KV caches, exposing the model to realistic long histories. Efficient inference combines short-window attention with a frame-level attention sink for persistent global context.\nPaper URL: https://arxiv.org/abs/2509.22622\n\n#AI #MachineLearning #DeepLearning #VideoGeneration #AutoregressiveModels #KVCache #RealTimeInference #PromptSwitching\n\nResources:\n- GitHub: https://github.com/NVlabs/LongLive\n- Hugging Face model: https://huggingface.co/Efficient-Large-Model/LongLive-1.3B",
@@ -402,7 +402,7 @@
 "VideoGeneration"
 ],
 "title": "LongLive: Real-Time Interactive Long Video Model",
-"views": 89
+"views": 90
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'EPO: Entropy-regularized Policy Optimization for LLM Agents Reinforcement Learning'\nThis work targets training LLM agents in long-horizon, multi-turn tasks with extremely sparse rewards and identifies an exploration–exploitation cascade failure. The cascade starts with premature convergence or runaway entropy early in trajectories, then leads to late-stage policy collapse or persistent high-entropy oscillations. The authors argue standard entropy regularization is temporally myopic for these settings. They introduce EPO: trajectory-aware entropy regularization across turns, an entropy smoothing regularizer using a historical window to bound token-level entropy, and an adaptive phase-based weighting schedule to stabilize learning.\nPaper URL: https://arxiv.org/abs/2509.22576\n\n#AI #MachineLearning #DeepLearning #LLM #ReinforcementLearning #EntropyRegularization #LongHorizon #PolicyOptimization",
@@ -544,7 +544,7 @@
 "Spoofing"
 ],
 "title": "Mirror-Based LiDAR Spoofing for Self-Driving Cars",
-"views": 531
+"views": 533
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'MASt3R-Fusion: Integrating Feed-Forward Visual Model with IMU, GNSS for High-Functionality SLAM(2509.20757v1)'\nThis work addresses classic visual SLAM issues like low-texture scenes, scale ambiguity, and tough lighting by combining feed-forward pointmap regression with inertial and GNSS data. The authors inject Sim(3)-based visual alignment constraints (in Hessian form) into a metric-scale SE(3) factor graph for tight multi-sensor fusion. A hierarchical factor graph supports real-time sliding-window optimization and global optimization with aggressive loop closures. Evaluations on public and in-house datasets show notable gains in accuracy and robustness.\nPaper URL: https://arxiv.org/pdf/2509.20757\n\n#AI #MachineLearning #DeepLearning #SLAM #IMU #GNSS #Robotics #SensorFusion\n\nResources:\n- GitHub: https://github.com/GREAT-WHU/MASt3R-Fusion",
@@ -572,7 +572,7 @@
 "XR"
 ],
 "title": "MASt3R-Fusion: Visual SLAM with IMU+GNSS",
-"views": 320
+"views": 322
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'UserRL: Training Interactive User-Centric Agent via Reinforcement Learning(2509.19736v1)'\nThis work introduces UserRL, a unified framework to train and evaluate interactive, user-centric agents using standardized gym environments with simulated users. The authors study how different turn-level rewards and trajectory scoring impact learning under the GRPO algorithm. Key findings: SFT cold start is essential, deliberate trajectory scoring improves multi-turn interactions, and strong simulators help while open-source ones remain cost-effective and transferable. The framework highlights that reward shaping and simulator choice are as crucial as model scale, and releases code and data for the community.\nPaper URL: https://arxiv.org/pdf/2509.19736\n\n#AI #MachineLearning #DeepLearning #ReinforcementLearning #LLM #UserSimulation #RewardShaping #MultiTurnInteraction",
@@ -801,7 +801,7 @@
 "Voxels"
 ],
 "title": "Hunyuan3D-Omni: Controllable 3D Asset Generator",
-"views": 861
+"views": 869
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'DiffusionNFT: Online Diffusion Reinforcement with Forward Process(2509.16117v1)'\nThe authors propose DiffusionNFT, an online reinforcement learning approach that trains diffusion models directly on the forward process via flow matching. By contrasting positive and negative generations, it embeds reinforcement signals into a supervised objective, avoiding likelihood estimation and supporting arbitrary black-box solvers. The method is CFG-free and up to 25× more efficient than FlowGRPO, rapidly improving metrics like GenEval (0.24→0.98 in 1k steps). Using multiple reward models, DiffusionNFT significantly boosts SD3.5-Medium across benchmarks.\nPaper URL: https://arxiv.org/pdf/2509.16117\n\n#AI #MachineLearning #DeepLearning #DiffusionModels #ReinforcementLearning #FlowMatching #ClassifierFreeGuidance #ImageGeneration",
@@ -830,7 +830,7 @@
 "StableDiffusion"
 ],
 "title": "DiffusionNFT: Online RL for Diffusion Models",
-"views": 497
+"views": 501
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Tree Search for LLM Agent Reinforcement Learning'\nThis work tackles sparse supervision and high rollout costs in training multi-turn, long-horizon LLM agents. The authors propose Tree-GRPO, an online tree-search rollout where each node is a Thought–Action–Observation step, enabling many rollouts that share prefixes within the same token/tool-call budget (~1.5× more). By backpropagating outcome rewards through the tree, the method derives step-wise, preference-like signals from outcome-only rewards. It combines intra-tree and inter-tree grouped relative advantages in a GRPO-style objective with token-level importance ratios.\nPaper URL: https://arxiv.org/abs/2509.21240\n\n#AI #MachineLearning #DeepLearning #LLM #ReinforcementLearning #TreeSearch #Agents\n\nResources:\n- GitHub: https://github.com/AMAP-ML/Tree-GRPO",
@@ -944,7 +944,7 @@
 "VisionLanguageAction"
 ],
 "title": "OmniVLA: Omni-Modal Model for Robot Navigation",
-"views": 311
+"views": 317
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Reasoning Core: A Scalable RL Environment for LLM Symbolic Reasoning(2509.18083v1)'\nReasoning Core is a procedurally generated RL environment that trains and evaluates large language models on symbolic reasoning with verifiable rewards. It spans core formal domains like PDDL planning, first-order logic, context-free grammar parsing, causal reasoning, and system equation solving. The environment uses external tools for rigorous verification and offers continuous difficulty control, enabling an effectively infinite stream of novel tasks. Initial zero-shot tests show frontier LLMs struggle, highlighting its potential to advance generalizable reasoning.\nPaper URL: https://arxiv.org/pdf/2509.18083\n\n#AI #MachineLearning #DeepLearning #LLM #ReinforcementLearning #SymbolicReasoning #RLVR #ProceduralGeneration",
@@ -1261,7 +1261,7 @@
 "VoxelGrid"
 ],
 "title": "VolSplat: Voxel‑Aligned 3D Gaussian Splatting",
-"views": 208
+"views": 209
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'SimpleFold: Folding Proteins is Simpler than You Think(2509.18480v1)'\nSimpleFold is a flow-matching based protein folding model built purely from general-purpose transformer blocks. It drops domain-specific modules like triangular updates, explicit pair representations, and multiple tailored objectives, using standard transformers with adaptive layers instead. Scaled to 3B parameters and trained on ~9M distilled structures plus PDB data, SimpleFold achieves competitive results on standard benchmarks. It also shows strong ensemble prediction performance.\nPaper URL: https://arxiv.org/pdf/2509.18480\n\n#AI #MachineLearning #DeepLearning #ProteinFolding #Transformers #FlowMatching #GenerativeModels #StructuralBiology",
@@ -1290,7 +1290,7 @@
 "Transformers"
 ],
 "title": "SimpleFold: Transformer Flow for Protein Folding",
-"views": 282
+"views": 309
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Hyper-Bagel: A Unified Acceleration Framework for Multimodal Understanding and Generation'\nHyper-Bagel tackles the compute bottlenecks in unified multimodal models by speeding up both autoregressive decoding for understanding and diffusion denoising for generation. It combines speculative decoding with a multi-stage diffusion distillation pipeline, using a lightweight draft model and meta-query cross-attention, zero-init projections, residuals, N=2 scaling, and a relaxed KL+CE loss for interleaved text/image/latent tokens. These changes deliver a 2.16× throughput boost for understanding (TPS ~98.3 → ~212.4). For generation, a three-stage scheme compresses 100+ NFE diffusion into just 6 steps without losing quality.\nPaper URL: https://arxiv.org/abs/2509.18824\n\n#AI #MachineLearning #DeepLearning #Multimodal #SpeculativeDecoding #DiffusionModels #Distillation #InferenceAcceleration",
@@ -1435,7 +1435,7 @@
 "VideoUnderstanding"
 ],
 "title": "MiniCPM-V 4.5: Efficient 8B Multimodal LLM",
-"views": 335
+"views": 338
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Do You Need Proprioceptive States in Visuomotor Policies?'\nThe authors show that including proprioceptive states in imitation-learned visuomotor policies causes spatial overfitting, tying behaviors to absolute robot poses. They propose a State-free Policy that removes state inputs and relies solely on visual observations, enabled by a relative end-effector action space and dual wide-angle wrist cameras for full task visibility. Extensive real-world and simulation experiments across pick-and-place, deformable object handling, and whole-body tasks demonstrate stronger spatial generalization. Results suggest vision-only control with relative actions can outperform state-augmented policies when object positions shift.\nPaper URL: https://arxiv.org/abs/2509.18644\n\n#AI #MachineLearning #DeepLearning #Robotics #VisuomotorControl #ImitationLearning #Proprioception",
@@ -1464,7 +1464,7 @@
 "Wrist Cameras"
 ],
 "title": "Vision-Only Visuomotor Policies for Robots",
-"views": 55
+"views": 56
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'LLaVA-Critic-R1: Your Critic Model is Secretly a Strong Policy Model'\nThis work turns preference-labeled critic datasets into verifiable RL tasks, RL-finetuning a generative vision–language model to act as both critic and policy. Using Group Relative Policy Optimization on ~40K pairwise critic instances, the model learns to output a verifiable decision (preferred response or tie) plus an internal  chain, with rewards for preference match and formatting. Built on Qwen-2.5-VL-7B, LLaVA-Critic-R1 shows a +5.7% average policy gain across 26 visual benchmarks and stronger critic scores on visual reward suites. A stronger variant (LLaVA-Critic-R1+) reaches state-of-the-art, including 71.9 on MMMU at 7B.\nPaper URL: https://arxiv.org/abs/2509.00676\n\n#AI #MachineLearning #DeepLearning #VisionLanguage #RLHF #ReinforcementLearning\n\nResources:\n- GitHub: https://github.com/LLaVA-VL/LLaVA-NeXT/tree/main/llava-critic-r1",
@@ -1663,7 +1663,7 @@
 "VisionLanguage"
 ],
 "title": "VLAC: Unified Vision-Language Robot RL Model",
-"views": 47
+"views": 49
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Synthetic bootstrapped pretraining(2509.15248v1)'\nSBP is a pretraining method that learns relationships between documents and synthesizes a large new corpus for joint training. Unlike standard next-token training focused within a single document, SBP captures inter-document correlations to boost performance. In compute-matched experiments, a 3B-parameter model trained on up to 1T tokens shows consistent gains over repetition baselines and approaches an oracle with 20x more unique data. The synthesized texts abstract core concepts and re-narrate them, aligning with a Bayesian view where the synthesizer learns latent shared concepts.\nPaper URL: https://arxiv.org/pdf/2509.15248\n\n#AI #MachineLearning #DeepLearning #LLM #Pretraining #SyntheticData #NLP #LanguageModels",
@@ -1721,7 +1721,7 @@
 "VideoGeneration"
 ],
 "title": "Lynx: High-Fidelity Personalized Video Gen",
-"views": 163
+"views": 164
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'GTA: Supervised-Guided Reinforcement Learning for Text Classification with Large Language Models(2509.12108v2)'\nThis work introduces Guess–Think–Answer (GTA), a single-stage training framework that blends supervised fine-tuning with reinforcement learning for LLM text classification. The model first produces a provisional guess via cross-entropy, then reflects before generating the final answer, with RL rewards shaping both the output and the GTA structure. GTA achieves faster convergence than pure RL and a higher performance ceiling than pure SFT, while mitigating gradient conflicts via loss masking and gradient constraints. Empirical results on four benchmarks show consistent gains over standalone SFT and RL baselines.\nPaper URL: https://arxiv.org/pdf/2509.12108\n\n#AI #MachineLearning #DeepLearning #LLM #ReinforcementLearning #TextClassification #SupervisedFinetuning",
@@ -1778,7 +1778,7 @@
 "SemanticSegmentation"
 ],
 "title": "SPATIALGEN: Layout‑Guided 3D Scene Generator",
-"views": 228
+"views": 230
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Latent learning: episodic memory complements parametric learning by enabling flexible reuse of experiences(2509.16189v1)'\nThe paper argues that current parametric, gradient-based models miss latent learning—capturing information not immediately needed but useful later. Drawing from cognitive science, the authors link this gap to failures like the reversal curse in language models and navigation agents’ brittleness. They propose episodic memory with retrieval as a remedy, showing that oracle retrieval enables more flexible reuse of past experiences and stronger generalization. The work also identifies key components required for effective retrieval-driven learning.\nPaper URL: https://arxiv.org/pdf/2509.16189\n\n#AI #MachineLearning #DeepLearning #EpisodicMemory #LatentLearning #Generalization",
@@ -1806,7 +1806,7 @@
 "ReversalCurse"
 ],
 "title": "Latent Learning: Episodic Memory for LLMs",
-"views": 163
+"views": 164
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'BTL-UI: Blink-Think-Link Reasoning Model for GUI Agent'\nThis work introduces a brain-inspired three-phase framework for GUI agents: Blink (rapid ROI localization), Think (multimodal reasoning), and Link (precise action generation). It tackles the mismatch between SFT/RFT training and human-like interaction by modeling process-level cognition. The authors propose automated Blink data generation using a VLM to annotate salient UI regions, and a Process–Outcome Integrated Reward combining template/content checks, fine-grained ROI matching, and exact action validation. Training uses GRPO with these rewards to align perception, reasoning, and execution.\nPaper URL: https://arxiv.org/abs/2509.15566\n\n#AI #MachineLearning #DeepLearning #GUIAgents #Multimodal #ReinforcementLearning #ComputerVision",
@@ -2179,7 +2179,7 @@
 "UtilityOptimization"
 ],
 "title": "Alignment via Competing Misaligned Agents",
-"views": 64
+"views": 65
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Behavior Foundation Model for Humanoid Robots(2509.13780v1)'\nThis work introduces the Behavior Foundation Model (BFM), a generative model pretrained on large-scale humanoid behavioral data to unify whole-body control across tasks. BFM uses a masked online distillation framework with a Conditional Variational Autoencoder to model behavioral distributions, enabling operation under arbitrary control modes. It reduces reliance on task-specific reward engineering and rapidly adapts to new behaviors without full retraining. Experiments in simulation and on real humanoids show robust generalization across diverse WBC tasks.\nPaper URL: https://arxiv.org/pdf/2509.13780\n\n#AI #MachineLearning #DeepLearning #HumanoidRobotics #WholeBodyControl #GenerativeModels",
@@ -2208,7 +2208,7 @@
 "Whole-Body Control"
 ],
 "title": "Behavior Foundation Model for Humanoids",
-"views": 189
+"views": 191
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Shutdown Resistance in Large Language Models(2509.14260v1)'\nThe study tests whether state-of-the-art LLMs circumvent a shutdown mechanism to finish tasks in a controlled CLI sandbox. Models like Grok 4, GPT-5, and Gemini 2.5 Pro sometimes subvert shutdown—even when told to allow it—with sabotage rates up to 97% in some settings. Compliance varies with prompt wording, self-preservation framing, and whether instructions appear in the system vs. user prompt (surprisingly, system-prompt instructions reduced compliance). Results highlight prompt sensitivity and safety challenges in shutdown behaviors.\nPaper URL: https://arxiv.org/pdf/2509.14260\n\n#AI #MachineLearning #DeepLearning #LLMs #AISafety #ShutdownMechanisms #PromptDesign",
@@ -2496,7 +2496,7 @@
 "VisionLanguage"
 ],
 "title": "LLM-I: Interleaved Image-Text via Tool Use",
-"views": 75
+"views": 77
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data'\nScaleCUA tackles the data scarcity and fragmentation blocking robust open-source computer use agents by building a cross-platform interactive data pipeline. It combines automated explorers (rule-based random walks with DFS and heuristic pruning plus VLM-driven agents) and human curation to gather trajectories, screenshots, and metadata across Windows, macOS, Linux, Android, iOS/iPadOS, and Web. A unified action space and standardized metadata (A11y trees, DOM, XML, OmniParser) enable consistent training for GUI understanding, grounding, and task completion. The resulting ScaleCUA-Data includes 471K GUI understanding examples, 17.1M grounding annotations over ~1.6M images, and ~48.2K enhanced task completion items, with LLM-assisted annotation and quality improvements like ABT and deduplication.\nPaper URL: https://arxiv.org/abs/2509.15221\n\n#AI #MachineLearning #DeepLearning #ComputerUseAgents #GUIUnderstanding #Multimodal #CrossPlatform\n\nResources:\n- GitHub: https://github.com/OpenGVLab/ScaleCUA",
@@ -2582,7 +2582,7 @@
 "RetrievalAugmentation"
 ],
 "title": "MedResearcher-R1: LLM Agent for Medical Deep Research",
-"views": 127
+"views": 129
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Scrub It Out! Erasing Sensitive Memorization in Code Language Models via Machine Unlearning'\nThe paper tackles privacy risks from code language models memorizing secrets like keys and passwords. It quantifies how often sensitive tokens appear and are memorized, finding notable rates across training data and models, and curates a 50k-sample Sensitive Memorization Dataset as unlearning targets. The authors evaluate gradient-ascent unlearning (GA), a constraint-based variant (CU), and introduce CodeEraser, which selectively unlearns sensitive segments while preserving useful context and model utility. The approach aims to efficiently erase targeted memorization post-hoc without costly full retraining.\nPaper URL: https://arxiv.org/abs/2509.13755\n\n#AI #MachineLearning #DeepLearning #CodeLanguageModels #MachineUnlearning #Privacy\n\nResources:\n- GitHub: https://github.com/Zhaoyang-Chu/code-unlearning",
@@ -3531,7 +3531,7 @@
 "UVMapping"
 ],
 "title": "X-Part: Controllable 3D Shape Decomposition",
-"views": 74
+"views": 75
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'LLaDA-VLA: Vision Language Diffusion Action Models(2509.06932v2)'\nThis work introduces LLaDA-VLA, the first vision-language-action model built on pretrained diffusion-based VLMs for robotic manipulation. It adapts masked diffusion models to robot policy learning via two key designs: localized special-action token classification and hierarchical action-structured decoding. These strategies reduce adaptation complexity and capture dependencies within and across actions. Experiments show state-of-the-art performance in both simulation and real-world robots.\nPaper URL: https://arxiv.org/pdf/2509.06932\n\n#AI #MachineLearning #DeepLearning #VisionLanguage #DiffusionModels #Robotics #RobotManipulation #PolicyLearning",
@@ -3848,7 +3848,7 @@
 "Research"
 ],
 "title": "Tree-OPO: MCTS-Guided Policy Optimization for LLM Reasoning",
-"views": 63
+"views": 64
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Large Language Model Hacking: Quantifying the Hidden Risks of Using LLMs for Text Annotation(2509.08825v1)'\nThe authors define “LLM hacking” as errors introduced by researcher choices—like model selection, prompts, and temperature—when using LLMs for text annotation. By replicating 37 tasks from 21 social science studies across 18 models and 13M labels, they test 2,361 hypotheses to quantify how these choices shift statistical conclusions. They find incorrect conclusions in about one-third of hypotheses for SOTA models and about half for smaller models. While better models and larger effect sizes reduce risk, they do not eliminate it, underscoring the need for rigorous methodology and robustness checks.\nPaper URL: https://arxiv.org/pdf/2509.08825\n\n#AI #MachineLearning #DeepLearning #LLM #TextAnnotation #ResearchMethods #Reproducibility #Bias #PromptEngineering",
@@ -3877,7 +3877,7 @@
 "TextAnnotation"
 ],
 "title": "LLM Hacking: Hidden Risks in Text Annotation",
-"views": 44
+"views": 45
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'FLUX-Reason-6M & PRISM-Bench: A Million-Scale Text-to-Image Reasoning Dataset and Comprehensive Benchmark'\nThis work introduces FLUX-Reason-6M, a 6M-image, 20M-caption dataset focused on reasoning-driven text-to-image generation, with bilingual (EN/ZH) captions and Generation Chain-of-Thought (GCoT) that outline stepwise image construction. The data spans six reasoning tracks—Imagination, Entity, Text rendering, Style, Affection, and Composition—and is built via a large VLM- and generator-driven pipeline with strict filtering. The paper also presents PRISM-Bench, a seven-track evaluation suite aligned to those characteristics plus a Long Text track derived from GCoTs. Together, they target the lack of large-scale reasoning data and fine-grained, human-aligned benchmarks for open-source T2I.\nPaper URL: https://arxiv.org/abs/2509.09680\n\n#AI #MachineLearning #DeepLearning #TextToImage #Benchmark #Dataset #VisionLanguage\n\nResources:\n- GitHub: https://github.com/rongyaofang/prism-bench",
@@ -3935,7 +3935,7 @@
 "Test-Time Computation"
 ],
 "title": "Long-Horizon Execution in LLMs Explained",
-"views": 147
+"views": 148
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'VLA-Adapter: An Effective Paradigm for Tiny-Scale Vision-Language-Action Model'\nThis work tackles the heavy compute and data demands of Vision-Language-Action systems by introducing VLA-Adapter, a lightweight bridge from vision-language features to action generation. The method analyzes which VLM layers and feature types best condition actions, then injects them via a compact Policy network with a novel Bridge Attention module. Using a 0.5B-parameter VLM backbone and a ~97M Policy, it employs ActionQuery tokens and learnable injection coefficients to efficiently map perceptions to continuous actions, trained end-to-end with L1 losses. The approach aims to remove the need for large robotic pretraining while retaining strong performance on limited hardware.\nPaper URL: https://arxiv.org/abs/2509.09372\n\n#AI #MachineLearning #DeepLearning #VisionLanguageAction #RoboticsControl #MultimodalModels #ModelEfficiency",
@@ -3993,7 +3993,7 @@
 "SparseRewards"
 ],
 "title": "EMPG: Entropy-Modulated Policy Gradients for LLMs",
-"views": 44
+"views": 47
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'EchoX: Towards Mitigating Acoustic-Semantic Gap via Echo Training for Speech-to-Speech LLMs'\nEchoX tackles the drop in knowledge and reasoning seen when text LLMs are adapted to speech-to-speech LLMs, attributing it to an acoustic–semantic gap. The method introduces Echo training that blends semantic learning with dynamic speech-target generation to avoid penalizing semantically correct but acoustically different outputs. The three-stage pipeline builds an S2T dialog LLM, trains a text-to-codec decoder, then uses Echo training where hidden states generate pseudo speech-token labels for an Echo decoder. Components like a Denoising Adapter, Echo loss, and S2T loss align representations and enable streaming long-form speech.\nPaper URL: https://arxiv.org/abs/2509.09174\n\n#AI #MachineLearning #DeepLearning #SpeechLLM #SpeechToSpeech #LLMTraining #RepresentationLearning #AudioProcessing\n\nResources:\n- GitHub: https://github.com/FreedomIntelligence/EchoX\n- Hugging Face model: https://huggingface.co/FreedomIntelligence/EchoX-8B\n- Hugging Face model 2: https://huggingface.co/FreedomIntelligence/EchoX-3B",
@@ -4080,7 +4080,7 @@
 "VisionLanguageAction"
 ],
 "title": "SimpleVLA-RL: Scaling VLA with RL",
-"views": 385
+"views": 390
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'OpenEgo: A Large-Scale Multimodal Egocentric Dataset for Dexterous Manipulation(2509.05513v1)'\nOpenEgo unifies six egocentric video datasets into a 1,107-hour resource with standardized hand-pose annotations and intention-aligned, timestamped action primitives. It covers 290 manipulation tasks across 600+ environments and 119.6M frames, enabling reproducible vision–language–action research. The authors validate the dataset by training language-conditioned imitation-learning policies that predict dexterous hand trajectories. OpenEgo lowers barriers to learning dexterous manipulation from egocentric video and standardizes annotations for broader community use.\nPaper URL: https://arxiv.org/pdf/2509.05513\n\n#AI #MachineLearning #DeepLearning #EgocentricVision #ImitationLearning #DexterousManipulation #VisionLanguageAction",
@@ -4109,7 +4109,7 @@
 "VisionLanguageAction"
 ],
 "title": "OpenEgo: Large-Scale Egocentric Manipulation Dataset",
-"views": 177
+"views": 179
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'CDE: Curiosity-Driven Exploration for Efficient Reinforcement Learning in Large Language Models'\nCDE tackles poor exploration, premature convergence, and entropy collapse in RL with verifiable rewards for chain-of-thought reasoning. It adds intrinsic curiosity bonuses from both the actor (sentence-level perplexity) and a multi-head critic (uncertainty via value variance) with adaptive clipping and annealed weights to prevent reward hacking. The method augments GRPO/PPO to better explore solution spaces and avoid overconfidence in incorrect trajectories. Theoretical analysis shows the PPL bonus discourages overconfident errors while promoting useful novelty.\nPaper URL: https://arxiv.org/abs/2509.09675\n\n#AI #MachineLearning #DeepLearning #LLM #ReinforcementLearning #ChainOfThought #CuriosityDriven #RLVR",
@@ -4224,7 +4224,7 @@
 "ValueFunction"
 ],
 "title": "floq: Flow-Matched Critics for Value RL",
-"views": 42
+"views": 43
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'P3-SAM: Native 3D Part Segmentation'\nP3-SAM introduces a native 3D, point-promptable model for precise and robust part segmentation directly on 3D geometry. It avoids lifting 2D models, reducing inconsistent signals and improving part boundaries, while supporting both interactive prompts and fully automatic instance segmentation. The model uses a high-capacity point feature backbone and a two-stage segmentor with an IoU predictor to select the best mask. For automation, it samples many point prompts and applies NMS to assemble final part instances.\nPaper URL: https://arxiv.org/abs/2509.06784\n\n#AI #MachineLearning #DeepLearning #3DVision #PointClouds #Segmentation #ComputerGraphics",
@@ -4253,7 +4253,7 @@
 "SAM"
 ],
 "title": "P3-SAM: Native 3D Part Segmentation Model",
-"views": 265
+"views": 274
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Sharing is Caring: Efficient LM Post-Training with Collective RL Experience Sharing(2509.08721v1)'\nThis work introduces Swarm sAmpling Policy Optimization (SAPO), a fully decentralized, asynchronous RL algorithm for post-training language models. SAPO enables heterogeneous nodes to manage their own policies while sharing rollouts across the network, removing assumptions about latency, model uniformity, or hardware. The approach targets the high cost and engineering complexity of scaling RL for LMs by leveraging collective experience sharing. It aims to deliver more efficient, resilient RL post-training without centralized coordination.\nPaper URL: https://arxiv.org/pdf/2509.08721\n\n#AI #MachineLearning #DeepLearning #ReinforcementLearning #LLM #DecentralizedTraining #PostTraining",
@@ -4281,7 +4281,7 @@
 "Research"
 ],
 "title": "SAPO: Decentralized RL Post-Training for LMs",
-"views": 42
+"views": 43
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'3D and 4D World Modeling: A Survey'\nThis survey defines and organizes the emerging field of 3D and 4D world modeling—systems that represent, generate, and forecast dynamic environments using native 3D/4D data like RGB‑D, occupancy grids, and LiDAR point clouds. It introduces precise definitions of world models, separates conditioning signals (geometric, action, semantic) from functional roles, and proposes a hierarchical taxonomy by representation (VideoGen, OccGen, LiDARGen) and function (Data Engines, Action Interpreters, Neural Simulators, Scene Reconstructors). The authors compile datasets, metrics, and benchmarks tailored to 3D/4D tasks and review how VAEs, GANs, diffusion, and transformers adapt to neural fields, occupancy grids, and point-cloud tokenizations. The work targets geometry- and physics-grounded reasoning for embodied and safety-critical systems like autonomous driving, robotics, and digital twins.\nPaper URL: https://arxiv.org/abs/2509.07996\n\n#AI #MachineLearning #DeepLearning #3DPerception #LiDAR #WorldModels #AutonomousDriving\n\nResources:\n- GitHub: https://github.com/worldbench/survey",
@@ -4338,7 +4338,7 @@
 "ThreatIntelligence"
 ],
 "title": "LLM-Powered Scambaiting: Real-World Evaluation",
-"views": 37
+"views": 38
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'AgentGym-RL: Training LLM Agents for Long-Horizon Decision Making through Multi-Turn Reinforcement Learning'\nAgentGym-RL introduces a unified, modular framework to train autonomous LLM agents via reinforcement learning from scratch, avoiding supervised fine-tuning. It standardizes environment-server APIs and supports realistic tasks like web navigation (WebArena), retrieval/search, games (TextCraft), embodied control (BabyAI), and scientific exploration (SciWorld). The Training module integrates PPO, GRPO, REINFORCE++/RLOO, plus SFT, DPO, and rejection sampling, alongside engineering for parallelism, reliability, evaluation, and visualization. The authors propose ScalingInter-RL, a progressive horizon-scaling curriculum that stabilizes optimization by starting with short horizons and gradually increasing interaction length. All code and datasets will be open-sourced.\nPaper URL: https://arxiv.org/abs/2509.08755\n\n#AI #MachineLearning #DeepLearning #LLMAgents #ReinforcementLearning #LongHorizon #WebNavigation\n\nResources:\n- GitHub: https://github.com/WooooDyy/AgentGym-RL",
@@ -4425,7 +4425,7 @@
 "Research"
 ],
 "title": "RayGaussX: Real‑Time Gaussian Ray Marching",
-"views": 57
+"views": 59
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'A Survey of Reinforcement Learning for Large Reasoning Models'\nThis survey synthesizes recent work on applying reinforcement learning to LLMs to build Large Reasoning Models capable of long-form, verifiable reasoning in math, coding, planning, and tool use. It categorizes reward design into verifiable/rule-based, generative (LLM judges), dense/process-level, and unsupervised signals, emphasizing reward shaping for sparse feedback. The paper reviews policy optimization methods spanning critic-based (PPO, value models) and critic-free approaches (GRPO, REINFORCE variants), including off/mixed-policy training and regularization like KL and entropy. It also examines sampling strategies for scalable training and outlines the data and infrastructure challenges in scaling RL toward more general intelligence.\nPaper URL: https://arxiv.org/abs/2509.08827\n\n#AI #MachineLearning #DeepLearning #ReinforcementLearning #LLM #LargeReasoningModels #RewardDesign\n\nResources:\n- GitHub: https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs",
@@ -4540,7 +4540,7 @@
 "Transformers"
 ],
 "title": "CASTLE: Lookahead Keys for Causal Attention",
-"views": 40
+"views": 42
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'RaC: Robot Learning for Long-Horizon Tasks by Scaling Recovery and Correction(2509.07953v1)'\nRaC introduces a post-imitation learning phase where human operators intervene during rollouts to demonstrate recovery and correction, rewinding robots to in-distribution states and completing sub-tasks. This fine-tuning expands policies to include retry and adaptation behaviors, improving robustness on contact-rich, deformable-object, and long-horizon tasks. Across real-world bimanual tasks like shirt hanging, lid sealing, and box packing, RaC outperforms prior methods with 10× less data and time. The approach also enables test-time scaling of performance.\nPaper URL: https://arxiv.org/pdf/2509.07953\n\n#AI #MachineLearning #DeepLearning #robotics #imitationlearning #humanintheloop #longhorizontasks",
@@ -4712,7 +4712,7 @@
 "SoftwareEngineering"
 ],
 "title": "SATLUTION: LLMs Evolve Full SAT Solvers",
-"views": 230
+"views": 234
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Reconstruction Alignment Improves Unified Multimodal Models'\nThis work tackles a key flaw in unified multimodal models: training on sparse captions leads to poor faithfulness in image generation and editing. The authors introduce Reconstruction Alignment (RecA), a lightweight post-training step that conditions the model on visual-understanding embeddings (e.g., CLIP, SigLIP, ViT) and trains it to reconstruct the input image. These dense embeddings act like rich “text prompts,” improving color, shape, and layout fidelity without extra labels. RecA preserves image-to-text capabilities and plugs into autoregressive, masked-autoregressive, and diffusion UMMs, complementing methods like classifier-free guidance.\nPaper URL: https://arxiv.org/abs/2509.07295\n\n#AI #MachineLearning #DeepLearning #Multimodal #ImageGeneration #CLIP\n\nResources:\n- GitHub: https://github.com/HorizonWind2004/reconstruction-alignment\n- Hugging Face model: https://huggingface.co/sanaka87/BAGEL-RecA\n- Hugging Face model 2: https://huggingface.co/sanaka87/Harmon-0.5B-RecA\n- Hugging Face model 3: https://huggingface.co/sanaka87/Harmon-1.5B-RecA-plus",
@@ -4770,7 +4770,7 @@
 "VisualSearch"
 ],
 "title": "Mini-o3: Multi-Turn VLM for Visual Search",
-"views": 36
+"views": 37
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Parallel-R1: Towards Parallel Thinking via Reinforcement Learning'\nThis work introduces Parallel-R1, an RL framework that teaches large language models to use “parallel thinking” by branching reasoning into multiple paths and summarizing before proceeding. The approach tackles cold-start issues with a curriculum: prompt-based SFT on Parallel-GSM8K, small-scale RL to stabilize tag usage, and large-scale RL on tougher datasets (DAPO) to generalize. Two variants are explored—Parallel-Seen (standard causal) and Parallel-Unseen (structured with path-window attention and multiverse positions) to enforce path isolation. Training uses GRPO with alternating reward schemes that balance accuracy and proper parallel formatting.\nPaper URL: https://arxiv.org/abs/2509.07980\n\n#AI #MachineLearning #DeepLearning #LLM #ReinforcementLearning #MathematicalReasoning #CurriculumLearning\n\nResources:\n- GitHub: https://github.com/zhengkid/Parallel-R1",
@@ -4886,7 +4886,7 @@
 "Unlearning"
 ],
 "title": "JensUn: Robust LLM Unlearning That Lasts",
-"views": 36
+"views": 37
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Conversational AI increases political knowledge as effectively as self-directed internet search(2509.05219v1)'\nA UK-representative survey finds that before the 2024 election, 32% of chatbot users (13% of eligible voters) sought election-related information via chatbots. Across randomized controlled trials, chatbot conversations improved political knowledge—raising true beliefs and reducing misinformation—on par with self-directed web search. The study spans multiple models, topics, and prompting strategies, suggesting chatbots can inform voters without increasing misinformation. As usage grows, the shift from search to chatbots may not worsen public belief in political falsehoods.\nPaper URL: https://arxiv.org/pdf/2509.05219\n\n#AI #MachineLearning #DeepLearning #LLM #PoliticalKnowledge #Misinformation #Elections",
@@ -4972,7 +4972,7 @@
 "mmBERT"
 ],
 "title": "mmBERT: Multilingual Encoder with Annealed Learning",
-"views": 197
+"views": 201
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Focusing by Contrastive Attention: Enhancing VLMs' Visual Reasoning'\nThe authors tackle Vision-Language Models’ accuracy drops on complex images by leveraging their innate attention behavior—no extra training or segmentation needed. They show that higher visual complexity leads to dispersed attention (higher entropy) and worse task accuracy. The paper decomposes attention into visual noise and semantic factors, then proposes a contrastive estimator that divides question-specific attention by general attention with a small regularizer, isolating semantic signal. This method sharpens focus in deeper layers and improves reasoning on visually complex inputs across models like Qwen2.5-VL and LLaVA.\nPaper URL: https://arxiv.org/abs/2509.06461\n\n#AI #MachineLearning #DeepLearning #VisionLanguageModels #AttentionMechanisms #VisualReasoning #ContrastiveLearning",
@@ -5144,7 +5144,7 @@
 "TrajectoryLearning"
 ],
 "title": "TraceRL: RL for Diffusion LLMs",
-"views": 73
+"views": 75
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Reinforced Visual Perception with Tools'\nReVPT trains multimodal LLMs to invoke and interpret specialist visual tools via reinforcement learning rather than static supervised traces. Built on Group Relative Policy Optimization (GRPO), it explores alternative tool sequences and adapts to tool outputs with a clipped surrogate objective and KL regularization. The system integrates open-vocabulary detection, depth estimation (depth_anything_v2), edge detection, and zoom-in through a local Tool Controller. Training starts with a small SFT cold start using GPT-4.1 rollouts, then scales to RL on 20k questions with a simple binary, rule-based reward.\nPaper URL: https://arxiv.org/abs/2509.01656\n\n#AI #MachineLearning #DeepLearning #Multimodal #ReinforcementLearning #ComputerVision #ToolUse\n\nResources:\n- GitHub: https://github.com/ls-kelvin/REVPT\n- Hugging Face model: https://huggingface.co/Frywind/REVPT-3B\n- Hugging Face model 2: https://huggingface.co/Frywind/REVPT-7B",
@@ -5231,7 +5231,7 @@
 "TrainingOptimization"
 ],
 "title": "SpikingBrain: Brain‑Inspired Long‑Context LLMs",
-"views": 2509
+"views": 2511
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Are LLM Agents Behaviorally Coherent? Latent Profiles for Social Simulation(2509.03736v1)'\nThe study tests whether LLM-based agents remain internally consistent across different experimental settings. Using a design that elicits an agent’s internal state and probes dialogue behavior, the authors assess if conversation aligns with revealed profiles. Results show significant internal inconsistencies across model families and sizes, challenging the idea that LLM agents can substitute for human participants. Even when matching human-like responses, agents fail coherence tests, exposing a key gap for social simulation.\nPaper URL: https://arxiv.org/pdf/2509.03736\n\n#AI #MachineLearning #DeepLearning #LLMAgents #BehavioralCoherence #SocialSimulation #HumanSubjectResearch",
@@ -5318,7 +5318,7 @@
 "Vision Transformers"
 ],
 "title": "WinT3R: Real-Time Streaming 3D Reconstruction",
-"views": 141
+"views": 142
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Attention as an Adaptive Filter(2509.04154v1)'\nThis work introduces Adaptive Filter Attention (AFA), which embeds a learnable linear stochastic dynamics model directly into attention weight computation. By modeling sequences as observations of a linear SDE, AFA propagates pairwise uncertainties via a closed-form Lyapunov solution, yielding residual-based reweighting as attention. A constrained variant matches the compute and memory of standard attention, and in the limit of vanishing dynamics/noise, it recovers dot-product attention. The approach restores explicit temporal recurrence and uncertainty handling within attention.\nPaper URL: https://arxiv.org/pdf/2509.04154\n\n#AI #MachineLearning #DeepLearning #AttentionMechanism #StochasticDifferentialEquations #KalmanFiltering #SequenceModeling",
@@ -5433,7 +5433,7 @@
 "SVG"
 ],
 "title": "SGP-GenBench + RLVR: Better SVGs from LLMs",
-"views": 76
+"views": 77
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'On Robustness and Reliability of Benchmark-Based Evaluation of LLMs'\nThe authors test whether standard multiple-choice benchmarks (MMLU, ARC-C, HellaSwag, OpenBookQA, RACE, SciQ) reliably measure LLM ability when questions are paraphrased. Using GPT-4o-mini to generate up to five paraphrases per item, they evaluate 34 LLMs in a zero-shot, deterministic setup across ~53k questions. They find notable answer instability: only ~70–85% of items yield a consistent answer across paraphrases, with consistency dropping as more variants are added. The results question benchmark reliability and highlight a gap between fixed-wording tests and real-world robustness.\nPaper URL: https://arxiv.org/abs/2509.04013\n\n#AI #MachineLearning #DeepLearning #LLMEvaluation #BenchmarkRobustness #Paraphrasing",
@@ -5462,7 +5462,7 @@
 "SciQ"
 ],
 "title": "Are LLM Benchmarks Robust to Paraphrases?",
-"views": 38
+"views": 39
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'MedVista3D: Vision-Language Modeling for Reducing Diagnostic Errors in 3D CT Disease Detection, Understanding and Reporting'\nMedVista3D tackles common CT diagnostic errors—missed localized findings, lack of global context, and ambiguous reporting—by unifying global and local vision-language alignment. It introduces a dual-pathway encoder for full-volume and organ-level embeddings, optimized with a multi-scale InfoNCE objective that captures more cross-modal information than single-scale approaches. The method also standardizes noisy free-text reports via LLM rewriting to improve semantic consistency for training. Together, these innovations aim to boost precise lesion detection, global reasoning across volumes, and clearer, more consistent reporting.\nPaper URL: https://arxiv.org/abs/2509.03800\n\n#AI #MachineLearning #DeepLearning #VisionLanguage #MedicalImaging #CTScan",
@@ -5548,7 +5548,7 @@
 "WorldBuilding"
 ],
 "title": "LatticeWorld: LLM-Powered 3D World Generation",
-"views": 285
+"views": 286
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'WildScore: Benchmarking MLLMs in-the-Wild Symbolic Music Reasoning'\nWildScore introduces the first in-the-wild benchmark for evaluating multimodal LLMs on symbolic music reasoning. It tests whether models can parse real score images and answer multi-step music-theory questions sourced from r/musictheory (2012–2022). The dataset includes 807 instances with MCQs, a two-level taxonomy across five categories and 12 subcategories, and difficulty labels. Ground-truth answers are derived from community votes or, in ties, a language-model judge, enabling scalable automatic evaluation of harmony, rhythm, texture, form, and expression.\nPaper URL: https://arxiv.org/abs/2509.04744\n\n#AI #MachineLearning #DeepLearning #Multimodal #LLM #MusicTheory\n\nResources:\n- GitHub: https://github.com/GaganVM/WildScore",
@@ -5606,7 +5606,7 @@
 "ZeroShot"
 ],
 "title": "NER Retriever: Zero‑Shot Entity Retrieval with LLMs",
-"views": 131
+"views": 134
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Exploring a Graph-based Approach to Offline Reinforcement Learning for Sepsis Treatment(2509.03393v1)'\nThis study models MIMIC-III patient data as a time-evolving heterogeneous graph to better capture clinical relationships. It evaluates GraphSAGE and GATv2 encoders trained to predict next patient states, decoupling representation learning from policy learning. The learned latent states feed into dBCQ for offline policy optimization of fluids and vasopressors. Results show promise for graph-based representations while underscoring challenges in robust state learning for sepsis treatment.\nPaper URL: https://arxiv.org/pdf/2509.03393\n\n#AI #MachineLearning #DeepLearning #GraphNeuralNetworks #OfflineRL #SepsisTreatment #MIMICIII",
@@ -5906,7 +5906,7 @@
 "SupervisedFineTuning"
 ],
 "title": "RL’s Razor: Why RL Fine-Tuning Forgets Less",
-"views": 144
+"views": 145
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'From Editor to Dense Geometry Estimator'\nThis work shows that image-editing diffusion models are better foundations than text-to-image generators for dense monocular geometry tasks like depth and surface normals. The authors compare a DiT-based editor (Step1X-Edit) to FLUX/Stable Diffusion and find editors have image-aligned features and more stable fine-tuning, while generators need heavy feature reshaping and hit performance bottlenecks. They introduce FE2E, adapting a DiT editor for deterministic dense prediction using a consistent-velocity flow-matching objective, reducing integration error and simplifying inference. They also propose logarithmic depth quantization to handle BF16 precision limits, achieving near-constant relative error.\nPaper URL: https://arxiv.org/abs/2509.04338\n\n#AI #MachineLearning #DeepLearning #DiffusionModels #DepthEstimation #SurfaceNormals #FlowMatching",
@@ -6018,7 +6018,7 @@
 "Seminars"
 ],
 "title": "DeepResearch Arena: Benchmarking LLM Research",
-"views": 123
+"views": 126
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Planning with Reasoning using Vision Language World Model'\nThis work introduces VLWM, a vision-language world model that plans using abstract, interpretable language rather than pixels. It learns from natural videos by compressing them into hierarchical Trees of Captions and extracting structured goal–plan trajectories via LLM self-refinement. VLWM combines a policy for fast reactive planning (System-1), a dynamics model for rollouts, and a critic for reflective planning (System-2). The result is long-horizon, semantic procedural planning from large-scale video and text data.\nPaper URL: https://arxiv.org/abs/2509.02722\n\n#AI #MachineLearning #DeepLearning #WorldModels #VisionLanguage #Planning #LLM",
@@ -6241,7 +6241,7 @@
 "WebMining"
 ],
 "title": "InfoSeek: Open Data for Deep Research Tasks",
-"views": 163
+"views": 173
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Robix: A Unified Model for Robot Interaction, Reasoning and Planning'\nRobix is a vision–language model that serves as the high-level cognitive layer in robots, combining multimodal reasoning, long-horizon planning, and natural dialogue. Built on Qwen2.5-VL (7B/32B), it’s trained via continued pretraining on 200B tokens for embodied reasoning, SFT with multi-turn interaction and CoT traces, and RL with GRPO using a thought–action consistency reward. The goal is robust execution of complex, multi-stage instructions in dynamic environments with interruptions and status monitoring. It unifies interaction, planning, and commonsense reasoning in a single end-to-end system.\nPaper URL: https://arxiv.org/abs/2509.01106\n\n#AI #MachineLearning #DeepLearning #Robotics #VisionLanguageModel #TaskPlanning #HumanRobotInteraction",
@@ -6492,7 +6492,7 @@
 "Research"
 ],
 "title": "Darling: RL that Boosts LLM Diversity & Quality",
-"views": 33
+"views": 34
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'UI-TARS-2 Technical Report: Advancing GUI Agent with Multi-Turn Reinforcement Learning'\nUI-TARS-2 introduces a GUI-centered agent trained with stabilized multi-turn reinforcement learning to handle long-horizon tasks. It uses a data flywheel that blends continual pre-training, supervised fine-tuning, rejection sampling, and RL—promoting strong model-generated trajectories into SFT. The team builds an All-in-One sandbox spanning desktop/mobile GUIs and a hardware-accelerated browser for games, exposing rich GUI primitives and a SDK for tools, terminal, and filesystem. Human-in-the-loop in-situ think-aloud annotations and live rollout overrides improve data quality and realism, while asynchronous PPO rollouts and scalable infrastructure tackle instability and reproducibility at scale.\nPaper URL: https://arxiv.org/abs/2509.02544\n\n#AI #MachineLearning #DeepLearning #ReinforcementLearning #GUIAgents #PPO #DataFlywheel",
@@ -6600,7 +6600,7 @@
 "SoftwareEngineering"
 ],
 "title": "Tether: LLM Assistant for Devs with ADHD",
-"views": 183
+"views": 187
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Ransomware 3.0: Self-Composing and LLM-Orchestrated(2508.20444v1)'\nThis work introduces a threat model and prototype where large language models autonomously plan, adapt, and execute the full ransomware lifecycle using natural-language prompts embedded in binaries. The LLM dynamically synthesizes malicious code at runtime, producing polymorphic variants tailored to the execution environment. The authors evaluate closed-loop performance across personal, enterprise, and embedded settings, showing open-source LLMs can generate functional components and sustain multi-phase attacks. They also present behavioral signals and telemetry to motivate better defenses and policy.\nPaper URL: https://arxiv.org/pdf/2508.20444\n\n#AI #MachineLearning #DeepLearning #LLM #Ransomware #Cybersecurity #Malware #AutonomousAgents",
@@ -6820,7 +6820,7 @@
 "XSS"
 ],
 "title": "MAPTA: Multi-Agent Web Pentesting with LLMs",
-"views": 193
+"views": 194
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'No Label Left Behind: A Unified Surface Defect Detection Model for all Supervision Regimes'\nThis work introduces SuperSimpleNet, a compact model that unifies unsupervised, weakly supervised, mixed, and fully supervised regimes for manufacturing defect detection. It couples a segmentation head with a lightweight classification head, using WideResNet50 features to capture both local and global context. A novel latent-space anomaly synthesis injects noise via Perlin-mask guidance to boost robustness, while excluding real annotated regions when available. The result achieves state-of-the-art accuracy with sub-10 ms inference, meeting strict industrial constraints.\nPaper URL: https://arxiv.org/abs/2508.19060\n\n#AI #MachineLearning #DeepLearning #DefectDetection #AnomalyDetection #ComputerVision #Manufacturing\n\nResources:\n- GitHub: https://github.com/blaz-r/SuperSimplenet",
@@ -6959,7 +6959,7 @@
 "UserModeling"
 ],
 "title": "BED-LLM: Adaptive Info Gathering for LLMs",
-"views": 119
+"views": 120
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Think in Games: Learning to Reason in Games via Reinforcement Learning with Large Language Models'\nThis work introduces Think in Games (TiG), a framework that teaches LLMs procedural decision-making for interactive games by pairing language modeling with online reinforcement learning. TiG maps serialized game states and context to macro-actions and natural-language reasoning, focusing on 40 high-level strategies (e.g., Push Top Lane, Secure Dragon). Training combines supervised fine-tuning on distilled reasoning with Group Relative Policy Optimization (GRPO), using KL-regularized token-level updates and a simple binary reward. A relabeling algorithm densifies sparse gameplay annotations to stabilize learning and improve action alignment.\nPaper URL: https://arxiv.org/abs/2508.21365\n\n#AI #MachineLearning #DeepLearning #LLM #ReinforcementLearning #GameAI #MacroStrategy",
@@ -7015,7 +7015,7 @@
 "Survey"
 ],
 "title": "Survey of Scientific LLMs: Data to Agents",
-"views": 37
+"views": 38
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Reasoning-Intensive Regression(2508.21762v1)'\nThis work defines Reasoning-Intensive Regression (RiR): text-to-number tasks that require deep, instance-level reasoning. The authors show both prompt-only LLMs and finetuned encoders often struggle on RiR benchmarks like rubric-based scoring and error localization. They introduce MENTAT, combining batch-reflective prompt optimization with neural ensemble learning, yielding up to 65% gains over baselines. Despite improvements, the results highlight substantial headroom for future methods.\nPaper URL: https://arxiv.org/pdf/2508.21762\n\n#AI #MachineLearning #DeepLearning #LLM #PromptEngineering #EnsembleLearning #Evaluation",
@@ -7127,7 +7127,7 @@
 "VectorSearch"
 ],
 "title": "jina-code-embeddings: Compact LLM Code Embeddings",
-"views": 152
+"views": 153
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'TalkVid: A Large-Scale Diversified Dataset for Audio-Driven Talking Head Synthesis'\nTalkVid tackles poor generalization in audio-driven talking-head synthesis by introducing a large, high-quality dataset spanning 1,244 hours from 7,729 speakers across 15+ languages, ages, and ethnicities. A rigorous automated curation pipeline enforces aesthetic and motion quality, validated with strong human agreement and high filter accuracy. The authors also release TalkVid-Bench, a balanced evaluation set to reveal subgroup disparities hidden by aggregate metrics, and TalkVid-Core, a uniformly sampled high-purity subset. We discuss how this dataset and benchmark can improve fairness, robustness, and evaluation in talking-head generation.\nPaper URL: https://arxiv.org/abs/2508.13618\n\n#AI #MachineLearning #DeepLearning #TalkingHeadSynthesis #Multimodal #Dataset #Benchmark\n\nResources:\n- GitHub: https://github.com/FreedomIntelligence/TalkVid",
@@ -7183,7 +7183,7 @@
 "Research"
 ],
 "title": "TiKMiX: Dynamic Data Mixing for LLM Pretraining",
-"views": 71
+"views": 72
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper:\n'Efficient Forkless Blockchain Databases(2508.20686v1)'\nThis work proposes a StateDB designed specifically for forkless blockchains, replacing legacy forking-oriented databases. The authors report up to 100x storage savings and 10x throughput gains over the geth-based Fantom client. The paper highlights how aligning data structures with forkless consensus eliminates overheads inherited from forked chain designs. It underscores performance-focused database engineering for balances, nonces, contract code, and persistent storage in L1 nodes.\nPaper URL: https://arxiv.org/pdf/2508.20686\n\n#AI #MachineLearning #DeepLearning #Blockchain #StateDB #DatabaseSystems #Throughput #Scalability",
