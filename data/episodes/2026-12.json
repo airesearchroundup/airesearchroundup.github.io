@@ -24,7 +24,7 @@
 "WearableAI"
 ],
 "title": "ByteHand: Mapping Hand Joints",
-"views": 7
+"views": 24
 },
 {
 "description": "Robot Blasts Rust Off Ship Hulls\n\nFull breakdown: Stanford Researcher Says Claude Never Told His Team | Top 5 AI Stories This Week\nhttps://youtu.be/qCr8MycI3GE\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/uu_7OgPKs_k/",
@@ -41,7 +41,7 @@
 "weekly"
 ],
 "title": "Robot Blasts Rust Off Ship Hulls #Shorts",
-"views": 106
+"views": 123
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'A fast, formally verified, and trustworthy Wasm compiler' The authors introduce Unute, the first formally verified WebAssembly (Wasm) 1.0 compiler built in Rocq to address security vulnerabilities in widely used Wasm sandboxing toolchains. While an initial fully agent-driven attempt produced a 100 KLOC mechanically checked proof with subtly flawed specifications, Unute separates human specification from automated proving. By building on trustworthy semantics from WasmCert-Coq and CompCert, the team hand-wrote a 2.4 KLOC specification and 4 KLOC compiler while using AI agents to generate a 50 KLOC proof in roughly 20 hours. This design also allows AI agents to optimize the compiler without compromising formal correctness guarantees. On SPEC 2006 benchmarks, Unute matches production wasm2c compiled with Clang and runs more than twice as fast as vWasm, even when using CompCert as its backend. Paper URL: https://arxiv.org/pdf/2612.42643 #AI #MachineLearning #DeepLearning #WebAssembly #FormalVerification #Compilers #Rocq #Cybersecurity\n\nEpisode page: https://airesearchroundup.github.io/episodes/teziwpoI9yY/",
