@@ -1,5 +1,16 @@
 [
 {
+"description": "How does seeing diverse faces change the way a visual system tells people apart?\n\nThis study shows that training a face-recognition CNN on both Asian and White faces reduces recognition bias by relying largely on shared visual features—rather than segregated group-specific subsystems—and matches human face-matching decisions most consistently across groups.\n\nTHE PAPER\nDiverse visual experience promotes integrated and human-aligned face representations in deep neural networks\nElaheh Akbari, Katharina Dobs. PNAS Nexus, December 29, 2026\nhttps://doi.org/10.1093/pnasnexus/pgag402\nLicence: CC BY 4.0\n\nHow the study was done: A computer modeling study of six face-recognition neural networks (three main models and three control models, trained on up to 3,308 face identities and 155,476 training images each), tested on 400 photos of 80 unfamiliar young women (40 Asian, 40 White), with five of the models compared against existing face-matching data from 371 adults (269 White, 102 Asian).\n\nCHAPTERS\n0:00 The question\n0:40 Why Faces Blur\n1:41 Training Six AI Models\n2:57 Inside the Shared Toolbox\n4:21 Closer to Human Eyes\n5:47 What it means\n\nHow this video is made: the script, the animations and Alex's voice are AI-generated, and every claim is checked against the text of the paper. The page and the figures of the paper belong to their owners and are shown with credit. This is an explanation of one study, not advice.",
+"duration": "",
+"id": "euFaeiCVIKw",
+"playlists": [],
+"published": "2027-01-01T15:41:20Z",
+"source": "rss",
+"tags": [],
+"title": "Photos Alone Shaped How Computers Told People Apart in Tests | AI Study Explained",
+"views": 4
+},
+{
 "description": "SPARSE Training-Free Splat Pruning And Merging\n\nFull breakdown: SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds\nhttps://youtu.be/t9Eh6kAvjrc\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/bhLQUfP1V70/",
 "duration": "PT1M",
 "id": "bhLQUfP1V70",
