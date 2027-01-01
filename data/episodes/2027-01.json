@@ -1,5 +1,38 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the publication: 'Introducing Grok 5' SpaceX Super Intelligence announces Grok 5 in beta, a frontier model for coding, engineering, and knowledge work. It is described as a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens. According to the announcement, it is the first model built on a new C++ training stack and was trained in 11 days on 220,000 NVIDIA GB300 NVL72 GPUs. The publisher claims it exceeds all publicly available models on real-world SpaceX and Tesla engineering benchmarks and ranks among the strongest on benchmarks such as Artificial Analysis. As this is a promotional launch announcement, its performance and safety claims are the publisher's own rather than independent findings. #AI #MachineLearning #DeepLearning #Grok5 #LLM #AICoding #EngineeringAI #LoopedTransformer",
+"duration": "",
+"id": "ik9xyI822lY",
+"playlists": [],
+"published": "2027-01-01T10:13:52Z",
+"source": "rss",
+"tags": [],
+"title": "Grok 5: Frontier LLM for Coding & Engineering",
+"views": 1
+},
+{
+"description": "What the AI research community is buzzing about today (Jan 01, 2027).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Codex Privacy Bug\n00:22 - Grok 5 Arrives\n00:42 - Anthropic Apologizes\n01:02 - Musk on Claude Training\n01:18 - River AI's Open Model\n01:33 - MiniMax M4 Weights\n01:47 - Microsoft's Cyber Model\n02:00 - Qwen Speech-to-Text\n02:13 - Alibaba's SkyCUA Agent\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI Admits Codex Bug Sent Local Code Changes\n• Discussion Thread: https://x.com/thsottiaux/status/2138705110570336332\n• Paper / Code: https://github.com/openai/codex/issues/71902\n• Also posted by: @LuminaBench, @code_kartik, @ns123abc, @stephendayai\n\nStory 2: Grok 5 Arrives, Claiming a Top-Three Frontier Spot\n• Discussion Thread: https://x.com/SpaceXSI/status/2138737888007487986\n• Paper / Code: https://spacexsi.com/news/grok-5\n• Also posted by: @AiBattle_, @AlexFinn, @ArtificialAnlys, @ChrisGPT\n\nStory 3: Anthropic's Engineering Chief Apologizes for Privacy Incidents\n• Discussion Thread: https://x.com/AnthropicAI/status/2138823724597948788\n• Also posted by: @DavidRBellamy, @PokeBenchTV, @bindureddy, @kimmonismus\n\nStory 4: Musk Fires Back Over Claude Training Allegations\n• Discussion Thread: https://x.com/elonmusk/status/2138338069463912780\n• Also posted by: @AdamHoltererer, @GavinSBaker, @Houseofyogi, @StarPlatinum_\n\nStory 5: River AI Drops 2.66-Trillion-Parameter Open-Weight Model\n• Discussion Thread: https://x.com/river_ai_inc/status/2138699333369495631\n• Paper / Code: https://huggingface.co/riverai-org/River-1-Base\n• Also posted by: @NVIDIAAI, @eliebakouch, @kimmonismus, @natolambert\n\nStory 6: MiniMax Says M4 Open Weights Are Coming\n• Discussion Thread: https://x.com/RyanLeeMiniMax/status/2138649205132628437\n• Paper / Code: https://huggingface.co/MiniMaxAI/MiniMax-M4\n\nStory 7: Microsoft Puts New MAI Cyber 2 Flash to Work\n• Discussion Thread: https://x.com/satyanadella/status/2138738489374245137\n• Paper / Code: https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/\n• Also posted by: @mustafasuleyman\n\nStory 8: Qwen-Audio-4-ASR Takes #1 in Speech-to-Text\n• Discussion Thread: https://x.com/Alibaba_Qwen/status/2138511056800755952\n\nStory 9: Alibaba Shows SkyCUA, a Faster Computer-Use Agent\n• Discussion Thread: https://x.com/minchoi/status/2138662479706370154\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Model Reportedly Disproves Cosmic Censorship Conjecture: https://x.com/singularity_bly/status/2138785455105540318\n• Small Kimi K3.2 Flash Outscores Far Bigger Models: https://x.com/AiBattle_/status/2138374283051044914\n• Gemini 4 Reportedly Tops 10 of 12 Medical Benchmarks: https://x.com/thesupermannx/status/2138648635827196391\n\n🔎 HOW WE PICKED:\nWe fetched 570 posts from 381 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2027-01-01 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"duration": "",
+"id": "TvVharLmULQ",
+"playlists": [],
+"published": "2027-01-01T10:11:57Z",
+"source": "rss",
+"tags": [],
+"title": "Jan. 1, '27: OpenAI Admits Codex Bug Sent Local Code Changes",
+"views": 1
+},
+{
+"description": "PointmapVLA: Beats Compared Real-World Baselines\n\nFull breakdown: PointmapVLA: Beats Compared Real-World Baselines\nhttps://youtu.be/CK1h71pmBdM\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"duration": "",
+"id": "OE95PPqAkmE",
+"playlists": [],
+"published": "2027-01-01T09:37:08Z",
+"source": "rss",
+"tags": [],
+"title": "PointmapVLA: Beats Compared Real-World Baselines #Shorts",
+"views": 1
+},
+{
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps' Vision-language-action models often struggle with precise manipulation because images do not directly provide the metric 3D geometry of the physical world. PointmapVLA is pretrained at scale with robot-centric pointmaps, jointly learning from robot demonstrations and 3D spatial visual question answering. To support this, the authors build a pointmap-paired corpus of 210.3K robot demonstrations and 10.7M 3D spatial VQA examples. The paper reports 99.0% on LIBERO, 92.4% on LIBERO-Plus, and 78.2% on RoboCasa, outperforming recent state-of-the-art methods on the latter two. In real-world manipulation, it outperforms all compared baselines on every task, including under unseen target heights, lighting, and camera viewpoints. Paper URL: https://arxiv.org/pdf/2612.43639 #AI #MachineLearning #DeepLearning #Robotics #VisionLanguageAction #Pointmaps #3DVision #RobotLearning\n\nResources:\n- GitHub: https://github.com/DAVIAN-Robotics/PointmapVLA",
 "duration": "PT5M45S",
 "id": "CK1h71pmBdM",
