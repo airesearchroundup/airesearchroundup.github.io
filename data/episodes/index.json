@@ -28,7 +28,7 @@
 "title": "Safety, Privacy & Alignment"
 },
 {
-"count": 552,
+"count": 553,
 "description": "Auto-curated \"Agents & Computer-Use\" playlist.",
 "id": "PLaqtT9NC6DWJQ8yIKY8s1YVlTKRK2jyFv",
 "title": "Agents & Computer-Use"
@@ -58,13 +58,13 @@
 "title": "Science & Math"
 },
 {
-"count": 713,
+"count": 714,
 "description": "Auto-curated \"Architectures, Optimization & RL\" playlist.",
 "id": "PLaqtT9NC6DWI2NBbUIYzAX6Q9mH2VjqgX",
 "title": "Architectures, Optimization & RL"
 },
 {
-"count": 917,
+"count": 918,
 "description": "Auto-curated \"Computer Vision & Multimodal (Vision–Language) Models\" research videos from AI Research Roundup.",
 "id": "PLaqtT9NC6DWL8Yd96vgkuwsx9OYs60Enu",
 "title": "VLMs, Image & Video Generation"
@@ -76,13 +76,13 @@
 "title": "ICLR papers"
 },
 {
-"count": 1925,
+"count": 1926,
 "description": "ArXiv papers trending on X (Twitter).",
 "id": "PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4",
 "title": "Trending on X"
 },
 {
-"count": 2426,
+"count": 2428,
 "description": "Huggingface trending papers from https://huggingface.co/papers.",
 "id": "PLaqtT9NC6DWIki6jQXi4x63ylNxelslic",
 "title": "Huggingface trending papers"

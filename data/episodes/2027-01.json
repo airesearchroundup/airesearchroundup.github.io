@@ -1,0 +1,58 @@
+[
+{
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models' Looped language models reuse one block of layers many times per token, and every loop reads the whole key-value cache again, creating a costly memory bottleneck. The paper proposes ROLM (Read Once, Loop Many), which treats chunks of the context as experts in a mixture-of-experts layer so that their weights can follow the query across loops. All experts run in only a few loops, while the others run a lightweight router and the single most trusted expert, with no training or calibration required. In vLLM, the authors report that ROLM cuts attention memory traffic to 15% and makes decode steps 3.3× faster on Huginn, and 1.7× faster on Dory2.0-4B at 128K context. Across four model families and six benchmarks, it stays within one point of exact attention accuracy, with no significant differences. Paper URL: https://arxiv.org/pdf/2612.46794 #AI #MachineLearning #DeepLearning #LoopedLanguageModels #LongContext #LLMInference #KVCache",
+"duration": "PT5M41S",
+"id": "l5loVA67LZ8",
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+],
+"published": "2027-01-01T01:04:11Z",
+"tags": [
+"AI",
+"Attention Mechanism",
+"DeepLearning",
+"Efficient Decoding",
+"Huginn",
+"KV Cache",
+"LLM Inference",
+"Long Context",
+"Looped Language Models",
+"MachineLearning",
+"Mixture of Experts",
+"Podcast",
+"ROLM",
+"Research",
+"vLLM"
+],
+"title": "ROLM: 3.3× Faster Huginn Decoding in vLLM",
+"views": 0
+},
+{
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Reelvolve: Recursively Self-Evolving Code-Video Agents' Code-video agents use 3D programs to render proxy videos that guide video foundation models, but the results can stray from the code's timing or copy the proxy's crude appearance. Reelvolve is a framework that lets these agents run controlled experiments and revise their production strategies, including instructions, reusable tools and workflows. It passes on both validated programs and the knowledge gained during exploration, allowing the division of control between code and video model to evolve. The authors also introduce CVRSI-Bench to evaluate recursive self-improvement, and report overall score gains over the initial agent of 7.1% with MiniMax H3 and 6.0% with Seedance 2.5. Paper URL: https://arxiv.org/abs/2612.45391 #AI #MachineLearning #DeepLearning #VideoGeneration #AIAgents #SelfImprovingAI #Reelvolve\n\nResources:\n- GitHub: https://github.com/merrick-lei/reelvolve",
+"duration": "PT5M43S",
+"id": "GgfLBg_ubSQ",
+"playlists": [
+"PLaqtT9NC6DWIki6jQXi4x63ylNxelslic"
+],
+"published": "2027-01-01T00:42:41Z",
+"tags": [
+"AI",
+"AI Agents",
+"CVRSI-Bench",
+"Code-Video Agents",
+"DeepLearning",
+"MachineLearning",
+"MiniMax H3",
+"Podcast",
+"Recursive Self-Improvement",
+"Reelvolve",
+"Research",
+"Seedance 2.5",
+"Three.js",
+"Video Foundation Models",
+"Video Generation"
+],
+"title": "Reelvolve: Outscores Its Initial Agent",
+"views": 1
+}
+]

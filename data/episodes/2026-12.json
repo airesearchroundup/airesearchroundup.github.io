@@ -1,5 +1,32 @@
 [
 {
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?' Wearable devices like smart glasses rely on local hand pose estimation for gesture interaction, yet tight storage limits mean both model weights and inference code must fit into a small footprint. Daniel Sungho Jung and Kyoung Mu Lee introduce ByteHand, a 2D hand pose estimator that predicts 21 joint locations from a single 64 x 64 RGB hand image under a unified byte budget covering Python source code, weights, constants, and decoding tables. To handle diverse hand orientations with minimal parameters, ByteHand reuses ternary appearance filters across rotations and reflections using Fourier-domain circular correlation. Its larger variant scores individual fingers and refines joint predictions iteratively in local parent-bone coordinates before fusing multi-view estimates via consensus voting. On the FreiHAND benchmark, ByteHand achieves 33.07% PCK@0.1 in 1,017 bytes and 55.44% PCK@0.1 in 16,374 bytes. Paper URL: https://arxiv.org/pdf/2612.47693 #AI #MachineLearning #DeepLearning #HandPoseEstimation #ComputerVision #WearableAI #EdgeAI #ByteHand",
+"duration": "PT5M27S",
+"id": "EWnGiP5SEc4",
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+],
+"published": "2026-12-31T23:47:02Z",
+"tags": [
+"2DHandPose",
+"AI",
+"AIResearch",
+"ByteHand",
+"ComputerVision",
+"DeepLearning",
+"EdgeAI",
+"FreiHAND",
+"HandPoseEstimation",
+"MachineLearning",
+"ModelCompression",
+"Podcast",
+"SmartGlasses",
+"WearableAI"
+],
+"title": "ByteHand: Mapping Hand Joints",
+"views": 3
+},
+{
 "description": "Robot Blasts Rust Off Ship Hulls\n\nFull breakdown: Stanford Researcher Says Claude Never Told His Team | Top 5 AI Stories This Week\nhttps://youtu.be/qCr8MycI3GE\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/uu_7OgPKs_k/",
 "duration": "PT42S",
 "id": "uu_7OgPKs_k",
@@ -65,7 +92,7 @@
 "VideoCompression"
 ],
 "title": "VAMANA4D: Can 4D Stream?",
-"views": 4
+"views": 5
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Omni Agents' Last Exam' Existing multimodal benchmarks mostly test passive question answering or isolated edits, missing the interdependent cross-modal decisions required in real professional media work. To close this gap, the authors introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon audio-visual workflows across 8 professional domains, bundling 2,140 input files and 61.1 hours of media. Agents run inside a unified Ubuntu GPU container equipped with professional media tools like FFmpeg, Blender, REAPER, and Shotcut alongside 24 local specialist models, while isolated host-side verifiers grade submissions through integrity gates, deterministic metrics, and multimodal judging. Across three rounds and 4,447 scored runs evaluating 17 frontier model-harness configurations, top-ranked Claude Opus 5.6 averages 62.34/100 ahead of GPT-6.3 Astra at 59.30, showing substantial room for improvement. The analysis also finds that 70.5% of zero scores come from missing deliverables or failed hard verification gates, and identifies perception and understanding as the leading source of agent errors. Paper URL: https://arxiv.org/abs/2612.48994 #AI #MachineLearning #DeepLearning #MultimodalAI #AIAgents #AudioVisual #AIBenchmark #OmniALE\n\nResources:\n- GitHub: https://github.com/NJU-LINK/OmniALE\n\nEpisode page: https://airesearchroundup.github.io/episodes/Ej2RF1vU0R8/",
@@ -92,7 +119,7 @@
 "Research"
 ],
 "title": "OmniALE: Testing Media Agents",
-"views": 24
+"views": 30
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'CryoEmu: From Raw Cryo-EM Particles to All-Atom Biomolecular Ensembles via Pair-Representation Mixtures' Cryo-electron microscopy can capture molecular machines across many functional states, yet routine density-based pipelines often restrict atomic modeling to only a few well-populated conformations due to high compute and expert-time demands. CryoEmu addresses this bottleneck by modeling all-atom biomolecular ensembles directly from raw cryo-EM particle images without reconstructing intermediate density maps, precomputing poses, or requiring class labels. The method represents an ensemble as a weighted mixture in the pair-representation space of a pretrained biomolecular diffusion model, such as Boltz2 or BioEmu2, and trains via maximum a posteriori estimation while marginalizing over unknown particle poses. Using split-merge expectation maximization, CryoEmu automatically adapts the number of mixture components to capture distinct conformational states. In experiments, CryoEmu recovers both activated conformations of the bacterial DNA damage sensor UvrA, including one missed by both base models, and captures inward-open, outward-open, and a potential intermediate state for the ABC transporter MsbA. Paper URL: https://arxiv.org/pdf/2612.44996 #AI #MachineLearning #DeepLearning #CryoEM #StructuralBiology #BiomolecularModeling #DiffusionModels #CryoEmu\n\nEpisode page: https://airesearchroundup.github.io/episodes/LawIyzSzqTU/",
@@ -118,7 +145,7 @@
 "StructuralBiology"
 ],
 "title": "CryoEmu: Recovers Both UvrA States",
-"views": 15
+"views": 19
 },
 {
 "description": "What the AI research community is buzzing about today (Dec 31, 2026).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Elon Musk Opens Closed Beta for Grok 5\n00:21 - Qwen Releases Qwen-Audio-4 Live, ASR, and TTS Series\n00:38 - ByteDance Seed Unveils Programmable SeedWorld 1.0 Preview\n00:57 - Gemini 4 Neon 2 Leaks in Google Linux Doc\n01:11 - FBI Probes Gemini 4 Carbon Theft After SEC Filing\n01:28 - NYT: SpaceX Secretly Distilled Claude to Train Grok\n01:43 - Amodei Makes Security Anthropic's Top Priority After Attacks\n01:58 - NSA Warns AI Weakens P-256 and Ed25519 Encryption\n02:13 - Telegram's On-Device TinyASR Hits #1 on Hugging Face\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Elon Musk Opens Closed Beta for Grok 5\n• Discussion Thread: https://x.com/elonmusk/status/2138440381725319215\n• Also posted by: @Haleeeemahh, @cb_doge, @chrispark, @larsencc\n\nStory 2: Qwen Releases Qwen-Audio-4 Live, ASR, and TTS Series\n• Discussion Thread: https://x.com/Alibaba_Qwen/status/2138470285439598687\n• Paper / Code: https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&service-site=international\n\nStory 3: ByteDance Seed Unveils Programmable SeedWorld 1.0 Preview\n• Discussion Thread: https://x.com/ByteDanceSeed_/status/2138299437063733306\n• Paper / Code: https://seed.bytedance.com/en/seedworld\n\nStory 4: Gemini 4 Neon 2 Leaks in Google Linux Doc\n• Discussion Thread: https://x.com/Lentils80/status/2138539449034359286\n• Also posted by: @Haleeeemahh, @KrishnaBuildsAI, @thtbee_\n\nStory 5: FBI Probes Gemini 4 Carbon Theft After SEC Filing\n• Discussion Thread: https://x.com/sysxplore/status/2138039881435582497\n• Also posted by: @AiBattle_, @ClementDelangue, @LuminaBench, @SidraMiconi\n\nStory 6: NYT: SpaceX Secretly Distilled Claude to Train Grok\n• Discussion Thread: https://x.com/synthwavedd/status/2138305556473319664\n• Also posted by: @GavinSBaker, @Jeremybtc, @Ric_RTP, @StarPlatinum_\n\nStory 7: Amodei Makes Security Anthropic's Top Priority After Attacks\n• Discussion Thread: https://x.com/DarioAmodei/status/2138418069097906601\n• Also posted by: @LuminaBench, @TokenGremlin, @superalesha\n\nStory 8: NSA Warns AI Weakens P-256 and Ed25519 Encryption\n• Discussion Thread: https://x.com/IntCyberDigest/status/2138428420568805600\n• Paper / Code: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/\n• Also posted by: @SadAlbert10, @kaepora\n\nStory 9: Telegram's On-Device TinyASR Hits #1 on Hugging Face\n• Discussion Thread: https://x.com/durov/status/2137949554876313742\n• Paper / Code: http://huggingface.co/TelegramMessenger/TinyASR\n• Also posted by: @ArtificialAnlys, @Teknium, @superalesha, @vishalsingh2972\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• NVIDIA Unveils SceneAnything for Editable 3D Blender Scenes: https://x.com/NVIDIAAI/status/2138315060007030864\n• Unsloth Launches Open-Source Creative Studio for Local Media: https://x.com/UnslothAI/status/2138283930663149622\n• Report: ByteDance Plans Seedance 3.0 for February 2027: https://x.com/AiBattle_/status/2138208895646531636\n\n🔎 HOW WE PICKED:\nWe fetched 531 posts from 365 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2026-12-31 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/FFv2ZBQat7E/",
