@@ -45,6 +45,28 @@
 "views": 0
 },
 {
+"description": "ByteHand: Mapping Hand Joints\n\nFull breakdown: ByteHand: Mapping Hand Joints\nhttps://youtu.be/EWnGiP5SEc4\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"duration": "",
+"id": "2rqH1FIoeJ4",
+"playlists": [],
+"published": "2027-01-01T03:31:05Z",
+"source": "rss",
+"tags": [],
+"title": "ByteHand: Mapping Hand Joints #Shorts",
+"views": 1
+},
+{
+"description": "Robot Arm Learns To Write\n\nFull breakdown: AI Agents Turned a Chip Task Into a Virtual Wedding\nhttps://youtu.be/Mq-BBnFbp9E\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"duration": "",
+"id": "Hmy6U0gaWDI",
+"playlists": [],
+"published": "2027-01-01T03:25:39Z",
+"source": "rss",
+"tags": [],
+"title": "Robot Arm Learns To Write #Shorts",
+"views": 2
+},
+{
 "description": "Video Attention: Can Speedups Compound?\n\nFull breakdown: Video Attention: Can Speedups Compound?\nhttps://youtu.be/3Tvq1BTkcgc\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/FdVGp-YEZHk/",
 "duration": "PT1M2S",
 "id": "FdVGp-YEZHk",
@@ -87,6 +109,17 @@
 ],
 "title": "Video Attention: Can Speedups Compound?",
 "views": 12
+},
+{
+"description": "SkyCUA: Faster Game Responses\n\nFull breakdown: SkyCUA: Faster Game Responses\nhttps://youtu.be/WvUeVrJarsY\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"duration": "",
+"id": "_uQ5rEUwJvs",
+"playlists": [],
+"published": "2027-01-01T02:05:41Z",
+"source": "rss",
+"tags": [],
+"title": "SkyCUA: Faster Game Responses #Shorts",
+"views": 1
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'SkyCUA: Towards Real-Time Computer-Use Agents' Computer-use agents built on vision-language models often generate a reasoning trace before every click, which delays execution. SkyCUA is a dual-speed framework that pairs a fast policy, which predicts actions in one forward pass, with explicit reasoning on a shared frozen backbone. The fast policy learns from a slow teacher's pre-action hidden state, while difficult steps are routed to the frozen model, which acts and leaves a short plan for later fast steps. The authors report shorter response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, they also report lower inference time and better performance than native reasoning on most multi-step benchmarks, though not all. Paper URL: https://arxiv.org/abs/2612.48821 #AI #MachineLearning #DeepLearning #ComputerUseAgents #SkyCUA #VisionLanguageModels #GUIAgents #RealTimeAI\n\nResources:\n- GitHub: https://github.com/Accio-org/SkyCUA\n- Hugging Face model: https://huggingface.co/Accio-Lab/SkyCUA-27B\n\nEpisode page: https://airesearchroundup.github.io/episodes/WvUeVrJarsY/",
