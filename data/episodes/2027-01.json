@@ -1,6 +1,51 @@
 [
 {
-"description": "Video Attention: Can Speedups Compound?\n\nFull breakdown: Video Attention: Can Speedups Compound?\nhttps://youtu.be/3Tvq1BTkcgc\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'LeanDB: Verifying Synthesized Query Engines With Lean' LLMs can synthesize query engines that substantially speed up SQL workloads compared with general-purpose systems like DuckDB and Umbra, but their formal correctness has been less explored. This ongoing work uses a relational calculus over finite domains, formalized in Lean, as a declarative specification of SQL query behavior. The generated Rust code is extracted into monadic Lean programs with Aeneas, then proved to refine the specification through an abstraction relation between the two database representations. Preliminary results indicate that agentic tools make automating these proofs feasible. For the targeted SQL fragment, the proofs establish functional correctness of the Rust code, which also implies termination and panic freedom. Paper URL: https://arxiv.org/pdf/2612.44661 #AI #MachineLearning #DeepLearning #FormalVerification #LeanProver #RustLang #SQL #Databases",
+"duration": "PT4M49S",
+"id": "ageQuTfYS-0",
+"playlists": [
+"PLaqtT9NC6DWK2KDYuMvn4NOXeiDdEUtN4"
+],
+"published": "2027-01-01T05:10:46Z",
+"tags": [
+"AI",
+"Aeneas",
+"Databases",
+"DeepLearning",
+"Formal Methods",
+"Formal Verification",
+"LLM Code Generation",
+"Lean",
+"LeanDB",
+"MachineLearning",
+"Podcast",
+"Query Engines",
+"Research",
+"Rust",
+"SQL"
+],
+"title": "Lean Proofs: Preliminary Agent Feasibility",
+"views": 0
+},
+{
+"description": "Reelvolve: Outscores Its Initial Agent\n\nFull breakdown: Reelvolve: Outscores Its Initial Agent\nhttps://youtu.be/GgfLBg_ubSQ\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"duration": "PT1M2S",
+"id": "IrZXvWonCic",
+"playlists": [],
+"published": "2027-01-01T03:33:40Z",
+"tags": [
+"AI Research Roundup",
+"AI explained",
+"AI news",
+"Shorts",
+"artificial intelligence",
+"hf"
+],
+"title": "Reelvolve: Outscores Its Initial Agent #Shorts",
+"views": 0
+},
+{
+"description": "Video Attention: Can Speedups Compound?\n\nFull breakdown: Video Attention: Can Speedups Compound?\nhttps://youtu.be/3Tvq1BTkcgc\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/FdVGp-YEZHk/",
 "duration": "PT1M2S",
 "id": "FdVGp-YEZHk",
 "playlists": [],
@@ -14,10 +59,10 @@
 "em"
 ],
 "title": "Video Attention: Can Speedups Compound? #Shorts",
-"views": 0
+"views": 7
 },
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation' The paper examines why combining attention sparsification with 4-bit quantization fails to compound speedups for video Diffusion Transformers on NVIDIA Blackwell GPUs, pointing to softmax overhead and I/O-heavy key smoothing. Sol-Attn2 co-designs the two by sending selected key blocks through 4-bit attention and approximating unselected blocks with centroids, reusing the same coarse scores for both. It also converts attention scores directly into NVFP4 probabilities to avoid slow special-function units. On NVIDIA B300, the authors report that for 10-second MiniMax H3 video generation at 80% sparsity, this training-free method speeds up attention by 8.3 times and end-to-end generation by 1.62 to 2.05 times. Paper URL: https://arxiv.org/pdf/2612.45446 #AI #MachineLearning #DeepLearning #VideoGeneration #DiffusionTransformers #Quantization #SparseAttention",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation' The paper examines why combining attention sparsification with 4-bit quantization fails to compound speedups for video Diffusion Transformers on NVIDIA Blackwell GPUs, pointing to softmax overhead and I/O-heavy key smoothing. Sol-Attn2 co-designs the two by sending selected key blocks through 4-bit attention and approximating unselected blocks with centroids, reusing the same coarse scores for both. It also converts attention scores directly into NVFP4 probabilities to avoid slow special-function units. On NVIDIA B300, the authors report that for 10-second MiniMax H3 video generation at 80% sparsity, this training-free method speeds up attention by 8.3 times and end-to-end generation by 1.62 to 2.05 times. Paper URL: https://arxiv.org/pdf/2612.45446 #AI #MachineLearning #DeepLearning #VideoGeneration #DiffusionTransformers #Quantization #SparseAttention\n\nEpisode page: https://airesearchroundup.github.io/episodes/3Tvq1BTkcgc/",
 "duration": "PT5M6S",
 "id": "3Tvq1BTkcgc",
 "playlists": [
@@ -41,10 +86,10 @@
 "Video Generation"
 ],
 "title": "Video Attention: Can Speedups Compound?",
-"views": 1
+"views": 12
 },
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'SkyCUA: Towards Real-Time Computer-Use Agents' Computer-use agents built on vision-language models often generate a reasoning trace before every click, which delays execution. SkyCUA is a dual-speed framework that pairs a fast policy, which predicts actions in one forward pass, with explicit reasoning on a shared frozen backbone. The fast policy learns from a slow teacher's pre-action hidden state, while difficult steps are routed to the frozen model, which acts and leaves a short plan for later fast steps. The authors report shorter response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, they also report lower inference time and better performance than native reasoning on most multi-step benchmarks, though not all. Paper URL: https://arxiv.org/abs/2612.48821 #AI #MachineLearning #DeepLearning #ComputerUseAgents #SkyCUA #VisionLanguageModels #GUIAgents #RealTimeAI\n\nResources:\n- GitHub: https://github.com/Accio-org/SkyCUA\n- Hugging Face model: https://huggingface.co/Accio-Lab/SkyCUA-27B",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'SkyCUA: Towards Real-Time Computer-Use Agents' Computer-use agents built on vision-language models often generate a reasoning trace before every click, which delays execution. SkyCUA is a dual-speed framework that pairs a fast policy, which predicts actions in one forward pass, with explicit reasoning on a shared frozen backbone. The fast policy learns from a slow teacher's pre-action hidden state, while difficult steps are routed to the frozen model, which acts and leaves a short plan for later fast steps. The authors report shorter response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, they also report lower inference time and better performance than native reasoning on most multi-step benchmarks, though not all. Paper URL: https://arxiv.org/abs/2612.48821 #AI #MachineLearning #DeepLearning #ComputerUseAgents #SkyCUA #VisionLanguageModels #GUIAgents #RealTimeAI\n\nResources:\n- GitHub: https://github.com/Accio-org/SkyCUA\n- Hugging Face model: https://huggingface.co/Accio-Lab/SkyCUA-27B\n\nEpisode page: https://airesearchroundup.github.io/episodes/WvUeVrJarsY/",
 "duration": "PT5M46S",
 "id": "WvUeVrJarsY",
 "playlists": [
@@ -97,7 +142,7 @@
 "vLLM"
 ],
 "title": "ROLM: 3.3× Faster Huginn Decoding in vLLM",
-"views": 1
+"views": 12
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Reelvolve: Recursively Self-Evolving Code-Video Agents' Code-video agents use 3D programs to render proxy videos that guide video foundation models, but the results can stray from the code's timing or copy the proxy's crude appearance. Reelvolve is a framework that lets these agents run controlled experiments and revise their production strategies, including instructions, reusable tools and workflows. It passes on both validated programs and the knowledge gained during exploration, allowing the division of control between code and video model to evolve. The authors also introduce CVRSI-Bench to evaluate recursive self-improvement, and report overall score gains over the initial agent of 7.1% with MiniMax H3 and 6.0% with Seedance 2.5. Paper URL: https://arxiv.org/abs/2612.45391 #AI #MachineLearning #DeepLearning #VideoGeneration #AIAgents #SelfImprovingAI #Reelvolve\n\nResources:\n- GitHub: https://github.com/merrick-lei/reelvolve\n\nEpisode page: https://airesearchroundup.github.io/episodes/GgfLBg_ubSQ/",
@@ -125,6 +170,6 @@
 "Video Generation"
 ],
 "title": "Reelvolve: Outscores Its Initial Agent",
-"views": 2
+"views": 11
 }
 ]
