@@ -1,28 +1,61 @@
 [
 {
-"description": "What the AI research community is buzzing about today (Jan 02, 2027).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Nemotron 4 Report\n00:24 - Grok 5 Terms\n00:44 - Grok 5 Beta Expansion\n00:57 - Grok Bot on X Plus\n01:13 - Gemini 4 Neon 2 Sighting\n01:30 - Anthropic Wiretap Lawsuit\n01:50 - PewDiePie's Ajax 9B\n02:04 - Arcee Releases Base Models\n02:18 - Tesla Optimus Gen 3\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Nvidia's Nemotron 4 Reportedly Due This Week\n• Discussion Thread: https://x.com/jessexai_/status/2139114987889037653\n• Also posted by: @Kalshi, @Yuchenj_UW\n\nStory 2: SpaceXSI Will Loosen Confusion Over Grok 5 Terms\n• Discussion Thread: https://x.com/SpaceXSI/status/2139165034978718117\n• Also posted by: @digitalnoah\n\nStory 3: Grok 5 Beta Expands to 10,000 Users\n• Discussion Thread: https://x.com/elonmusk/status/2139127433043341772\n• Also posted by: @milichab\n\nStory 4: Grok Bot Reportedly Reaches $8 X Plus Plan\n• Discussion Thread: https://x.com/testingcatalog/status/2139069346164981846\n\nStory 5: Leak: Gemini 4 Neon 2 Appears in Code Reviews\n• Discussion Thread: https://x.com/StatsWire/status/2138594759903993862\n• Also posted by: @KrishnaBuildsAI, @kimmonismus\n\nStory 6: Anthropic Hit With Wiretap Lawsuit Over Sift Leak\n• Discussion Thread: https://x.com/ns123abc/status/2139249762884833362\n• Paper / Code: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider\n• Also posted by: @Klaudnin3, @levithefirst, @mossyish\n\nStory 7: PewDiePie Releases Open-Weight Ajax 9B Agent Model\n• Discussion Thread: https://x.com/vishalsingh2972/status/2138999761227178129\n• Paper / Code: https://huggingface.co/pewdsiepie/Ajax-9B\n• Also posted by: @KalshiAI\n\nStory 8: Arcee CTO Apologizes for Withholding Base Weights\n• Discussion Thread: https://x.com/arcee_ai/status/2139048862539010536\n• Paper / Code: http://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base\n\nStory 9: Tesla Shows Optimus Gen 3 Working Autonomously\n• Discussion Thread: https://x.com/Tesla/status/2138675713834365309\n• Also posted by: @FearedBuck, @niccruzpatane\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Model Claims to Break Cosmic Censorship: https://x.com/Binkg_/status/2138767796159021153\n• Grok 5 Tests Show Where Extra Effort Pays: https://x.com/ArtificialAnlys/status/2139211257718976925\n• Spotted: Gemini Flash Next and Pro Next: https://x.com/StatsWire/status/2138662387322327203\n\n🔎 HOW WE PICKED:\nWe fetched 583 posts from 410 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2027-01-02 09:48 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
-"duration": "",
-"id": "ONFVGy_mihg",
+"description": "Can a stretchy sensor suit spot a curved spine from how your back moves?\n\nBy combining two one-direction stretch sensors and two layered motion-vector sensors (which detect both stretch amount and direction) in a bodysuit paired with AI, researchers demonstrated a radiation-free approach to screen for scoliosis and identify curve location, with exploratory and preliminary feasibility results for estimating curve severity.\n\nTHE PAPER\nA motion vector sensor-enabled 3D spinal morphology monitoring suit for intelligent scoliosis identification\nLiangxu Xu, Guilin Chen, Hongjun Liu, Xuan Zhao, Chao Yao, Haonan Si and others. Nature Communications, October 30, 2026\nhttps://doi.org/10.1038/s41467-026-79186-1\nLicence: CC BY-NC-ND 4.0\n\nHow the study was done: A sensor engineering study and multi-center human trial of 190 young participants (145 scoliosis patients, average age 14.04, and 45 healthy controls, average age 14.10) across four hospitals and one school-based screening program, including a 57-person external test group at Zhejiang University Hospital.\n\nCHAPTERS\n0:00 The question\n0:35 Why Checking Is Hard\n1:33 Building The Sensor Suit\n2:40 Testing 190 Young People\n4:10 What This Could Change\n5:13 What it means\n\nThe script, animations and narration are AI-generated. The research paper and its figures belong to their owners. This episode explains a single study and offers no medical advice.",
+"duration": "PT5M44S",
+"id": "7AW50HKqc74",
 "playlists": [],
-"published": "2027-01-02T10:18:16Z",
-"source": "rss",
-"tags": [],
-"title": "Jan. 2, '27: Nvidia's Nemotron 4 Reportedly Due This Week",
+"published": "2027-01-02T11:00:40Z",
+"tags": [
+"AI Research Roundup",
+"AI Study Explained",
+"AI research",
+"Nature Communications",
+"artificial intelligence",
+"new study",
+"science explained"
+],
+"title": "AI Screened for Scoliosis Without X-Rays in a Suit Trial | AI Study Explained",
 "views": 0
 },
 {
+"description": "What the AI research community is buzzing about today (Jan 02, 2027).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Nemotron 4 Report\n00:24 - Grok 5 Terms\n00:44 - Grok 5 Beta Expansion\n00:57 - Grok Bot on X Plus\n01:13 - Gemini 4 Neon 2 Sighting\n01:30 - Anthropic Wiretap Lawsuit\n01:50 - PewDiePie's Ajax 9B\n02:04 - Arcee Releases Base Models\n02:18 - Tesla Optimus Gen 3\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Nvidia's Nemotron 4 Reportedly Due This Week\n• Discussion Thread: https://x.com/jessexai_/status/2139114987889037653\n• Also posted by: @Kalshi, @Yuchenj_UW\n\nStory 2: SpaceXSI Will Loosen Confusion Over Grok 5 Terms\n• Discussion Thread: https://x.com/SpaceXSI/status/2139165034978718117\n• Also posted by: @digitalnoah\n\nStory 3: Grok 5 Beta Expands to 10,000 Users\n• Discussion Thread: https://x.com/elonmusk/status/2139127433043341772\n• Also posted by: @milichab\n\nStory 4: Grok Bot Reportedly Reaches $8 X Plus Plan\n• Discussion Thread: https://x.com/testingcatalog/status/2139069346164981846\n\nStory 5: Leak: Gemini 4 Neon 2 Appears in Code Reviews\n• Discussion Thread: https://x.com/StatsWire/status/2138594759903993862\n• Also posted by: @KrishnaBuildsAI, @kimmonismus\n\nStory 6: Anthropic Hit With Wiretap Lawsuit Over Sift Leak\n• Discussion Thread: https://x.com/ns123abc/status/2139249762884833362\n• Paper / Code: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider\n• Also posted by: @Klaudnin3, @levithefirst, @mossyish\n\nStory 7: PewDiePie Releases Open-Weight Ajax 9B Agent Model\n• Discussion Thread: https://x.com/vishalsingh2972/status/2138999761227178129\n• Paper / Code: https://huggingface.co/pewdsiepie/Ajax-9B\n• Also posted by: @KalshiAI\n\nStory 8: Arcee CTO Apologizes for Withholding Base Weights\n• Discussion Thread: https://x.com/arcee_ai/status/2139048862539010536\n• Paper / Code: http://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base\n\nStory 9: Tesla Shows Optimus Gen 3 Working Autonomously\n• Discussion Thread: https://x.com/Tesla/status/2138675713834365309\n• Also posted by: @FearedBuck, @niccruzpatane\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Model Claims to Break Cosmic Censorship: https://x.com/Binkg_/status/2138767796159021153\n• Grok 5 Tests Show Where Extra Effort Pays: https://x.com/ArtificialAnlys/status/2139211257718976925\n• Spotted: Gemini Flash Next and Pro Next: https://x.com/StatsWire/status/2138662387322327203\n\n🔎 HOW WE PICKED:\nWe fetched 583 posts from 410 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2027-01-02 09:48 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"duration": "PT2M42S",
+"id": "ONFVGy_mihg",
+"playlists": [],
+"published": "2027-01-02T10:18:16Z",
+"tags": [
+"AI Research",
+"AI Research Roundup",
+"AI on X",
+"Alex",
+"Artificial Intelligence",
+"Deep Learning",
+"LLM",
+"Machine Learning",
+"Tech News"
+],
+"title": "Jan. 2, '27: Nvidia's Nemotron 4 Reportedly Due This Week",
+"views": 2
+},
+{
 "description": "Can AI ultrasound match MRI?\n\nFull breakdown: Automated AI Ultrasound Faced Prostate MRI in a Hospital Trial | AI Study Explained\nhttps://youtu.be/SJNtLzZDdn0\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
-"duration": "",
+"duration": "PT50S",
 "id": "hRqMl3GBEjM",
 "playlists": [],
 "published": "2027-01-02T09:30:06Z",
-"source": "rss",
-"tags": [],
+"tags": [
+"AI Research Roundup",
+"AI explained",
+"AI news",
+"Shorts",
+"artificial intelligence",
+"journal"
+],
 "title": "Can AI ultrasound match MRI? #Shorts",
-"views": 10
+"views": 7
 },
 {
-"description": "Can AI boost sales when people sell better?\n\nFull breakdown: AI Made Follow-Up Calls for a Chinese Health Insurance Site | AI Study Explained\nhttps://youtu.be/5QrXuLhQ0P0\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"description": "Can AI boost sales when people sell better?\n\nFull breakdown: AI Made Follow-Up Calls for a Chinese Health Insurance Site | AI Study Explained\nhttps://youtu.be/5QrXuLhQ0P0\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/ppS2q0iW-dQ/",
 "duration": "PT1M1S",
 "id": "ppS2q0iW-dQ",
 "playlists": [],
@@ -36,10 +69,10 @@
 "journal"
 ],
 "title": "Can AI boost sales when people sell better? #Shorts",
-"views": 0
+"views": 1
 },
 {
-"description": "Can an AI-guided ultrasound scan find serious prostate cancer as reliably as an MRI?\n\nWe now have the first prospective head-to-head trial suggesting that AI-assisted multiparametric ultrasound with automated image acquisition faces barriers to immediately replacing MRI—because it did not show non-inferiority for detecting clinically significant cancer overall, had to exclude one in five enrolled men for mpUS-related issues, and led to more benign biopsies—even though it stayed within the non-inferiority margin for higher-grade, more aggressive tumors.\n\nTHE PAPER\nArtificial intelligence-assisted multiparametric ultrasound versus MRI to detect prostate cancer (PCAVISION): a prospective, multicentre, paired, non-inferiority, diagnostic study in the Netherlands\nvan den Kroonenberg DL, van den Bosch SM, Jager A, Reitsma JB, Postema AW, Brembilla G and others. The Lancet Digital Health, December 9, 2026\nhttps://doi.org/10.1016/j.landig.2026.101076\nLicence: CC BY 4.0\nThe film was made from an earlier version of the text (discovery.ucl.ac.uk).\n\nHow the study was done: A prospective head-to-head diagnostic trial at five Dutch hospitals that screened 941 men for eligibility, enrolled 467 men with suspected prostate cancer who had never had a biopsy before, and compared MRI against AI-assisted ultrasound in the 352 men whose scans from both tests could be evaluated (after 115 were excluded, mostly due to ultrasound issues).\n\nCHAPTERS\n0:00 The question\n0:38 Why MRI Gets Stuck\n1:40 Putting AI Beside MRI\n2:53 Where the Wand Stumbled\n4:17 What It Actually Caught\n5:20 What it means\n\nThe script, animations and narration are AI-generated. The research paper and its figures belong to their owners. This episode explains a single study and offers no medical advice.",
+"description": "Can an AI-guided ultrasound scan find serious prostate cancer as reliably as an MRI?\n\nWe now have the first prospective head-to-head trial suggesting that AI-assisted multiparametric ultrasound with automated image acquisition faces barriers to immediately replacing MRI—because it did not show non-inferiority for detecting clinically significant cancer overall, had to exclude one in five enrolled men for mpUS-related issues, and led to more benign biopsies—even though it stayed within the non-inferiority margin for higher-grade, more aggressive tumors.\n\nTHE PAPER\nArtificial intelligence-assisted multiparametric ultrasound versus MRI to detect prostate cancer (PCAVISION): a prospective, multicentre, paired, non-inferiority, diagnostic study in the Netherlands\nvan den Kroonenberg DL, van den Bosch SM, Jager A, Reitsma JB, Postema AW, Brembilla G and others. The Lancet Digital Health, December 9, 2026\nhttps://doi.org/10.1016/j.landig.2026.101076\nLicence: CC BY 4.0\nThe film was made from an earlier version of the text (discovery.ucl.ac.uk).\n\nHow the study was done: A prospective head-to-head diagnostic trial at five Dutch hospitals that screened 941 men for eligibility, enrolled 467 men with suspected prostate cancer who had never had a biopsy before, and compared MRI against AI-assisted ultrasound in the 352 men whose scans from both tests could be evaluated (after 115 were excluded, mostly due to ultrasound issues).\n\nCHAPTERS\n0:00 The question\n0:38 Why MRI Gets Stuck\n1:40 Putting AI Beside MRI\n2:53 Where the Wand Stumbled\n4:17 What It Actually Caught\n5:20 What it means\n\nThe script, animations and narration are AI-generated. The research paper and its figures belong to their owners. This episode explains a single study and offers no medical advice.\n\nEpisode page: https://airesearchroundup.github.io/episodes/SJNtLzZDdn0/",
 "duration": "PT5M53S",
 "id": "SJNtLzZDdn0",
 "playlists": [],
@@ -71,7 +104,7 @@
 "hf"
 ],
 "title": "LYNIC Model: Tracking Patient Stays #Shorts",
-"views": 9
+"views": 15
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers' The paper asks why language models without chain of thought can solve hard arithmetic in isolation yet stall when composing such operations serially within one forward pass. Across 37 models and 143 operators, the authors separate single execution, transfer of intermediate results, and re-execution of the same operator, finding that re-execution on hard arithmetic remains nearly stagnant across scale and post-training, although a few closed frontier models break this plateau. Looped Transformers share weights across passes, but nearly every open-weight looped model evaluated still fails to gain arithmetic re-execution, and the authors identify three necessary conditions: repeated access, early activation, and readable results. On Nanbeige4.2-3B, variable-pass continued pretraining plus a small cross-pass linear relay raises trained four-step alternating arithmetic-lookup accuracy from 10.0% to 80.8%. The authors conclude that architecture and training can move some steps that previously required explicit chain of thought into a single forward pass, with implications for chain-of-thought monitoring. Paper URL: https://arxiv.org/pdf/2612.46180 #AI #MachineLearning #DeepLearning #LoopedTransformers #MechanisticInterpretability #ChainOfThought #AISafety\n\nEpisode page: https://airesearchroundup.github.io/episodes/iCWfh27nX8k/",
@@ -186,7 +219,7 @@
 "em"
 ],
 "title": "SPARSE Training-Free Splat Pruning And Merging #Shorts",
-"views": 6
+"views": 7
 },
 {
 "description": "Can AI Recreate Beer's Missing Flavor?\n\nFull breakdown: AI Helped Alcohol-Free Beer Taste More Alcoholic | AI Study Explained\nhttps://youtu.be/qwBwfdMOmww\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/Woth7tpe3Gg/",
@@ -232,7 +265,7 @@
 "Splat Pruning"
 ],
 "title": "SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds",
-"views": 36
+"views": 40
 },
 {
 "description": "Grok 5 Frontier LLM for Coding &\n\nFull breakdown: Grok 5: Frontier LLM for Coding & Engineering\nhttps://youtu.be/ik9xyI822lY\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/-XsLFG-3Txc/",
@@ -249,7 +282,7 @@
 "pdf"
 ],
 "title": "Grok 5 Frontier LLM for Coding & #Shorts",
-"views": 60
+"views": 62
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the publication: 'Introducing Grok 5' SpaceX Super Intelligence announces Grok 5 in beta, a frontier model for coding, engineering, and knowledge work. It is described as a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens. According to the announcement, it is the first model built on a new C++ training stack and was trained in 11 days on 220,000 NVIDIA GB300 NVL72 GPUs. The publisher claims it exceeds all publicly available models on real-world SpaceX and Tesla engineering benchmarks and ranks among the strongest on benchmarks such as Artificial Analysis. As this is a promotional launch announcement, its performance and safety claims are the publisher's own rather than independent findings. #AI #MachineLearning #DeepLearning #Grok5 #LLM #AICoding #EngineeringAI #LoopedTransformer\n\nEpisode page: https://airesearchroundup.github.io/episodes/ik9xyI822lY/",
@@ -278,7 +311,7 @@
 "SpaceX Super Intelligence"
 ],
 "title": "Grok 5: Frontier LLM for Coding & Engineering",
-"views": 82
+"views": 83
 },
 {
 "description": "What the AI research community is buzzing about today (Jan 01, 2027).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Codex Privacy Bug\n00:22 - Grok 5 Arrives\n00:42 - Anthropic Apologizes\n01:02 - Musk on Claude Training\n01:18 - River AI's Open Model\n01:33 - MiniMax M4 Weights\n01:47 - Microsoft's Cyber Model\n02:00 - Qwen Speech-to-Text\n02:13 - Alibaba's SkyCUA Agent\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI Admits Codex Bug Sent Local Code Changes\n• Discussion Thread: https://x.com/thsottiaux/status/2138705110570336332\n• Paper / Code: https://github.com/openai/codex/issues/71902\n• Also posted by: @LuminaBench, @code_kartik, @ns123abc, @stephendayai\n\nStory 2: Grok 5 Arrives, Claiming a Top-Three Frontier Spot\n• Discussion Thread: https://x.com/SpaceXSI/status/2138737888007487986\n• Paper / Code: https://spacexsi.com/news/grok-5\n• Also posted by: @AiBattle_, @AlexFinn, @ArtificialAnlys, @ChrisGPT\n\nStory 3: Anthropic's Engineering Chief Apologizes for Privacy Incidents\n• Discussion Thread: https://x.com/AnthropicAI/status/2138823724597948788\n• Also posted by: @DavidRBellamy, @PokeBenchTV, @bindureddy, @kimmonismus\n\nStory 4: Musk Fires Back Over Claude Training Allegations\n• Discussion Thread: https://x.com/elonmusk/status/2138338069463912780\n• Also posted by: @AdamHoltererer, @GavinSBaker, @Houseofyogi, @StarPlatinum_\n\nStory 5: River AI Drops 2.66-Trillion-Parameter Open-Weight Model\n• Discussion Thread: https://x.com/river_ai_inc/status/2138699333369495631\n• Paper / Code: https://huggingface.co/riverai-org/River-1-Base\n• Also posted by: @NVIDIAAI, @eliebakouch, @kimmonismus, @natolambert\n\nStory 6: MiniMax Says M4 Open Weights Are Coming\n• Discussion Thread: https://x.com/RyanLeeMiniMax/status/2138649205132628437\n• Paper / Code: https://huggingface.co/MiniMaxAI/MiniMax-M4\n\nStory 7: Microsoft Puts New MAI Cyber 2 Flash to Work\n• Discussion Thread: https://x.com/satyanadella/status/2138738489374245137\n• Paper / Code: https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/\n• Also posted by: @mustafasuleyman\n\nStory 8: Qwen-Audio-4-ASR Takes #1 in Speech-to-Text\n• Discussion Thread: https://x.com/Alibaba_Qwen/status/2138511056800755952\n\nStory 9: Alibaba Shows SkyCUA, a Faster Computer-Use Agent\n• Discussion Thread: https://x.com/minchoi/status/2138662479706370154\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Model Reportedly Disproves Cosmic Censorship Conjecture: https://x.com/singularity_bly/status/2138785455105540318\n• Small Kimi K3.2 Flash Outscores Far Bigger Models: https://x.com/AiBattle_/status/2138374283051044914\n• Gemini 4 Reportedly Tops 10 of 12 Medical Benchmarks: https://x.com/thesupermannx/status/2138648635827196391\n\n🔎 HOW WE PICKED:\nWe fetched 570 posts from 381 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2027-01-01 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/TvVharLmULQ/",
@@ -317,7 +350,7 @@
 "em"
 ],
 "title": "PointmapVLA: Beats Compared Real-World Baselines #Shorts",
-"views": 69
+"views": 71
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps' Vision-language-action models often struggle with precise manipulation because images do not directly provide the metric 3D geometry of the physical world. PointmapVLA is pretrained at scale with robot-centric pointmaps, jointly learning from robot demonstrations and 3D spatial visual question answering. To support this, the authors build a pointmap-paired corpus of 210.3K robot demonstrations and 10.7M 3D spatial VQA examples. The paper reports 99.0% on LIBERO, 92.4% on LIBERO-Plus, and 78.2% on RoboCasa, outperforming recent state-of-the-art methods on the latter two. In real-world manipulation, it outperforms all compared baselines on every task, including under unseen target heights, lighting, and camera viewpoints. Paper URL: https://arxiv.org/pdf/2612.43639 #AI #MachineLearning #DeepLearning #Robotics #VisionLanguageAction #Pointmaps #3DVision #RobotLearning\n\nResources:\n- GitHub: https://github.com/DAVIAN-Robotics/PointmapVLA\n\nEpisode page: https://airesearchroundup.github.io/episodes/CK1h71pmBdM/",
@@ -363,7 +396,7 @@
 "em"
 ],
 "title": "AI Agents: Testing Chip Design #Shorts",
-"views": 36
+"views": 38
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Vibe-Attention: A Silicon-Validated 28 nm Attention Chip Designed and Taped Out with AI Agents in Three Days' The paper presents Vibe-Attention, an accelerator that computes one complete INT8 attention head, a building block of large language models. AI coding agents led the design from specification to tape-out in three days, while two human designers defined the specifications, selected the architecture and reviewed each stage. The chip was fabricated in 28 nm CMOS, and its measured outputs match the agent-written reference model bit for bit on all 458,752 values from 14 input sets. A newer agent also produced a redesign that, in simulation, matches the silicon results and computes a head 13.91 times faster at equal clock frequency. The authors have made the RTL, reference model and recorded chip outputs public. Paper URL: https://arxiv.org/pdf/2612.43926 #AI #MachineLearning #DeepLearning #ChipDesign #AIAgents #AIAccelerator #RTL\n\nEpisode page: https://airesearchroundup.github.io/episodes/FtZSQzQje5M/",
@@ -426,7 +459,7 @@
 "em"
 ],
 "title": "Lean Proofs: Preliminary Agent Feasibility #Shorts",
-"views": 53
+"views": 54
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'LeanDB: Verifying Synthesized Query Engines With Lean' LLMs can synthesize query engines that substantially speed up SQL workloads compared with general-purpose systems like DuckDB and Umbra, but their formal correctness has been less explored. This ongoing work uses a relational calculus over finite domains, formalized in Lean, as a declarative specification of SQL query behavior. The generated Rust code is extracted into monadic Lean programs with Aeneas, then proved to refine the specification through an abstraction relation between the two database representations. Preliminary results indicate that agentic tools make automating these proofs feasible. For the targeted SQL fragment, the proofs establish functional correctness of the Rust code, which also implies termination and panic freedom. Paper URL: https://arxiv.org/pdf/2612.44661 #AI #MachineLearning #DeepLearning #FormalVerification #LeanProver #RustLang #SQL #Databases\n\nEpisode page: https://airesearchroundup.github.io/episodes/ageQuTfYS-0/",
@@ -455,7 +488,7 @@
 "SQL"
 ],
 "title": "Lean Proofs: Preliminary Agent Feasibility",
-"views": 47
+"views": 49
 },
 {
 "description": "Reelvolve: Outscores Its Initial Agent\n\nFull breakdown: Reelvolve: Outscores Its Initial Agent\nhttps://youtu.be/GgfLBg_ubSQ\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/IrZXvWonCic/",
@@ -472,7 +505,7 @@
 "hf"
 ],
 "title": "Reelvolve: Outscores Its Initial Agent #Shorts",
-"views": 82
+"views": 84
 },
 {
 "description": "ByteHand: Mapping Hand Joints\n\nFull breakdown: ByteHand: Mapping Hand Joints\nhttps://youtu.be/EWnGiP5SEc4\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/2rqH1FIoeJ4/",
@@ -506,7 +539,7 @@
 "weekly"
 ],
 "title": "Robot Arm Learns To Write #Shorts",
-"views": 98
+"views": 99
 },
 {
 "description": "Video Attention: Can Speedups Compound?\n\nFull breakdown: Video Attention: Can Speedups Compound?\nhttps://youtu.be/3Tvq1BTkcgc\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/FdVGp-YEZHk/",
@@ -597,7 +630,7 @@
 "Web Agents"
 ],
 "title": "SkyCUA: Faster Game Responses",
-"views": 328
+"views": 366
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models' Looped language models reuse one block of layers many times per token, and every loop reads the whole key-value cache again, creating a costly memory bottleneck. The paper proposes ROLM (Read Once, Loop Many), which treats chunks of the context as experts in a mixture-of-experts layer so that their weights can follow the query across loops. All experts run in only a few loops, while the others run a lightweight router and the single most trusted expert, with no training or calibration required. In vLLM, the authors report that ROLM cuts attention memory traffic to 15% and makes decode steps 3.3× faster on Huginn, and 1.7× faster on Dory2.0-4B at 128K context. Across four model families and six benchmarks, it stays within one point of exact attention accuracy, with no significant differences. Paper URL: https://arxiv.org/pdf/2612.46794 #AI #MachineLearning #DeepLearning #LoopedLanguageModels #LongContext #LLMInference #KVCache\n\nEpisode page: https://airesearchroundup.github.io/episodes/l5loVA67LZ8/",
