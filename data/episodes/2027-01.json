@@ -1,5 +1,40 @@
 [
 {
+"description": "Can AI boost sales when people sell better?\n\nFull breakdown: AI Made Follow-Up Calls for a Chinese Health Insurance Site | AI Study Explained\nhttps://youtu.be/5QrXuLhQ0P0\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"duration": "PT1M1S",
+"id": "ppS2q0iW-dQ",
+"playlists": [],
+"published": "2027-01-02T08:45:04Z",
+"tags": [
+"AI Research Roundup",
+"AI explained",
+"AI news",
+"Shorts",
+"artificial intelligence",
+"journal"
+],
+"title": "Can AI boost sales when people sell better? #Shorts",
+"views": 0
+},
+{
+"description": "Can an AI-guided ultrasound scan find serious prostate cancer as reliably as an MRI?\n\nWe now have the first prospective head-to-head trial suggesting that AI-assisted multiparametric ultrasound with automated image acquisition faces barriers to immediately replacing MRI—because it did not show non-inferiority for detecting clinically significant cancer overall, had to exclude one in five enrolled men for mpUS-related issues, and led to more benign biopsies—even though it stayed within the non-inferiority margin for higher-grade, more aggressive tumors.\n\nTHE PAPER\nArtificial intelligence-assisted multiparametric ultrasound versus MRI to detect prostate cancer (PCAVISION): a prospective, multicentre, paired, non-inferiority, diagnostic study in the Netherlands\nvan den Kroonenberg DL, van den Bosch SM, Jager A, Reitsma JB, Postema AW, Brembilla G and others. The Lancet Digital Health, December 9, 2026\nhttps://doi.org/10.1016/j.landig.2026.101076\nLicence: CC BY 4.0\nThe film was made from an earlier version of the text (discovery.ucl.ac.uk).\n\nHow the study was done: A prospective head-to-head diagnostic trial at five Dutch hospitals that screened 941 men for eligibility, enrolled 467 men with suspected prostate cancer who had never had a biopsy before, and compared MRI against AI-assisted ultrasound in the 352 men whose scans from both tests could be evaluated (after 115 were excluded, mostly due to ultrasound issues).\n\nCHAPTERS\n0:00 The question\n0:38 Why MRI Gets Stuck\n1:40 Putting AI Beside MRI\n2:53 Where the Wand Stumbled\n4:17 What It Actually Caught\n5:20 What it means\n\nThe script, animations and narration are AI-generated. The research paper and its figures belong to their owners. This episode explains a single study and offers no medical advice.",
+"duration": "PT5M53S",
+"id": "SJNtLzZDdn0",
+"playlists": [],
+"published": "2027-01-02T08:00:11Z",
+"tags": [
+"AI Research Roundup",
+"AI Study Explained",
+"AI research",
+"The Lancet Digital Health",
+"artificial intelligence",
+"new study",
+"science explained"
+],
+"title": "Automated AI Ultrasound Faced Prostate MRI in a Hospital Trial | AI Study Explained",
+"views": 2
+},
+{
 "description": "LYNIC Model: Tracking Patient Stays\n\nFull breakdown: LYNIC Model: Tracking Patient Stays\nhttps://youtu.be/kW3DXoikvGc\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/Fqv-BFqdzk0/",
 "duration": "PT1M",
 "id": "Fqv-BFqdzk0",
@@ -42,7 +77,7 @@
 "Weight Sharing"
 ],
 "title": "Open Looped Models: Nearly All Tested Fail Reuse",
-"views": 28
+"views": 29
 },
 {
 "description": "Photos Alone Shaped How Computers Told People\n\nFull breakdown: Photos Alone Shaped How Computers Told People Apart in Tests | AI Study Explained\nhttps://youtu.be/euFaeiCVIKw\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/sXBb9Fzn3m8/",
@@ -77,7 +112,7 @@
 "science explained"
 ],
 "title": "AI Made Follow-Up Calls for a Chinese Health Insurance Site | AI Study Explained",
-"views": 6
+"views": 7
 },
 {
 "description": "OmniALE: Testing Media Agents\n\nFull breakdown: OmniALE: Testing Media Agents\nhttps://youtu.be/Ej2RF1vU0R8\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/8HZDd7Z1Ml0/",
@@ -175,7 +210,7 @@
 "Splat Pruning"
 ],
 "title": "SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds",
-"views": 35
+"views": 36
 },
 {
 "description": "Grok 5 Frontier LLM for Coding &\n\nFull breakdown: Grok 5: Frontier LLM for Coding & Engineering\nhttps://youtu.be/ik9xyI822lY\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/-XsLFG-3Txc/",
@@ -221,7 +256,7 @@
 "SpaceX Super Intelligence"
 ],
 "title": "Grok 5: Frontier LLM for Coding & Engineering",
-"views": 81
+"views": 82
 },
 {
 "description": "What the AI research community is buzzing about today (Jan 01, 2027).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Codex Privacy Bug\n00:22 - Grok 5 Arrives\n00:42 - Anthropic Apologizes\n01:02 - Musk on Claude Training\n01:18 - River AI's Open Model\n01:33 - MiniMax M4 Weights\n01:47 - Microsoft's Cyber Model\n02:00 - Qwen Speech-to-Text\n02:13 - Alibaba's SkyCUA Agent\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: OpenAI Admits Codex Bug Sent Local Code Changes\n• Discussion Thread: https://x.com/thsottiaux/status/2138705110570336332\n• Paper / Code: https://github.com/openai/codex/issues/71902\n• Also posted by: @LuminaBench, @code_kartik, @ns123abc, @stephendayai\n\nStory 2: Grok 5 Arrives, Claiming a Top-Three Frontier Spot\n• Discussion Thread: https://x.com/SpaceXSI/status/2138737888007487986\n• Paper / Code: https://spacexsi.com/news/grok-5\n• Also posted by: @AiBattle_, @AlexFinn, @ArtificialAnlys, @ChrisGPT\n\nStory 3: Anthropic's Engineering Chief Apologizes for Privacy Incidents\n• Discussion Thread: https://x.com/AnthropicAI/status/2138823724597948788\n• Also posted by: @DavidRBellamy, @PokeBenchTV, @bindureddy, @kimmonismus\n\nStory 4: Musk Fires Back Over Claude Training Allegations\n• Discussion Thread: https://x.com/elonmusk/status/2138338069463912780\n• Also posted by: @AdamHoltererer, @GavinSBaker, @Houseofyogi, @StarPlatinum_\n\nStory 5: River AI Drops 2.66-Trillion-Parameter Open-Weight Model\n• Discussion Thread: https://x.com/river_ai_inc/status/2138699333369495631\n• Paper / Code: https://huggingface.co/riverai-org/River-1-Base\n• Also posted by: @NVIDIAAI, @eliebakouch, @kimmonismus, @natolambert\n\nStory 6: MiniMax Says M4 Open Weights Are Coming\n• Discussion Thread: https://x.com/RyanLeeMiniMax/status/2138649205132628437\n• Paper / Code: https://huggingface.co/MiniMaxAI/MiniMax-M4\n\nStory 7: Microsoft Puts New MAI Cyber 2 Flash to Work\n• Discussion Thread: https://x.com/satyanadella/status/2138738489374245137\n• Paper / Code: https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/\n• Also posted by: @mustafasuleyman\n\nStory 8: Qwen-Audio-4-ASR Takes #1 in Speech-to-Text\n• Discussion Thread: https://x.com/Alibaba_Qwen/status/2138511056800755952\n\nStory 9: Alibaba Shows SkyCUA, a Faster Computer-Use Agent\n• Discussion Thread: https://x.com/minchoi/status/2138662479706370154\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Model Reportedly Disproves Cosmic Censorship Conjecture: https://x.com/singularity_bly/status/2138785455105540318\n• Small Kimi K3.2 Flash Outscores Far Bigger Models: https://x.com/AiBattle_/status/2138374283051044914\n• Gemini 4 Reportedly Tops 10 of 12 Medical Benchmarks: https://x.com/thesupermannx/status/2138648635827196391\n\n🔎 HOW WE PICKED:\nWe fetched 570 posts from 381 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2027-01-01 09:45 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/TvVharLmULQ/",
@@ -243,7 +278,7 @@
 "Tech News"
 ],
 "title": "Jan. 1, '27: OpenAI Admits Codex Bug Sent Local Code Changes",
-"views": 35
+"views": 42
 },
 {
 "description": "PointmapVLA: Beats Compared Real-World Baselines\n\nFull breakdown: PointmapVLA: Beats Compared Real-World Baselines\nhttps://youtu.be/CK1h71pmBdM\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/OE95PPqAkmE/",
@@ -289,7 +324,7 @@
 "Vision-Language-Action Models"
 ],
 "title": "PointmapVLA: Beats Compared Real-World Baselines",
-"views": 57
+"views": 60
 },
 {
 "description": "AI Agents: Testing Chip Design\n\nFull breakdown: AI Agents: Testing Chip Design\nhttps://youtu.be/FtZSQzQje5M\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/wg-vQvZ-gCk/",
@@ -306,7 +341,7 @@
 "em"
 ],
 "title": "AI Agents: Testing Chip Design #Shorts",
-"views": 35
+"views": 36
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Vibe-Attention: A Silicon-Validated 28 nm Attention Chip Designed and Taped Out with AI Agents in Three Days' The paper presents Vibe-Attention, an accelerator that computes one complete INT8 attention head, a building block of large language models. AI coding agents led the design from specification to tape-out in three days, while two human designers defined the specifications, selected the architecture and reviewed each stage. The chip was fabricated in 28 nm CMOS, and its measured outputs match the agent-written reference model bit for bit on all 458,752 values from 14 input sets. A newer agent also produced a redesign that, in simulation, matches the silicon results and computes a head 13.91 times faster at equal clock frequency. The authors have made the RTL, reference model and recorded chip outputs public. Paper URL: https://arxiv.org/pdf/2612.43926 #AI #MachineLearning #DeepLearning #ChipDesign #AIAgents #AIAccelerator #RTL\n\nEpisode page: https://airesearchroundup.github.io/episodes/FtZSQzQje5M/",
@@ -352,7 +387,7 @@
 "em"
 ],
 "title": "ROLM: 3.3× Faster Huginn Decoding in vLLM #Shorts",
-"views": 122
+"views": 126
 },
 {
 "description": "Lean Proofs: Preliminary Agent Feasibility\n\nFull breakdown: Lean Proofs: Preliminary Agent Feasibility\nhttps://youtu.be/ageQuTfYS-0\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/VQhJ6Z0MyN8/",
@@ -494,7 +529,7 @@
 "Video Generation"
 ],
 "title": "Video Attention: Can Speedups Compound?",
-"views": 68
+"views": 72
 },
 {
 "description": "SkyCUA: Faster Game Responses\n\nFull breakdown: SkyCUA: Faster Game Responses\nhttps://youtu.be/WvUeVrJarsY\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/_uQ5rEUwJvs/",
@@ -511,7 +546,7 @@
 "hf"
 ],
 "title": "SkyCUA: Faster Game Responses #Shorts",
-"views": 64
+"views": 66
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'SkyCUA: Towards Real-Time Computer-Use Agents' Computer-use agents built on vision-language models often generate a reasoning trace before every click, which delays execution. SkyCUA is a dual-speed framework that pairs a fast policy, which predicts actions in one forward pass, with explicit reasoning on a shared frozen backbone. The fast policy learns from a slow teacher's pre-action hidden state, while difficult steps are routed to the frozen model, which acts and leaves a short plan for later fast steps. The authors report shorter response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, they also report lower inference time and better performance than native reasoning on most multi-step benchmarks, though not all. Paper URL: https://arxiv.org/abs/2612.48821 #AI #MachineLearning #DeepLearning #ComputerUseAgents #SkyCUA #VisionLanguageModels #GUIAgents #RealTimeAI\n\nResources:\n- GitHub: https://github.com/Accio-org/SkyCUA\n- Hugging Face model: https://huggingface.co/Accio-Lab/SkyCUA-27B\n\nEpisode page: https://airesearchroundup.github.io/episodes/WvUeVrJarsY/",
