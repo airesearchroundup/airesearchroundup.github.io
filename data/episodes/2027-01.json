@@ -1,5 +1,27 @@
 [
 {
+"description": "What the AI research community is buzzing about today (Jan 02, 2027).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Nemotron 4 Report\n00:24 - Grok 5 Terms\n00:44 - Grok 5 Beta Expansion\n00:57 - Grok Bot on X Plus\n01:13 - Gemini 4 Neon 2 Sighting\n01:30 - Anthropic Wiretap Lawsuit\n01:50 - PewDiePie's Ajax 9B\n02:04 - Arcee Releases Base Models\n02:18 - Tesla Optimus Gen 3\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Nvidia's Nemotron 4 Reportedly Due This Week\n• Discussion Thread: https://x.com/jessexai_/status/2139114987889037653\n• Also posted by: @Kalshi, @Yuchenj_UW\n\nStory 2: SpaceXSI Will Loosen Confusion Over Grok 5 Terms\n• Discussion Thread: https://x.com/SpaceXSI/status/2139165034978718117\n• Also posted by: @digitalnoah\n\nStory 3: Grok 5 Beta Expands to 10,000 Users\n• Discussion Thread: https://x.com/elonmusk/status/2139127433043341772\n• Also posted by: @milichab\n\nStory 4: Grok Bot Reportedly Reaches $8 X Plus Plan\n• Discussion Thread: https://x.com/testingcatalog/status/2139069346164981846\n\nStory 5: Leak: Gemini 4 Neon 2 Appears in Code Reviews\n• Discussion Thread: https://x.com/StatsWire/status/2138594759903993862\n• Also posted by: @KrishnaBuildsAI, @kimmonismus\n\nStory 6: Anthropic Hit With Wiretap Lawsuit Over Sift Leak\n• Discussion Thread: https://x.com/ns123abc/status/2139249762884833362\n• Paper / Code: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider\n• Also posted by: @Klaudnin3, @levithefirst, @mossyish\n\nStory 7: PewDiePie Releases Open-Weight Ajax 9B Agent Model\n• Discussion Thread: https://x.com/vishalsingh2972/status/2138999761227178129\n• Paper / Code: https://huggingface.co/pewdsiepie/Ajax-9B\n• Also posted by: @KalshiAI\n\nStory 8: Arcee CTO Apologizes for Withholding Base Weights\n• Discussion Thread: https://x.com/arcee_ai/status/2139048862539010536\n• Paper / Code: http://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base\n\nStory 9: Tesla Shows Optimus Gen 3 Working Autonomously\n• Discussion Thread: https://x.com/Tesla/status/2138675713834365309\n• Also posted by: @FearedBuck, @niccruzpatane\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Model Claims to Break Cosmic Censorship: https://x.com/Binkg_/status/2138767796159021153\n• Grok 5 Tests Show Where Extra Effort Pays: https://x.com/ArtificialAnlys/status/2139211257718976925\n• Spotted: Gemini Flash Next and Pro Next: https://x.com/StatsWire/status/2138662387322327203\n\n🔎 HOW WE PICKED:\nWe fetched 583 posts from 410 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2027-01-02 09:48 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.",
+"duration": "",
+"id": "ONFVGy_mihg",
+"playlists": [],
+"published": "2027-01-02T10:18:16Z",
+"source": "rss",
+"tags": [],
+"title": "Jan. 2, '27: Nvidia's Nemotron 4 Reportedly Due This Week",
+"views": 0
+},
+{
+"description": "Can AI ultrasound match MRI?\n\nFull breakdown: Automated AI Ultrasound Faced Prostate MRI in a Hospital Trial | AI Study Explained\nhttps://youtu.be/SJNtLzZDdn0\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"duration": "",
+"id": "hRqMl3GBEjM",
+"playlists": [],
+"published": "2027-01-02T09:30:06Z",
+"source": "rss",
+"tags": [],
+"title": "Can AI ultrasound match MRI? #Shorts",
+"views": 10
+},
+{
 "description": "Can AI boost sales when people sell better?\n\nFull breakdown: AI Made Follow-Up Calls for a Chinese Health Insurance Site | AI Study Explained\nhttps://youtu.be/5QrXuLhQ0P0\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
 "duration": "PT1M1S",
 "id": "ppS2q0iW-dQ",
