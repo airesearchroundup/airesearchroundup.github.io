@@ -1,17 +1,24 @@
 [
 {
 "description": "How many ways can monkeys sort pictures without anyone telling them the rules?\n\nResearchers showed that monkeys could apply many different sorting rules to unfamiliar pictures, and their choices most closely resembled those of computer models trained without language.\n\nTHE PAPER\nA battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks\nHan Zhang, Zhihao Zheng, Jiaqi Hu, Qiao Wang, Mengya Xu, Zhaojiayi Zhou and others. eLife, December 16, 2026\nhttps://doi.org/10.7554/elife.111725\nLicence: CC BY 4.0\n\nHow the study was done: A series of touchscreen experiments involving three adult rhesus monkeys and 33 adult humans, with about 315,000 monkey trials across 26 tasks including smaller variations, plus comparisons with seven computer models that learn to recognize images.\n\nCHAPTERS\n0:00 The question\n0:36 Guess the Rule\n1:16 Learning the Game\n2:11 The Fresh Deck\n3:16 When the Rules Change\n4:05 Who Picks Alike?\n4:55 What it means\n\nThe script, animations and narration are AI-generated. The research paper and its figures belong to their owners. This episode explains a single study and offers no medical advice.",
-"duration": "",
+"duration": "PT5M22S",
 "id": "Sq87DTJlq0w",
 "playlists": [],
 "published": "2027-01-02T14:00:03Z",
-"source": "rss",
-"tags": [],
+"tags": [
+"AI Research Roundup",
+"AI Study Explained",
+"AI research",
+"artificial intelligence",
+"eLife",
+"new study",
+"science explained"
+],
 "title": "AI Best Matched Three Lab Monkeys After Language-Free Training | AI Study Explained",
 "views": 1
 },
 {
-"description": "Agent Interfaces: Can Adapting Help?\n\nFull breakdown: Agent Interfaces: Can Adapting Help?\nhttps://youtu.be/mRIU5fiVzlQ\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"description": "Agent Interfaces: Can Adapting Help?\n\nFull breakdown: Agent Interfaces: Can Adapting Help?\nhttps://youtu.be/mRIU5fiVzlQ\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/froNsOBm5xE/",
 "duration": "PT59S",
 "id": "froNsOBm5xE",
 "playlists": [],
@@ -25,10 +32,10 @@
 "hf"
 ],
 "title": "Agent Interfaces: Can Adapting Help? #Shorts",
-"views": 1
+"views": 2
 },
 {
-"description": "ReThink: Highest Average AI4AI-Bench Score\n\nFull breakdown: ReThink: Highest Average AI4AI-Bench Score\nhttps://youtu.be/VwFI2y_X9LM\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"description": "ReThink: Highest Average AI4AI-Bench Score\n\nFull breakdown: ReThink: Highest Average AI4AI-Bench Score\nhttps://youtu.be/VwFI2y_X9LM\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/wrjSb_cCXng/",
 "duration": "PT1M1S",
 "id": "wrjSb_cCXng",
 "playlists": [],
@@ -42,10 +49,10 @@
 "em"
 ],
 "title": "ReThink: Highest Average AI4AI-Bench Score #Shorts",
-"views": 1
+"views": 8
 },
 {
-"description": "Can an AI sensor suit screen for scoliosis?\n\nFull breakdown: AI Screened for Scoliosis Without X-Rays in a Suit Trial | AI Study Explained\nhttps://youtu.be/7AW50HKqc74\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"description": "Can an AI sensor suit screen for scoliosis?\n\nFull breakdown: AI Screened for Scoliosis Without X-Rays in a Suit Trial | AI Study Explained\nhttps://youtu.be/7AW50HKqc74\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/j7UUpIK8FxM/",
 "duration": "PT1M6S",
 "id": "j7UUpIK8FxM",
 "playlists": [],
@@ -59,10 +66,10 @@
 "journal"
 ],
 "title": "Can an AI sensor suit screen for scoliosis? #Shorts",
-"views": 1
+"views": 12
 },
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'MetaEnv: Learning to Build an Agent-Native World' The paper asks whether digital environments built for humans can be adapted to AI agents, rather than only adapting agents to those environments. Its MetaEnv framework uses experience from source environments, plus local exploration and testing, to build agent-side interface adapters while leaving the LLM backbone and underlying application unchanged. These adapters can change how information is presented, how actions are handled, and what execution feedback the agent receives. Across eight benchmarks, averaged equally, the authors report a score of 64.75 for MetaEnv, compared with 51.23 for the default agent and 56.14 for the strongest baseline. Paper URL: https://arxiv.org/abs/2612.39189 #AI #MachineLearning #DeepLearning #AIAgents #LLMAgents #AgentInterfaces #MetaEnv\n\nResources:\n- GitHub: https://github.com/Violet24K/MetaEnv",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'MetaEnv: Learning to Build an Agent-Native World' The paper asks whether digital environments built for humans can be adapted to AI agents, rather than only adapting agents to those environments. Its MetaEnv framework uses experience from source environments, plus local exploration and testing, to build agent-side interface adapters while leaving the LLM backbone and underlying application unchanged. These adapters can change how information is presented, how actions are handled, and what execution feedback the agent receives. Across eight benchmarks, averaged equally, the authors report a score of 64.75 for MetaEnv, compared with 51.23 for the default agent and 56.14 for the strongest baseline. Paper URL: https://arxiv.org/abs/2612.39189 #AI #MachineLearning #DeepLearning #AIAgents #LLMAgents #AgentInterfaces #MetaEnv\n\nResources:\n- GitHub: https://github.com/Violet24K/MetaEnv\n\nEpisode page: https://airesearchroundup.github.io/episodes/mRIU5fiVzlQ/",
 "duration": "PT4M16S",
 "id": "mRIU5fiVzlQ",
 "playlists": [
@@ -86,10 +93,10 @@
 "Research"
 ],
 "title": "Agent Interfaces: Can Adapting Help?",
-"views": 1
+"views": 4
 },
 {
-"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ReThink: Hierarchical Recurrent Thinking for Autonomous Research' The paper argues that AI-for-AI systems remain largely confined to local optimization, citing unstructured idea generation and inadequate reward attribution as key challenges. ReThink organizes research decisions into trajectories across five levels: Direction, Question, Hypothesis, Mechanism, and Technique. Inspired by recurrent neural networks, each level is a Recurrent Thinking Unit with forward reasoning and backward attribution. Utility-guided data sampling selectively retains and reuses informative research decisions. The authors report that, across multiple LLM backbones, ReThink achieves the highest average normalized score on AI4AI-Bench, with competitive results on real-world scientific tasks. Paper URL: https://arxiv.org/pdf/2612.50127 #AI #MachineLearning #DeepLearning #AI4AI #AutonomousResearch #LLMAgents #ReThink",
+"description": "In this AI Research Roundup episode, Alex discusses the paper: 'ReThink: Hierarchical Recurrent Thinking for Autonomous Research' The paper argues that AI-for-AI systems remain largely confined to local optimization, citing unstructured idea generation and inadequate reward attribution as key challenges. ReThink organizes research decisions into trajectories across five levels: Direction, Question, Hypothesis, Mechanism, and Technique. Inspired by recurrent neural networks, each level is a Recurrent Thinking Unit with forward reasoning and backward attribution. Utility-guided data sampling selectively retains and reuses informative research decisions. The authors report that, across multiple LLM backbones, ReThink achieves the highest average normalized score on AI4AI-Bench, with competitive results on real-world scientific tasks. Paper URL: https://arxiv.org/pdf/2612.50127 #AI #MachineLearning #DeepLearning #AI4AI #AutonomousResearch #LLMAgents #ReThink\n\nEpisode page: https://airesearchroundup.github.io/episodes/VwFI2y_X9LM/",
 "duration": "PT4M40S",
 "id": "VwFI2y_X9LM",
 "playlists": [
@@ -114,10 +121,10 @@
 "Reward Attribution"
 ],
 "title": "ReThink: Highest Average AI4AI-Bench Score",
-"views": 3
+"views": 8
 },
 {
-"description": "Brain Implant: Boosts Speech-Motor Decoding\n\nFull breakdown: Brain Implant: Boosts Speech-Motor Decoding\nhttps://youtu.be/kPqcrN8Z_rc\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts",
+"description": "Brain Implant: Boosts Speech-Motor Decoding\n\nFull breakdown: Brain Implant: Boosts Speech-Motor Decoding\nhttps://youtu.be/kPqcrN8Z_rc\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/KyufmXDf6g4/",
 "duration": "PT1M2S",
 "id": "KyufmXDf6g4",
 "playlists": [],
@@ -131,7 +138,7 @@
 "em"
 ],
 "title": "Brain Implant: Boosts Speech-Motor Decoding #Shorts",
-"views": 12
+"views": 17
 },
 {
 "description": "Can a stretchy sensor suit spot a curved spine from how your back moves?\n\nBy combining two one-direction stretch sensors and two layered motion-vector sensors (which detect both stretch amount and direction) in a bodysuit paired with AI, researchers demonstrated a radiation-free approach to screen for scoliosis and identify curve location, with exploratory and preliminary feasibility results for estimating curve severity.\n\nTHE PAPER\nA motion vector sensor-enabled 3D spinal morphology monitoring suit for intelligent scoliosis identification\nLiangxu Xu, Guilin Chen, Hongjun Liu, Xuan Zhao, Chao Yao, Haonan Si and others. Nature Communications, October 30, 2026\nhttps://doi.org/10.1038/s41467-026-79186-1\nLicence: CC BY-NC-ND 4.0\n\nHow the study was done: A sensor engineering study and multi-center human trial of 190 young participants (145 scoliosis patients, average age 14.04, and 45 healthy controls, average age 14.10) across four hospitals and one school-based screening program, including a 57-person external test group at Zhejiang University Hospital.\n\nCHAPTERS\n0:00 The question\n0:35 Why Checking Is Hard\n1:33 Building The Sensor Suit\n2:40 Testing 190 Young People\n4:10 What This Could Change\n5:13 What it means\n\nThe script, animations and narration are AI-generated. The research paper and its figures belong to their owners. This episode explains a single study and offers no medical advice.\n\nEpisode page: https://airesearchroundup.github.io/episodes/7AW50HKqc74/",
@@ -149,7 +156,7 @@
 "science explained"
 ],
 "title": "AI Screened for Scoliosis Without X-Rays in a Suit Trial | AI Study Explained",
-"views": 1
+"views": 3
 },
 {
 "description": "What the AI research community is buzzing about today (Jan 02, 2027).\nDaily technical brief hosted by Alex on AI Research Roundup.\n\n⏱ TIMESTAMPS:\n00:00 - Nemotron 4 Report\n00:24 - Grok 5 Terms\n00:44 - Grok 5 Beta Expansion\n00:57 - Grok Bot on X Plus\n01:13 - Gemini 4 Neon 2 Sighting\n01:30 - Anthropic Wiretap Lawsuit\n01:50 - PewDiePie's Ajax 9B\n02:04 - Arcee Releases Base Models\n02:18 - Tesla Optimus Gen 3\n\n🔗 FEATURED TWEETS & SOURCE PAPERS:\n\nStory 1: Nvidia's Nemotron 4 Reportedly Due This Week\n• Discussion Thread: https://x.com/jessexai_/status/2139114987889037653\n• Also posted by: @Kalshi, @Yuchenj_UW\n\nStory 2: SpaceXSI Will Loosen Confusion Over Grok 5 Terms\n• Discussion Thread: https://x.com/SpaceXSI/status/2139165034978718117\n• Also posted by: @digitalnoah\n\nStory 3: Grok 5 Beta Expands to 10,000 Users\n• Discussion Thread: https://x.com/elonmusk/status/2139127433043341772\n• Also posted by: @milichab\n\nStory 4: Grok Bot Reportedly Reaches $8 X Plus Plan\n• Discussion Thread: https://x.com/testingcatalog/status/2139069346164981846\n\nStory 5: Leak: Gemini 4 Neon 2 Appears in Code Reviews\n• Discussion Thread: https://x.com/StatsWire/status/2138594759903993862\n• Also posted by: @KrishnaBuildsAI, @kimmonismus\n\nStory 6: Anthropic Hit With Wiretap Lawsuit Over Sift Leak\n• Discussion Thread: https://x.com/ns123abc/status/2139249762884833362\n• Paper / Code: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider\n• Also posted by: @Klaudnin3, @levithefirst, @mossyish\n\nStory 7: PewDiePie Releases Open-Weight Ajax 9B Agent Model\n• Discussion Thread: https://x.com/vishalsingh2972/status/2138999761227178129\n• Paper / Code: https://huggingface.co/pewdsiepie/Ajax-9B\n• Also posted by: @KalshiAI\n\nStory 8: Arcee CTO Apologizes for Withholding Base Weights\n• Discussion Thread: https://x.com/arcee_ai/status/2139048862539010536\n• Paper / Code: http://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base\n\nStory 9: Tesla Shows Optimus Gen 3 Working Autonomously\n• Discussion Thread: https://x.com/Tesla/status/2138675713834365309\n• Also posted by: @FearedBuck, @niccruzpatane\n\n📡 ALSO ON THE RADAR (nearly made the cut):\n• OpenAI Model Claims to Break Cosmic Censorship: https://x.com/Binkg_/status/2138767796159021153\n• Grok 5 Tests Show Where Extra Effort Pays: https://x.com/ArtificialAnlys/status/2139211257718976925\n• Spotted: Gemini Flash Next and Pro Next: https://x.com/StatsWire/status/2138662387322327203\n\n🔎 HOW WE PICKED:\nWe fetched 583 posts from 410 accounts on X from the last 48 hours: official lab and company accounts, researchers and builders, papers/code links, broad AI searches, and X posts about the day's tech-press headlines. We removed bot-amplified, promotional and off-topic posts, grouped the rest into stories, and ranked them by importance, source quality and independent discussion. On-screen likes/views are as of our fetch (2027-01-02 09:48 UTC). It is a sample of X, not all of it.\n\n---\nAI Research Roundup is an automated daily overview covering high-signal developments across machine learning and artificial intelligence.\nSubscribe for daily curated research insights.\n\nEpisode page: https://airesearchroundup.github.io/episodes/ONFVGy_mihg/",
@@ -169,7 +176,7 @@
 "Tech News"
 ],
 "title": "Jan. 2, '27: Nvidia's Nemotron 4 Reportedly Due This Week",
-"views": 4
+"views": 7
 },
 {
 "description": "Can AI ultrasound match MRI?\n\nFull breakdown: Automated AI Ultrasound Faced Prostate MRI in a Hospital Trial | AI Study Explained\nhttps://youtu.be/SJNtLzZDdn0\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/hRqMl3GBEjM/",
@@ -186,7 +193,7 @@
 "journal"
 ],
 "title": "Can AI ultrasound match MRI? #Shorts",
-"views": 17
+"views": 29
 },
 {
 "description": "Can AI boost sales when people sell better?\n\nFull breakdown: AI Made Follow-Up Calls for a Chinese Health Insurance Site | AI Study Explained\nhttps://youtu.be/5QrXuLhQ0P0\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/ppS2q0iW-dQ/",
@@ -221,7 +228,7 @@
 "science explained"
 ],
 "title": "Automated AI Ultrasound Faced Prostate MRI in a Hospital Trial | AI Study Explained",
-"views": 2
+"views": 3
 },
 {
 "description": "LYNIC Model: Tracking Patient Stays\n\nFull breakdown: LYNIC Model: Tracking Patient Stays\nhttps://youtu.be/kW3DXoikvGc\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/Fqv-BFqdzk0/",
@@ -301,7 +308,7 @@
 "science explained"
 ],
 "title": "AI Made Follow-Up Calls for a Chinese Health Insurance Site | AI Study Explained",
-"views": 7
+"views": 6
 },
 {
 "description": "OmniALE: Testing Media Agents\n\nFull breakdown: OmniALE: Testing Media Agents\nhttps://youtu.be/Ej2RF1vU0R8\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/8HZDd7Z1Ml0/",
@@ -559,7 +566,7 @@
 "Vibe-Attention"
 ],
 "title": "AI Agents: Testing Chip Design",
-"views": 59
+"views": 58
 },
 {
 "description": "ROLM: 3.3× Faster Huginn Decoding in vLLM\n\nFull breakdown: ROLM: 3.3× Faster Huginn Decoding in vLLM\nhttps://youtu.be/l5loVA67LZ8\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/qJmh8UYiaZc/",
@@ -576,7 +583,7 @@
 "em"
 ],
 "title": "ROLM: 3.3× Faster Huginn Decoding in vLLM #Shorts",
-"views": 129
+"views": 130
 },
 {
 "description": "Lean Proofs: Preliminary Agent Feasibility\n\nFull breakdown: Lean Proofs: Preliminary Agent Feasibility\nhttps://youtu.be/ageQuTfYS-0\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/VQhJ6Z0MyN8/",
@@ -718,7 +725,7 @@
 "Video Generation"
 ],
 "title": "Video Attention: Can Speedups Compound?",
-"views": 73
+"views": 76
 },
 {
 "description": "SkyCUA: Faster Game Responses\n\nFull breakdown: SkyCUA: Faster Game Responses\nhttps://youtu.be/WvUeVrJarsY\n\nHow this Short is made: this is a short excerpt from our AI Research Roundup video. The script, animations and Alex's voice are AI-generated. Source details are in the full video.\n\n#AI #AIResearch #Shorts\n\nEpisode page: https://airesearchroundup.github.io/episodes/_uQ5rEUwJvs/",
@@ -764,7 +771,7 @@
 "Web Agents"
 ],
 "title": "SkyCUA: Faster Game Responses",
-"views": 397
+"views": 441
 },
 {
 "description": "In this AI Research Roundup episode, Alex discusses the paper: 'Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models' Looped language models reuse one block of layers many times per token, and every loop reads the whole key-value cache again, creating a costly memory bottleneck. The paper proposes ROLM (Read Once, Loop Many), which treats chunks of the context as experts in a mixture-of-experts layer so that their weights can follow the query across loops. All experts run in only a few loops, while the others run a lightweight router and the single most trusted expert, with no training or calibration required. In vLLM, the authors report that ROLM cuts attention memory traffic to 15% and makes decode steps 3.3× faster on Huginn, and 1.7× faster on Dory2.0-4B at 128K context. Across four model families and six benchmarks, it stays within one point of exact attention accuracy, with no significant differences. Paper URL: https://arxiv.org/pdf/2612.46794 #AI #MachineLearning #DeepLearning #LoopedLanguageModels #LongContext #LLMInference #KVCache\n\nEpisode page: https://airesearchroundup.github.io/episodes/l5loVA67LZ8/",
